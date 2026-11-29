@@ -29,6 +29,10 @@ backup 步骤是非阻塞的：commit/push 失败只 WARN，不把已上线链�
   python scripts/news_daily_pipeline_en.py --from gate     # 门禁复检 + 后半段（含 backup）
   python scripts/news_daily_pipeline_en.py --from verify --until verify  # 只重跑线上验收
   python scripts/news_daily_pipeline_en.py --dry-run       # 只打印计划
+  # 晚间增量（2026-11-29 立规）：--slot pm 自动只对当天 08:40 后发布的稿采集，
+  # 候选写 news_<day>_pm_en.json（id 从 101 起），verify 期次页条数按 am+pm 累计。
+  python scripts/news_daily_pipeline_en.py --slot pm --until gate
+  python scripts/news_daily_pipeline_en.py --slot pm --from gate
 
 ## 第一原则：禁止兜底（沿用中文站 2026-09-14 用户拍板）
 任一步失败即非零退出，打印「先分析」指引。不要用默认值 / 猜测 / 静默跳过把缺陷填上。
@@ -76,31 +80,60 @@ def _today():
     return datetime.now(CST).strftime("%Y-%m-%d")
 
 
-def _daily_path(day):
-    return os.path.join(DATA_DIR, f"news_{day}_en.json")
+def _daily_path(day, slot="am"):
+    """候选路径，与 fetch/gate 同口径：am=news_<day>_en.json，pm=news_<day>_pm_en.json。"""
+    suffix = "" if slot == "am" else f"_{slot}"
+    return os.path.join(DATA_DIR, f"news_{day}{suffix}_en.json")
+
+
+def _slot_of(args):
+    return getattr(args, "slot", "am")
+
+
+def _since_for_pm(day, slot):
+    """晚间增量的起点 = 当天 08:40（早间主干采集时刻）。
+    am 档返回 None（不传 --since）。用 CST 固定，不依赖机器时区。"""
+    if slot != "pm":
+        return None
+    return datetime.strptime(day, "%Y-%m-%d").replace(tzinfo=CST, hour=8, minute=40).isoformat()
 
 
 # ── steps ────────────────────────────────────────────────────────────────────
 def step_fetch(args):
-    _run("fetch_intl_news_en.py", "fetch", "--date", args.date)
-    path = _daily_path(args.date)
+    """返回 True=继续后续步骤；False=晚间增量无新稿，链路正常结束（非故障）。"""
+    slot = _slot_of(args)
+    extra = ["--date", args.date, "--slot", slot]
+    since = _since_for_pm(args.date, slot)
+    if since:
+        extra += ["--since", since]
+    _run("fetch_intl_news_en.py", "fetch", *extra)
+    path = _daily_path(args.date, slot)
+    if not os.path.exists(path):
+        # pm 增量档无新稿时 fetch 友好退出且不写文件；am 档不该走到这里（fetch 会 FATAL）。
+        if slot == "pm":
+            print("  → 晚间增量无新稿（今晚无新增），链路正常结束，不触发构建/部署")
+            return False
+        raise RuntimeError(f"采集结果文件不存在：{path}")
     items = json.load(open(path, encoding="utf-8"))
     if not items:
         raise RuntimeError(f"采集结果为空：{path}")
-    print(f"  → 本期 {len(items)} 条：{os.path.basename(path)}")
+    print(f"  → 本期 {len(items)} 条（{slot} 档）：{os.path.basename(path)}")
+    return True
 
 
 def step_gate(args):
-    _run("check_news_quality_en.py", "gate", "--today", "--date", args.date, "--fail")
-    items = json.load(open(_daily_path(args.date), encoding="utf-8"))
-    print(f"  → 门禁通过：{len(items)} 条")
+    slot = _slot_of(args)
+    _run("check_news_quality_en.py", "gate", "--today", "--date", args.date, "--slot", slot, "--fail")
+    items = json.load(open(_daily_path(args.date, slot), encoding="utf-8"))
+    print(f"  → 门禁通过：{len(items)} 条（{slot} 档）")
 
 
 def step_merge(args):
     """把当日候选合并进 news_en.json：按 id 覆盖、slug 生成、按发布时间倒序。
     写前备份；id 冲突但来源不同 → 拒绝（防止误覆盖他人条目）。"""
     day = args.date
-    daily = json.load(open(_daily_path(day), encoding="utf-8"))
+    slot = _slot_of(args)
+    daily = json.load(open(_daily_path(day, slot), encoding="utf-8"))
     if not daily:
         raise RuntimeError("当日候选为空，禁止合并")
 
@@ -153,10 +186,21 @@ def step_deploy(args):
 
 
 def step_verify(args):
-    """线上验收：/news/ 含本期日期 + 最新标题；期次页 200 且标题数不少于条数。"""
+    """线上验收：/news/ 含本期日期 + 最新标题；期次页 200 且标题数不少于条数。
+    pm 档时期次页同时含 am+pm 条目，故条数校验按当天全部档累计；标题校验仍只查本档。"""
     day = args.date
-    items = json.load(open(_daily_path(day), encoding="utf-8"))
-    n = len(items)
+    slot = _slot_of(args)
+    items = json.load(open(_daily_path(day, slot), encoding="utf-8"))
+    n = len(items)  # 本档条数（标题校验用）
+    # 期次页累计条数：pm 时把 am 档也算进来（同一天页面合并展示两批）。
+    total_n = n
+    if slot == "pm":
+        am_path = _daily_path(day, "am")
+        if os.path.exists(am_path):
+            am_items = json.load(open(am_path, encoding="utf-8"))
+            # 只统计已入库 am 条目（其在 news_en.json 中存在），避免 am 提炼中途的残留
+            store_ids = {it["id"] for it in json.load(open(STORE_PATH, encoding="utf-8"))}
+            total_n = n + sum(1 for it in am_items if it.get("id") in store_ids)
     # 校验全部条目标题（原先只取前 3 条，第 4 条起只能靠期次页计数兜底）。
     titles = [it["title"] for it in items]
 
@@ -194,8 +238,9 @@ def step_verify(args):
             code, page = get(f"{SITE}/news/{day}/")
             if code != 200:
                 errors.append(f"/news/{day}/ HTTP {code}")
-            if page.count('class="news-item-title"') < n:
-                errors.append(f"期次页标题渲染数 {page.count('class=\"news-item-title\"')} < {n}")
+            rendered = page.count('class="news-item-title"')
+            if rendered < total_n:
+                errors.append(f"期次页标题渲染数 {rendered} < {total_n}（{slot} 档当天累计）")
         except Exception as e:
             errors.append(f"线上请求异常：{e}")
         if not errors:
@@ -206,7 +251,7 @@ def step_verify(args):
 
     if errors:
         raise RuntimeError("线上验收未通过：\n  - " + "\n  - ".join(errors))
-    print(f"  → 线上验收通过：{SITE}/news/{day}/ （{n} 条，标题命中）")
+    print(f"  → 线上验收通过：{SITE}/news/{day}/ （{slot} 档 {n} 条 / 当天累计 {total_n} 条，标题命中）")
 
 
 def step_backup(args):
@@ -262,6 +307,8 @@ def main():
     ap.add_argument("--from", dest="frm", default=STEPS[0], choices=STEPS)
     ap.add_argument("--until", dest="until", default=STEPS[-1], choices=STEPS)
     ap.add_argument("--date", default=_today(), help="候选日期 YYYY-MM-DD，默认今天（北京时间）")
+    ap.add_argument("--slot", choices=("am", "pm"), default="am",
+                    help="am=早间主干（默认），pm=晚间增量；贯穿 fetch/gate/merge/verify")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
@@ -277,9 +324,13 @@ def main():
 
     t0 = datetime.now()
     step = plan[0]
+    skipped_no_new = False
     try:
         for step in plan:
-            STEP_FN[step](args)
+            # step_fetch 在 pm 增量档无新稿时返回 False → 链路正常结束（非故障、rc=0）
+            if STEP_FN[step](args) is False:
+                skipped_no_new = True
+                break
     except Exception as e:
         print(f"\n❌ 英文站快讯日更链路中止于 [{step}]：{e}")
         print("\n── 先分析，别硬跑（沿用中文站 2026-09-14 用户拍板）────────────────────")
@@ -291,6 +342,10 @@ def main():
         print(f"\n  体检命令：{_py()} scripts/fetch_intl_news_en.py --audit-fields")
         print(f"           {_py()} scripts/check_news_quality_en.py --today")
         return 1
+    if skipped_no_new:
+        print(f"\n✅ 晚间增量链路正常结束（{int((datetime.now()-t0).total_seconds())}s）："
+              f"今晚无新稿，未触发构建/部署（非故障）")
+        return 0
     print(f"\n🎉 英文站快讯日更全链路完成（{int((datetime.now()-t0).total_seconds())}s）："
           f"{SITE}/news/{args.date}/")
     return 0

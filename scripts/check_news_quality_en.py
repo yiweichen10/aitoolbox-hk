@@ -11,6 +11,7 @@
 用法：
   python scripts/check_news_quality_en.py --today            # 只查当日候选（含明细）
   python scripts/check_news_quality_en.py --today --fail     # 有硬伤 exit 1（流水线门禁）
+  python scripts/check_news_quality_en.py --today --slot pm --fail  # 查晚间增量候选
   python scripts/check_news_quality_en.py --all --fail       # 查 data/news_en.json 全量
 """
 from __future__ import annotations
@@ -42,8 +43,11 @@ CLICHE_WORDS = ("worth watching", "stay tuned", "keep an eye on", "in today's fa
                 "game-changer", "revolutionize", "exciting times", "it's worth noting")
 
 
-def _daily_path(day):
-    return os.path.join(DATA_DIR, f"news_{day}_en.json")
+def _daily_path(day, slot="am"):
+    """当日候选路径，与 fetch_intl_news_en.py._daily_path 同口径：
+    am=news_<day>_en.json，pm=news_<day>_pm_en.json。"""
+    suffix = "" if slot == "am" else f"_{slot}"
+    return os.path.join(DATA_DIR, f"news_{day}{suffix}_en.json")
 
 
 def _word_count(s):
@@ -128,10 +132,10 @@ def check_item(it, require_commentary=True):
     return fails, warns
 
 
-def load_items(today_only, day=None):
+def load_items(today_only, day=None, slot="am"):
     if today_only:
         day = day or datetime.now(CST).strftime("%Y-%m-%d")
-        path = _daily_path(day)
+        path = _daily_path(day, slot)
         if not os.path.exists(path):
             raise RuntimeError(f"当日候选文件不存在：{path}（先跑 fetch_intl_news_en.py）")
         items = json.load(open(path, encoding="utf-8"))
@@ -149,12 +153,14 @@ def main():
     ap.add_argument("--date", help="YYYY-MM-DD，配合 --today 使用；默认今天")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--fail", action="store_true")
+    ap.add_argument("--slot", choices=("am", "pm"), default="am",
+                    help="am=早间主干（默认），pm=晚间增量候选（news_<day>_pm_en.json）")
     args = ap.parse_args()
     if not args.today and not args.all:
         args.today = True
 
     try:
-        label, items = load_items(args.today, args.date)
+        label, items = load_items(args.today, args.date, args.slot)
     except Exception as e:
         print(f"[gate-en][ERROR] {e}")
         return 1

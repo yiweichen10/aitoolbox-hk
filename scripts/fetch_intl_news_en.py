@@ -17,15 +17,19 @@
 - 同批：批内 source_url / 标题归一化去重。
 - 语义级「同事件不同措辞」由 Agent 在提炼步骤裁定（脚本不做模糊猜测）。
 
-## 产物
-  data/news_<YYYY-MM-DD>_en.json   # 当日候选（commentary 留空，等 Agent 提炼）
+## 产物（slot 分档，2026-11-29 立规）
+  am（默认）：data/news_<YYYY-MM-DD>_en.json      # 早间主干，id 从 001 起
+  pm：        data/news_<YYYY-MM-DD>_pm_en.json   # 晚间增量，id 从 101 起
+两档物理分离：晚间 --force 重采不会覆盖已提炼/已入库的早间候选。
+晚间档配 --since（如当天 08:40）只收该时刻后发布的稿，配合跨天去重避免与 am 重复。
 
 ## 用法
   python scripts/fetch_intl_news_en.py [--date 2026-11-25] [--limit 8] [--force]
+  python scripts/fetch_intl_news_en.py --slot pm --since 2026-11-29T08:40:00+08:00  # 晚间增量
   python scripts/fetch_intl_news_en.py --list-sources
   python scripts/fetch_intl_news_en.py --audit-fields     # 只体检上游，不写文件
 
-幂等：当日候选文件已存在且非空 → 直接跳过（--force 强制重采）。
+幂等：对应档候选文件已存在且非空 → 直接跳过（--force 强制重采）。
 """
 from __future__ import annotations
 
@@ -248,8 +252,11 @@ def _existing_keys():
     return urls, titles
 
 
-def _daily_path(day):
-    return os.path.join(DATA_DIR, f"news_{day}_en.json")
+def _daily_path(day, slot="am"):
+    """候选文件路径。am=早间主干（news_<day>_en.json），pm=晚间增量（news_<day>_pm_en.json）。
+    两者物理分离，避免晚间 --force 重采覆盖已提炼、已入库的早间候选。"""
+    suffix = "" if slot == "am" else f"_{slot}"
+    return os.path.join(DATA_DIR, f"news_{day}{suffix}_en.json")
 
 
 def _write_json(path, obj):
@@ -260,15 +267,30 @@ def _write_json(path, obj):
 
 
 # ── main ─────────────────────────────────────────────────────────────────────
-def run(day, limit, force, audit_only):
+def run(day, limit, force, audit_only, slot="am", since=None):
+    if slot not in ("am", "pm"):
+        raise RuntimeError(f"slot 只能是 am|pm，收到 {slot!r}")
     if any(cat not in VALID_CATEGORIES for _, _, cat in SOURCES):
         bad = [(n, c) for n, _, c in SOURCES if c not in VALID_CATEGORIES]
         raise RuntimeError(f"SOURCES 静态 category 映射有非法值（配置错误）：{bad}")
 
-    out_path = _daily_path(day)
+    # since：晚间增量只收该时刻之后发布的稿（ISO 8601，带时区）。
+    # 解析失败直接拒绝，不用真值判断猜测——符合第一原则。
+    since_dt = None
+    if since:
+        try:
+            since_dt = datetime.fromisoformat(str(since).replace("Z", "+00:00"))
+            if since_dt.tzinfo is None:
+                since_dt = since_dt.replace(tzinfo=CST)
+            since_dt = since_dt.astimezone(timezone.utc)
+        except Exception as e:
+            raise RuntimeError(f"--since 无法解析（需 ISO 8601 带时区）：{since!r} → {e}") from e
+        print(f"[news-en] 增量模式：只收 published_at >= {since_dt.astimezone(CST).isoformat()}（北京时间）")
+
+    out_path = _daily_path(day, slot)
     if os.path.exists(out_path) and os.path.getsize(out_path) > 0 and not force and not audit_only:
         n = len(json.load(open(out_path, encoding="utf-8")))
-        print(f"[news-en] 当日候选已存在且非空（{n} 条）→ 跳过采集：{os.path.basename(out_path)}")
+        print(f"[news-en] {slot} 档候选已存在且非空（{n} 条）→ 跳过采集：{os.path.basename(out_path)}")
         print("[news-en] 如需强制重采：加 --force（会覆盖当日候选，请先确认未提炼）")
         return 0
 
@@ -297,6 +319,12 @@ def run(day, limit, force, audit_only):
             if bad:
                 rejected.append((name, it.get("title", "")[:50], bad))
                 continue
+            # 增量模式：早间闸门之后再发布的稿才进候选，避免与 am 档重复。
+            # 用契约算出的 pub_dt（已解析、非 None），不做任何猜测。
+            if since_dt is not None:
+                if pub_dt is None or pub_dt.astimezone(timezone.utc) < since_dt:
+                    rejected.append((name, it.get("title", "")[:50], [f"早于增量起点 {since}"]))
+                    continue
             it["summary"] = it["summary"][:900]  # 原始素材上限，Agent 再浓缩到 <=70 词（门禁硬线）
             all_candidates.append(it)
 
@@ -320,6 +348,11 @@ def run(day, limit, force, audit_only):
         return 0
 
     if not all_candidates:
+        # pm 是增量档：起点之后无新稿是合法结果（如实少发不凑数），友好退出、不写文件，
+        # 让自动化正确识别为「今晚无新增」而非故障。am 主干档无稿则 FATAL（不可发布）。
+        if slot == "pm":
+            print("[news-en] 增量档无合格新稿 → 今晚无新增，正常退出（不写候选、不触发构建）")
+            return 0
         raise RuntimeError("采集结果为空（所有源失败或全被契约拒收）——本期不可发布，先分析上游，不要凑数")
 
     # 跨天 + 批内去重
@@ -337,6 +370,12 @@ def run(day, limit, force, audit_only):
         seen_titles.add(t)
         deduped.append(it)
     print(f"[news-en] 去重剔除 {dup_n} 条（与历史库重复或批内重复）")
+    if not deduped:
+        # 同 all_candidates 分支：pm 增量档去重后为空 = 今晚无新增，合法退出。
+        if slot == "pm":
+            print("[news-en] 增量档候选去重后为空（均为已发过）→ 今晚无新增，正常退出")
+            return 0
+        raise RuntimeError("去重后无候选（全部与历史库或批内重复）——本期不可发布，先分析去重口径")
 
     # 按源分组 + 轮转挑选，保证来源多样性
     by_src = {}
@@ -358,7 +397,10 @@ def run(day, limit, force, audit_only):
             break
 
     chosen.sort(key=lambda x: x["published_at"], reverse=True)
-    for i, it in enumerate(chosen, 1):
+    # id 分段：am 从 001 起，pm 从 101 起，避免与同日早间已入库条目撞 id
+    # （merge 遇同 id 不同 source_url 会拒绝覆盖，故必须在采集端分段）。
+    id_start = 1 if slot == "am" else 101
+    for i, it in enumerate(chosen, id_start):
         it["id"] = f"{day.replace('-', '')}-{i:03d}"
         it["commentary"] = ""  # Agent 步骤填；空评注会被门禁拦下（设计如此）
     # 固定字段顺序，便于人读
@@ -384,6 +426,9 @@ def main():
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--audit-fields", action="store_true")
     ap.add_argument("--list-sources", action="store_true")
+    ap.add_argument("--slot", choices=("am", "pm"), default="am",
+                    help="am=早间主干（默认），pm=晚间增量（候选写 news_<day>_pm_en.json，id 从 101 起）")
+    ap.add_argument("--since", help="增量起点，ISO 8601 带时区；只收该时刻之后发布的稿（pm 档用）")
     args = ap.parse_args()
 
     if args.list_sources:
@@ -393,7 +438,7 @@ def main():
 
     day = args.date or datetime.now(CST).strftime("%Y-%m-%d")
     try:
-        return run(day, args.limit, args.force, args.audit_fields)
+        return run(day, args.limit, args.force, args.audit_fields, args.slot, args.since)
     except Exception as e:
         print(f"[news-en][FATAL] {type(e).__name__}: {e}")
         print("[news-en] 先分析根因，不要加兜底或盲目重试（参见中文站快讯第一原则）")
