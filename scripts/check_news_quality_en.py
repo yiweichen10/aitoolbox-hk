@@ -29,9 +29,10 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 STORE_PATH = os.path.join(DATA_DIR, "news_en.json")
 CST = timezone(timedelta(hours=8))
-# 与 fetch_intl_news_en.py 的 MAX_AGE_DAYS 保持一致（2026-11-29 同步 3→2）：
-# 采集端收紧时效窗口后，门禁必须用同一口径，否则旧文仍会被放行。
-MAX_AGE_DAYS = 2
+# 与 fetch_intl_news_en.py 的 MAX_AGE_DAYS 保持一致（3 天；2026-11-29 曾临时
+# 收紧到 2 天后回滚，与有流量的中文站口径对齐）。门禁须与采集端同值，否则
+# 一方放行一方拒收，口径不一致。
+MAX_AGE_DAYS = 3
 VALID_CATEGORIES = ("models", "products", "industry", "research")
 MAX_SUMMARY_WORDS = 70
 MAX_COMMENTARY_WORDS = 100

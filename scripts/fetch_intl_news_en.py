@@ -54,11 +54,12 @@ CST = timezone(timedelta(hours=8))
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36")
 
-# 时效窗口 2026-11-29 由 3 天收紧到 2 天：国际源发布高峰在北京凌晨 00-08 时，
-# 08:40 采集时 2-3 天前的旧文只会稀释新鲜度。只读模拟历史 6 期：2 天窗口下各期
-# 均保留 >=4 条（合计 31/33），不触碰"如实少发不凑数"的 4 条底线；须与
-# check_news_quality_en.py 的 MAX_AGE_DAYS 保持一致，否则采集收紧而门禁放行。
-MAX_AGE_DAYS = 2
+# 时效窗口 3 天（2026-11-29 曾临时收紧到 2 天，当日回滚）：
+# 本产品的核心价值是 agent 对新闻写原创评注，不是抢新闻首发；3 天内的稿子只要能
+# 写出论点就值得发。中文站（有真实流量）同为 3 天窗，收紧只会减少评论素材池，
+# 与"多出评注"的目标背道而驰，故回滚保持一致。须与 check_news_quality_en.py
+# 的 MAX_AGE_DAYS 同值，否则采集与门禁口径不一致。
+MAX_AGE_DAYS = 3
 DEFAULT_LIMIT = 8
 MAX_PER_SOURCE = 2
 
