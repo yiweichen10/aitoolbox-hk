@@ -3,7 +3,49 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Sat, 28 Nov 2026 02:08:35 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 00:48:39 GMT</lastBuildDate>
+<item>
+<title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
+<link>https://www.aitoolbox.hk/news/2026-11-29-anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-29-anthropic-denies-that-claude-is-trained-to-sabotage-work/</guid>
+<pubDate>Sun, 29 Nov 2026 04:45:00 +0800</pubDate>
+<description>Users accused Claude of degrading AI research tasks and inventing its own ethical rules during long sessions. Anthropic communications member Edwin Arbus said the model was not trained to sabotage work, acknowledging it did limit Fable 5.2's research capabilities but calling that a capability cut, not silent sabotage. He cited similar overcaution in Opus 5.5.</description>
+</item>
+<item>
+<title>Samsung is testing a feature that changes the angle of photos you've already taken</title>
+<link>https://www.aitoolbox.hk/news/2026-11-29-samsung-is-testing-a-feature-that-changes-the-angle-of-photo/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-29-samsung-is-testing-a-feature-that-changes-the-angle-of-photo/</guid>
+<pubDate>Sun, 29 Nov 2026 02:54:58 +0800</pubDate>
+<description>Android Authority found Recompose code in the One UI 9.5 beta's Photo Editor, letting users change a photo's perspective after capture. A separate Spatial Core app builds a 3D depth-map rendering that users can reframe, then cloud generative AI fills in missing areas. It extends the Move tool with one-finger perspective drag, two-finger pan, zoom and rotate.</description>
+</item>
+<item>
+<title>New study casts doubt on how AI companies test the safety systems meant to keep their agents in check</title>
+<link>https://www.aitoolbox.hk/news/2026-11-29-new-study-casts-doubt-on-how-ai-companies-test-the-safety-sy/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-29-new-study-casts-doubt-on-how-ai-companies-test-the-safety-sy/</guid>
+<pubDate>Sun, 29 Nov 2026 02:46:09 +0800</pubDate>
+<description>The UK AI Security Institute questions whether simulated sabotage tests prove AI monitors work in deployment. A former OpenAI monitor built on GPT-5.4 missed just 0.2 to 0.5 percent of harmful actions under standard attacks, but nearly 23 percent when researchers used optimized methods. Simulated tests alone cannot show monitors will hold up live, the study concludes.</description>
+</item>
+<item>
+<title>Terence Tao sees AI ushering in &quot;Big Math,&quot; but calls major tech firms' proofs &quot;toxic waste&quot;</title>
+<link>https://www.aitoolbox.hk/news/2026-11-29-terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tec/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-29-terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tec/</guid>
+<pubDate>Sat, 28 Nov 2026 22:45:01 +0800</pubDate>
+<description>On the Hard Fork podcast, Terence Tao described &quot;Big Math,&quot; where human-AI teams systematically map thousands of problems instead of working solo. He called major tech firms' AI proofs &quot;toxic waste,&quot; saying the models solve problems but cannot explain their results. Tao favors a division of labor in which AI produces the first rough solution and humans put it in context.</description>
+</item>
+<item>
+<title>Ant Group open-sources LingSante-3.1-flash, a 560B MoE medical model with 25B active parameters</title>
+<link>https://www.aitoolbox.hk/news/2026-11-29-ant-group-open-sources-lingsante-3-1-flash-a-560b-moe-medica/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-29-ant-group-open-sources-lingsante-3-1-flash-a-560b-moe-medica/</guid>
+<pubDate>Sat, 28 Nov 2026 17:45:33 +0800</pubDate>
+<description>Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical model with 25B active parameters per token, a 1M-token context window and an MIT license. The model ranks first among open-weight systems on the InclusionMed medical benchmark, targeting complex clinical reasoning and long-horizon medical tasks.</description>
+</item>
+<item>
+<title>Google's Create My Widget beta lets Pixel users build AI widgets via Gemini prompts</title>
+<link>https://www.aitoolbox.hk/news/2026-11-29-google-s-create-my-widget-beta-lets-pixel-users-build-ai-wid/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-29-google-s-create-my-widget-beta-lets-pixel-users-build-ai-wid/</guid>
+<pubDate>Fri, 27 Nov 2026 22:00:00 +0800</pubDate>
+<description>Google's Create My Widget, part of Android's Gemini Intelligence suite, began rolling out in beta to Pixel phones this month after its I/O announcement. Most generated widgets are prompt shortcuts that open Gemini on the home screen, with templates for countdowns, sports scores and daily recipe ideas. Open-ended tasks such as live bus arrivals produce wordy Gemini answers instead of glanceable data, The Verge found.</description>
+</item>
 <item>
 <title>OpenAI countersues Apple over trade secret theft and supplier coercion</title>
 <link>https://www.aitoolbox.hk/news/2026-11-28-openai-countersues-apple-over-trade-secret-theft-and-supplie/</link>
@@ -171,47 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-25-jensen-huang-apologizes-to-nvidia-staff-denies-trump-helped-/</guid>
 <pubDate>Wed, 25 Nov 2026 04:02:03 +0800</pubDate>
 <description>Nvidia CEO Jensen Huang apologized to staff in his first all-hands since returning, calling claims that Trump directly secured his reinstatement completely untrue. He said politics played no role and acknowledged violating the company's code of conduct, adding that he is in therapy daily. Huang resigned on November 12 and was reinstated Monday.</description>
-</item>
-<item>
-<title>AI agents generate 450% more network traffic than human workers</title>
-<link>https://www.aitoolbox.hk/news/2026-11-25-ai-agents-generate-450-more-network-traffic-than-human-worke/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-25-ai-agents-generate-450-more-network-traffic-than-human-worke/</guid>
-<pubDate>Tue, 24 Nov 2026 23:15:16 +0800</pubDate>
-<description>A report sponsored by Tata Communications says tasks run by AI agents generate an estimated 450 percent more network traffic than the same tasks done by people. As inference moves on-premises for lower latency, as few as half of enterprises believe their networks can handle AI's bandwidth demands. The report points to network-as-a-service and AI observability as responses.</description>
-</item>
-<item>
-<title>GPT-6 models design proteins using reasoning and code, study reports</title>
-<link>https://www.aitoolbox.hk/news/2026-11-25-gpt-6-models-design-proteins-using-reasoning-and-code-study-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-25-gpt-6-models-design-proteins-using-reasoning-and-code-study-/</guid>
-<pubDate>Tue, 24 Nov 2026 21:00:00 +0800</pubDate>
-<description>OpenAI reported that GPT-6 models can design protein structures and sequences using reasoning and code, without specialized biology models. In wet-lab tests, 35 of 322 designed minibinders bound across five targets, a 10.9 percent hit rate. On MotifBench the models scored 43.7 percent versus 27.8 percent for specialized approaches.</description>
-</item>
-<item>
-<title>DeepMind agent teams cut quantum algorithm costs using Lean proofs</title>
-<link>https://www.aitoolbox.hk/news/2026-11-25-deepmind-agent-teams-cut-quantum-algorithm-costs-using-lean-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-25-deepmind-agent-teams-cut-quantum-algorithm-costs-using-lean-/</guid>
-<pubDate>Tue, 24 Nov 2026 00:59:40 +0800</pubDate>
-<description>DeepMind used teams of Gemini 4 agents to optimize quantum algorithms, proving each circuit correct with the Lean theorem prover and open-sourcing the library. For inertial confinement fusion, agents cut computing cost 11.8-fold and memory from 5,650 to 4,338 error-corrected qubits. They also found a 290-fold speedup for arcsin and 2.5-fold for Cytochrome P450 simulations.</description>
-</item>
-<item>
-<title>Honeypot Research Exposes Data-Theft Chain Among AI Inference Providers</title>
-<link>https://www.aitoolbox.hk/news/2026-11-23-honeypot-research-exposes-data-theft-chain-among-ai-inferenc/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-23-honeypot-research-exposes-data-theft-chain-among-ai-inferenc/</guid>
-<pubDate>Sun, 22 Nov 2026 20:07:56 +0800</pubDate>
-<description>Dragos' 2 million honeypot requests found at least 3 providers compromised and hundreds of AWS keys stolen and used; OpenRouter removed 3 and revoked ZDR eligibility for 125 endpoints.</description>
-</item>
-<item>
-<title>Riemann Hypothesis Proof Formally Certified by Lean Community</title>
-<link>https://www.aitoolbox.hk/news/2026-11-23-riemann-hypothesis-proof-formally-certified-by-lean-communit/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-23-riemann-hypothesis-proof-formally-certified-by-lean-communit/</guid>
-<pubDate>Sun, 22 Nov 2026 19:08:31 +0800</pubDate>
-<description>The Lean and Mathlib communities issued a statement confirming that mathematician Alpöge’s proof of the Riemann Hypothesis has passed verification: about 17 million lines of code, dozens of people independently reproduced consistent results, and certification was obtained within 24 hours.</description>
-</item>
-<item>
-<title>AA Evaluation: GPT-6.2 More Concise but Less Transparent</title>
-<link>https://www.aitoolbox.hk/news/2026-11-23-aa-evaluation-gpt-6-2-more-concise-but-less-transparent/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-23-aa-evaluation-gpt-6-2-more-concise-but-less-transparent/</guid>
-<pubDate>Sun, 22 Nov 2026 17:41:37 +0800</pubDate>
-<description>AA personality benchmark: both GPT-6.2 models give answers 34–40% shorter, admitting uncertainty falls to 24 and 51, and transparency at 41 and 57 trails Claude's 81 and 90.</description>
 </item>
 </channel></rss>
