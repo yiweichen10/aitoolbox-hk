@@ -1,0 +1,104 @@
+Background Removal API Pricing 2026: remove.bg Shutdown, Leonardo vs PhotoRoom vs Bria
+
+remove.bg, the default background-cutout API since 2018, shuts down December 1, 2026, and its official replacement charges 5.8x the market rate per image.
+
+That sentence is the whole story of background removal API pricing in late November 2026. Leonardo.Ai — the Canva-owned platform absorbing remove.bg's self-serve API — lists background removal at $0.1047 per image in its own migration guide. Bria charges $0.018 for the identical operation with no monthly minimum, and PhotoRoom starts at $0.02 per image on a $20 plan. The per-image gap looks academic until you multiply it: a 50,000-image monthly catalog job costs $900 at Bria, $1,000 at PhotoRoom, and $5,235 at Leonardo — for the same class of segmentation output. This guide prices every option that matters on identical workloads, maps exactly what breaks when remove.bg goes dark, and walks through the billing traps each vendor buries under a clean homepage.
+
+## Background Removal API Pricing at a Glance
+
+Every figure below comes from the vendor's own pricing page, documentation, or migration guide, checked November 29, 2026 — including remove.bg's legacy numbers one last time, because its site and self-serve API go dark in two days.
+
+| Vendor | Status on Dec 1, 2026 | Entry cost | Effective per image | Free tier | Rate limit |
+|---|---|---|---|---|---|
+| Leonardo (remove.bg successor) | Open — official migration target | Prepaid USD credits | $0.1047 | None stated in guide | 100 images/min |
+| PhotoRoom Basic | Open | $20/mo (1,000 images) | $0.02 | 1,000 sandbox calls/mo + 10 production | 60 images/min |
+| PhotoRoom Plus | Open | $100/mo (1,000 AI edits) | $0.10 | Same sandbox allowance | 60 images/min |
+| Bria | Open | No monthly minimum | $0.018 ($0.025 with prompt) | 100-generation trial | 60 req/min |
+| Slazzer | Open | $12.65/mo (100 credits) | $0.1265 to $0.0397 at 50K | Free preview only | Not published |
+| ClipDrop | Migrating to Jasper | Contact form only | 1 credit/call (legacy) | 100 credits (legacy) | — |
+
+Three observations before the fine print. PhotoRoom API pricing starts at $20 per month for 1,000 cutouts and scales linearly — its dashboard lets you raise the image count while keeping the $0.02 rate, and the Plus tier trades volume for a full AI editing stack: shadows, generated backgrounds, ghost mannequin, virtual try-on. Bria API pricing has no subscription at all; you buy credits and pay $0.018 until you stop, which makes it the only vendor here whose list rate beats every bundled plan on pure math. Leonardo API pricing is the outlier — $0.1047 per image on a prepaid balance, roughly half of remove.bg's old $0.20 pay-as-you-go rate but 5.8x Bria's, and explicitly not included in Leonardo's unlimited web plans.
+
+The ClipDrop row deserves its own warning: the API pages now redirect to a contact form routed into Jasper, which acquired the product in 2025. There is no self-serve rate card to quote anymore — existing users request additional credits through the form or migrate wholesale. If your pipeline still calls ClipDrop endpoints, budget the rewrite this quarter.
+
+## What Breaks on December 1: The remove.bg Shutdown, Mapped
+
+remove.bg is shutting down its standalone service at 09:00 CET on December 1, 2026. The website, user accounts, the Photoshop plugin, and every other integration stop working at that moment. The consumer background remover lives on inside Canva's editor — same one-click function, part of Canva's Visual Suite — and remove.bg now brands itself a "Canva Austria GmbH" product throughout its FAQ.
+
+The API split is where money is involved. Self-serve API keys stop accepting requests at the deadline; every unused pay-as-you-go credit expires with them. Enterprise API contracts are the exception — remove.bg states they continue as normal, so a negotiated agreement keeps running and the renewal conversation moves to whoever inherits the contract. Annual subscriptions terminate at the deadline with automatic pro-rated refunds to the original payment method, no action required; monthly plans simply end, and renewals processed after November 1 were billed at zero.
+
+Migration mechanics, straight from Leonardo's guide: you create a new Leonardo account and generate a new key — remove.bg credentials do not carry over. The new endpoint is JSON-only, which means multipart/form-data request bodies, raw byte responses, ZIP output, and format=auto are all dropped. Responses default to a hosted result URL stored in your Leonardo library; pass ephemeral=true if you don't want cutouts persisted. The standard rate limit is 100 images per minute against remove.bg's 500 — five times less headroom for burst batches — and the guide confirms shadow_type (none, drop, 3d, car) and shadow_opacity survive the jump, while X-Type foreground metadata and the /improve endpoint do not.
+
+What you gain: the same credit balance unlocks upscaling, scene generation, and product video on Leonardo's side. That is the actual argument for the official path — one platform for the whole product-image pipeline, at 5.8x the per-image cost of the alternatives.
+
+One step the migration guide repeats and most teams skip: test against your real workload before the deadline, not after. Batch jobs that depended on ZIP archives need a new assembly step, pipelines that parsed raw image bytes need to fetch the hosted result URL instead, and anything tuned to remove.bg's 500-per-minute ceiling needs a scheduling pass against 100. Leonardo supports a synchronous endpoint that mirrors remove.bg's single-call pattern, which keeps the rewrite small — but small rewrites still fail on edge cases like transparent PNGs fed back in as input, so run a few hundred production images through the new endpoint while your old one still works.
+
+## The Vendors, In Detail
+
+**PhotoRoom: the volume default.** [Photoroom](/tools/photoroom/) starts at $20 per month. Basic covers the Remove Background API only — cutout, crop, resize, color backgrounds, green-screen despill, and an uncertainty score that flags low-confidence edges before they hit your storefront. Plus ($100/mo) unlocks the Image Editing API: AI backgrounds, AI shadows, relighting, ghost mannequin, virtual try-on, product staging. The cross-plan billing rule is the trap: on Basic, any call to the Image Editing API bills as 5 images, and on Plus, a plain cutout bills as 0.2 images — PhotoRoom meters every call at the destination tier's rate, so a misrouted call costs exactly what it would have cost on the right plan. Free tier: 1,000 watermarked sandbox calls per month plus 10 production calls for new accounts. Inputs cap at 50 MB and 6,000 pixels on the widest side.
+
+**Bria: the licensed-data wildcard.** Background removal is $0.018 per image ($0.025 when you steer it with a prompt, $0.025 for guided removal with reference points), with a 100-generation free trial and no minimum spend. The compliance pitch is structural, not cosmetic: Bria trains exclusively on licensed commercial data and sells unlimited IP indemnification on Enterprise — the only vendor here that can put indemnity in writing against scraped-image claims. Video background removal runs $0.04 per second (streaming variant $0.0225), and the same cutout engine is resold on fal at the same $0.018 rate.
+
+**Slazzer: the subscription ladder.** Monthly plans run 100 credits at $12.65 up to 50,000 credits at $1,983.75 — $0.1265 per image at the bottom rung, $0.0397 at the top. Top-up packs skip the subscription entirely: $6.90 for 10 credits ($0.69 each) down to $1,490.40 for 12,000 ($0.124 each), valid for two years. Preview downloads (up to 0.25 MP) cost 0.20 credit; full HD costs 1. The honest read: every Slazzer rung is undercut by Bria's pay-as-you-go, so its niche is one-time seasonal packs — 8,000 credits before a holiday catalog push, no recurring charge to forget about.
+
+**ClipDrop: the migration warning.** Absorbed into Jasper in 2025; the API portal is a request form. Legacy pricing was 1 credit per call with 100 free credits — the offer now reads "request additional credits or fully switch to Jasper's API services," which is a sales conversation, not a rate card. [Clipdrop](/tools/clipdrop/)
+
+**remove.bg, for the record:** remove.bg API pricing topped out at $0.20 per pay-as-you-go image, with subscriptions from $9 — rates the market undercut years ago, and the reason PhotoRoom's 2024 launch marketing led with a "90% cheaper" number. [Remove.bg](/tools/remove.bg/)
+
+## Worked Bills: Background Removal API Pricing at Real Volume
+
+The table prices identical monthly volumes at list rates. PhotoRoom assumes the Basic rate held constant while stacking plan quantities (its dashboard supports raising image counts); Slazzer uses its published tier prices; Bria and Leonardo are linear.
+
+| Monthly volume | Leonardo | PhotoRoom (Basic rate) | Bria | Slazzer (best tier) |
+|---|---|---|---|---|
+| 1,000 images | $104.70 | $20 | $18 | $108.10 |
+| 5,000 images | $523.50 | $100 | $90 | $395.60 |
+| 10,000 images | $1,047 | $200 | $180 | $595.70 |
+| 50,000 images | $5,235 | $1,000 | $900 | $1,983.75 |
+
+At 1,000 images, Bria's $18 needs no plan and no commitment. PhotoRoom's $20 is two dollars more but bundles the dashboard, uncertainty scoring, and a cleaner API. Slazzer's 1,000-credit tier costs $108.10, and Leonardo's $104.70 lands in the same bracket despite charging 5.8x per image — 1,000 images is where the gap first becomes a line item.
+
+At 5,000, the bundled plans pull away from Slazzer: $100 at PhotoRoom and $90 at Bria versus Slazzer's 5,000-credit rung at $395.60. Leonardo hits $523.50.
+
+At 10,000, Slazzer's best rung ($595.70) runs triple Bria's $180, and Leonardo's $1,047 crosses four figures for a job Bria does for $180 — the 5.8x holds at every volume because both rates are linear.
+
+At 50,000: $900 versus $1,000 versus $1,983.75 versus $5,235. Choosing the official migration path over Bria costs $4,335 more per month — $52,020 a year — for visually indistinguishable cutouts on standard product photography.
+
+Rate limits are the hidden constraint. At 60 images per minute, PhotoRoom clears a 50,000-image batch in about 14 hours of wall-clock time; Leonardo's 100 images per minute takes 8.3. Both are batch jobs, not live traffic — if your app cuts out images on user upload during peak hours, run the concurrency math before committing, and note remove.bg's old 500-per-minute ceiling is gone everywhere except a negotiated Leonardo enterprise limit.
+
+Above roughly 50,000 images per month, treat the table as a ceiling rather than a quote. PhotoRoom's Enterprise tier starts conversations around 100,000+ images per year with volume-based discounts and an enterprise guarantee on output quality; Bria negotiates dedicated capacity and custom rate limits; Leonardo routes enterprise pricing through a customer success manager. Every number in the worked bills is the retail rate — at catalog scale, the first call is to sales, and the discount curve, not the sticker rate, decides the winner.
+
+## Quality, Compliance, and the Self-Hosted Floor
+
+Background removal API cost is only half the decision; output quality and licensing decide the rest. On standard product shots, PhotoRoom, Bria, and Leonardo are close to indistinguishable. The differences surface on hair, fur, motion blur, and glass — exactly what PhotoRoom's uncertainty score addresses: it returns a confidence measure alongside the mask, so your pipeline can route low-confidence results to a human instead of shipping a haloed product image. No other vendor here exposes an equivalent signal on a base plan.
+
+On compliance, Bria is the structural outlier: fully licensed training data, unlimited IP indemnification at Enterprise tier, and on-prem or bring-your-own-cloud deployment. Leonardo and PhotoRoom publish no equivalent guarantee — acceptable for most e-commerce, decisive for stock-photo platforms, print-on-demand marketplaces, and anyone whose legal team reads model licenses.
+
+The floor is self-hosting. rembg is MIT-licensed and runs on a single GPU box; it is free the way a puppy is free — you pay in ops time, model evaluation, and GPU capacity instead of per-image fees. One license trap flagged by tracker ZeroRaised (checked November 24): rembg's default model, bria-rmbg, carries a non-commercial license, so production use means swapping in a permissive model and validating edges yourself. The same tracker lists Replicate's 851-labs model at about $0.00041 per run and Picsart at $0.0011 per generation — floor references worth testing against your own catalog, not rate cards to budget on.
+
+For seasonal buyers, one more path: Erase.bg sells one-time credit packs with no subscription — 1,000 credits for SGD 23.67 (about US$18) — which lands near Bria's per-image rate without a recurring billing relationship, if its geo-based currency display works in your favor.
+
+A note for teams that used remove.bg's website rather than its API: your migration is simpler and cheaper. The one-click remover now lives inside Canva's editor, free to try in HD as part of Canva's Visual Suite — occasional cutouts cost nothing there. What Canva does not offer is the automation: no bulk endpoint, no scheduling, no pipeline hooks. The moment your volume justifies a script, you are shopping the same list as everyone else in this guide.
+
+Related reading on this site: our [AI image generation API pricing](/articles/best-ai-image-generation-api-pricing-2026-gpt-image-2-6-vs-flux-3-vs-imagen-4-vs-stable-diffusion-3-5/) guide prices the generation side of the same pipeline, and our [product photography tools](/articles/best-ai-product-photography-tools-2026-pebblely-vs-flair-vs-claid-vs-photoroom/) comparison covers the no-code end of this market for teams that never want an API key at all.
+
+## Frequently Asked Questions
+
+### What happens to my remove.bg API key on December 1, 2026?
+It stops working at 09:00 CET. Self-serve keys die with the standalone service, unused credits expire, and no credentials carry over — you create a Leonardo.Ai account, generate a new key, and repoint your integration at a JSON-only endpoint (the migration guide includes a full parameter mapping). Enterprise API contracts continue untouched, and annual subscribers receive automatic pro-rated refunds.
+
+### How much does the Leonardo background removal API cost?
+$0.1047 per image, billed in USD against a prepaid credit balance, per Leonardo's own migration guide. Background removal is not included in Leonardo's unlimited web subscriptions, the standard rate limit is 100 images per minute, and results persist to your Leonardo library unless you pass ephemeral=true. Leonardo's pricing calculator carries current rates — verify there before committing.
+
+### What is the cheapest background removal API in 2026?
+Bria at $0.018 per image with no monthly minimum is the cheapest hosted option with a published rate card. Self-hosted rembg costs nothing but ops time and GPUs — with a non-commercial default model you must replace. Third-party trackers have listed per-run rates as low as $0.00041 on Replicate; treat those as test-then-budget references rather than line items.
+
+### Is there a background removal API free tier worth using?
+PhotoRoom's is the practical one: 1,000 watermarked sandbox calls per month plus 10 watermark-free production calls for new accounts. Bria's 100-generation trial is enough to benchmark quality on your real catalog. Leonardo states no free allowance in its migration guide, and ClipDrop's legacy 100 free credits now sit behind a Jasper contact form. Erase.bg adds 3 one-time free credits — a smoke test, nothing more.
+
+### How much does bulk background removal cost at 50,000 images per month?
+At list rates: $900 at Bria, $1,000 at PhotoRoom (Basic rate, stacked plan quantities), $1,983.75 at Slazzer's top published tier, and $5,235 at Leonardo. Enterprise agreements move every number down — PhotoRoom starts volume discounts at annual commitments, Bria negotiates custom capacity, and Slazzer's ladder tops out exactly where an Enterprise conversation should begin.
+
+## Background Removal API Pricing: The Bottom Line
+
+The zero-code-change option does not exist — even the official migration path rewrites your request format. So rank the rewrites instead. For pure cutout volume, Bria wins every worked bill above at $0.018 with no floor. For e-commerce catalogs that need shadows, staging, and QA scoring in the same call, PhotoRoom's $20 Basic is the default and its Plus tier replaces three point tools. Take Leonardo only if you want the broader Canva-side creative stack under one balance — upscaling, scene generation, product video — and accept paying 5.8x per cutout for the convenience. Slazzer fits one-time seasonal packs; ClipDrop fits nobody until Jasper publishes real rates. If your legal team cares about training data, Bria's indemnification is the only one in this comparison that survives a procurement review. Among remove.bg alternatives, the honest message is that remove.bg shutting down costs you nothing on price — the official migration path is what costs you.
