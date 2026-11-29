@@ -23924,5 +23924,365 @@
     ],
     "content": "Metricool is a social media planner and analytics dashboard that covers 10+ networks, competitor tracking and Facebook/Google/TikTok ad accounts in one calendar view. Where [Buffer](/tools/buffer/) is a straightforward scheduler and [Brand24](/tools/brand24/) is listening, Metricool is the portfolio tool freelance social managers run client retainers on - its per-brand pricing mirrors how those retainers are actually billed.\n\n## What the plans actually cost\n\nVerified on metricool.com/pricing/, 2026-11-28 (USD tab, monthly billing; annual saves up to 24%). Free: $0 forever - 1 brand, 20 scheduled posts/mo, 5 competitor profiles, 30-day analytics history, AI social assistant, MCP access. Starter: $20/mo for 5 brands or $36/mo for 10 - unlimited publishing under a Fair Use Policy, up to 100 competitor profiles, LinkedIn, PDF/PPT reports, link-in-bio pages, unlimited analytics history. Advanced: $53/mo for 15 brands, $85 for 25, $159 for 50 - team and client management, roles, post approval workflow, full X analytics, custom report templates, Looker Studio connector, API via Zapier/Make. Custom: white label, dedicated manager, custom AI credits. X/Twitter access is a paid add-on at an unpublished price. Prices exclude VAT.\n\n## Where the money angle sits\n\nThe brand math is the pitch: 10 client brands on Starter costs $36/mo - less than one retainer hour. Freelancers pitch competitor-analysis reports (100 profiles tracked) as the reason their retainer beats a scheduler-only rival. Advanced's approval workflow and Looker Studio connector let a two-person shop run 25 brands without drowning in month-end spreadsheets; white label on Custom turns the whole dashboard into your agency's product. Ad reporting in the same view means the Facebook Ads line item gets reported beside organic reach - clients see one report and you look twice as organized. Creators pair it with [vidIQ](/tools/vidiq/) on YouTube and [Predis AI](/tools/predis-ai/) for content generation. Context: our [social listening comparison](/articles/best-ai-social-listening-tools-2026-brand24-vs-mention-vs-youscan-vs-brandwatch/) shows where listening specialists still beat built-in monitoring.\n\n## The honest drawbacks\n\nX/Twitter behind an add-on with an unpublished price is the kind of thing that surprises you at checkout. The Fair Use Policy caps what 'unlimited' means - bulk-publishing hundreds of posts per brand should read it first. Approval workflows are serviceable but thinner than Sprout-class platforms; teams above roughly 10 people will feel the ceiling. And the interface crams calendar, analytics, ads and competitor data into one dense app - new social managers need a week before it feels fast. Instagram grid previews and some network-specific features trail the native tools.\n\n## Bottom line\n\nMetricool is the practical pick for client-based social work: the free plan covers one brand forever, and $36/mo covers ten. Test the free tier with your own brand for a month, then move to Starter before any client signs. Current plans sit on the [Metricool pricing page](https://metricool.com/pricing/).",
     "published": true
+  },
+  {
+    "name": "Bubble",
+    "slug": "bubble",
+    "url": "https://www.bubble.io/pricing",
+    "category": "AI Development",
+    "description": "Visual no-code platform for production web and native mobile apps on one backend - the default stack for freelancers selling client MVP builds at $5k-25k and agencies running maintenance retainers.",
+    "badge": {
+      "type": "new",
+      "text": "NEW"
+    },
+    "color": "#2563EB",
+    "platform": "Browser IDE; native mobile via React Native; hosted Postgres-style database; API Connector for REST/WebSocket; plugin marketplace; AI Agent for pages and workflows",
+    "price": "Free + Starter from $32/mo annual",
+    "pricing_details": "Verification note 2026-11-29: official pricing page (bubble.io/pricing) read this run - Free $0 (50k workload units + 500 AI credits/mo, API Connector, dev version); Starter $32/mo annual (175k WU, 1,000 AI credits, live domain, 2-day logs); Growth $119/mo annual (250k WU, 2,000 AI credits, 14-day logs, 2 editors); Team $349/mo annual (500k WU, 4,000 AI credits, 5 editors, 25 branches, sub apps); Enterprise custom (unlimited AI credits, SOC2, SSO, hosting choice). Page states 'save up to 20% annually'; per-tier monthly prices not shown. AI credits reset monthly, no rollover; purchased credits expire in 6 months; app generation currently free of credits. Plans attach per project. Add-ons: workload tiers (paid plans only), file storage $3/100GB/mo, plugin subscriptions.",
+    "features": [
+      "Visual workflow builder with a hosted database - no servers, no deploys, SSL and scaling handled",
+      "One project ships web plus native iOS and Android apps on a shared backend (React Native under the hood)",
+      "AI Agent generates pages, workflows and images from plain language; app generation currently costs zero AI credits",
+      "API Connector and 800+ marketplace plugins for wiring external services",
+      "Version control with branches (up to 25 on Team), scheduled deployments, sub apps and custom alerts"
+    ],
+    "pros": [
+      "One backend serves web, iOS and Android - a client gets all three surfaces from one build effort",
+      "Plans price per project, not per seat, so a $349 Team plan covers five collaborators",
+      "Free plan is genuinely usable for development: 50k WU, API Connector, debugger - you pay only to launch",
+      "SOC2 report, SSO and hosting-location choice on Enterprise matter when the client is a regulated company",
+      "Maintenance work (workload tuning, feature adds) turns each build into recurring monthly revenue"
+    ],
+    "cons": [
+      "Workload units are the cost driver - a chatty app outgrows 175k units on Starter and overages bill monthly",
+      "Vendor lock-in is severe: exporting Bubble logic to plain code is effectively a rewrite",
+      "AI credits run out fast on image-heavy building (500-4,000/mo included) and paid top-ups expire after six months",
+      "Monthly billing costs up to 20% more than the annual numbers shown; per-tier monthly prices are one toggle away",
+      "The learning curve hides in performance optimization - slow apps burn WU and inflate the bill until fixed"
+    ],
+    "faq": [
+      {
+        "question": "Is Bubble actually free?",
+        "answer": "For building, yes: the Free plan includes 50,000 workload units and 500 AI credits a month, the API Connector and the debugger, with no time limit. You need a paid plan to put the app on a custom domain, and only paid plans can buy workload tiers. Plans are billed per project, not per person."
+      },
+      {
+        "question": "How does Bubble compare to Lovable or Bolt.new?",
+        "answer": "Lovable, Bolt.new and Base44 generate real code you own from a prompt - fast starts, shallow ceilings, and you manage hosting yourself. Bubble is a managed platform: no code export, but hosting, database, versioning and scaling come with it. Pick the former for speed and code ownership, Bubble for depth and for client work where you maintain the app for years."
+      },
+      {
+        "question": "What do Bubble freelancers charge?",
+        "answer": "Working MVPs for a single client typically price between $5,000 and $25,000 depending on scope, and established agencies charge $50k+ for full products. Recurring revenue comes from maintenance retainers at $500-2,000 a month, usually tied to workload optimization and feature requests."
+      },
+      {
+        "question": "Do AI credits and workload units roll over?",
+        "answer": "AI credit allowances refresh on the first of each month and never roll over; purchased credits expire six months after purchase. Workload does not roll over either - unused capacity on a quiet month is gone. You can buy workload tiers on paid plans or enable overages, and you can disable overages to cap the bill."
+      }
+    ],
+    "tags": [
+      {
+        "text": "No-code"
+      },
+      {
+        "text": "App builder"
+      },
+      {
+        "text": "Web + mobile"
+      },
+      {
+        "text": "Agency work"
+      }
+    ],
+    "rating": "4.3",
+    "published": true,
+    "last_verified": "2026-11-29",
+    "content": "Bubble is the visual programming platform that has spent over a decade answering one question: how do you ship a real web app without hiring an engineering team. You assemble pages, database collections and workflows in a browser IDE, press deploy, and Bubble handles hosting, scaling and SSL for you. Since its 2025 mobile push, the same project also ships native iOS and Android apps from one shared backend - React Native under the hood, one database, no separate codebase to maintain. That quietly turned a platform people dismissed as \"toy no-code\" into something agencies use to deliver app-store products. For anyone selling software work, the economics are the story: a $32/month Starter plan plus your evenings replaces a six-figure dev hire for a whole class of client projects.\n\nOur [no-code AI app builder roundup](/articles/best-no-code-ai-app-builders-non-programmers-2026/) covers the prompt-to-app generation - [Lovable](/tools/lovable/), [Bolt.new](/tools/bolt.new/) and [Base44](/tools/base44/). Bubble sits at the opposite end of that spectrum: slower to start, far deeper, and much harder to outgrow once a client is paying.\n\n## What you actually get\n\nNumbers below are read straight from the [official pricing page](https://www.bubble.io/pricing) on 2026-11-29:\n\n- **Free** - $0. 50,000 workload units (WU) and 500 AI credits per month, API Connector, web debugger, development version. You can build the entire app here; you pay only when it needs a live custom domain.\n- **Starter** - $32/month billed annually. 175k WU, 1,000 AI credits, live web app on your domain, 2 days of server logs, basic version control and security checks. This is the tier most client launches need.\n- **Growth** - $119/month billed annually. 250k WU, 2,000 AI credits, 14 days of logs, 2 app editors, premium version control, two-factor authentication, advanced security checks.\n- **Team** - $349/month billed annually. 500k WU, 4,000 AI credits, 5 app editors, 25 custom branches, sub apps, scheduled deployments, custom alerts.\n- **Enterprise** - custom pricing. Unlimited AI credits, SOC2 report, SSO, choice of hosting location, invoice/ACH billing, dedicated support.\n\nTwo mechanics matter more than the sticker numbers:\n\n**Plans attach to projects, not people.** One Team plan covers five editors working on one app. Agencies running multiple client projects pay per project, which is either fair or brutal depending on how many apps you juggle.\n\n**Workload is the real price tag.** Database operations, workflow executions and web traffic all burn workload units. Only Starter, Growth and Team can buy additional workload tiers or enable overages; the Free plan and Agency accounts cannot, because they are development tiers. Bubble emails you at 75% and 100% consumption before overage billing kicks in, and you can disable overages entirely. Extra file storage costs $3 per 100 GB per month, and plugin subscriptions from the marketplace bill separately.\n\nAI credits are the second meter. The AI Agent, page generation and image generation consume them; monthly allowances (500 to 4,000 depending on plan) reset on the first of each month and never roll over. Purchased top-up credits expire six months after purchase. One detail worth noting: app generation currently consumes zero credits - the FAQ says so explicitly, and that is the most expensive AI feature most builders touch.\n\n## How people make money with Bubble\n\n1. **Client MVP builds.** A functional marketplace, SaaS dashboard or internal portal in 4-8 weeks prices between $5,000 and $25,000 on [Upwork](/tools/upwork/) and [Fiverr](/tools/fiverr/). Your costs are a Starter subscription and weekends. The pitch clients accept is \"working software in a month\", not \"no-code\" - the tooling stays invisible.\n2. **Maintenance retainers.** Because clients cannot self-host, the relationship has built-in gravity. Workload optimization, new features and plugin updates bill at $500-2,000 per month per account. Learning WU accounting is what separates a $500 retainer from a $2,000 one.\n3. **Build and flip.** Niche SaaS prototypes built on Bubble sell as working products on [Flippa](/tools/flippa/). Buyers tolerate the lock-in because for small vertical SaaS, revenue and working code matter more than stack purity.\n4. **The agency program.** Bubble runs a dedicated agency account with business development support and a lead-generation platform for unlimited premium client apps. If you sell Bubble work at volume, it is the vendor feeding you leads.\n\nThe honest failure mode: taking on an app that outgrows the platform. High-frequency marketplaces and anything with heavy per-user data processing will burn workload faster than the plan covers, and migrating off Bubble means a rewrite. Vet the workload profile of a project before you sign the client.\n\n## Where Bubble loses\n\n- Prompt-to-app tools generate real React code you own and can export; Bubble exports nothing usable. If a client later demands plain code or self-hosting, you are rebuilding from scratch. Choose Bubble when managed hosting is a feature, not when code ownership is a requirement.\n- For internal tools on top of an existing database, [Retool](/tools/retool-ai/) and its peers are leaner - our [internal tool builder comparison](/articles/best-internal-tool-builders-2026-retool-vs-appsmith-vs-tooljet-vs-budibase/) walks that market. Bubble wants to own the data model, which is overhead you only accept when the client has no database yet.\n- For automation glue between SaaS products, [n8n](/tools/n8n/), [Zapier](/tools/zapier-ai/) or [Make](/tools/make/) cost a fraction and do not pretend to be app builders - we tested all three in the [no-code automation piece](/articles/nocode-ai-automation-n8n-vs-zapier-vs-make-2026/).\n- The learning curve hides in optimization, not basics. Anyone can build a page in a week; making it fast under real traffic means understanding WU accounting, and slow apps bill more every month until fixed.\n\n**Verdict:** still the most complete managed platform for building sellable software without writing code, and the mobile expansion widens what you can charge for. Price client work on outcomes, treat workload units as the true cost line, and keep one foot outside the walled garden by exporting client data on a schedule."
+  },
+  {
+    "name": "Calendly",
+    "slug": "calendly",
+    "url": "https://calendly.com/pricing",
+    "category": "AI Productivity",
+    "description": "Booking links with payments built in - clients pay via Stripe or PayPal at booking, buy prepaid session packages and receive invoices on paid plans. The quiet infrastructure behind coaches and consultants selling time.",
+    "badge": {
+      "type": "new",
+      "text": "NEW"
+    },
+    "color": "#0EA5E9",
+    "platform": "Web app + iOS/Android apps; Chrome/Edge browser extension; Zoom, Google Meet and Microsoft Teams for calls; Stripe and PayPal for payments; HubSpot, Mailchimp, Salesforce, Marketo, Pardot integrations",
+    "price": "Free + Standard $10/seat/mo annual",
+    "pricing_details": "Verification note 2026-11-29: official pricing page (calendly.com/pricing) read this run - Free $0 (1 event type, 1 calendar connection, 1:1 booking page); Standard $10/seat/mo annual (unlimited event types, 6 calendars, automations, Stripe/PayPal payments, payment links, meeting packages, invoicing); Teams $16/seat/mo annual (round-robin, routing forms, Salesforce/Marketo/Pardot, optional SSO add-on); Enterprise from $15k/yr, 50-seat floor, USD only. Page marks Save 17% and Save 20%, implying monthly billing of $12 (Standard) and $20 (Teams) per seat - derived from the page's own framing, monthly numbers not printed. Notetaker (recordings/transcripts for Zoom/Meet/Teams) and Callie (beta AI scheduling-over-email agent) are add-ons to Standard/Teams, English only. Seats apply to hosts only; invitees need no account.",
+    "features": [
+      "Booking pages from real calendar availability - one event type on Free, unlimited on paid plans",
+      "Payments at booking via Stripe and PayPal, custom payment links, prepaid meeting packages and invoicing on paid plans",
+      "Automated reminders and follow-ups cut no-shows on Standard and above",
+      "Round-robin distribution and routing forms on Teams plan assign leads to the right teammate",
+      "Callie AI schedules meetings over email (beta) and Notetaker records, transcribes and summarizes calls - both paid add-ons"
+    ],
+    "pros": [
+      "Payment at booking kills most no-shows - there is a charged card behind every slot",
+      "Meeting packages sell 5-10 prepaid sessions as one purchase, the standard monetization for coaches and tutors",
+      "Free plan has no time limit and covers one event type forever - no trial countdown pressure",
+      "Seats apply to hosts only; clients book without accounts, so cost tracks team size not volume",
+      "Round-robin and lead routing on Teams replace a lightweight sales scheduler entirely"
+    ],
+    "cons": [
+      "Notetaker and Callie are paid add-ons on Standard or Teams - the AI features are not in the sticker price",
+      "Free plan allows one event type and one calendar - barely enough to sell two different services",
+      "Enterprise jumps to $15k/yr with a 50-seat minimum, a cliff from $16 per seat mid-size teams feel suddenly",
+      "Displayed prices are annual commitments; monthly billing runs $12/$20 per seat by the page's own savings framing",
+      "Booking pages carry Calendly's default look - deep white-labeling waits for Enterprise"
+    ],
+    "faq": [
+      {
+        "question": "Can Calendly actually take payments?",
+        "answer": "Yes, on paid plans: clients pay at booking through Stripe or PayPal, you can share custom payment links for one-off fees, sell prepaid meeting packages and send invoices for project work. The Free plan does not include payments, which is the main reason to upgrade."
+      },
+      {
+        "question": "Is the $10 per seat the real price?",
+        "answer": "$10 per seat per month is the annual-billing price for Standard; the page marks it as saving 17%, which puts monthly billing at $12 per seat. Teams is $16 annual or $20 monthly. Enterprise starts at $15,000 per year for at least 50 seats."
+      },
+      {
+        "question": "What is Callie?",
+        "answer": "Callie is Calendly's beta AI assistant that schedules meetings over email - you ask it in plain language and it negotiates times and sends invites. It is offered as an add-on to Standard or Teams plans, works in English only at launch, and sits alongside Notetaker, which records and transcribes calls from Zoom, Google Meet and Microsoft Teams."
+      },
+      {
+        "question": "Calendly or Cal.com?",
+        "answer": "Cal.com is open-source and self-hostable, cheaper at scale and endlessly customizable - but you own the uptime, and its payments flow is less mature. Calendly costs more per seat and is the safer choice when the booking page is client-facing revenue infrastructure rather than an internal tool."
+      }
+    ],
+    "tags": [
+      {
+        "text": "Scheduling"
+      },
+      {
+        "text": "Payments at booking"
+      },
+      {
+        "text": "Coaches"
+      },
+      {
+        "text": "AI scheduling agent"
+      }
+    ],
+    "rating": "4.4",
+    "published": true,
+    "last_verified": "2026-11-29",
+    "content": "Calendly is the booking layer under a surprising amount of independent income: a link that shows your real availability, lets a stranger pick a slot, and - on paid plans - charges their card before the call happens. Coaches, tutors, consultants and agencies use it as a storefront for time, and the payments feature is what makes it a revenue tool rather than a calendar convenience. When the booking and the checkout are the same screen, no-show rates drop because there is money on the line, and invoicing stops being an email thread.\n\nThe AI angle is recent and additive: Callie, a beta assistant that schedules meetings over email, and Notetaker, which records, transcribes and writes recaps for Zoom, Google Meet and Microsoft Teams calls. Both are add-ons on paid plans, not part of the sticker price - we flag that in the pricing section below because it changes the math.\n\n## What it does\n\nVerified against the [official pricing page](https://calendly.com/pricing) on 2026-11-29:\n\n- **Free** - one event type, one calendar connection, one-on-one scheduling, a customizable booking page and browser extension. No time limit, no card required.\n- **Standard** - $10 per seat per month on annual billing. Unlimited event types, up to 6 calendar connections, automations and reminders, HubSpot and Mailchimp connections, and the payments stack: Stripe and PayPal at booking, custom payment links, prepaid meeting packages, and invoicing for project work.\n- **Teams** - $16 per seat per month on annual billing. Round-robin distribution, routing forms that qualify and assign leads, centrally managed event types, Marketo, Pardot and Salesforce connections, and an optional SSO add-on.\n- **Enterprise** - starts at $15,000 per year with a 50-seat minimum, USD only. Adds Salesforce lookup routing, Microsoft Dynamics, SSO/SAML, domain control, audit logs and onboarding.\n\nSeats apply only to hosts - clients and invitees never need an account, so your cost scales with team size, not booking volume. The page's own savings framing (17% on Standard, 20% on Teams) implies monthly billing runs $12 and $20 per seat respectively; the displayed $10 and $16 are annual-commitment prices.\n\n## How people make money with Calendly\n\n1. **Paid sessions.** A coach charging $75-300 per call collects payment at booking through Stripe or PayPal on any paid plan. No separate checkout, no invoice chasing, and cancellations follow the cancellation policy you set.\n2. **Meeting packages.** Sell 8 prepaid sessions as one purchase and track redemptions over time - the standard offer for cohort programs, tutoring bundles and therapy packages. This alone justifies upgrading from Free.\n3. **Invoices for project work.** Consultants send project-based invoices from the same account, so one tool covers the retainer conversation and the hourly call.\n4. **Funnel infrastructure for clients.** Agencies building funnels for coaches and course sellers wire Calendly's booking-plus-payment flow into the offer page. Combined with community platforms like [Skool](/tools/skool/), [Circle](/tools/circle/), [Whop](/tools/whop/) or [Kajabi](/tools/kajabi/), it completes a paid-neighborhood: pay to join, book the call, get billed per session.\n5. **Sales routing.** On Teams, routing forms send hot leads to the right rep automatically, with round-robin distribution - pair it with prospecting from [Apollo](/tools/apollo/) and CRM tracking in [HubSpot](/tools/hubspot/) and the meeting machine runs itself.\n\nThe realistic ceiling: Calendly monetizes time you already agreed to sell. It will not create demand - pair it with content or outreach for that.\n\n## How it compares\n\n- **Cal.com** is the open-source alternative: self-host it, remix the interface, pay less at scale. Its payments and polish trail Calendly's, and self-hosting is its own part-time job. Calendly is the safer choice when the booking page is client-facing revenue infrastructure.\n- **HubSpot Meetings** is free but welded to HubSpot's CRM - fine if you already live there, awkward otherwise. Calendly connects to HubSpot on paid plans instead of replacing it.\n- **Membership and community platforms** like Whop, Circle or Kajabi sell ongoing access; tip-jar services like [Ko-fi](/tools/ko-fi/) and [Buy Me a Coffee](/tools/buy-me-a-coffee/) sell goodwill. Calendly sells a specific, scarce unit - a booked hour - and that is the cleanest product a solo expert has.\n\n**Verdict:** the free plan is a competent scheduler, but the business case lives on Standard at $10 a seat - payments at booking, meeting packages and invoicing turn a calendar link into a checkout. Teams adds routing for anyone running sales through inbound calls. Skip Enterprise unless SSO and Salesforce lookup routing are contract requirements."
+  },
+  {
+    "name": "Repurpose.io",
+    "slug": "repurpose-io",
+    "url": "https://repurpose.io/pricing",
+    "category": "AI Video",
+    "description": "Automated pipeline that turns one long video into weeks of cross-platform posts - YouTube to Shorts, Reels, TikTok and LinkedIn on autopilot. Sell omnichannel distribution as a $300-500/mo retainer with the Agency plan.",
+    "badge": {
+      "type": "new",
+      "text": "NEW"
+    },
+    "color": "#F97316",
+    "platform": "Web app; connects YouTube, TikTok, Instagram, Facebook, X, LinkedIn, Twitch and podcast feeds; trigger-based auto-publishing with per-platform templates; analytics dashboard (beta); RioLink bio pages",
+    "price": "Free 20 posts + Pro $790/yr",
+    "pricing_details": "Verification note 2026-11-29: official pricing page (repurpose.io/pricing) read this run, prices in USD - Free $0 (plan card: 20 repurposed posts total, but the FAQ says 10 - page contradicts itself, assume the smaller; 1 connected account per platform, 30-day analytics, 1 bio page, no card needed); Starter $350/yr shown as $0.96/day (1,000 posts/mo, 3 accounts/platform, 1-year history, 3 bio pages); Pro $790/yr shown as $2.16/day (unlimited repurposing, 10 accounts/platform, all-time history, 10 bio pages, VIP onboarding); Agency $1,790/yr for 25 clients (custom slider to 500+, per-client limits). Yearly is promoted as '2 months free', implying monthly rates near $35/$79/$179 - derived from the site's own framing, monthly figures not printed on the page.",
+    "features": [
+      "Trigger-based pipelines: a new YouTube video, Twitch stream or podcast episode auto-publishes to every connected platform",
+      "Per-platform format handling - vertical crops, clips and full posts with scheduling per network",
+      "Cross-platform analytics (beta): every platform's performance in one dashboard, from 30 days (Free) to all-time (Pro)",
+      "RioLink link-in-bio pages: 1 on Free, 3 on Starter, 10 on Pro, one per client on Agency",
+      "Automated backups of everything published, plus live chat support and weekly office hours on paid plans"
+    ],
+    "pros": [
+      "Configure once, runs for months - distribution stops being the chore that dies after week two",
+      "Agency plan prices per client volume: 25 clients for $1,790/yr is about $6 per client per month in tooling",
+      "Free tier needs no card and proves the pipeline before you pay anything",
+      "The beta analytics dashboard is a client-ready monthly report without extra tooling",
+      "Two months free on yearly makes the effective cost the lowest among distribution tools we track"
+    ],
+    "cons": [
+      "The page contradicts itself on the free tier - 20 posts on the card, 10 in the FAQ; assume 10",
+      "Card prices are yearly commitments ($350/$790/$1,790); monthly billing exists but figures were not displayed this run",
+      "No editing judgment: it crops and distributes, it does not pick moments or write captions - pair it with an editor",
+      "Identical cross-posts get down-ranked; you still have to vary templates per platform or results decay",
+      "Connected-account limits bite multi-brand operations (3 per platform on Starter, 10 on Pro)"
+    ],
+    "faq": [
+      {
+        "question": "Is Repurpose.io free?",
+        "answer": "There is a free plan with no card required, but the page disagrees with itself on the allowance: the plan card says 20 repurposed posts total, the FAQ says 10. Either way it is a one-time pilot budget, not a monthly allowance, with one connected account per platform and 30-day analytics."
+      },
+      {
+        "question": "How is this different from Opus Clip?",
+        "answer": "Opus Clip finds the best moments in a long video and edits them into captioned clips. Repurpose.io distributes finished content everywhere on autopilot - crops, formats, schedules and publishes. They are complementary: produce with a clipper, distribute with Repurpose."
+      },
+      {
+        "question": "Can I use it for clients?",
+        "answer": "That is what the Agency plan is for: $1,790 per year covers 25 clients with unlimited repurposing, per-client account limits and a link-in-bio page per client, scaling to 500+ clients on the custom slider. At that price the tooling cost is roughly $6 per client per month against retainer pricing of $300-500 per client per month."
+      },
+      {
+        "question": "What counts as a repurposed post?",
+        "answer": "Each piece the system publishes to a destination counts against the allowance - one video pushed to TikTok, Reels and Shorts is three posts. That is why the monthly caps (1,000 on Starter, unlimited on Pro) matter more than they look for multi-platform operations."
+      }
+    ],
+    "tags": [
+      {
+        "text": "Content repurposing"
+      },
+      {
+        "text": "Auto-publishing"
+      },
+      {
+        "text": "Distribution"
+      },
+      {
+        "text": "Agency"
+      }
+    ],
+    "rating": "4.2",
+    "published": true,
+    "last_verified": "2026-11-29",
+    "content": "Repurpose.io is plumbing for content distribution - and plumbing is where the money hides. The tool connects a source (a YouTube channel, a Twitch stream, a podcast feed) to destination platforms, watches for new uploads, and automatically publishes them everywhere else: YouTube videos become Shorts, Reels and TikToks; streams become clips; podcast audio becomes video posts. You configure the pipeline once and it runs for months without touching an editor. For creators and agencies, that converts \"I should post more places\" - the most procrastinated task in content - into a system that runs while you sleep.\n\nIt is not an editor. It does not find the best moments or add captions with taste; [Opus Clip](/tools/opus-clip/) and [Submagic](/tools/submagic/) do that. Repurpose owns the step after production: getting every finished asset onto every platform on schedule, with per-platform templates for cropping and formatting.\n\n## What it does\n\n- **Pipelines with triggers**: connect accounts, define rules like \"when a new video lands on YouTube, publish a vertical crop to TikTok and a clip to Reels\", and let it run. Automated backups keep copies of everything published.\n- **Every major destination**: full access to YouTube, TikTok, Instagram, Facebook, X, LinkedIn, Twitch and podcast platforms, with format handling per network.\n- **Analytics (beta)**: performance from every connected platform in one dashboard - the report social media clients actually pay for - with 30 days of history on Free, one year on Starter, all-time on Pro.\n- **Link-in-bio pages**: one RioLink page on Free, three on Starter, ten on Pro, one per client on Agency.\n- **Scheduling and queues**: publish immediately or drip content on a calendar per platform.\n\n## Pricing, including a contradiction the page ships with\n\nNumbers read from the [official pricing page](https://repurpose.io/pricing) on 2026-11-29, all USD:\n\n- **Free** - $0, no card. The plan card says 20 repurposed posts total; the FAQ says 10. The page contradicts itself - plan for the smaller number. One connected account per platform, 30-day analytics, one bio page.\n- **Starter** - $350 per year, shown as $0.96/day. Up to 1,000 posts per month, 3 connected accounts per platform, one year of analytics history, 3 bio pages, live chat support, office hours four times a week.\n- **Pro** - $790 per year, shown as $2.16/day. Unlimited repurposing, 10 connected accounts per platform, all-time analytics history, 10 bio pages, priority support and VIP onboarding.\n- **Agency** - $1,790 per year for 25 clients, with a custom slider up to 500+. Unlimited repurposing, per-client account limits, a bio page for every client, VIP support.\n\nThe cards display yearly prices, and the site promotes \"2 months free with yearly\" - which implies monthly billing near $35 (Starter), $79 (Pro) and $179 (Agency), though the monthly figures themselves were not printed on the page this run. Treat those as derived, not verified.\n\n## How people make money with Repurpose\n\n1. **Distribution retainers.** Agencies and freelancers charge $300-500 per month per client to keep a client everywhere. On the Agency plan, 25 clients at $1,790 per year means your tooling cost is about $6 per client per month - the margin on the retainer is yours. The beta analytics dashboard is the deliverable in the monthly report.\n2. **Faceless channel operations.** Faceless YouTube and short-form operators use it to push one production run to five platforms, which multiplies monetization surfaces - the math we break down in the [faceless YouTube guide](/articles/best-ai-tools-for-faceless-youtube-channels-2026/) and the [YouTube tools roundup](/articles/best-ai-tools-for-youtube-2026/).\n3. **Creator business infrastructure.** A working creator turns weekly livestreams into a week of daily posts across networks, growing the audience that monetizes on [YouTube](/tools/youtube/), [TikTok](/tools/tiktok/) or [X creator rewards](/tools/x-creator-rewards/).\n4. **Podcast repurposing.** Audio-only shows become video clips with waveform or caption overlays - the cheapest new-content stream a podcast producer can sell.\n\n## How it sits against the clip tools\n\n- **Opus Clip** finds the moments worth clipping inside a long video and edits them with captions and hooks. Repurpose takes whatever you finished and moves it. Use both: Opus for production, Repurpose for distribution.\n- **Descript** and [Veed](/tools/veed-io/) are editing suites where a human shapes the final cut; [CapCut](/tools/capcut-ai/) covers mobile editing. None of them automate cross-platform publishing the way Repurpose does.\n- **Native schedulers** (Buffer, Metricool and friends) schedule what you upload manually. Repurpose's trigger-based pipelines remove the upload step entirely.\n\n**Verdict:** a boring tool with boring pricing that pays for itself with a single retainer. Set up pipelines with deliberately different crops and captions per platform - feeds that receive five identical posts get down-ranked by algorithms more often than tool marketers admit - and treat the free tier's post cap as a pilot budget, not a plan."
+  },
+  {
+    "name": "Screaming Frog SEO Spider",
+    "slug": "screaming-frog",
+    "url": "https://www.screamingfrog.co.uk/seo-spider/pricing/",
+    "category": "AI SEO",
+    "description": "The desktop crawler behind most freelance technical SEO audits - 500 URLs free forever, £199/yr for unlimited, with built-in OpenAI/Gemini/Claude/Ollama integration and an MCP server for agent-driven audit work.",
+    "badge": {
+      "type": "new",
+      "text": "NEW"
+    },
+    "color": "#16A34A",
+    "platform": "Desktop app (Windows/macOS/Linux) + command-line interface; JavaScript rendering; GA, Search Console, PageSpeed Insights and Data Studio integrations; AI integration for OpenAI, Gemini, Anthropic and Ollama; MCP server",
+    "price": "Free 500 URLs + £199/yr licence",
+    "pricing_details": "Verification note 2026-11-29: official pricing page (screamingfrog.co.uk/seo-spider/pricing/) read this run - free version includes every feature (JavaScript rendering, AI integration with OpenAI/Gemini/Anthropic/Ollama, MCP server, scheduling, CLI, custom JS extraction, spelling/grammar, accessibility, segmentation), capped at 500 URLs per crawl. Paid licence £199 per user per year (1-4 licences); bulk tiers £189 (5-9), £179 (10-19), £169 (20+). Licences last 1 year and must be renewed - a lapsed licence reverts to 500 URLs. Prices displayed in GBP; a GBP/USD/EUR toggle exists but USD/EUR numbers were not captured this run. 'Unlimited' crawl size depends on allocated memory and storage.",
+    "features": [
+      "Full-site crawling: broken links, redirects, duplicate content, titles and metadata, hreflang, structured data validation",
+      "JavaScript rendering included at every tier - reads React/Vue/Angular sites that break simpler crawlers",
+      "AI integration: connect OpenAI, Gemini, Anthropic or local Ollama to summarize, classify and generate per page during crawls",
+      "MCP server so agents like Claude can launch crawls and read results - supervised automated auditing",
+      "Custom extraction via XPath, CSS or custom JS, plus scheduling, CLI automation, segmentation and crawl comparison"
+    ],
+    "pros": [
+      "The free version includes every feature - the only limit is 500 URLs per crawl, no feature nag-walls",
+      "£199/yr is less than one client audit fee; bulk licences drop to £169 at 20+ seats for agencies",
+      "MCP server makes Claude able to run and read crawls - audit work is drifting to supervised automation and this tool moved first",
+      "Custom JavaScript extraction reads whatever a page renders, including apps that defeat plain HTTP crawlers",
+      "Command-line mode plus scheduling turns monthly monitoring into a retainer that mostly runs itself"
+    ],
+    "cons": [
+      "Licences are per user, per year, and must be renewed - a lapse drops you back to 500 URLs mid-project",
+      "Prices are in GBP (£199) with a currency toggle, so non-UK buyers pay a moving exchange rate",
+      "It is a crawler, not a rank tracker - pair it with Ahrefs or Semrush and budget for both",
+      "Unlimited crawling is bounded by desktop RAM and storage; multi-million-URL audits need hardware planning",
+      "No cloud collaboration - crawl databases live on one analyst's machine unless exports are institutionalized"
+    ],
+    "faq": [
+      {
+        "question": "Is Screaming Frog really free?",
+        "answer": "Yes - the free version includes every feature the paid one has (JavaScript rendering, AI integration, scheduling, custom extraction, the works), with a 500-URL cap per crawl. The paid licence removes the cap and costs £199 per user per year. For small-business sites under 500 pages, the free version is often all you ever need."
+      },
+      {
+        "question": "What do agencies pay for multiple seats?",
+        "answer": "Licences tier by volume: £199 each for 1-4, £189 each for 5-9, £179 each for 10-19 and £169 each for 20 or more, all per year with renewal required. A five-person agency spends about £945 a year on licences."
+      },
+      {
+        "question": "How does the AI integration work?",
+        "answer": "You connect your own API key from OpenAI, Gemini, Anthropic or a local Ollama model, then prompt per page or per segment during a crawl - summaries, classification, generated meta descriptions, custom Q&A over page content. Screaming Frog runs the calls; the AI vendor bills the tokens separately."
+      },
+      {
+        "question": "Does it work on Mac and Linux?",
+        "answer": "Yes - Windows, macOS and Linux desktop builds, plus a command-line interface for scheduled and automated crawls on servers or CI. The CLI is what makes nightly monitoring crawls possible without a desktop session."
+      }
+    ],
+    "tags": [
+      {
+        "text": "Technical SEO"
+      },
+      {
+        "text": "Site crawler"
+      },
+      {
+        "text": "AI integration"
+      },
+      {
+        "text": "Freelance audits"
+      }
+    ],
+    "rating": "4.5",
+    "published": true,
+    "last_verified": "2026-11-29",
+    "content": "Screaming Frog SEO Spider is the desktop crawler behind most freelance technical SEO audits - the tool that crawls a whole site, lists every broken link, redirect chain, duplicate title and missing meta description, and hands you the report clients pay for. Two things keep it on every SEO's machine fifteen years in: the free version includes every feature with a 500-URL cap, and the paid licence costs £199 a year - less than one client audit fee.\n\nThe 2026 twist is AI built in. The crawler ships with integration for OpenAI, Gemini, Anthropic and Ollama: connect an API key and it summarizes pages, classifies content, generates meta descriptions and answers custom prompts during the crawl. There is also an MCP server, which means an agent like Claude can launch crawls and read results on your behalf. Audit work is drifting toward supervised automation, and this tool moved first.\n\n## What it does\n\n- **Crawls like a search engine**: finds broken links, errors and redirects, analyzes titles and metadata, discovers duplicate pages, audits hreflang, validates structured data, checks spelling and grammar, and runs accessibility audits.\n- **JavaScript rendering built in**: reads React, Vue and Angular apps that break simpler crawlers - a paid-tier feature in most competitors, included free here.\n- **Custom extraction**: pull any element with XPath, CSS selectors or custom JavaScript - prices, schema, author names, anything on the rendered page.\n- **AI integration**: OpenAI, Gemini, Anthropic or a local Ollama model summarize, classify and generate per page at crawl time (you pay the AI vendor's token costs separately).\n- **MCP server**: agents can run crawls and read the output, which turns \"run a monthly technical audit\" into a supervised automated task.\n- **Ops features**: scheduling for recurring crawls, command-line automation, segmentation, crawl comparison, Google Analytics and Search Console integration, PageSpeed Insights data, Data Studio reports, email notifications.\n\n## Pricing, verified in GBP\n\nNumbers read from the [official pricing page](https://www.screamingfrog.co.uk/seo-spider/pricing/) on 2026-11-29:\n\n- **Free version** - every feature listed above, forever, capped at 500 URLs per crawl.\n- **Paid licence** - £199 per user per year for 1-4 licences. Bulk tiers: £189 each for 5-9, £179 each for 10-19, £169 each for 20+. Licences last one year and must be renewed - a lapsed licence drops you back to the 500-URL free version.\n- The page displays GBP with a GBP/USD/EUR currency toggle; the USD and EUR figures were not captured this run, so treat £199 as the reference number and expect a moving exchange rate at checkout.\n\n\"Unlimited\" crawling means unlimited by licence, not by physics - crawl size depends on allocated memory and storage, and multi-million-URL audits need RAM planning and a machine with a fan.\n\n## How people make money with Screaming Frog\n\n1. **Technical audits.** The core product-for-hire: a fixed-fee audit of 300-3,000 pages prices at $500-2,500 depending on depth, and the crawler does the discovery while you sell the interpretation and the fix list.\n2. **Monitoring retainers.** Scheduled crawls through the CLI catch regressions monthly - broken redirects after a migration, title drift after a CMS update. $200-500 per month per site for work the scheduler mostly does.\n3. **Content intelligence.** AI summaries over every crawled page feed copy briefs into [NeuronWriter](/tools/neuronwriter/) or [Surfer](/tools/surfer-seo/) - the pairing we describe in the [SEO content optimization comparison](/articles/best-ai-seo-content-optimization-tools-2026-surfer-vs-clearscope-vs-frase-vs-marketmuse/).\n4. **AI visibility checks.** Crawl-level data pairs with answer-engine trackers like [Otterly](/tools/otterly-ai/) and [Profound](/tools/profound/) for GEO work - the new audit line item covered in our [AI SEO tools for niche sites](/articles/best-ai-seo-tools-niche-sites-2026/).\n5. **Scale it up.** Crawl data plus [Ahrefs](/tools/ahrefs/) or [Semrush](/tools/semrush/) backlink and rank data is the standard stack behind the keyword research workflow in our [keyword tools comparison](/articles/best-ai-keyword-research-tools-2026-ahrefs-vs-semrush-vs-moz-vs-keyword-planner/).\n\n## Against the cloud crawlers\n\nAhrefs and Semrush include site-audit modules that run in the browser, store history and require no desktop hardware - convenient, and adequate for routine checks. Screaming Frog goes deeper on rendering, custom extraction and scale-per-pound, and the free 500-URL version has no real competitor at that price point ($0). Sitebulb is the other serious desktop crawler with stronger visualization; it costs considerably more. Run the free version of both and buy the one that matches how you report.\n\n**Verdict:** the rare tool where the free version is not a demo - 500 URLs covers most small-business sites entirely. The £199 licence pays for itself with one audit, and the AI integration plus MCP server make it the crawler best positioned for the agent-driven audit workflow taking shape. Watch the annual renewal date; a lapsed licence mid-project is the only way this tool hurts you."
+  },
+  {
+    "name": "Attio",
+    "slug": "attio",
+    "url": "https://attio.com/pricing",
+    "category": "AI Marketing",
+    "description": "A CRM that builds itself from email and calendar, with the Ask Attio agent, call intelligence and sequences on top. GTM ops consultants charge $5k-20k per migration to move teams onto it.",
+    "badge": {
+      "type": "new",
+      "text": "NEW"
+    },
+    "color": "#8B5CF6",
+    "platform": "Web app + iOS/Android apps; REST API + webhooks + MCP server; SQL access via API/MCP on Ultra; Zapier and app integrations; data connector on Ultra",
+    "price": "Free 3 seats + Pro $100/mo workspace",
+    "pricing_details": "Verification note 2026-11-29: official pricing page (attio.com/pricing) read this run, annual-billing view (page states save 20% vs monthly) - Free $0 (3 users, 50k records, 3 objects, 200 Ask Attio credits, 250 workspace credits); Plus $40/mo workspace incl. 1 user, extra users $35/mo annual or $44 monthly; Pro $100/mo workspace incl. 1 user, extra $79 annual / $99 monthly (call intelligence, sequences, custom objects, 1M records, 12 objects); Ultra $1,000/mo annual incl. 5 users, extra $189/mo (unlimited objects, SQL via API/MCP, data connector, SSO, SCIM, audit logs, 3M records). Metering: email sends 200/mo Free, 1,000/mo Plus, unlimited Pro+; Ask Attio credits 200/1,000/3,000/5,000; extra objects on Pro $400-500/mo each; extra credit packs from $70/mo annual; extra records $240/mo per 1M on Pro/Ultra.",
+    "features": [
+      "Records build themselves from email and calendar, with people and company enrichment attached automatically",
+      "Ask Attio agent queries your pipeline in plain English - included on every tier from Free (200 credits/mo)",
+      "Call intelligence on Pro: transcribes and scores sales calls without a separate conversation-intelligence subscription",
+      "Sequences and workflows on Pro automate follow-ups and pipeline hygiene",
+      "SQL access through the API and MCP server on Ultra - analysts query CRM data without exports"
+    ],
+    "pros": [
+      "Workspace pricing instead of per-seat: Pro at $100/mo is one flat fee, extra users $79 each on annual",
+      "Zero data-entry start - the CRM assembles from your inbox and calendar on day one",
+      "The AI agent ships in the free tier, not behind an enterprise upsell",
+      "Call intelligence on Pro replaces a separate conversation-intelligence subscription",
+      "Free plan is a complete CRM for 3 users with 50k records - real ceiling, not a demo"
+    ],
+    "cons": [
+      "Email sending caps bite early: 200/mo on Free and 1,000/mo on Plus - sequence-heavy teams need Pro",
+      "Credit metering (Ask Attio 200-5,000/mo, workspace credits 250-20k) adds a second bill dimension to watch",
+      "Extra objects beyond Pro's 12 cost $400-500/mo each - data-model growth gets expensive",
+      "The jump from Pro ($100) to Ultra ($1,000) is a cliff for growing teams caught between the two",
+      "Ecosystem is thinner than HubSpot's - fewer turnkey integrations, more wiring work for agencies"
+    ],
+    "faq": [
+      {
+        "question": "Is Attio really free for 3 users?",
+        "answer": "Yes: the Free plan covers up to 3 users with 50,000 records, 3 objects, automatic enrichment, agents and workflows, 200 Ask Attio credits and 250 workspace credits per month. A solo consultant can run a real pipeline on it indefinitely - upgrade when you need more records, email sending volume or sequences."
+      },
+      {
+        "question": "How does Attio compare to HubSpot?",
+        "answer": "HubSpot is a marketing suite with a CRM attached - bigger ecosystem, per-seat pricing that climbs, and portal fees at the top tiers. Attio is data-model-first with workspace pricing: one flat $100/mo covers a Pro team's core, custom objects come standard, and the AI agent is included. Attio wins for technical and ops-led teams; HubSpot wins when you want turnkey marketing tools and a huge app store."
+      },
+      {
+        "question": "What is Ask Attio?",
+        "answer": "Attio's built-in AI agent over your CRM data - ask questions in plain English ('which deals went quiet this month') and it queries records and returns answers. Usage is metered in credits: 200 per month on Free, 1,000 on Plus, 3,000 on Pro and 5,000 on Ultra, with additional workspace credit packs from $70 per month."
+      },
+      {
+        "question": "Can I self-host Attio?",
+        "answer": "No - Attio is cloud-only. Security and governance controls (SSO, SCIM provisioning, audit logs) arrive on the Ultra plan at $1,000 per month. Teams with hard self-hosting requirements need an open-source CRM instead."
+      }
+    ],
+    "tags": [
+      {
+        "text": "CRM"
+      },
+      {
+        "text": "AI agent"
+      },
+      {
+        "text": "Call intelligence"
+      },
+      {
+        "text": "GTM ops"
+      }
+    ],
+    "rating": "4.4",
+    "published": true,
+    "last_verified": "2026-11-29",
+    "content": "Attio is the CRM that fills itself in. Connect your email and calendar and it builds records from every interaction - people, companies, deals - with enrichment data attached, so the database a Salesforce implementation project takes three months to assemble exists on day one. On top sits Ask Attio, a built-in agent you query in plain English, and on paid plans a call-intelligence engine and sales sequences. The pitch lands hardest with technical and ops-minded teams that found HubSpot bloated and Airtable-too-fragile-for-pipeline.\n\nFor the people who read this site, the money is in the services layer: GTM ops consultants charge $5,000-20,000 to migrate a team off Salesforce or HubSpot onto Attio, wire the workflows, and hand over a CRM that actually reflects the business. Workspace pricing makes the resale math work too - you can run client workspaces without per-seat costs multiplying.\n\n## What it does\n\nVerified against the [official pricing page](https://attio.com/pricing) on 2026-11-29 (annual-billing view):\n\n- **Free** - $0 for up to 3 users. Records from email and calendar, automatic enrichment, agents and workflows, 50,000 records and 3 objects, 200 Ask Attio credits and 250 workspace credits per month.\n- **Plus** - $40/month per workspace on annual billing, one user included; additional users $35/mo each on annual ($44 monthly). 250,000 records, 5 objects, email sharing with AI summaries, 1,000 emails/month, private lists.\n- **Pro** - $100/month per workspace on annual billing, one user included; additional users $79/mo ($99 monthly). 3x Ask Attio usage, call intelligence, sequences, custom objects, advanced reporting, 1M records, 12 objects, 10,000 workspace credits.\n- **Ultra** - $1,000/month on annual billing, 5 users included; additional users $189/mo. Unlimited objects, SQL access through the API and MCP, a data connector, SSO, SCIM, audit logs, 3M records, 20,000 workspace credits.\n\nThe metering details decide real cost: email sending caps at 200/month on Free and 1,000/month on Plus (unlimited from Pro), Ask Attio credits run 200/1,000/3,000/5,000 by tier, and extra objects beyond Pro's 12 cost $400-500/mo each. Additional workspace credit packs start at $70/mo on annual billing, and extra records on Pro/Ultra cost $240/mo per million.\n\n## How people make money with Attio\n\n1. **CRM migrations.** The classic services engagement: extract a team from Salesforce or Pipedrive, rebuild the data model with custom objects, migrate history and train the team - $5,000-20,000 per project. Attio's self-building records shorten discovery, the phase that usually balloons.\n2. **RevOps retainers.** Workflows, enrichment rules, call-intelligence review and reporting upkeep bill at $1,000-3,000 per month for a sales team that treats CRM as infrastructure.\n3. **Agency standardization.** Agencies that run outbound for clients standardize on one stack - prospecting from [Apollo](/tools/apollo/), enrichment through [Clay](/tools/clay/) (the pairing we cover in the [lead enrichment comparison](/articles/best-ai-lead-enrichment-tools-2026-apollo-vs-lusha-vs-zoominfo-vs-clay/)), outreach via [Instantly](/tools/instantly-ai/) or [Smartlead](/tools/smartlead/), pipeline in Attio. One CRM across clients means one ops playbook to sell.\n4. **Finding the leads is still your job.** Contact data comes from [Hunter](/tools/hunter-io/) or Apollo; Attio is where it becomes pipeline. The prospecting market overview in our [sales prospecting tools guide](/articles/best-ai-sales-prospecting-tools-2026/) covers the upstream half.\n\n## Against HubSpot and the incumbents\n\n- **HubSpot** bundles marketing, service and CRM into one portal with per-seat pricing that climbs fast; our [CRM tools comparison](/articles/best-ai-crm-tools-2026-hubspot-vs-salesforce-vs-zoho-vs-pipedrive/) covers the trade-offs. Attio is data-model-first and workspace-priced - cheaper per team, thinner on marketing suites and app stores.\n- **Salesforce** remains the enterprise default with the ecosystem to match; migrations away from it are literally a consulting business, as noted above.\n- **Pipedrive** is the simpler pipeline-only option for tiny teams; Attio overlaps once you want custom objects and agents.\n- **GoHighLevel** (see our [GoHighLevel take](/tools/gohighlevel/)) bundles agency tools under white-label funnels - a different animal that competes for the same agency wallet.\n\n**Verdict:** the best CRM bet for teams that treat data as an engineering problem, and one of the few where the AI agent ships in the base product instead of an upsell. Respect the metering - email caps and credit packs shape the real bill - and mind the $100-to-$1,000 jump between Pro and Ultra when sizing a client engagement. For solo consultants, the free 3-seat tier is a complete CRM; upgrade when payments-and-sequences day arrives."
   }
 ]
