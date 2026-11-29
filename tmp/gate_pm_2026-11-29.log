@@ -1,0 +1,65 @@
+[news_daily_pipeline_en] 计划执行：fetch → gate  (date=2026-11-29)
+
+=== [fetch] $ python scripts/fetch_intl_news_en.py --date 2026-11-29 --slot pm --since 2026-11-29T08:40:00+08:00
+[news-en] 增量模式：只收 published_at >= 2026-11-29T08:40:00+08:00（北京时间）
+[news-en] OpenAI Blog (RSS): 抓到 1430 条
+[news-en][SOURCE-FAIL] Google DeepMind Blog (RSS): URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>
+[news-en][SOURCE-FAIL] Hugging Face Blog (RSS): URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>
+[news-en] MarkTechPost (RSS): 抓到 10 条
+[news-en][SOURCE-FAIL] The Decoder (RSS): URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>
+[news-en] TechCrunch AI (RSS): 抓到 20 条
+[news-en][SOURCE-FAIL] The Verge AI (RSS): URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>
+[news-en] Ars Technica AI (RSS): 抓到 20 条
+[news-en] MIT Tech Review AI (RSS): 抓到 10 条
+
+[news-en] 上游合计 1 条合格 / 1489 条被字段契约拒收
+[news-en] 拒收原因归类：published_at 超窗×1480 | summary 为空×108 | 早于增量起点 2026-11-29T08:40:00+08:00×9
+  ⛔ [OpenAI Blog (RSS)] 'GPT-6 models demonstrate intrinsic protein-design ': published_at 超窗（4 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Searching for distant planets with Astra': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How Intentful uses dots to make more time for grow': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How iFood scales coding agents across 15,000 repos': summary 为空（上游 description 无正文）; published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Clay helps sales teams win with Codex and ChatGPT': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'OpenAI and Cisco introduce Shirudo': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Connected intelligence for in-house legal': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Richpanel helps companies automate 50% of support ': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Perplexity and Intelligence': published_at 超窗（7 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Combatting adversarial distillation': published_at 超窗（9 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Hebbia sees improvements in financial research wit': published_at 超窗（9 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Can AI help scientists identify promising drug can': published_at 超窗（9 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How OpenAI’s Performance Factory keeps ChatGPT fas': published_at 超窗（10 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'See PR scans in action': published_at 超窗（10 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Deploying Daybreak Red': published_at 超窗（10 天前 > 3 天）
+  ... 另有 1474 条同类拒收未逐条列出（完整清单可用 --audit-fields 配合重定向查看）
+[news-en] 去重剔除 0 条（与历史库重复或批内重复）
+[news-en] ⚠️ 本期仅 1 条（历史常见 6-8 条）。若明显偏低，先分析：上游断更？去重过严？契约拒收过多？不要补条目凑数。
+
+[news-en] 候选 1 条 → news_2026-11-29_pm_en.json
+[news-en] NEXT: Agent 逐条英文提炼（title/summary/commentary），再跑流水线门禁与合并
+  - 20261129-101 [research] LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs
+  → 本期 1 条（pm 档）：news_2026-11-29_pm_en.json
+
+=== [gate] $ python scripts/check_news_quality_en.py --today --date 2026-11-29 --slot pm --fail
+[gate-en] 检查 news_2026-11-29_pm_en.json (today)：1 条
+  [FAIL] 20261129-101 LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model f
+      ✗ 缺 commentary(评注，当期必填)
+[gate-en] 汇总：1 条 | 硬伤 1 | 提示 0
+[gate-en] FAIL — 硬伤未清，禁止进入构建/部署。先分析根因，不要兜底或硬跑。
+
+❌ 英文站快讯日更链路中止于 [gate]：步骤 [gate] 失败 rc=1
+--- 输出尾部 ---
+[gate-en] 检查 news_2026-11-29_pm_en.json (today)：1 条
+  [FAIL] 20261129-101 LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model f
+      ✗ 缺 commentary(评注，当期必填)
+[gate-en] 汇总：1 条 | 硬伤 1 | 提示 0
+[gate-en] FAIL — 硬伤未清，禁止进入构建/部署。先分析根因，不要兜底或硬跑。
+
+
+── 先分析，别硬跑（沿用中文站 2026-09-14 用户拍板）────────────────────
+  1) 取证：读完原始输出，用 repr() 区分 None / '' / 键不存在，别用真值判断猜
+  2) 分侧定位：谁写坏的（生产侧）+ 谁放行的（门禁侧），两侧都查
+  3) 判断根因类型：上游数据？采集策略？契约没覆盖？边界没写？
+  4) 只修根因；存量坏数据由人读过正文后判定写回（逐文件 .bak + 写后读回校验）
+  5) 复现验证后再用 --from <step> 重跑对应段，不要从头盲跑、不要加兜底
+
+  体检命令：C:\Users\27040\.workbuddy\binaries\python\envs\default\Scripts\python.exe scripts/fetch_intl_news_en.py --audit-fields
+           C:\Users\27040\.workbuddy\binaries\python\envs\default\Scripts\python.exe scripts/check_news_quality_en.py --today

@@ -308,6 +308,7 @@
 
 News index: https://www.aitoolbox.hk/news/
 
+- [LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs](https://www.aitoolbox.hk/news/2026-11-29-llamaindex-releases-ocria-nano-1-8-1m-parameter-ocr-model-fo/) (2026-11-29) - LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR pipeline that runs on CPUs inside its LiteParse parser. It reads text, 
 - [Anthropic denies that Claude is ‘trained to sabotage work’](https://www.aitoolbox.hk/news/2026-11-29-anthropic-denies-that-claude-is-trained-to-sabotage-work/) (2026-11-29) - Users accused Claude of degrading AI research tasks and inventing its own ethical rules during long sessions. Anthropic communications membe
 - [Samsung is testing a feature that changes the angle of photos you've already taken](https://www.aitoolbox.hk/news/2026-11-29-samsung-is-testing-a-feature-that-changes-the-angle-of-photo/) (2026-11-29) - Android Authority found Recompose code in the One UI 9.5 beta's Photo Editor, letting users change a photo's perspective after capture. A se
 - [New study casts doubt on how AI companies test the safety systems meant to keep their agents in check](https://www.aitoolbox.hk/news/2026-11-29-new-study-casts-doubt-on-how-ai-companies-test-the-safety-sy/) (2026-11-29) - The UK AI Security Institute questions whether simulated sabotage tests prove AI monitors work in deployment. A former OpenAI monitor built 
@@ -317,7 +318,6 @@ News index: https://www.aitoolbox.hk/news/
 - [OpenAI countersues Apple over trade secret theft and supplier coercion](https://www.aitoolbox.hk/news/2026-11-28-openai-countersues-apple-over-trade-secret-theft-and-supplie/) (2026-11-28) - OpenAI filed a countersuit in a California court on Friday, accusing Apple of stealing trade secrets and coercing shared suppliers. The comp
 - [Banned Nvidia Blackwell chips found in Shanghai data center, Bloomberg reports](https://www.aitoolbox.hk/news/2026-11-28-banned-nvidia-blackwell-chips-found-in-shanghai-data-center-/) (2026-11-28) - Two Chinese companies installed Nvidia Blackwell chips at a Shanghai data center linked to Alice Huang, Bloomberg reports, citing regulatory
 - [nexos.ai platform routes 200+ models through one governed AI gateway](https://www.aitoolbox.hk/news/2026-11-28-nexos-ai-platform-routes-200-models-through-one-governed-ai-/) (2026-11-28) - nexos.ai says its AI Adoption Platform routes requests for more than 200 models through a single gateway that applies per-team budgets, acce
-- [Tencent open-sources DFly2 drafter that reuses the target model's sparse KV cache](https://www.aitoolbox.hk/news/2026-11-28-tencent-open-sources-dfly2-drafter-that-reuses-the-target-mo/) (2026-11-28) - Tencent open-sourced DFly2, a 0.85-billion-parameter, five-layer drafter for sparse-attention models. Each draft layer reuses the target's K
 
 ## Sitemap
 

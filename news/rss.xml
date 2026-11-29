@@ -3,7 +3,14 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Sun, 29 Nov 2026 02:08:06 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 12:04:06 GMT</lastBuildDate>
+<item>
+<title>LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs</title>
+<link>https://www.aitoolbox.hk/news/2026-11-29-llamaindex-releases-ocria-nano-1-8-1m-parameter-ocr-model-fo/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-29-llamaindex-releases-ocria-nano-1-8-1m-parameter-ocr-model-fo/</guid>
+<pubDate>Sun, 29 Nov 2026 13:22:39 +0800</pubDate>
+<description>LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR pipeline that runs on CPUs inside its LiteParse parser. It reads text, rebuilds tables and recovers page layout without a GPU, scoring 59.2 on ParseBench-2 versus 55.1 for Indra, at 426 ms per page on one core.</description>
+</item>
 <item>
 <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
 <link>https://www.aitoolbox.hk/news/2026-11-29-anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
@@ -206,12 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-25-anthropic-lets-users-install-claude-artifacts-as-macos-and-w/</guid>
 <pubDate>Wed, 25 Nov 2026 04:42:29 +0800</pubDate>
 <description>Anthropic began beta-testing installation of Claude Artifacts as macOS and Windows apps, requiring the latest Claude desktop client. Installed apps can call OS APIs, connectors and Claude itself to add menu bar items, transparent windows and notifications. A free account is enough, and Apple Developer accounts can build standalone apps.</description>
-</item>
-<item>
-<title>Jensen Huang apologizes to Nvidia staff, denies Trump helped reinstate him</title>
-<link>https://www.aitoolbox.hk/news/2026-11-25-jensen-huang-apologizes-to-nvidia-staff-denies-trump-helped-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-25-jensen-huang-apologizes-to-nvidia-staff-denies-trump-helped-/</guid>
-<pubDate>Wed, 25 Nov 2026 04:02:03 +0800</pubDate>
-<description>Nvidia CEO Jensen Huang apologized to staff in his first all-hands since returning, calling claims that Trump directly secured his reinstatement completely untrue. He said politics played no role and acknowledged violating the company's code of conduct, adding that he is in therapy daily. Huang resigned on November 12 and was reinstated Monday.</description>
 </item>
 </channel></rss>

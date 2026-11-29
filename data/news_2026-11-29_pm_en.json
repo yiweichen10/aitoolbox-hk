@@ -1,0 +1,12 @@
+[
+ {
+  "id": "20261129-101",
+  "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+  "summary": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR pipeline that runs on CPUs inside its LiteParse parser. It reads text, rebuilds tables and recovers page layout without a GPU, scoring 59.2 on ParseBench-2 versus 55.1 for Indra, at 426 ms per page on one core.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+  "published_at": "2026-11-29T13:22:39+08:00",
+  "commentary": "The tradeoff is explicit in the numbers: 8.1M parameters let parsing run locally on a CPU, but the 59.2 ParseBench-2 score still trails the 87.0 posted by its 4B teacher inside LlamaParse. For teams with large document backlogs and no GPU budget, a 60-75 MB download that handles text, tables and layout is a practical first pass. The license narrows the appeal: commercial use is free only under $2M revenue and funding, and any competing document-parsing product needs a paid deal regardless of size."
+ }
+]
