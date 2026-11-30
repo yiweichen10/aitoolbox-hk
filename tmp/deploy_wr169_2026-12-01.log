@@ -1,0 +1,12 @@
+
+ ⛅️ wrangler 4.169.1
+────────────────────
+✨ Compiled Worker successfully
+Uploading... (1936/1936)
+✨ Success! Uploaded 0 files (1936 already uploaded) (0.87 sec)
+
+✨ Uploading _headers
+✨ Uploading _redirects
+✨ Uploading Functions bundle
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://6def3577.aitoolbox-hk.pages.dev

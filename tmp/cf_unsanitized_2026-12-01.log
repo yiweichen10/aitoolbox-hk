@@ -1,0 +1,18 @@
+
+ ⛅️ wrangler 4.162.0 (update available 4.169.1)
+───────────────────────────────────────────────
+✨ Compiled Worker successfully
+Uploading... (1936/1936)
+✨ Success! Uploaded 0 files (1936 already uploaded) (0.81 sec)
+
+✨ Uploading _headers
+✨ Uploading _redirects
+✨ Uploading Functions bundle
+🌎 Deploying...
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mDeployment failed![0m
+
+  	Failed to publish your Function. Got error: Unknown internal error occurred.
+
+
+🪵  Logs were written to "C:\Users\27040\AppData\Roaming\xdg.config\.wrangler\logs\wrangler-2026-11-30_23-19-19_009.log"

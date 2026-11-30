@@ -1,0 +1,65 @@
+[news_daily_pipeline_en] 计划执行：deploy  (date=2026-12-01)
+
+=== [deploy] $ python scripts/deploy_cf_en.py --upload
+OUT            C:\Users\27040\WorkBuddy\20260321092139\seo-site-en\_deploy_cf
+ROOT_FILES     19/19
+DIR_FILES      1754
+TOTAL_FILES    1940  (CF Pages 免费上限 20000)
+TOTAL_SIZE     88.6 MB
+BIGGEST_FILE   1.21 MB  llms-full.txt  (CF 单文件上限 25 MiB)
+AUTH_MODE      wrangler_oauth（本地已登录态）
+WRANGLER       C:\Users\27040\.workbuddy-ai\binaries\node\versions\22.22.2-6\wrangler.CMD
+RUN C:\Users\27040\.workbuddy-ai\binaries\node\versions\22.22.2-6\wrangler.CMD pages deploy C:\Users\27040\WorkBuddy\20260321092139\seo-site-en\_deploy_cf ...
+DEPLOY attempt 1: FAILED (exit 1, non-transient)
+
+✨ Uploading _headers
+✨ Uploading _redirects
+✨ Uploading Functions bundle
+🌎 Deploying...
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mDeployment failed![0m
+
+  	Failed to publish your Function. Got error: Unknown internal error occurred.
+
+
+🪵  Logs were written to "C:\Users\27040\AppData\Roaming\xdg.config\.wrangler\logs\wrangler-2026-11-30_23-25-22_820.log"
+non-transient failure, no retry
+DEPLOY failed after retries — see logs above.
+
+❌ 英文站快讯日更链路中止于 [deploy]：步骤 [deploy] 失败 rc=1
+--- 输出尾部 ---
+OUT            C:\Users\27040\WorkBuddy\20260321092139\seo-site-en\_deploy_cf
+ROOT_FILES     19/19
+DIR_FILES      1754
+TOTAL_FILES    1940  (CF Pages 免费上限 20000)
+TOTAL_SIZE     88.6 MB
+BIGGEST_FILE   1.21 MB  llms-full.txt  (CF 单文件上限 25 MiB)
+AUTH_MODE      wrangler_oauth（本地已登录态）
+WRANGLER       C:\Users\27040\.workbuddy-ai\binaries\node\versions\22.22.2-6\wrangler.CMD
+RUN C:\Users\27040\.workbuddy-ai\binaries\node\versions\22.22.2-6\wrangler.CMD pages deploy C:\Users\27040\WorkBuddy\20260321092139\seo-site-en\_deploy_cf ...
+DEPLOY attempt 1: FAILED (exit 1, non-transient)
+
+✨ Uploading _headers
+✨ Uploading _redirects
+✨ Uploading Functions bundle
+🌎 Deploying...
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mDeployment failed![0m
+
+  	Failed to publish your Function. Got error: Unknown internal error occurred.
+
+
+🪵  Logs were written to "C:\Users\27040\AppData\Roaming\xdg.config\.wrangler\logs\wrangler-2026-11-30_23-25-22_820.log"
+non-transient failure, no retry
+DEPLOY failed after retries — see logs above.
+
+
+── 先分析，别硬跑（沿用中文站 2026-09-14 用户拍板）────────────────────
+  1) 取证：读完原始输出，用 repr() 区分 None / '' / 键不存在，别用真值判断猜
+  2) 分侧定位：谁写坏的（生产侧）+ 谁放行的（门禁侧），两侧都查
+  3) 判断根因类型：上游数据？采集策略？契约没覆盖？边界没写？
+  4) 只修根因；存量坏数据由人读过正文后判定写回（逐文件 .bak + 写后读回校验）
+  5) 复现验证后再用 --from <step> 重跑对应段，不要从头盲跑、不要加兜底
+
+  体检命令：C:\Users\27040\.workbuddy\binaries\python\envs\default\Scripts\python.exe scripts/fetch_intl_news_en.py --audit-fields
+           C:\Users\27040\.workbuddy\binaries\python\envs\default\Scripts\python.exe scripts/check_news_quality_en.py --today

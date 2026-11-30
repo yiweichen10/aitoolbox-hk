@@ -1,0 +1,38 @@
+[news_daily_pipeline_en] 计划执行：fetch → gate  (date=2026-12-01)
+
+=== [fetch] $ python scripts/fetch_intl_news_en.py --date 2026-12-01 --slot pm --since 2026-12-01T08:40:00+08:00
+[news-en] 增量模式：只收 published_at >= 2026-12-01T08:40:00+08:00（北京时间）
+[news-en] OpenAI Blog (RSS): 抓到 1433 条
+[news-en][RETRY] Google DeepMind Blog (RSS) XML 解析失败（第 1 次）：not well-formed (invalid token): line 1, column 0
+[news-en][RETRY] Google DeepMind Blog (RSS) XML 解析失败（第 2 次）：not well-formed (invalid token): line 1, column 0
+[news-en][SOURCE-FAIL] Google DeepMind Blog (RSS): ParseError: not well-formed (invalid token): line 1, column 0
+[news-en] Hugging Face Blog (RSS): 抓到 922 条
+[news-en] MarkTechPost (RSS): 抓到 10 条
+[news-en] The Decoder (RSS): 抓到 10 条
+[news-en] TechCrunch AI (RSS): 抓到 20 条
+[news-en] The Verge AI (RSS): 抓到 10 条
+[news-en] Ars Technica AI (RSS): 抓到 20 条
+[news-en] MIT Tech Review AI (RSS): 抓到 10 条
+
+[news-en] 上游合计 0 条合格 / 2435 条被字段契约拒收
+[news-en] 拒收原因归类：published_at 超窗×2381 | summary 为空×1030 | 早于增量起点 2026-12-01T08:40:00+08:00×49
+  ⛔ [OpenAI Blog (RSS)] 'Netomi unlocks the agentic web for the enterprise': 早于增量起点 2026-12-01T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'People must remain in control of the future': 早于增量起点 2026-12-01T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'Smart Biz iT builds a cyber coach for small busine': 早于增量起点 2026-12-01T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'GPT-6 models demonstrate intrinsic protein-design ': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Searching for distant planets with Astra': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How Intentful uses dots to make more time for grow': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Clay helps sales teams win with Codex and ChatGPT': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How iFood scales coding agents across 15,000 repos': summary 为空（上游 description 无正文）; published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'OpenAI and Cisco introduce Shirudo': published_at 超窗（7 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Connected intelligence for in-house legal': published_at 超窗（7 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Richpanel helps companies automate 50% of support ': published_at 超窗（7 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Perplexity and Intelligence': published_at 超窗（8 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Combatting adversarial distillation': published_at 超窗（10 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Hebbia sees improvements in financial research wit': published_at 超窗（10 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Can AI help scientists identify promising drug can': published_at 超窗（10 天前 > 3 天）
+  ... 另有 2420 条同类拒收未逐条列出（完整清单可用 --audit-fields 配合重定向查看）
+[news-en] 增量档无合格新稿 → 今晚无新增，正常退出（不写候选、不触发构建）
+  → 晚间增量无新稿（今晚无新增），链路正常结束，不触发构建/部署
+
+✅ 晚间增量链路正常结束（15s）：今晚无新稿，未触发构建/部署（非故障）
