@@ -3,7 +3,42 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Mon, 30 Nov 2026 02:12:56 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 23:15:27 GMT</lastBuildDate>
+<item>
+<title>Anthropic post-quantum plan follows failed RSA-2048 crack rumor</title>
+<link>https://www.aitoolbox.hk/news/2026-12-01-anthropic-post-quantum-plan-follows-failed-rsa-2048-crack-ru/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-01-anthropic-post-quantum-plan-follows-failed-rsa-2048-crack-ru/</guid>
+<pubDate>Tue, 01 Dec 2026 07:06:28 +0800</pubDate>
+<description>Anthropic engineer Steve Weis linked to a bare Cryptography Incident Review Group site listing cryptographers from Stanford, MIT and IBM Research, prompting speculation the lab had cracked RSA-2048. A leaked paper title instead points to quantum algorithms on module lattices, which Coinbase's chief security officer said has no practical application. Reuters reports Anthropic will announce post-quantum encryption plans.</description>
+</item>
+<item>
+<title>OpenAI echoes Anthropic's call to pace AI, minus the details</title>
+<link>https://www.aitoolbox.hk/news/2026-12-01-openai-echoes-anthropic-s-call-to-pace-ai-minus-the-details/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-01-openai-echoes-anthropic-s-call-to-pace-ai-minus-the-details/</guid>
+<pubDate>Tue, 01 Dec 2026 05:17:40 +0800</pubDate>
+<description>Hours after Anthropic CEO Dario Amodei published legislative proposals for pacing frontier AI, Sam Altman and Greg Brockman called for evolving limits on how superintelligence surpasses people. They proposed perplexity as a capability threshold and disclosed pausing training on their most capable models in September at a real competitive cost, but offered no government role or enforcement mechanism.</description>
+</item>
+<item>
+<title>ChatGPT 6.2 Astra identifies artist behind 1808 Canadian sketchbook in 20 minutes</title>
+<link>https://www.aitoolbox.hk/news/2026-12-01-chatgpt-6-2-astra-identifies-artist-behind-1808-canadian-ske/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-01-chatgpt-6-2-astra-identifies-artist-behind-1808-canadian-ske/</guid>
+<pubDate>Tue, 01 Dec 2026 04:09:28 +0800</pubDate>
+<description>Historian Mark Humphries gave ChatGPT 6.2 Astra advance access and asked it to identify the artist behind an 1808 sketchbook of Great Lakes scenes. In 20 minutes the model traced a footnote in a 2014 PhD thesis on French revolution refugees to journals of the Vicomte de Chabot, whose diary confirmed he painted one of the images. Humphries said verification took him three working days.</description>
+</item>
+<item>
+<title>SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August</title>
+<link>https://www.aitoolbox.hk/news/2026-12-01-spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-i/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-01-spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-i/</guid>
+<pubDate>Tue, 01 Dec 2026 04:00:35 +0800</pubDate>
+<description>SpaceXSI merged Cursor and its own coding tools under the Grok Build brand after buying Cursor for $60 billion in August. The rebuilt Agents Window loads faster with lower memory use and adds multiplayer Projects, hosted Apps and computer use on local or cloud machines. The terminal TUI supports Anthropic and Google models, with 10 GW of compute and a first Starmind satellite planned for 2027.</description>
+</item>
+<item>
+<title>Netomi unlocks the agentic web for the enterprise</title>
+<link>https://www.aitoolbox.hk/news/2026-12-01-netomi-unlocks-the-agentic-web-for-the-enterprise/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-01-netomi-unlocks-the-agentic-web-for-the-enterprise/</guid>
+<pubDate>Mon, 30 Nov 2026 16:00:00 +0800</pubDate>
+<description>Netomi's Agentic Digital Experience Studio uses OpenAI models to reshape a brand's website as each visitor explores it, drawing on purchase history, session behavior and product availability. Its graph-structured world model can span millions of nodes and tens of millions of connections, mapping products, content and policies so the site can adapt in real time. GPT-Live adds spoken exchanges and OpenAI's Intelligent UI renders interactive elements.</description>
+</item>
 <item>
 <title>Xpanceo and Grapheal push wearables onto the eye and skin</title>
 <link>https://www.aitoolbox.hk/news/2026-11-30-xpanceo-and-grapheal-push-wearables-onto-the-eye-and-skin/</link>
@@ -178,40 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-27-openai-and-cisco-open-source-shirudo-for-live-linux-defense/</guid>
 <pubDate>Tue, 24 Nov 2026 22:16:53 +0800</pubDate>
 <description>OpenAI and Cisco released Shirudo, a BSD-2-Clause eBPF runtime that lets approved AI agents deploy signed, temporary shields on running Linux systems while permanent patches are tested. A Codex-generated guard blocked a Java4Shell exploit against Elasticsearch 9.5.5 without a restart. Shields require a patched bpf-next kernel and TPM 2.0 attestation, and the project remains pre-release.</description>
-</item>
-<item>
-<title>S&amp;P puts Nvidia AA rating on negative watch over key-man risk</title>
-<link>https://www.aitoolbox.hk/news/2026-11-26-s-p-puts-nvidia-aa-rating-on-negative-watch-over-key-man-ris/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-26-s-p-puts-nvidia-aa-rating-on-negative-watch-over-key-man-ris/</guid>
-<pubDate>Thu, 26 Nov 2026 06:44:32 +0800</pubDate>
-<description>S&amp;P Global Ratings placed Nvidia's AA issuer and senior unsecured ratings on negative watch, citing weak executive oversight, no succession plan and reliance on CEO Jensen Huang. The review should conclude within 90 days and could cut the rating to AA-, the fourth-highest grade. Nvidia backstops 25% of a $500 billion AI infrastructure financing package, and a downgrade would likely prompt lenders to demand larger guarantees.</description>
-</item>
-<item>
-<title>Google's My Channel patent outlines personalized AI video feeds from user data</title>
-<link>https://www.aitoolbox.hk/news/2026-11-26-google-s-my-channel-patent-outlines-personalized-ai-video-fe/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-26-google-s-my-channel-patent-outlines-personalized-ai-video-fe/</guid>
-<pubDate>Thu, 26 Nov 2026 05:51:26 +0800</pubDate>
-<description>Google's My Channel patent, filed in May and published last week, was rejected but could be refiled. It describes prompts built from viewing history, demographics, IP addresses, GPS data and live news, fed to an LLM on Google servers to generate personalized videos. The filing also covers avatars made from users' own photos, videos and audio, casting them as characters inside the generated content.</description>
-</item>
-<item>
-<title>US chip and anti-distillation curbs slow DeepSeek, Moonshot and Alibaba</title>
-<link>https://www.aitoolbox.hk/news/2026-11-26-us-chip-and-anti-distillation-curbs-slow-deepseek-moonshot-a/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-26-us-chip-and-anti-distillation-curbs-slow-deepseek-moonshot-a/</guid>
-<pubDate>Thu, 26 Nov 2026 04:51:02 +0800</pubDate>
-<description>The Information reports that since September, curbs on remote access to Nvidia chips abroad and stronger anti-distillation defenses from OpenAI and Anthropic have delayed Chinese AI projects. DeepSeek researchers estimate their gap to top US models could widen from three to six months to nine. Moonshot AI canceled a $150 million Blackwell chip deal in Indonesia, while MiniMax, MiHoYo and Alibaba lean more heavily on domestic silicon.</description>
-</item>
-<item>
-<title>RUSI researcher details why militaries target cloud data centers</title>
-<link>https://www.aitoolbox.hk/news/2026-11-26-rusi-researcher-details-why-militaries-target-cloud-data-cen/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-26-rusi-researcher-details-why-militaries-target-cloud-data-cen/</guid>
-<pubDate>Thu, 26 Nov 2026 00:47:14 +0800</pubDate>
-<description>RUSI researcher Joseph Jarnecki told an Ars Live discussion that cloud sites running battlefield management, HR and resource management can become military objectives under international law. He cited this year's strikes on Amazon facilities in the Gulf and Russia-Ukraine drone exchanges, putting Gulf data-center investment at over 100 times Iranian drone cost. Ukraine moved government data abroad after the 2022 invasion.</description>
-</item>
-<item>
-<title>AI-drafted requests and data brokers strain US public records offices</title>
-<link>https://www.aitoolbox.hk/news/2026-11-26-ai-drafted-requests-and-data-brokers-strain-us-public-record/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-26-ai-drafted-requests-and-data-brokers-strain-us-public-record/</guid>
-<pubDate>Wed, 25 Nov 2026 18:00:00 +0800</pubDate>
-<description>US public records offices face a surge from data brokers and chatbot-written requests. Federal agencies received a record 1.7 million FOIA requests last year; one analysis found at least 29% of Education Department requests in July were partly AI-written, twice as long, with 83% demanding long lists. Startups have raised over $100 million to turn filings into sales signals, while Pennsylvania appeals are projected at 6,000 this year.</description>
 </item>
 </channel></rss>
