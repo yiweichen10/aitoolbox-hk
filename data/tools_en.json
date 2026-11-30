@@ -24284,5 +24284,365 @@
     "published": true,
     "last_verified": "2026-11-29",
     "content": "Attio is the CRM that fills itself in. Connect your email and calendar and it builds records from every interaction - people, companies, deals - with enrichment data attached, so the database a Salesforce implementation project takes three months to assemble exists on day one. On top sits Ask Attio, a built-in agent you query in plain English, and on paid plans a call-intelligence engine and sales sequences. The pitch lands hardest with technical and ops-minded teams that found HubSpot bloated and Airtable-too-fragile-for-pipeline.\n\nFor the people who read this site, the money is in the services layer: GTM ops consultants charge $5,000-20,000 to migrate a team off Salesforce or HubSpot onto Attio, wire the workflows, and hand over a CRM that actually reflects the business. Workspace pricing makes the resale math work too - you can run client workspaces without per-seat costs multiplying.\n\n## What it does\n\nVerified against the [official pricing page](https://attio.com/pricing) on 2026-11-29 (annual-billing view):\n\n- **Free** - $0 for up to 3 users. Records from email and calendar, automatic enrichment, agents and workflows, 50,000 records and 3 objects, 200 Ask Attio credits and 250 workspace credits per month.\n- **Plus** - $40/month per workspace on annual billing, one user included; additional users $35/mo each on annual ($44 monthly). 250,000 records, 5 objects, email sharing with AI summaries, 1,000 emails/month, private lists.\n- **Pro** - $100/month per workspace on annual billing, one user included; additional users $79/mo ($99 monthly). 3x Ask Attio usage, call intelligence, sequences, custom objects, advanced reporting, 1M records, 12 objects, 10,000 workspace credits.\n- **Ultra** - $1,000/month on annual billing, 5 users included; additional users $189/mo. Unlimited objects, SQL access through the API and MCP, a data connector, SSO, SCIM, audit logs, 3M records, 20,000 workspace credits.\n\nThe metering details decide real cost: email sending caps at 200/month on Free and 1,000/month on Plus (unlimited from Pro), Ask Attio credits run 200/1,000/3,000/5,000 by tier, and extra objects beyond Pro's 12 cost $400-500/mo each. Additional workspace credit packs start at $70/mo on annual billing, and extra records on Pro/Ultra cost $240/mo per million.\n\n## How people make money with Attio\n\n1. **CRM migrations.** The classic services engagement: extract a team from Salesforce or Pipedrive, rebuild the data model with custom objects, migrate history and train the team - $5,000-20,000 per project. Attio's self-building records shorten discovery, the phase that usually balloons.\n2. **RevOps retainers.** Workflows, enrichment rules, call-intelligence review and reporting upkeep bill at $1,000-3,000 per month for a sales team that treats CRM as infrastructure.\n3. **Agency standardization.** Agencies that run outbound for clients standardize on one stack - prospecting from [Apollo](/tools/apollo/), enrichment through [Clay](/tools/clay/) (the pairing we cover in the [lead enrichment comparison](/articles/best-ai-lead-enrichment-tools-2026-apollo-vs-lusha-vs-zoominfo-vs-clay/)), outreach via [Instantly](/tools/instantly-ai/) or [Smartlead](/tools/smartlead/), pipeline in Attio. One CRM across clients means one ops playbook to sell.\n4. **Finding the leads is still your job.** Contact data comes from [Hunter](/tools/hunter-io/) or Apollo; Attio is where it becomes pipeline. The prospecting market overview in our [sales prospecting tools guide](/articles/best-ai-sales-prospecting-tools-2026/) covers the upstream half.\n\n## Against HubSpot and the incumbents\n\n- **HubSpot** bundles marketing, service and CRM into one portal with per-seat pricing that climbs fast; our [CRM tools comparison](/articles/best-ai-crm-tools-2026-hubspot-vs-salesforce-vs-zoho-vs-pipedrive/) covers the trade-offs. Attio is data-model-first and workspace-priced - cheaper per team, thinner on marketing suites and app stores.\n- **Salesforce** remains the enterprise default with the ecosystem to match; migrations away from it are literally a consulting business, as noted above.\n- **Pipedrive** is the simpler pipeline-only option for tiny teams; Attio overlaps once you want custom objects and agents.\n- **GoHighLevel** (see our [GoHighLevel take](/tools/gohighlevel/)) bundles agency tools under white-label funnels - a different animal that competes for the same agency wallet.\n\n**Verdict:** the best CRM bet for teams that treat data as an engineering problem, and one of the few where the AI agent ships in the base product instead of an upsell. Respect the metering - email caps and credit packs shape the real bill - and mind the $100-to-$1,000 jump between Pro and Ultra when sizing a client engagement. For solo consultants, the free 3-seat tier is a complete CRM; upgrade when payments-and-sequences day arrives."
+  },
+  {
+    "name": "ClickFunnels",
+    "slug": "clickfunnels",
+    "url": "https://www.clickfunnels.com/pricing",
+    "category": "AI Marketing",
+    "description": "Sales funnel builder that stitches landing pages, checkout, email follow-up and courses into one conversion path, with AI copy generation and workspaces for running client funnels.",
+    "badge": {
+      "type": "new",
+      "text": "NEW"
+    },
+    "color": "#2563EB",
+    "platform": "Web app; iOS/Android companion apps; webhooks and full API from Scale plan; Zapier support; custom code editor from Scale",
+    "price": "Launch $97/mo · Scale $197 · Optimize $297",
+    "pricing_details": "Verification note 2026-11-30: official pricing page (clickfunnels.com/pricing) read directly. Three self-serve plans, annual billing: Launch $97/mo (1 workspace, 2 team members, 10K contacts, 50K emails/mo, 3 courses, 5 custom domains, AI Tools 1M words), Scale $197/mo (5 workspaces, 5 team members, 75K contacts, 300K emails/mo, 6 courses, unlimited custom domains, AI Tools 2M words, custom code editor, webhooks/full API), Optimize $297/mo (10 workspaces, 10 team members, 150K contacts, 750K emails/mo, 10 courses, AI Tools 5M words). Unlimited funnels marked as a limited-time inclusion on every plan. Black Friday promo active at verification: first year billed at 8 months instead of 12 (Launch $65/mo, Scale $131/mo, Optimize $198/mo) plus $500-$1,500 in Overskill credits, ending Nov 30 11:59 PM PT - renews at regular annual rates. Monthly-billing prices were not displayed on the page we read. 14-day free trial advertised site-wide.",
+    "features": [
+      "Multi-step funnels with upsells, downsells and order bumps; unlimited funnels currently included on all plans (flagged limited-time)",
+      "Courses and memberships sold through the same checkout as one-off products - 3 to 10 courses depending on plan",
+      "Email marketing with per-plan contact and send limits (10K-150K contacts, 50K-750K emails/mo) plus AI word quotas (1M-5M words) for generated copy",
+      "Workspaces (sub-accounts) from Scale up isolate each client's funnels, contacts and billing - the agency structure",
+      "Custom code editor and webhooks/full API from Scale; template library across page, email and funnel types on every plan"
+    ],
+    "pros": [
+      "Checkout, email, courses and pages share one customer record, so the upsell path does not break across five tools",
+      "Real multi-client structure: Scale's five workspaces are how small agencies run funnels for several clients without cross-contaminating lists",
+      "Upsell, downsell and order-bump mechanics are first-class citizens - that is where most funnel revenue actually comes from",
+      "AI copy quotas (1M-5M words) cover headlines, emails and page copy without a separate writing subscription",
+      "A $27 tripwire can upsell a $497 program inside one flow because the course delivery sits next to the offer"
+    ],
+    "cons": [
+      "Displayed prices assume annual billing; monthly rates were not shown on the page we read, so budget on $97/$197/$297",
+      "Contacts and email sends are metered per plan - a fast-growing list pushes you up tiers faster than funnel count would",
+      "The unlimited-funnels inclusion is marked limited-time; if it reverts, entry plans get noticeably tighter",
+      "Costs more than Systeme.io or GoHighLevel at the low end for overlapping feature sets",
+      "The brand leans hard on income-testimonial marketing - judge the funnel math on your own numbers, not the wall of quotes"
+    ],
+    "faq": [
+      {
+        "question": "Is ClickFunnels still worth paying for in 2026?",
+        "answer": "If you sell your own products through a repeatable page-to-checkout-to-email path, the value is having checkout, email and course delivery on one customer record - that is worth $97/mo to many sellers. If you just need a landing page, a $12 Carrd or a free Systeme.io account does the job. The math changes once you run real upsells or client funnels."
+      },
+      {
+        "question": "What does the $97 Launch plan actually include?",
+        "answer": "One workspace, 2 team members, 10,000 contacts, 50,000 emails per month, 3 courses, 5 custom domains, AI Tools with 1M generated words, and unlimited funnels under a limited-time flag. Enough to run one serious product funnel end to end."
+      },
+      {
+        "question": "Can I build funnels for clients with it?",
+        "answer": "Yes - that is what the workspace structure exists for. Scale includes 5 workspaces and Optimize 10, each isolating a client's contacts, funnels and billing. The standard agency model is a $1,000-3,000 setup fee per funnel plus a monthly retainer for optimization and email."
+      },
+      {
+        "question": "Is the Black Friday price permanent?",
+        "answer": "No. The promo we saw (first year billed at 8 months instead of 12) applies to the first year only and renews at the regular annual rate. The $500-$1,500 Overskill credit bundle expired Nov 30 at 11:59 PM PT."
+      }
+    ],
+    "tags": [
+      {
+        "text": "Sales funnels"
+      },
+      {
+        "text": "Checkout + email"
+      },
+      {
+        "text": "Course upsells"
+      },
+      {
+        "text": "Agency workspaces"
+      }
+    ],
+    "rating": "4.3",
+    "published": true,
+    "last_verified": "2026-11-30",
+    "content": "A funnel is the shortest path from ad click to paid customer, and ClickFunnels is the tool that made selling that path a mainstream business. What you actually buy is integration: the landing page, the checkout, the email follow-up, the upsell and the course delivery all write to one customer record, so a buyer who takes a $27 tripwire offer can be moved to a $497 program without exporting CSVs between five tools. The 2026 version adds AI copy generation with per-plan word quotas and a workspace structure aimed squarely at agencies.\n\n## What the plans actually cost\n\nVerified against the [official pricing page](https://www.clickfunnels.com/pricing) on 2026-11-30. All three plans are annual-billing figures; monthly rates were not shown when we read the page.\n\n- **Launch - $97/mo.** 1 workspace, 2 team members, 10K contacts, 50K emails/mo, 3 courses, 5 custom domains, AI Tools 1M words. Unlimited funnels included, flagged as limited-time.\n- **Scale - $197/mo.** 5 workspaces, 5 team members, 75K contacts, 300K emails/mo, 6 courses, unlimited domains, AI Tools 2M words, custom code editor, webhooks and full API access.\n- **Optimize - $297/mo.** 10 workspaces, 10 team members, 150K contacts, 750K emails/mo, 10 courses, AI Tools 5M words.\n\nA Black Friday promo was live when we checked: first year billed at 8 months instead of 12 ($65/$131/$198 per month) plus $500-$1,500 in Overskill credits, ending Nov 30 - it renews at the regular annual rate. Contact and email limits are the real ceiling; a list that grows past 10K pushes Launch buyers to Scale regardless of funnel count.\n\n## How people make money with ClickFunnels\n\n1. **Info-product ladders.** The classic model: a $5-27 tripwire, an order bump, a $197-997 core offer, all in one funnel. Because courses are included, the delivery costs nothing extra, and the AI word quota drafts the email sequence that sells the second tier.\n2. **Client funnel agency.** Workspaces make this the agency pick: one workspace per client, setup fees of $1,000-3,000 per funnel, then a retainer for split-testing and email. Five workspaces on Scale cover a small roster without reselling seats.\n3. **Ecommerce average-order-value.** Physical sellers use order bumps and one-click upsells to lift AOV - the checkout is a funnel step, not a separate cart page, which is where abandoned-cart leakage happens.\n4. **Community and membership offers.** Course and membership delivery on the same plan turns a coaching audience into recurring revenue; pair it with community tools like [Skool](/tools/skool/) or [Circle](/tools/circle/) if you need deeper member social features.\n\n## The honest drawbacks\n\nThe contact metering bites quietly: 10K contacts sounds generous until your tripwire funnel starts converting, then Scale's $197 arrives early. The page we read showed no monthly-billing prices, so cash-flow-tight sellers should assume the annual commitment unless checkout says otherwise. And the cheaper overlap is real - [Systeme.io](/tools/systeme-io/) gives a free tier with funnels and courses, and [GoHighLevel](/tools/gohighlevel/) wraps funnels into a broader agency CRM for comparable money. ClickFunnels wins on funnel-specific depth (bumps, one-click upsells, the template library), not on breadth.\n\n## How it compares\n\n- **Systeme.io** - free plan, funnels, email and courses included; less depth on upsell mechanics and no agency workspace structure at this level.\n- **GoHighLevel** - the broader agency platform (CRM, SMS, white-label); heavier than most solo sellers need.\n- **Kajabi** and [Teachable](/tools/teachable/) - course-first platforms; stronger curriculum delivery, weaker on funnel mechanics like bumps and downsells.\n- **Gumroad** and [Stan Store](/tools/stan-store/) - creator stores that skip funnels entirely; faster to start, no AOV machinery.\n\n**Verdict:** Launch at $97/mo is the right entry for one product funnel that earns its keep through upsells; Scale is the agency tier and the only one that makes sense with clients on the roster. Skip Optimize until contact volume or a ten-client roster forces it. Current figures sit on the [ClickFunnels pricing page](https://www.clickfunnels.com/pricing)."
+  },
+  {
+    "name": "HoneyBook",
+    "slug": "honeybook",
+    "url": "https://www.honeybook.com/pricing",
+    "category": "AI Productivity",
+    "description": "Client-management suite for solo service businesses: inquiry forms, proposals, contracts, invoices, scheduling and payments run through one pipeline, with HoneyBook AI drafting the paperwork.",
+    "badge": {
+      "type": "new",
+      "text": "NEW"
+    },
+    "color": "#7C3AED",
+    "platform": "Web app + iOS/Android apps; QuickBooks Online integration from Essentials; Zapier, Zoom, Canva and Mailchimp connections",
+    "price": "Starter $29/mo · Essentials $49 · Premium $109",
+    "pricing_details": "Verification note 2026-11-30: official pricing page (honeybook.com/pricing) read directly. Annual-billing prices: Starter $29/mo, Essentials $49/mo, Premium $109/mo. A 50%-off promo was active on annual billing at verification (Starter $18/mo, Essentials $29.50/mo, Premium $64.50/mo) - renewal returns to the standard rates. Monthly toggle existed but monthly figures were not shown in the version we read. Payments: card processing from 2.7% + 10 cents (the plan table cites 2.9% + 25 cents), ACH 1.5%, instant deposit for a 1% fee, tipping, late fees and autopay included. Scheduler: 1 session type on Starter, unlimited on Essentials and above. 30-day free trial, no card required.",
+    "features": [
+      "One pipeline from inquiry to paid: lead forms, proposals, contracts, invoices and a client portal on every plan",
+      "Scheduler lets clients book and pay in one step (1 session type on Starter, unlimited on Essentials and above)",
+      "HoneyBook AI drafts proposals, contracts and email replies from the inquiry context",
+      "Automations, SMS reminders and QuickBooks Online integration from Essentials; unlimited team members and multiple companies on Premium",
+      "Payments stack with autopay, payment plans, late fees, discounts, tipping and fraud monitoring"
+    ],
+    "pros": [
+      "Replaces a stack the page itself prices at $104/mo - Typeform for forms, Calendly for scheduling, DocuSign for contracts, a PM tool for tasks",
+      "Contract, invoice and payment live on one screen, so a signed proposal can become a paid deposit in minutes",
+      "Autopay, payment plans and automated late fees are genuine cash-flow tools, not conveniences",
+      "Unlimited clients and projects even on Starter - cost tracks your plan tier, not your workload",
+      "AI drafting turns a messy inquiry email into a structured proposal without leaving the thread"
+    ],
+    "cons": [
+      "Every card payment carries processing fees from 2.7% + 10 cents - pass-through costs you must build into pricing",
+      "The 50%-off headline price is a promo; renewal at $29/$49/$109 is the number that matters for budgeting",
+      "Starter's scheduler allows one session type, which cramped our test plan for anyone selling two kinds of calls",
+      "Built for North American service businesses - currency and fee assumptions get awkward elsewhere",
+      "Not a full sales CRM: no forecasting, calling or multi-stage deal boards like HubSpot or Pipedrive"
+    ],
+    "faq": [
+      {
+        "question": "What does HoneyBook cost after the 50% promo ends?",
+        "answer": "The standard annual-billing rates are $29/mo for Starter, $49/mo for Essentials and $109/mo for Premium. The 50% figures we saw ($18, $29.50, $64.50) were a promotional year-one price. There is a 30-day free trial with no card required, which is the honest way to test the workflow before committing to a year."
+      },
+      {
+        "question": "Is HoneyBook a CRM?",
+        "answer": "It is a client-management pipeline rather than a sales CRM: unlimited clients and projects, a customizable pipeline board, tags and a client portal. What it does not have is sales-team machinery - forecasting, dialers, multi-stage revenue reporting. Solo service businesses are the target; complex B2B sales teams should look at HubSpot or Pipedrive."
+      },
+      {
+        "question": "Does HoneyBook take a cut of my payments?",
+        "answer": "Yes, through payment processing rather than a platform fee: cards start at 2.7% + 10 cents (the plan comparison table cites 2.9% + 25 cents), bank transfers are 1.5%, and instant deposit costs an extra 1%. There is no additional subscription-level transaction fee, but those processor percentages apply to every invoice you collect."
+      },
+      {
+        "question": "HoneyBook or Dubsado?",
+        "answer": "Dubsado is cheaper per month and endlessly customizable, but you build and maintain the workflows yourself. HoneyBook costs more and gives you a finished product: AI drafting, payments, scheduling and a polished client portal that works on day one. Freelancers who bill through the platform usually prefer HoneyBook; process-tinkerers prefer Dubsado."
+      }
+    ],
+    "tags": [
+      {
+        "text": "Client pipeline"
+      },
+      {
+        "text": "Contracts + invoices"
+      },
+      {
+        "text": "Freelancers"
+      },
+      {
+        "text": "AI drafting"
+      }
+    ],
+    "rating": "4.5",
+    "published": true,
+    "last_verified": "2026-11-30",
+    "content": "HoneyBook is the office behind a lot of independent income: the wedding photographer, the brand designer, the business coach - anyone who sells a service, sends a contract and gets paid. What makes it money infrastructure rather than admin software is the sequence: an inquiry form feeds a proposal, the proposal carries a contract, the contract triggers an invoice, and the client can sign and pay the deposit in one sitting. Shortening that distance is where freelancers actually lose and win deals.\n\nThe AI part is HoneyBook AI, which drafts proposals, contracts and reply emails from the inquiry context. It does not run your business; it removes the blank-page problem from the paperwork that follows every booking.\n\n## What it costs\n\nVerified against the [official pricing page](https://www.honeybook.com/pricing) on 2026-11-30. Standard annual-billing rates: **Starter $29/mo**, **Essentials $49/mo**, **Premium $109/mo**. A 50%-off promo was running on annual billing when we checked ($18 / $29.50 / $64.50 per month) - treat those as year-one prices, not the renewal rate. Monthly billing exists as a toggle but figures were not shown in the version we read.\n\nThe plan ladder is about capacity: Starter covers unlimited clients, projects, forms (2 live lead forms) and one scheduler session type; Essentials adds automations, QuickBooks Online, SMS reminders, up to 2 team members and unlimited sessions; Premium adds unlimited team members, multiple companies and advanced reports. Payments run on card processing from 2.7% + 10 cents, ACH at 1.5%, with autopay, payment plans, late fees and instant deposit (1% fee) built in.\n\n## How people make money with HoneyBook\n\n1. **Close faster with one-screen booking.** When the proposal, contract and deposit request sit in the same client portal, the gap between verbal yes and paid invoice collapses - the difference between a 30% and 60% close rate on the same leads.\n2. **Sell session packages and retainers.** Payment plans and autopay turn a $2,400 project into six automated $400 charges; late fees collect themselves.\n3. **Package productized services.** Tiers of a design or coaching offer map cleanly to templates - duplicate the proposal, swap the price, send. Pair lead generation with [Fiverr](/tools/fiverr/) or [Upwork](/tools/upwork/) marketplaces and run the won clients through HoneyBook.\n4. **Take deposits without chasing.** The scheduler books and charges in one step on Essentials, which is the standard setup for coaches who sell intro calls.\n\n## The honest drawbacks\n\nProcessing fees are real money on large invoices - 2.7% of a $5,000 wedding balance is $135 before ACH versus card decisions enter the picture. The promo pricing makes year one look half as expensive as renewal; budget on $29/$49/$109. Starter's single session type limits the scheduler for anyone selling two call formats, and the platform assumes North American billing norms. If your operation is a multi-rep sales team, this is the wrong tool class - look at our [CRM comparison](/articles/best-ai-crm-tools-2026-hubspot-vs-salesforce-vs-zoho-vs-pipedrive/) instead.\n\n## How it compares\n\n- **Dubsado** - cheaper, infinitely customizable, but you assemble and maintain the workflows yourself.\n- **Bonsai** - similar freelancer scope with stronger tax and accounting flavor; HoneyBook's AI drafting and client portal are more polished.\n- **Calendly + DocuSign + Typeform** - the DIY stack the page itself costs out at roughly $104/mo; HoneyBook replaces it under one login for $29-49.\n- **Notion or Trello** - project tracking without money movement; the missing half is exactly what HoneyBook charges for.\n\n**Verdict:** Essentials at $49/mo annual is the working tier - automations, unlimited sessions and QuickBooks integration are what a paid freelancer actually uses. Starter is fine for a first year of solo contracts; Premium matters at team scale. Current figures sit on the [HoneyBook pricing page](https://www.honeybook.com/pricing), and the 30-day trial is the right first move. See also our [freelancer tool guide](/articles/best-ai-tools-for-freelancers-2026/)."
+  },
+  {
+    "name": "Thinkific",
+    "slug": "thinkific",
+    "url": "https://www.thinkific.com/pricing/",
+    "category": "AI Income",
+    "description": "Course and membership platform that hosts your curriculum, communities and checkout - built for selling knowledge as a business, not for uploading videos to a marketplace that keeps half the revenue.",
+    "badge": {
+      "type": "new",
+      "text": "NEW"
+    },
+    "color": "#0B82D9",
+    "platform": "Web app; branded iOS/Android student app as a $199/mo add-on; API and webhooks from Grow; SSO and SCORM on Plus; Stripe/PayPal checkout",
+    "price": "Start $82/mo · Grow $164 · Expand $374 (annual)",
+    "pricing_details": "Verification note 2026-11-30: official pricing page (thinkific.com/pricing) read directly. Annual-billing prices: Start $82/mo (10,000 students, unlimited courses, 1 community with 10 spaces, 200 GB/mo video bandwidth, 2 admins, email+chat support), Grow $164/mo (removes Thinkific branding, 3 communities, B2B sales and invoicing, API/webhooks, student engagement reports, 6 admins, 400 GB/mo), Expand $374/mo (10 communities/200 spaces, 1,000 GB/mo, 15 admins, revenue share with up to 10 partners, email white-labeling, custom SSL), Plus/Enterprise custom (AI teaching assistant, SSO, SCORM, exams). Branded mobile app add-on $199/mo. Monthly-billing figures were not displayed on the page we read; the page frames annual savings as $330/$660/$1,500. No free plan card was shown among the plans at verification date.",
+    "features": [
+      "Unlimited courses, digital downloads and coaching products on every plan, sold through your own Stripe or PayPal checkout",
+      "Live cohorts and coaching: Zoom sessions, bookable calendars and attendance tracking included from Start",
+      "Communities as standalone paid products - 1 on Start, 3 on Grow, 10 with 200 spaces on Expand",
+      "B2B seat sales with invoicing from Grow: enroll whole companies, collect by invoice, API and webhooks included",
+      "Branded mobile app add-on ($199/mo) and, on Plus, an AI teaching assistant plus SSO and SCORM support"
+    ],
+    "pros": [
+      "You own the customer relationship and keep the margin - no marketplace taking 30-50% of every enrollment like Udemy",
+      "10,000 students on the entry plan means the student cap almost never binds; bandwidth and features do",
+      "B2B invoicing on Grow turns corporate training deals into a real revenue line, not a workaround",
+      "Communities are sellable products with their own price, not a bolt-on forum",
+      "Revenue-share automation with up to 10 partners on Expand makes co-taught or affiliate-taught courses practical"
+    ],
+    "cons": [
+      "No free plan was shown on the pricing page at verification - entry costs $82/mo billed annually, a real jump from the legacy free tier era",
+      "Monthly-billing prices were not displayed; budget on the annual commitment unless checkout says otherwise",
+      "Video bandwidth is metered (200-1,000 GB/mo) - a video-heavy catalog with active students can hit the ceiling on Start",
+      "Thinkific branding removal starts at Grow ($164/mo), not on the entry plan",
+      "Course-building depth means setup work: think templates and structure, not instant AI-generated content"
+    ],
+    "faq": [
+      {
+        "question": "Does Thinkific have a free plan?",
+        "answer": "Not on the pricing page we read on 2026-11-30 - the plans shown were Start, Grow, Expand and custom Plus. Thinkific historically offered a free tier and its FAQ still fields that question, so verify inside signup, but plan your budget on Start at $82/mo annual. A 14-day-style trial is available through the site's signup flow."
+      },
+      {
+        "question": "Thinkific or Kajabi?",
+        "answer": "Kajabi bundles email marketing, funnels and pipelines into a higher-priced suite (typically $149+/mo); Thinkific is cheaper and does courses, communities and checkout well while leaving email to tools like Mailchimp or Beehiiv. If you want one platform to run the entire marketing stack, Kajabi; if you want the best per-dollar course delivery, Thinkific."
+      },
+      {
+        "question": "Can I sell course seats to companies?",
+        "answer": "Yes - B2B sales and invoicing is a Grow-plan feature: enroll learners in bulk by CSV, sell to a company as one purchase, and collect payment by invoice. That single feature is why many course businesses tolerate the $164/mo tier."
+      },
+      {
+        "question": "What does Thinkific charge per sale?",
+        "answer": "The platform plans we verified do not list a Thinkific-side transaction fee; payment processing via Stripe or PayPal applies as usual (typically around 2.9% + 30 cents). The revenue you keep is the price minus processing - the economics that marketplaces with 30-50% cuts cannot match."
+      }
+    ],
+    "tags": [
+      {
+        "text": "Course platform"
+      },
+      {
+        "text": "Memberships"
+      },
+      {
+        "text": "B2B training"
+      },
+      {
+        "text": "Own your checkout"
+      }
+    ],
+    "rating": "4.4",
+    "published": true,
+    "last_verified": "2026-11-30",
+    "content": "Thinkific is the counter-argument to teaching on a marketplace. On [Udemy](/tools/udemy/) you rent an audience and surrender 30-50% of every sale; on Thinkific the course site, checkout, students and communities are yours, priced at whatever the market will pay. The 2026 pricing tells the story of a platform that has moved upmarket - the entry plan is now $82/mo billed annually, and the free tier that once onboarded hobbyists was not on the page when we checked.\n\n## What the plans actually cost\n\nVerified against the [official pricing page](https://www.thinkific.com/pricing/) on 2026-11-30. All figures are annual billing; monthly prices were not displayed when we read the page.\n\n- **Start - $82/mo.** 10,000 students, unlimited courses and downloads, 1 community (10 spaces), 200 GB/mo video bandwidth, live cohorts with Zoom, 2 admins.\n- **Grow - $164/mo.** Removes Thinkific branding, 3 communities, B2B sales and invoicing, API and webhooks, engagement reports, 6 admins, 400 GB/mo.\n- **Expand - $374/mo.** 10 communities with 200 spaces, 1,000 GB/mo bandwidth, 15 admins, revenue sharing with up to 10 partners, email white-labeling, custom SSL.\n- **Plus/Enterprise** - custom pricing: SSO, SCORM, exams, an AI teaching assistant, CRM integrations.\n\nA branded mobile app is a $199/mo add-on. The realistic limiters on Start are bandwidth and branding, not students - 10,000 seats cover almost any first business.\n\n## How people make money with Thinkific\n\n1. **Priced courses.** Sell a $97-497 course at your own price point through Stripe or PayPal; one 50-student cohort at $297 covers the annual Start plan roughly 180 times over. See our [course platform comparison](/articles/best-ai-course-platform-2026-kajabi-vs-thinkific-vs-teachable-vs-learnworlds/) for the full math against Kajabi and Teachable.\n2. **Paid communities.** A community can be its own priced product with tiers - Grow's 3 communities fit the free-content + paid-circle model that [Skool](/tools/skool/) and [Circle](/tools/circle/) built their businesses on.\n3. **Corporate training.** Grow's B2B invoicing is the sleeper feature: one company deal at 20 seats x $400 is a $8,000 invoice, collected by wire, not 20 marketplace royalties.\n4. **Cohorts and coaching.** Live Zoom sessions with attendance tracking make high-ticket cohort programs ($1,000+) deliverable without separate webinar software.\n\n## The honest drawbacks\n\nThe removal of a visible free plan changes the risk profile: testing a course idea now costs $82/mo annual instead of $0, which pushes true pre-validation to [Gumroad](/tools/gumroad/) or a landing page. Monthly-billing opacity means cash-flow planning assumes the year commitment. Bandwidth metering is the sneaky ceiling - video-heavy catalogs with engaged students can outgrow 200 GB/mo, and the upgrade path ($164) is doubling your cost to fix it. And Thinkific will not fill your funnel: marketing lives elsewhere, typically email ([Beehiiv](/tools/beehiiv/)) or YouTube.\n\n## How it compares\n\n- **Kajabi** - the all-inclusive suite at a higher price; Thinkific wins on per-dollar course delivery.\n- **Teachable** - closest rival; similar model, and the choice usually comes down to interface preference and community depth.\n- **Skool** - community-first at $99/mo flat; if your product is a membership with light curriculum, Skool is simpler.\n- **Systeme.io** - bundles funnels and email with courses at lower prices; less polished course experience.\n\n**Verdict:** Start at $82/mo is a committed-builder price, not an experiment price - bring an audience or a validated topic. Grow earns its $164 the moment corporate training or a second community enters the picture. Current figures sit on the [Thinkific pricing page](https://www.thinkific.com/pricing/); our guide on [making money with AI tools](/articles/how-to-use-ai-to-make-money-online-2026/) covers where a course fits in a broader income stack."
+  },
+  {
+    "name": "Klap",
+    "slug": "klap",
+    "url": "https://klap.app/pricing",
+    "category": "AI Video",
+    "description": "Turns long videos and podcasts into ready-to-post vertical clips: AI picks the moments, reframes to 9:16, burns in animated captions and queues them for TikTok, Reels and Shorts.",
+    "badge": {
+      "type": "new",
+      "text": "NEW"
+    },
+    "color": "#6366F1",
+    "platform": "Web app, browser-based; exports sized for TikTok, Instagram Reels, YouTube Shorts and LinkedIn; unlimited connected social accounts on every plan",
+    "price": "Basic $14.50/mo · Pro $39.50 · Pro+ $94.50",
+    "pricing_details": "Verification note 2026-11-30: official pricing page (klap.app/pricing) read directly. Annual-billing prices: Basic $14.50/mo ($174 billed yearly, 100 clips/mo), Pro $39.50/mo ($474 billed yearly, 300 clips/mo), Pro+ $94.50/mo ($1,134 billed yearly, 1,000 clips/mo). Every plan includes AI clipping, unlimited social accounts and analytics. Prices shown are annual-commitment rates; the page's title references a free trial and a refund policy, so the trial terms live in checkout rather than on the pricing page itself.",
+    "features": [
+      "AI clipping scans a long video and returns the moments most likely to perform as standalone shorts",
+      "Auto-reframe to 9:16 with subject tracking, so a horizontal podcast or webinar becomes vertical without manual cropping",
+      "Animated captions with styling presets burned into every clip",
+      "Direct posting and scheduling to TikTok, Instagram, LinkedIn and other networks from the same dashboard",
+      "Analytics across connected accounts on all plans, including the $14.50 entry tier"
+    ],
+    "pros": [
+      "The cheapest credible entry among auto-clippers at $14.50/mo - roughly half the price of the better-known rival at the low end",
+      "A 60-90 minute podcast becomes 20-40 postable clips without touching a timeline editor",
+      "Unlimited social accounts on every tier, so an agency or multi-channel operator can centralize posting",
+      "Monthly clip quotas are predictable (100/300/1,000) - you know the ceiling before you subscribe",
+      "The pick-and-reframe pipeline runs while you do something else; review takes minutes, not an evening"
+    ],
+    "cons": [
+      "Displayed prices are annual commitments ($174/$474/$1,134 upfront); trial terms are not on the pricing page itself",
+      "100 clips/mo on Basic is one busy channel's month - multi-show operators land on Pro quickly",
+      "Caption styling is preset-driven; deep control still means a pass through CapCut or Descript",
+      "Auto-picked moments favor talking-head speech - action footage, music and dense screen recordings need manual curation",
+      "Caption accuracy drops on heavily accented or noisy audio, like every auto-captioner"
+    ],
+    "faq": [
+      {
+        "question": "How is Klap different from Opus Clip?",
+        "answer": "Same category, different weighting: Klap is cheaper at entry ($14.50 vs Opus Clip's higher tiers), includes unlimited social accounts and analytics on every plan, and leans simpler. Opus Clip has a larger feature surface (virality scoring depth, more templates) and a bigger user base. The honest answer is that both produce similar clips from the same source video - run one video through both trials and keep the editing style you prefer."
+      },
+      {
+        "question": "What counts as a clip against my quota?",
+        "answer": "Each generated short video - one picked moment, reframed and captioned - is a clip. A 90-minute podcast processed on Pro can yield dozens of clips from the 300/month allowance. Failed or deleted generations count the same as kept ones, so budget the quota accordingly."
+      },
+      {
+        "question": "Can I try Klap before paying a yearly fee?",
+        "answer": "The pricing page references a free trial and refunds in its title, with the specific terms handled at signup rather than listed in the plan cards. Given the displayed prices are annual commitments ($174/$474/$1,134), run the trial on your real footage before committing - that is the only test that matters."
+      },
+      {
+        "question": "Can Klap post to my accounts automatically?",
+        "answer": "Yes - every plan includes direct posting and scheduling to connected social accounts with unlimited accounts per tier, plus analytics. That makes it a light scheduling layer, not just a clip factory, though heavy schedulers will still want Buffer or Metricool alongside."
+      }
+    ],
+    "tags": [
+      {
+        "text": "Auto clipping"
+      },
+      {
+        "text": "Shorts + Reels"
+      },
+      {
+        "text": "Podcast repurposing"
+      },
+      {
+        "text": "Faceless channels"
+      }
+    ],
+    "rating": "4.3",
+    "published": true,
+    "last_verified": "2026-11-30",
+    "content": "The economics of short-form video come down to volume: the channels that grow are the ones that post daily, and nobody hand-edits 30 verticals a week. Klap sits in the pipeline step that industry calls clipping - feed it a long video, and it returns vertical clips with the moments picked, the frame cropped to 9:16 and the captions animated in. Source material that clips well: podcasts, interviews, webinars, Twitch streams, recorded courses. Source material that does not: music, action shots, dense screen demos.\n\n## What it costs\n\nVerified on the [official pricing page](https://klap.app/pricing) on 2026-11-30. Three plans, annual billing: **Basic $14.50/mo** ($174/yr, 100 clips/mo), **Pro $39.50/mo** ($474/yr, 300 clips/mo), **Pro+ $94.50/mo** ($1,134/yr, 1,000 clips/mo). Every tier carries the same feature core - AI clipping, unlimited social accounts, analytics - so the only real decision is volume. The page references a free trial and refunds in checkout terms rather than listing them on the plan cards; the displayed prices are annual commitments, so run the trial before that card charge.\n\n## How people make money with Klap\n\n1. **Faceless and talking-head channels.** One long video a week becomes a daily posting cadence; more posts, more shots at the algorithm. Our [faceless YouTube guide](/articles/best-ai-tools-for-faceless-youtube-channels-2026/) covers the full stack this fits into.\n2. **Clipping as a service.** Podcasters and coaches pay $300-800/month for someone to keep their clips flowing - a Klap Pro subscription is the entire production cost, and review time is the labor.\n3. **Podcast repurposing.** A recorded show on [Riverside](/tools/riverside/) or [Descript](/tools/descript/) becomes its own promotion engine; the clips drive listeners back to the full episode.\n4. **Course and webinar recycling.** A paid webinar re-cut into 20 clips becomes next quarter's ad creative and organic feed at zero marginal cost.\n\n## The honest drawbacks\n\nThis is a volume tool, not a taste tool. The AI picks plausible moments, but a human still reviews - roughly ten minutes for a podcast episode - because the model cannot read nuance, sarcasm or context. Caption presets will not match a heavily-designed brand kit without a CapCut pass, and quota semantics (failed generations count) mean the sticker numbers overstate usable output slightly. If your source footage is mostly screen recordings or action, test the trial output before subscribing.\n\n## How it compares\n\n- **Opus Clip** - the category leader with deeper scoring and templates, priced higher at comparable volumes.\n- **Submagic** - caption-first polish for clips you already picked; pair it with a clipper rather than replacing one (see our [subtitle tool comparison](/articles/best-ai-subtitle-generators-2026-submagic-vs-opus-clip-vs-capcut-vs-veed/)).\n- **Veed.io** and [CapCut AI](/tools/capcut-ai/) - full editors with AI assists; more control, more time per clip.\n- **Descript** - edit the source video by text and cut shorts manually; the craftsman's route.\n\n**Verdict:** Basic at $14.50/mo is the lowest-risk way to test whether a long-form archive can feed a shorts channel; Pro is the working tier for anyone running clips for clients. Keep the review step - the tools that skip it all look the same in six months. Current figures sit on the [Klap pricing page](https://klap.app/pricing); our [video editing comparison](/articles/best-ai-video-editing-tools-2026-descript-vs-capcut-vs-opus-clip-vs-invideo-ai/) covers where clipping fits against full editors."
+  },
+  {
+    "name": "Alitu",
+    "slug": "alitu",
+    "url": "https://alitu.com/pricing/",
+    "category": "AI Audio",
+    "description": "Podcast production on rails: record remote guests, auto-clean and level the audio, build episodes by drag-and-drop, then publish with hosting, a website and AI shownotes included.",
+    "badge": {
+      "type": "new",
+      "text": "NEW"
+    },
+    "color": "#EC4899",
+    "platform": "Web app with private studio links for remote recording; publishes to Apple Podcasts, Spotify and other directories via RSS; hosting included up to 1,000 downloads/mo",
+    "price": "$38/mo · about $32/mo billed annually",
+    "pricing_details": "Verification note 2026-11-30: official pricing page (alitu.com/pricing) read directly. Single plan: $38/month, with annual billing framed as 2 months free - the page's own savings table shows $32/mo billed annually. Hosting included free up to 1,000 downloads/month, then $10/month up to 10,000. Transcripts in 17 languages and AI shownotes included. A hands-off editing service starts at $295/month (weekly and fortnightly plans, 4-day turnaround, $1 first-month promo at verification). 30-day guarantee after the trial converts to a paid subscription. No free plan; free trial advertised.",
+    "features": [
+      "Remote recording with a private studio link, lossless audio and 1080p video, with local backups so takes are never lost",
+      "Automatic cleanup on every upload: noise removal, leveling, EQ, loudness standardization and filler-word filters",
+      "Drag-and-drop episode builder with text-based editing, music library and one-click transitions",
+      "Publishing to Apple Podcasts and other directories via RSS, with a podcast website and analytics included",
+      "AI shownotes generation plus transcripts in 17 languages"
+    ],
+    "pros": [
+      "One $38 subscription replaces the stack the page itself prices at about $132/mo - recorder, editor, transcription, hosting, music library and site builder",
+      "Cleanup runs automatically on every episode, which is the DAW skill gap that kills most new podcasts",
+      "Hosting up to 1,000 downloads/mo included - most shows take years to outgrow it",
+      "AI shownotes and 17-language transcripts come with the plan instead of a separate subscription",
+      "A done-for-you editing service ($295/mo) exists inside the same company when editing stops being worth your time"
+    ],
+    "cons": [
+      "One plan, no cheap tier - $38/mo is a real cost for a show that has not published its first episode",
+      "Hosting is capped at 1,000 downloads/mo; beyond that it is $10 per 10,000 downloads",
+      "Audio-first by design: 1080p video records and exports, but real video editing belongs to other tools",
+      "No multitrack sound design - if the show needs layered mixing, foley or advanced restoration, a DAW still wins",
+      "Annual saving is framed as 2 months free rather than a cheaper tier, and the page also shows an older $20.58 figure in one savings table - inconsistent copy on their own page"
+    ],
+    "faq": [
+      {
+        "question": "Is Alitu good for beginners?",
+        "answer": "That is the design target: podcasters who do not want to learn a DAW. Recording, cleanup, assembly, publishing and hosting all happen in one browser tab, and the automatic leveling handles the technical standard (loudness normalization) that most beginners get wrong. If you already edit comfortably in Audition or Descript, Alitu is about time savings, not capability."
+      },
+      {
+        "question": "What happens when my show passes 1,000 downloads a month?",
+        "answer": "Hosting stays in the same account but switches to a paid band: $10/month covers up to 10,000 downloads. Alitu's own FAQ documents this tier. For context, most new shows take a year or more to reach 1,000 downloads per episode, so the cap is not a practical concern at launch."
+      },
+      {
+        "question": "Alitu or Descript?",
+        "answer": "Descript is a full text-based editor with stronger video chops and per-hour-ish pricing that scales with use; Alitu is a fixed $38/mo workflow that records, cleans, assembles, hosts and publishes. Choose Descript when editing is the craft; choose Alitu when publishing on schedule is the goal."
+      },
+      {
+        "question": "Can I switch my existing podcast to Alitu?",
+        "answer": "Yes - Alitu supports importing your show by RSS feed, either hosting with Alitu or pointing at your existing host. Listeners keep the same feed URL as long as you redirect properly, so switching does not reset your audience numbers."
+      }
+    ],
+    "tags": [
+      {
+        "text": "Podcast production"
+      },
+      {
+        "text": "Auto cleanup"
+      },
+      {
+        "text": "Hosting included"
+      },
+      {
+        "text": "AI shownotes"
+      }
+    ],
+    "rating": "4.4",
+    "published": true,
+    "last_verified": "2026-11-30",
+    "content": "Most podcasts die between episode three and episode eight, and the cause is rarely motivation - it is the editing loop. Record in one app, clean in a DAW, transcribe in another, write shownotes by hand, upload to a host, and the pipeline eats an evening per episode. Alitu's whole pitch is collapsing that pipeline into one browser tab for a flat $38/mo, and at verification the pitch still holds: record, clean, assemble, publish, host, website, shownotes and transcripts all live in the same subscription.\n\n## What it costs\n\nVerified on the [official pricing page](https://alitu.com/pricing/) on 2026-11-30. One plan: **$38/month**, or annual billing framed as 2 months free - the page's savings table shows **$32/mo billed annually**. Hosting is included up to 1,000 downloads/month, then $10/month up to 10,000. AI shownotes and transcripts in 17 languages are part of the plan. A hands-off editing service starts at **$295/month** for podcasters who outsource production entirely. There is a free trial and a 30-day guarantee after the card charge; no free plan.\n\n## How people make money with Alitu\n\n1. **Sponsorship-ready shows, faster.** Sponsorship pays roughly $18-25 CPM (per 1,000 downloads), which means consistency is the whole game - a weekly show that actually ships is what sells ad slots. The 30-minute-per-episode workflow is what makes weekly possible for a solo operator.\n2. **Podcast production as a service.** The tool is cheap enough to run client shows: edit, clean and publish for clients at $200-500/show/month, with Alitu's $295/mo done-for-you service as your own benchmark price.\n3. **Lead-generation podcasts.** Consultants and agencies use shows as business development; the included podcast website and RSS publishing mean the show lives without extra infrastructure. Pair distribution push with tools like [Beehiiv](/tools/beehiiv/) for the newsletter companion.\n4. **Repurposed clips.** Export from episodes and feed the audio into video-clipping workflows such as [Opus Clip](/tools/opus-clip/) for social distribution.\n\n## The honest drawbacks\n\nThe single-plan pricing cuts both ways: no cheap entry for a hobby show, and no upgrade tier when you get serious - the ceiling is the $295/mo human service. The included hosting (1,000 downloads/mo) is generous at launch but shows with real traction pay the $10 band and may still outgrow Alitu's analytics depth. Video support is record-and-export, not production. And one copy inconsistency we noticed - the page's second savings table shows an older $20.58/mo figure - suggests their marketing pages drift; the $38 headline is the operative price.\n\n## How it compares\n\n- **Riverside** - the stronger remote recorder (studio-quality tracks, separate feeds) but recording only; you still edit and host elsewhere. Our [podcast tool comparison](/articles/best-ai-podcast-tools-2026-riverside-vs-podcastle-vs-descript-vs-alitu/) covers the full field.\n- **Descript** - the deeper editor with transcription-first workflows; more power, more time.\n- **Wondercraft AI** - AI-first production and ad insertion; different workflow, same category (see [Wondercraft](/tools/wondercraft-ai/)).\n- **Buzzsprout / Transistor** - hosting-first platforms; pair with a separate recorder and editor, which is the stack Alitu replaces.\n\n**Verdict:** Alitu is the right first subscription for a solo show whose goal is publishing on schedule - the $38 plan is the entire production stack, and the 30-day guarantee makes the first month reversible. Working editors and video-heavy shows should stay in Descript or Riverside. Current figures sit on the [Alitu pricing page](https://alitu.com/pricing/); our [podcaster guide](/articles/best-ai-tools-for-podcasters-2026/) covers monetization paths in depth."
   }
 ]
