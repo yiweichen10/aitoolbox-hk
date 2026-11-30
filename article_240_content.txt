@@ -1,0 +1,124 @@
+Best Maps API Pricing 2026: Google Maps vs Mapbox vs HERE vs MapTiler
+
+Google's own billing changelog puts a number on what most engineering teams learn the hard way: the same 2 million monthly geocoding calls cost $7,900 before March 2025 and $5,050 after — a 36% cut applied automatically, no renegotiation involved. Google Maps API pricing now runs on per-product free tiers instead of the old $200 monthly credit, and the spread between vendors has widened: Google's first-tier geocoding costs $5.00 per 1,000 calls, Mapbox charges $0.75, and trackers quote HERE at roughly $0.50. Pick the wrong meter and a feature that could run free bills four figures a month. This guide breaks down how each vendor meters usage, what the free tiers cover, and three worked bills for the most common setups.
+
+## The March 2025 Reset Changed Who Pays
+
+On March 1, 2025, Google Maps Platform replaced its flat $200 monthly credit with free calls per SKU: 10,000 per month for Essentials-tier products, 5,000 for Pro-tier, 1,000 for Enterprise-tier. Google values the combined free usage at up to $3,250 a month across the catalog — an improvement for teams using many products lightly, a cut for anyone who burned the whole $200 on one SKU.
+
+Three changes matter more than the headline:
+
+1. **Free usage no longer pools.** Under the credit model, $200 absorbed mixed usage. Now each SKU carries its own cap: a store locator calling four Essentials APIs gets 40,000 free events, but never more than 10,000 per API.
+
+2. **Volume discounts moved online.** Automatic discounts start at 20% past 100,000 monthly calls on most products and reach 80% above 5 million, no sales conversation required. The official worked example: 2 million geocoding calls now bill $5,050 instead of $7,900.
+
+3. **Subscriptions arrived.** Starter ($100/month, 50,000 calls), Essentials ($275/month, 100,000 calls) and Pro ($1,200/month, 250,000 calls) pool calls across eligible SKUs, with Google claiming savings of up to $180, $625 and $5,000 respectively against pay-as-you-go rates.
+
+The practical consequence: Google got cheaper for high-volume geocoding and for teams combining products, while staying expensive at the low end — $7 per 1,000 Dynamic Map loads versus Mapbox's 50,000 free ones.
+
+## The Four Meters Behind Every Map Bill
+
+Vendors do not sell "a map". They sell one of four meters, and the meter decides your bill before data quality ever enters the conversation.
+
+**Map loads** count every time a web page initializes an interactive map. Mapbox has billed this way since version 2.0 of GL JS dropped the open-source BSD license in December 2020. A visitor who studies the map for five minutes costs the same as one who bounces in two seconds. Google's Dynamic Maps SKU instead charges per billable event, with no ladder beyond the 10,000 monthly free allowance.
+
+**Monthly active users (MAU)** meter mobile SDKs. Mapbox charges per app user per month — $4 per 1,000 MAUs after 25,000 free — whether that user opens the map once or a hundred times. Google takes the opposite bet: its Maps SDKs for Android and iOS are free with unlimited usage. Per-load billing charges your engaged users; per-MAU billing charges your installed base — which is cheaper depends on which number is bigger for your app.
+
+**Requests** meter REST calls: geocoding, directions, static images. First-tier rates run from $0.38 to $5.00 per 1,000 on Google depending on SKU and volume band, and $0.75 to $2.00 on Mapbox for geocoding and directions. Static maps and raw tiles sit at the cheap end — $2 per 1,000 on Google, $0.50 on Mapbox.
+
+**Sessions and transactions** are the boutique meters: MapTiler counts map sessions, HERE counts transactions per service. Tile-based serving hides a multiplier: a single map view consumes roughly 20 tile requests by Kaleidr's October 2026 measurement, so a "30,000 free tiles" quota covers about 1,500 full map views.
+
+## Maps API Pricing Compared
+
+| Vendor | How it meters | Free monthly tier | First paid rate | Best fit |
+|---|---|---|---|---|
+| Google Maps Platform | Per call, per SKU | 10k Essentials / 5k Pro / 1k Enterprise per SKU; mobile SDKs and Embed unlimited | Dynamic Maps $7/1k; Geocoding $5/1k; Static $2/1k | Mobile-heavy apps, Places data |
+| Mapbox | Map loads (web), MAU (mobile), requests (REST) | 50k loads, 25k MAU, 100k geocodes, 100k directions | Loads $5/1k; MAU $4/1k; geocoding $0.75/1k; directions $2/1k | Web apps, custom styling |
+| HERE | Transactions per service | 30k per core service on Base plan (2026 tracker checks) | ~$0.50–1.00/1k overage (tracker-quoted; sales above) | Logistics, truck routing, EU residency |
+| MapTiler | Map sessions | 5k sessions, non-commercial only; 25k in $30 Flex | $30/mo Flex plus overage | MapLibre teams wanting hosted tiles |
+| MapLibre + OSM | Self-hosted, no vendor meter | Unlimited (your servers) | $0 license; infra plus your time | The cost floor at scale |
+
+Two things jump out of the free-tier column, and that column is where the real divergence sits in 2026. First, Mapbox's 50,000 free web map loads mean most sites under meaningful traffic never pay for map display at all, while Google's 10,000 free Dynamic Map loads run out at roughly 330 views a day. Second, both low-cost entries carry conditions: MapTiler's free plan excludes commercial projects outright, and HERE's free quantities are per-service rather than pooled, which matters far more than the raw number suggests.
+
+## Google Maps Platform Pricing: High Rates, Free Mobile SDKs
+
+Google Maps Platform pricing at the first paid tier reads as follows, per 1,000 billable events: Dynamic Maps $7.00, Static Maps $2.00, Geocoding $5.00, Compute Routes $5.00, Place Details (Pro) $17.00, Text Search (Pro) $32.00. Volume bands drop prices automatically — geocoding falls to $4.00 past 100k monthly calls, $3.00 past 500k, $1.50 past 1M and $0.38 past 5M.
+
+What keeps Google sticky despite the rates:
+
+- **Mobile is the sweet spot.** The Maps SDKs for Android and iOS and the Maps Embed API are free with unlimited usage. A mobile-first product that mostly needs a map with pins and a route can run at $0 for display and pay only for geocoding or routes above the free tiers.
+- **Subscriptions undercut pay-as-you-go in a band.** Starter's 50,000 included calls work out to an effective $2.00 per 1,000 — cheaper than both $7 map loads and $5 geocoding. If your combined Essentials-SKU usage runs between roughly 30,000 and 90,000 calls a month, a subscription beats PAYG; the Pro plan's effective $4.80 per 1,000 only wins at serious volume.
+- **Data quality and Places depth.** Street View and the Places graph remain the reason many teams tolerate the rates.
+
+Where bills jump: the Pro-tier SKUs. Place Details Pro at $17, Nearby Search Pro and Text Search Pro at $32, Address Validation Pro at $17 — autocomplete plus details-heavy search flows can outbill map display by a wide margin. Also note that in March 2025 Google designated the legacy Places, Directions and Distance Matrix APIs as legacy: no new feature development, smaller discount ceilings, and a migration push toward the newer Routes and Places experiences. If you are still on the old endpoints, pricing alone is a reason to move.
+
+## Mapbox Pricing: Generous Web Tiers, a Mobile MAU Trap
+
+Mapbox pricing looks generous until you check which product carries which meter. Web map loads: 50,000 free a month, then $5.00 per 1,000, falling through $4 and $3 bands to $2.50 above a million. Temporary geocoding: 100,000 free, then $0.75 per 1,000 as of the October 2026 price checks. Directions: 100,000 free, then $2.00. Static and raster tiles: 200,000 free, then $0.50. Storing geocoding results permanently requires the paid permanent-geocoding SKU — the temporary product's terms forbid it.
+
+The trap is mobile. The Maps SDKs for Android and iOS meter by MAU: 25,000 free, then $4.00 per 1,000 users per month. A 60,000-user app pays $140 a month for map display even if half those users never open the map — while Google charges $0 for the same audience. The Navigation SDK compounds it: $0.30 per MAU plus $0.08 per trip past 1,000 — a delivery outfit with 5,000 drivers taking 40 trips each runs about $17,400 a month, which is why unlimited-trips pricing exists as a sales conversation.
+
+One operational difference deserves attention: Mapbox accounts have no spending cap. Usage alerts do not pause service; the official guidance is to buy prepaid credit and rotate access tokens. Google, by contrast, lets you set per-SKU quota caps that hard-stop requests. For a small team, that is risk management.
+
+## HERE: Cheap Transactions, Thin Tile Quotas
+
+HERE is the automotive-grade option — owned by a BMW, Mercedes-Benz and Audi consortium — and its pricing follows enterprise logic: transactions per service, not map loads. Independent price checks in October 2026 list the Base plan at 30,000 free transactions per month for each core service: geocoding, reverse geocoding, autocomplete, vector tiles and raster tiles. HERE's release notes added a payment-method requirement to onboarding in April 2025, and older directories still quote the legacy 250,000-transaction freemium plan. Verify both figures at signup; HERE's public plan page sits behind registration.
+
+Third-party trackers put overage between roughly $0.50 and $1.00 per 1,000 transactions depending on the service, and anything beyond entry volumes goes through sales.
+
+The tile math is the part teams miss: at roughly 20 tile requests per map view, 30,000 free vector-tile transactions cover about 1,500 web map views. HERE is priced for geocoding and routing depth — truck routing with height, weight and hazardous-materials attributes, matrix routing up to 10,000×10,000 asynchronously, EU data residency and a compliance posture European buyers actually need. If your product is a fleet or logistics tool, that depth at ~$0.50–1.00 per 1,000 transactions is the deal. If it is a store locator, the tile quota runs out in the first week.
+
+## MapTiler: Sessions for MapLibre Teams
+
+MapTiler sells hosted tiles, geocoding and SDKs built around MapLibre — the open-source fork of GL JS that Mapbox abandoned in December 2020. Its meter is the map session. The free plan covers 5,000 sessions a month but excludes commercial use outright; Flex at $30 a month includes 25,000 sessions with usage-based overage; prepaid custom contracts sit above. Static map images are not on the free tier at all; two independent October 2026 checks agree on these numbers.
+
+The pitch is straightforward: keep MapLibre, pay MapTiler for tiles and hosting instead of paying Mapbox for map loads. For design-heavy web maps where you want full style control and predictable billing under $50 a month, that is the cheapest legitimate commercial path. Geocoding ships with paid tiers; routing and matrix coverage is thinner than Mapbox or HERE, so confirm against the current product list before committing a delivery app to it.
+
+## Three Worked Bills: Locator, Delivery App, Data Cleanup
+
+**Scenario A — storefront locator: 30,000 web map loads and 10,000 geocodes a month.** Google pay-as-you-go: 20,000 billable map loads at $7 per 1,000 = $140; geocoding free. Google Starter subscription: 30,000 combined calls fit inside the 50,000 included = $100. Mapbox: both quantities inside the free tiers = $0. MapTiler Flex: $30 covers 25,000 sessions, the remainder bills as overage. HERE: 30,000 views is roughly 600,000 tile transactions — deep into quote territory.
+
+**Scenario B — consumer delivery app: 60,000 MAU, 15,000 route requests a month.** Mapbox mobile: 35,000 billable MAU at $4 per 1,000 = $140; directions free. Google: mobile SDKs free; 5,000 billable routes at $5 per 1,000 = $25. The per-MAU meter bills your installed base; the per-request meter bills actual usage — the exact reverse of Scenario A.
+
+**Scenario C — batch geocoding 1 million addresses a month.** This is where geocoding API pricing spreads widest:
+
+| Provider | 1M addresses/mo | 2M addresses/mo | Caveat |
+|---|---|---|---|
+| Google Geocoding | $3,550 | $5,050 | The 2M figure is Google's official example; tiers apply automatically |
+| Mapbox temporary geocoding | $675 | $1,425 | Results not for permanent storage; permanent SKU costs more |
+| HERE (tracker-quoted overage) | ≈$485 | ≈$985 | $0.50/1k is a third-party figure; confirm with sales |
+| Nominatim, self-hosted | Server cost only | Server cost only | Public instance: 1 request/second; batch runs on your box |
+
+Like [OCR API pricing](/articles/best-ocr-api-pricing-2026-google-document-ai-vs-aws-textract-vs-azure-vs-mistral/), bulk document jobs live and die on the per-1,000 rate — this one spreads 6.7x between Google's first tier and Mapbox's, and 13x between Google's own first tier and its 5M+ band. Every vendor's terms also restrict how long you may store results; check the retention rules before building a permanent cache, because policy limits bite before quota limits do.
+
+## Cutting the Bill Without Rewriting the App
+
+Start with the free surfaces. Google's Embed API is unlimited and free — a basic pin map on a store page costs nothing. Static maps run a fifth to a third of interactive loads on the same vendor and are plenty for list views, emails and reports.
+
+Match the meter to your usage shape. Web-display-heavy → Mapbox loads. Mobile-heavy → Google's free SDKs. Batch address work → HERE or Mapbox rates, never Google's first tier. That matching exercise is the whole game in maps API pricing: the meter, not the rate, decides the bill.
+
+Then control the meter. Set hard per-SKU quota caps in the Google Cloud console; on Mapbox, buy prepaid credit, because alerts will not stop the meter. Cache aggressively within each vendor's retention terms — most geocoding traffic is repeat queries for the same addresses.
+
+The genuine free map API floor is MapLibre plus OpenStreetMap tiles on your own infrastructure: zero license fees, real operational work, and public tile servers' usage policies forbid heavy production use — so treat it as a migration, not a toggle. Beyond these four, the credible maps API alternatives in 2026 mostly resell one of the above meters at a different margin; the same per-unit ladder logic that governs [CDN pricing](/articles/best-cdn-pricing-2026-bunny-vs-cloudflare-vs-fastly-vs-cloudfront-compared/) applies here too. And once your location features start sending alerts to users, [SMS API pricing](/articles/best-sms-api-pricing-2026-twilio-vs-telnyx-vs-vonage-vs-bird/) becomes the next meter to audit — message fees stack directly on top of map fees.
+
+## Frequently Asked Questions
+
+### Is the Google Maps API free to use?
+
+Partly. Every Essentials SKU gets 10,000 free calls a month (5,000 for Pro-tier, 1,000 for Enterprise-tier SKUs), the Embed API and mobile SDKs are unlimited, and Google values the total free allowance at up to $3,250 a month across the catalog. But a billing-enabled Cloud project is required from day one, usage past the allowances bills immediately, and new accounts get a $300 trial credit.
+
+### Mapbox vs Google Maps: which is cheaper?
+
+Neither, uniformly. Web display under 50,000 loads: Mapbox is $0 where Google bills $140 at 30,000 loads. Mobile with 60,000 MAU: Google is $25 where Mapbox bills $140. Bulk geocoding: Mapbox's $0.75 first tier undercuts Google's $5.00 by 6.7x. The meter — map loads versus MAU versus requests — decides the winner before list price does.
+
+### What is the cheapest geocoding API for bulk jobs?
+
+At the first paid tier: HERE at roughly $0.50 per 1,000 (tracker-quoted, confirm with sales), Mapbox temporary geocoding at $0.75, Google at $5.00 dropping to $0.38 past 5 million monthly calls. Self-hosted Nominatim costs nothing but enforces public-instance limits of one request per second — fine for an internal batch run on your own server, not for production traffic.
+
+### Are there free map API options for commercial apps?
+
+Yes, with conditions. Mapbox's 50,000 free map loads and 100,000 free geocodes are usable commercially. HERE's Base plan allows commercial use but requires a payment method on file. MapTiler's free plan does not — it is non-commercial only. Google's free allowances work commercially but sit behind a billing-enabled project. Smaller providers like Geoapify and LocationIQ offer daily free credits with mandatory attribution; read the terms, because attribution requirements are enforced as policy violations, not as overage.
+
+## Bottom Line
+
+Maps API pricing in 2026 is a meter-selection problem before it is a rate problem. Mapbox wins web display under 50,000 loads a month; Google wins mobile-heavy products and anything that needs Places depth; HERE wins logistics and compliance-driven builds; MapTiler wins MapLibre shops that want hosted tiles under $50; and MapLibre plus OpenStreetMap remains the cost floor for teams willing to run infrastructure. Run one of the worked bills above against your real traffic mix before committing, then re-run it quarterly — this market has repriced twice in two years, and the vendor with the best rate today is rarely the vendor with the best rate next quarter.
