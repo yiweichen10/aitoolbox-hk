@@ -1,5 +1,60 @@
 [
  {
+  "id": "20261130-001",
+  "title": "Xpanceo and Grapheal push wearables onto the eye and skin",
+  "summary": "At Dubai Future Week, Xpanceo said its first fully integrated smart contact lens prototype will arrive in early 2027, combining on-eye display, wireless power, connectivity and health monitoring. The Dubai startup has shown more than 28 working prototypes and raised $250 million at a $1.35 billion valuation. Grapheal is developing an NFC-powered graphene bandage that logs wound pH and temperature for remote infection monitoring.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+  "published_at": "2026-11-30T05:54:57+08:00",
+  "commentary": "Most wearable health devices still sit on the wrist; putting sensors in tear fluid or a wound changes both signal quality and the regulatory burden. Xpanceo's 2029-2030 submission window for FDA and FCC approval shows how far consumer smart lenses remain, despite the funding. Grapheal's bandage is the more immediately testable idea: nurses could see infection markers without removing dressings. The real constraint is whether patients accept always-on interfaces on sensitive tissue.",
+  "slug": "2026-11-30-xpanceo-and-grapheal-push-wearables-onto-the-eye-and-skin"
+ },
+ {
+  "id": "20261130-002",
+  "title": "Jensen Huang to face closed-door House questioning and public Senate hearing",
+  "summary": "Nvidia CEO Jensen Huang will sit for a private session with three House committees on December 1, including the intelligence and foreign affairs panels, then appear publicly before the Senate Banking Committee on December 3. Lawmakers are expected to question him about chip sales to intermediaries and his relationship with Alice Huang. General Counsel Tim Teter faces a separate closed-door House session on December 2.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+  "published_at": "2026-11-30T05:43:48+08:00",
+  "commentary": "Splitting the questioning matters: closed-door House sessions let members probe export-control evidence and personnel questions, while the Senate Banking hearing puts Nvidia's chip-export posture on the record. The schedule also lands amid governance turmoil after Huang's brief resignation and return, giving lawmakers reason to ask who approved the reinstatement. For buyers of Nvidia accelerators, the near-term risk is policy rather than product: tighter intermediary checks could slow shipments into China-linked data centers.",
+  "slug": "2026-11-30-jensen-huang-to-face-closed-door-house-questioning-and-publi"
+ },
+ {
+  "id": "20261130-003",
+  "title": "Hedge fund manager used AI transcripts for post-date feedback",
+  "summary": "A New York Times profile describes a hedge fund manager in his late twenties who recorded dates with a phone placed face down, transcribed them with Granola and asked Claude for a post-date intelligence report. New York is a one-party consent state, so the recordings were legal, but the people recorded called them creepy. He was later banned from Hinge and other Match Group dating apps.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+  "published_at": "2026-11-30T05:29:31+08:00",
+  "commentary": "Consent law is a floor, not a norm: New York's one-party rule made the recordings legal while the people recorded still saw them as a violation. AI transcription tools have made that gap easy to cross, turning private conversations into prompts. Hinge's ban shows platforms may enforce expectations the law leaves open. For Granola and Claude, the exposure is reputational, since their tools were used to optimize intimacy without the other party knowing.",
+  "slug": "2026-11-30-hedge-fund-manager-used-ai-transcripts-for-post-date-feedbac"
+ },
+ {
+  "id": "20261130-004",
+  "title": "Cryptography review group prepares statement amid AI cryptanalysis claims",
+  "summary": "Anthropic engineer Steve Weis linked to the Cryptography Incident Review Group, a 21-expert body from Stanford, MIT and Johns Hopkins whose site lists a forthcoming statement. Weis said the link was not an announcement and the group is independent of Anthropic. Scott Aaronson repeats that AI labs hold a breakthrough in theoretical cryptanalysis that does not immediately threaten deployed systems, citing the VP not equal to VNP proof.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+  "published_at": "2026-11-30T03:04:31+08:00",
+  "commentary": "The interesting signal is institutional, not the rumor itself: a 21-member review group has laid out disclosure and resilience guidance before any confirmed break, which tells you cryptographers are planning incident response for AI-driven advances. Aaronson's caveat matters too, since a theoretical result is not a practical attack on deployed RSA or elliptic-curve systems. Weis's clarification that the group is independent of Anthropic deflates the immediate speculation. Watch for the statement itself rather than treating linked pages as announcements.",
+  "slug": "2026-11-30-cryptography-review-group-prepares-statement-amid-ai-cryptan"
+ },
+ {
+  "id": "20261130-005",
+  "title": "Thomas Nagel dismisses AI consciousness claims as 'just ridiculous'",
+  "summary": "Wired interviewed Thomas Nagel, the 89-year-old NYU professor emeritus known for What Is It Like to Be a Bat?, shortly after he won the $1 million Berggruen Prize for Philosophy & Culture. He calls attributions of consciousness to current AI just ridiculous and Anthropic's concern for Claude's well-being completely idiotic, arguing that data centers share nothing with biological nervous systems and language models have no inner perspective.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+  "published_at": "2026-11-29T22:00:22+08:00",
+  "commentary": "Nagel's argument rests on a substrate claim, that an inner point of view requires biology like ours, so it is a philosophical position rather than evidence about model behavior. That distinction matters as labs debate welfare: fluent distress language is not the same as suffering, but dismissing the question on materialist grounds does not settle it either. The practical effect is cultural. Framing the debate as absurd may harden positions just as companies start publishing model-wellness policies.",
+  "slug": "2026-11-30-thomas-nagel-dismisses-ai-consciousness-claims-as-just-ridic"
+ },
+ {
   "id": "20261129-101",
   "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
   "summary": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR pipeline that runs on CPUs inside its LiteParse parser. It reads text, rebuilds tables and recovers page layout without a GPU, scoring 59.2 on ParseBench-2 versus 55.1 for Indra, at 426 ms per page on one core.",
