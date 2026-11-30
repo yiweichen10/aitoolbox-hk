@@ -114,6 +114,15 @@ def upload() -> int:
 
     # Windows 下 wrangler 是 npm 生成的 .cmd，Python subprocess 不会自动补扩展名，
     # 必须先用 shutil.which 解析出完整路径，否则报 WinError 2。
+    #
+    # 2026-12-01 坑：wrangler 4.162.0 对 Cloudflare 当前 Pages Functions publish
+    # API 不兼容，上传完 1936 文件后在 deploy 阶段恒定失败：
+    #   "Failed to publish your Function. Got error: Unknown internal error occurred."
+    # 该错误被下方 TRANSIENT 视为 non-transient（非网络错误），不会自动重试。
+    # 判据：CF status 的 Workers 事件若声明 "Changes to Workers themselves are
+    # working normally"，且 KV 命名空间可读、functions/ 未改、此前部署成功 →
+    # 是 CLI 版本问题，不是数据/平台。修法：npm i -g wrangler@4.169.1（已验证可用）。
+    # 不要为此给 upload() 加盲目重试或绕过 Functions 的兜底路径。
     exe = (shutil.which("wrangler")
            or shutil.which("wrangler.cmd")
            or shutil.which("wrangler.exe"))
