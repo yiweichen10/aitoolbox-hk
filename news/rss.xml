@@ -3,7 +3,42 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Tue, 01 Dec 2026 12:03:42 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 22:44:46 GMT</lastBuildDate>
+<item>
+<title>Google lets users block AI training without disabling search history</title>
+<link>https://www.aitoolbox.hk/news/2026-12-02-google-lets-users-block-ai-training-without-disabling-search/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-02-google-lets-users-block-ai-training-without-disabling-search/</guid>
+<pubDate>Wed, 02 Dec 2026 06:15:33 +0800</pubDate>
+<description>Google is rolling out a setting that lets users keep Search Services History on while excluding future Search, Maps and Shopping activity from generative AI training, reversing an earlier policy that required switching history off across its services. The option arrives on the Search Services History page in the coming months, with autocomplete and past searches still available.</description>
+</item>
+<item>
+<title>Nvidia unveils Kyber Galaxy space computer co-designed with SpaceX</title>
+<link>https://www.aitoolbox.hk/news/2026-12-02-nvidia-unveils-kyber-galaxy-space-computer-co-designed-with-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-02-nvidia-unveils-kyber-galaxy-space-computer-co-designed-with-/</guid>
+<pubDate>Wed, 02 Dec 2026 05:31:12 +0800</pubDate>
+<description>Nvidia announced Kyber Galaxy, a radiation-shielded computer co-designed with SpaceX that packs 72 Vera Rubin GPUs and 36 Vera CPUs into a rack drawing about 220kW. The chips in one unit cost roughly $4 million versus $7.8 million for a terrestrial NVL72; TechCrunch estimates annual chip spending near $19 billion if SpaceX reaches 1 GW of deployed compute per year. Nvidia targets customer availability in 2027.</description>
+</item>
+<item>
+<title>Mistral open-sources Clipstral, a 1.24B multimodal embedding model</title>
+<link>https://www.aitoolbox.hk/news/2026-12-02-mistral-open-sources-clipstral-a-1-24b-multimodal-embedding-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-02-mistral-open-sources-clipstral-a-1-24b-multimodal-embedding-/</guid>
+<pubDate>Wed, 02 Dec 2026 05:12:55 +0800</pubDate>
+<description>Mistral released Mistral Multimodal Embed (Clipstral), a 1.24-billion-parameter open model mapping text, images and video into one vector space. Across 37 benchmarks against 14 open models, only Qwen3-VL-Embedding, which is 8B, scored higher on retrieval; Mistral reports English-level results in 35 additional languages. Weights and code are Apache 2.0 on Hugging Face, and the model runs on a single H100 or H200.</description>
+</item>
+<item>
+<title>Google DeepMind adds dataset curation and citation checks to Antigravity</title>
+<link>https://www.aitoolbox.hk/news/2026-12-02-google-deepmind-adds-dataset-curation-and-citation-checks-to/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-02-google-deepmind-adds-dataset-curation-and-citation-checks-to/</guid>
+<pubDate>Wed, 02 Dec 2026 00:58:29 +0800</pubDate>
+<description>Google DeepMind made Dataset Curator and Citation Checker available in Antigravity, extracting data from papers, figures and supplements while checking whether citations support in-text claims. Across 12 benchmarks and 1,036 papers, Gemini 4 Carbon scored 0.65 F1 at about $1.05 per paper; on 969 references, the citation checker reached 90.2% precision and 70.1% recall.</description>
+</item>
+<item>
+<title>OpenAI and AWS expand partnership with cyber models on Bedrock</title>
+<link>https://www.aitoolbox.hk/news/2026-12-02-openai-and-aws-expand-partnership-with-cyber-models-on-bedro/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-02-openai-and-aws-expand-partnership-with-cyber-models-on-bedro/</guid>
+<pubDate>Wed, 02 Dec 2026 00:30:00 +0800</pubDate>
+<description>OpenAI and AWS expanded their partnership at re:Invent, putting GPT-6 Cyber models on Amazon Bedrock through Daybreak Red and Blue and adding a joint forward-deployed engineering program. Eligible customers in essential services can claim $50,000 in OpenAI-funded AWS credits from a $25 million pool, expiring March 31, 2027; JPMorgan Chase is using the models for red teaming. Amazon Bedrock Managed Agents for OpenAI is in public preview.</description>
+</item>
 <item>
 <title>Valve cancels February 2027 Steam Next Fest over submission surge</title>
 <link>https://www.aitoolbox.hk/news/2026-12-01-valve-cancels-february-2027-steam-next-fest-over-submission-/</link>
@@ -178,40 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-28-banned-nvidia-blackwell-chips-found-in-shanghai-data-center-/</guid>
 <pubDate>Sat, 28 Nov 2026 02:27:02 +0800</pubDate>
 <description>Two Chinese companies installed Nvidia Blackwell chips at a Shanghai data center linked to Alice Huang, Bloomberg reports, citing regulatory filings. Shanghai Shuoyao pledged a GB300-NVL72 rack as collateral for a 96 million yuan ($14 million) loan; Shanghai Kezhan listed a GB200 server at the same site. Bloomberg traced the rack to Gigabyte through a serial number in a warranty database. Exporting the chips without a US license is banned.</description>
-</item>
-<item>
-<title>nexos.ai platform routes 200+ models through one governed AI gateway</title>
-<link>https://www.aitoolbox.hk/news/2026-11-28-nexos-ai-platform-routes-200-models-through-one-governed-ai-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-28-nexos-ai-platform-routes-200-models-through-one-governed-ai-/</guid>
-<pubDate>Fri, 27 Nov 2026 11:43:35 +0800</pubDate>
-<description>nexos.ai says its AI Adoption Platform routes requests for more than 200 models through a single gateway that applies per-team budgets, access rules and audit logs. Smart Router selects models by cost, quality and latency; caching and context compression reduce token spend. The company cites SOC 2 Type 2, ISO 27001 and ISO 42001 certification, GDPR compliance, European hosting and zero data retention.</description>
-</item>
-<item>
-<title>Tencent open-sources DFly2 drafter that reuses the target model's sparse KV cache</title>
-<link>https://www.aitoolbox.hk/news/2026-11-28-tencent-open-sources-dfly2-drafter-that-reuses-the-target-mo/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-28-tencent-open-sources-dfly2-drafter-that-reuses-the-target-mo/</guid>
-<pubDate>Fri, 27 Nov 2026 11:31:30 +0800</pubDate>
-<description>Tencent open-sourced DFly2, a 0.85-billion-parameter, five-layer drafter for sparse-attention models. Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory. Serving tests on DeepSeek-V4.1-Flash at 64K context show up to 81% higher throughput at matched per-user speed; greedy decoding speedup reaches 2.97x on H20 GPUs.</description>
-</item>
-<item>
-<title>OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work</title>
-<link>https://www.aitoolbox.hk/news/2026-11-28-openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-28-openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-/</guid>
-<pubDate>Thu, 26 Nov 2026 04:03:27 +0800</pubDate>
-<description>OpenAI began rolling out a unified Chat and Work experience in ChatGPT to a small group of Pro subscribers, Thibault Sottiaux said. The two surfaces share one usage meter; OpenAI says most users should not see more frequent resets, though a small fraction of heavy users may hit limits sooner. Instant-model conversations stay unlimited and do not count toward the shared allowance, which OpenAI plans to extend in December.</description>
-</item>
-<item>
-<title>Sakana AI releases Namazu Small 30B reasoning model built on Nemotron 3 Nano</title>
-<link>https://www.aitoolbox.hk/news/2026-11-27-sakana-ai-releases-namazu-small-30b-reasoning-model-built-on/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-27-sakana-ai-releases-namazu-small-30b-reasoning-model-built-on/</guid>
-<pubDate>Fri, 27 Nov 2026 06:06:40 +0800</pubDate>
-<description>Sakana AI built Namazu Small, a 30B-A3B reasoning model, on NVIDIA's Nemotron 3 Nano pretrained base using its own continued pretraining and post-training. Across 25 benchmarks it averages 60.1, beating the 120B Nemotron 3 Super at 56.2 and the Nano baseline at 50.2. BrowseComp reaches 73.5 versus 36.1, while SimpleQA Verified falls to 6.8.</description>
-</item>
-<item>
-<title>Nvidia pauses server shipments to Malaysia, Singapore, Thailand and Indonesia</title>
-<link>https://www.aitoolbox.hk/news/2026-11-27-nvidia-pauses-server-shipments-to-malaysia-singapore-thailan/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-27-nvidia-pauses-server-shipments-to-malaysia-singapore-thailan/</guid>
-<pubDate>Fri, 27 Nov 2026 04:03:54 +0800</pubDate>
-<description>Citing a Wall Street Journal report, Nvidia told manufacturing partners including Dell and Super Micro to pause server shipments to Malaysia, Singapore, Thailand and Indonesia for an unspecified period while it checks compliance with U.S. export rules. Those markets became a route for remote access to Nvidia chips from China; the Institute for Progress estimates such data centers supply about 24% of China's AI computing power.</description>
 </item>
 </channel></rss>

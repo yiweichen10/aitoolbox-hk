@@ -1,5 +1,60 @@
 [
  {
+  "id": "20261202-001",
+  "title": "Google lets users block AI training without disabling search history",
+  "summary": "Google is rolling out a setting that lets users keep Search Services History on while excluding future Search, Maps and Shopping activity from generative AI training, reversing an earlier policy that required switching history off across its services. The option arrives on the Search Services History page in the coming months, with autocomplete and past searches still available.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+  "published_at": "2026-12-02T06:15:33+08:00",
+  "commentary": "Separating personalization from model training is the part users actually asked for: prior settings forced a choice between useful search history and data minimization, which pushed most people toward doing nothing. Google keeps its ranking and autocomplete signals while yielding the training data, a cheaper concession than deleting history outright. The delay matters, though — a rollout 'in the coming months' leaves the old binary in place for now, and the opt-out covers future activity only, so past data remains in whatever training sets already used it.",
+  "slug": "2026-12-02-google-lets-users-block-ai-training-without-disabling-search"
+ },
+ {
+  "id": "20261202-002",
+  "title": "Nvidia unveils Kyber Galaxy space computer co-designed with SpaceX",
+  "summary": "Nvidia announced Kyber Galaxy, a radiation-shielded computer co-designed with SpaceX that packs 72 Vera Rubin GPUs and 36 Vera CPUs into a rack drawing about 220kW. The chips in one unit cost roughly $4 million versus $7.8 million for a terrestrial NVL72; TechCrunch estimates annual chip spending near $19 billion if SpaceX reaches 1 GW of deployed compute per year. Nvidia targets customer availability in 2027.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+  "published_at": "2026-12-02T05:31:12+08:00",
+  "commentary": "Kyber Galaxy turns a speculative constellation into a procurement problem with a bill attached. Reusing NVL72 architecture keeps software and supply chains familiar, but the $4 million chip cost per spacecraft is only the floor: at a million satellites, orbital compute competes with terrestrial data centers on launch and cooling economics, not just silicon. The FCC's refusal to waive deorbit rules also adds disposal cost to a plan whose financing already worried lenders about collateral they cannot repossess.",
+  "slug": "2026-12-02-nvidia-unveils-kyber-galaxy-space-computer-co-designed-with-"
+ },
+ {
+  "id": "20261202-003",
+  "title": "Mistral open-sources Clipstral, a 1.24B multimodal embedding model",
+  "summary": "Mistral released Mistral Multimodal Embed (Clipstral), a 1.24-billion-parameter open model mapping text, images and video into one vector space. Across 37 benchmarks against 14 open models, only Qwen3-VL-Embedding, which is 8B, scored higher on retrieval; Mistral reports English-level results in 35 additional languages. Weights and code are Apache 2.0 on Hugging Face, and the model runs on a single H100 or H200.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+  "published_at": "2026-12-02T05:12:55+08:00",
+  "commentary": "Open weights change the economics of multimodal search more than the benchmark ranking does: a 1.24B model on one H100 puts cross-modal retrieval inside ordinary inference budgets, where earlier systems required larger accelerators or API calls. The tradeoff is visible in the results — it still trails an 8B Qwen model, so teams needing top-tier recall must decide whether self-hosting and Apache 2.0 licensing outweigh that gap. Selling fine-tuning through Mistral Forge also suggests the margin sits in enterprise customization, not the model itself.",
+  "slug": "2026-12-02-mistral-open-sources-clipstral-a-1-24b-multimodal-embedding-"
+ },
+ {
+  "id": "20261202-004",
+  "title": "Google DeepMind adds dataset curation and citation checks to Antigravity",
+  "summary": "Google DeepMind made Dataset Curator and Citation Checker available in Antigravity, extracting data from papers, figures and supplements while checking whether citations support in-text claims. Across 12 benchmarks and 1,036 papers, Gemini 4 Carbon scored 0.65 F1 at about $1.05 per paper; on 969 references, the citation checker reached 90.2% precision and 70.1% recall.",
+  "category": "research",
+  "source": "Google DeepMind Blog (RSS)",
+  "source_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+  "published_at": "2026-12-02T00:58:29+08:00",
+  "commentary": "Provenance is the differentiator: linking every extracted cell back to a highlighted source figure makes a generated dataset auditable, which matters more to researchers than raw extraction accuracy. The reported numbers also expose where the tool is safe to lean on — 90.2% precision on reference existence comes with 70.1% recall, so it catches many bad citations but misses others, and verification still has 76.2% recall. Teams should treat these as triage aids that narrow manual review, not as sign-off on a manuscript.",
+  "slug": "2026-12-02-google-deepmind-adds-dataset-curation-and-citation-checks-to"
+ },
+ {
+  "id": "20261202-005",
+  "title": "OpenAI and AWS expand partnership with cyber models on Bedrock",
+  "summary": "OpenAI and AWS expanded their partnership at re:Invent, putting GPT-6 Cyber models on Amazon Bedrock through Daybreak Red and Blue and adding a joint forward-deployed engineering program. Eligible customers in essential services can claim $50,000 in OpenAI-funded AWS credits from a $25 million pool, expiring March 31, 2027; JPMorgan Chase is using the models for red teaming. Amazon Bedrock Managed Agents for OpenAI is in public preview.",
+  "category": "models",
+  "source": "OpenAI Blog (RSS)",
+  "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+  "published_at": "2026-12-02T00:30:00+08:00",
+  "commentary": "The $50,000 credit step is a landing strategy, not a product launch: paid trials inside AWS's existing procurement path let security teams build evaluations before committing budget, and the March expiry creates a deadline to do so. Putting vulnerability discovery in AWS Continuum and patch testing in Codex also splits the workflow along each company's strength — cloud context versus code changes — rather than forcing one vendor to own both. The joint engineering offer goes further, embedding staff inside customer environments, which is a costly way to win production workloads beyond pilots.",
+  "slug": "2026-12-02-openai-and-aws-expand-partnership-with-cyber-models-on-bedro"
+ },
+ {
   "id": "20261201-101",
   "title": "Valve cancels February 2027 Steam Next Fest over submission surge",
   "summary": "Valve canceled the Steam Next Fest planned for February 2027, citing a substantial increase in games and related content. It said routine reviews, normally three to five working days, have stretched to weeks and that first-time developers face even longer waits. The company will use the time to improve its build review process and add staff.",
