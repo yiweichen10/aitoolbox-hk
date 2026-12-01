@@ -1,0 +1,22 @@
+OUT            C:\Users\27040\WorkBuddy\20260321092139\seo-site-en\_deploy_cf
+ROOT_FILES     19/19
+DIR_FILES      1764
+TOTAL_FILES    1957  (CF Pages 免费上限 20000)
+TOTAL_SIZE     89.1 MB
+BIGGEST_FILE   1.21 MB  llms-full.txt  (CF 单文件上限 25 MiB)
+AUTH_MODE      wrangler_oauth（本地已登录态）
+WRANGLER       C:\Users\27040\.workbuddy-ai\binaries\node\versions\22.22.2-6\wrangler.CMD
+RUN C:\Users\27040\.workbuddy-ai\binaries\node\versions\22.22.2-6\wrangler.CMD pages deploy C:\Users\27040\WorkBuddy\20260321092139\seo-site-en\_deploy_cf ...
+✨ Compiled Worker successfully
+Uploading... (1579/1953)
+Uploading... (1703/1953)
+Uploading... (1828/1953)
+Uploading... (1953/1953)
+✨ Success! Uploaded 374 files (1579 already uploaded) (12.25 sec)
+
+✨ Uploading _headers
+✨ Uploading _redirects
+✨ Uploading Functions bundle
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://63a6149a.aitoolbox-hk.pages.dev
+DEPLOY attempt 1: OK

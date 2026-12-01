@@ -63,7 +63,7 @@
     <main class="news-page news-category-page">
         <div class="news-header">
             <div class="news-header-top">
-                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">18 briefs &middot; Papers, benchmarks and safety findings.</p></div>
+                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">20 briefs &middot; Papers, benchmarks and safety findings.</p></div>
             <div class="news-share">
                 <span>Share</span>
                 <button class="news-share-btn" onclick="copyNewsLink()">Copy link</button>
@@ -74,6 +74,20 @@
             <div class="news-catnav"><a href="/news/models/" class="news-catnav-link">Models</a> <a href="/news/products/" class="news-catnav-link">Products</a> <a href="/news/industry/" class="news-catnav-link">Industry</a> <a href="/news/research/" class="news-catnav-link active">Research</a> </div>
         </div>
         <div class="news-cards">            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-01T15:23:55+08:00">2026-12-01 15:23</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-01-doordash-cuts-llm-search-costs-98-with-decoupled-mcp-gateway/">DoorDash cuts LLM search costs 98% with decoupled MCP gateway</a></h2>
+                <p class="news-item-summary">DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway, letting teams swap retrieval providers without changing the model. In production it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000 queries. A separate long-tail workload dropped from $10.37 to $0.11.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>The useful idea is separating retrieval from reasoning so each can be optimized and priced on its own terms. A shared MCP gateway also makes the search provider replaceable, which is leverage when per-query costs swing this much. The 98 percent figure covers the search layer only, not the model tokens that consume the results, so it is not a total bill. Teams running agents at volume should read it as a ceiling on one line item.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-01T14:15:49+08:00">2026-12-01 14:15</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-01-claude-bughunter-bundles-85-bug-bounty-skills-for-claude-cod/"><a href="/tools/claude/" class="news-inlink">Claude</a>-BugHunter bundles 85 bug bounty skills for <a href="/tools/claude-code/" class="news-inlink">Claude Code</a></a></h2>
+                <p class="news-item-summary"><a href="/tools/claude/" class="news-inlink">Claude</a>-BugHunter is an open-source skill bundle giving <a href="/tools/claude-code/" class="news-inlink">Claude Code</a> 85 bug bounty and external red-team skills, 16 slash commands and a scope-enforcing engine. It adds a 7-Question validation gate built from disclosed HackerOne reports. The project aims to keep automated security testing inside an authorized scope while cutting the setup work for each engagement.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>Packaging red-team playbooks as installable skills lowers the barrier to running an agent against a target, but the guardrails matter more than the count of skills. A scope-enforcing engine and a validation gate address the two failure modes that make automated security testing risky: straying outside authorization and reporting noise. Anchoring the questions to disclosed HackerOne reports is a sensible source of hard-won procedure, though it makes the bundle a starting point rather than a replacement for a tester.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
                 <i class="news-item-dot" style="background:#0f766e"></i>
                 <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-11-29T13:22:39+08:00">2026-11-29 13:22</time></div>
                 <h2 class="news-item-title"><a href="/news/2026-11-29-llamaindex-releases-ocria-nano-1-8-1m-parameter-ocr-model-fo/">LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs</a></h2>

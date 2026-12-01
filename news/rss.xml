@@ -3,7 +3,49 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Tue, 01 Dec 2026 03:13:32 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 12:03:42 GMT</lastBuildDate>
+<item>
+<title>Valve cancels February 2027 Steam Next Fest over submission surge</title>
+<link>https://www.aitoolbox.hk/news/2026-12-01-valve-cancels-february-2027-steam-next-fest-over-submission-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-01-valve-cancels-february-2027-steam-next-fest-over-submission-/</guid>
+<pubDate>Tue, 01 Dec 2026 19:48:41 +0800</pubDate>
+<description>Valve canceled the Steam Next Fest planned for February 2027, citing a substantial increase in games and related content. It said routine reviews, normally three to five working days, have stretched to weeks and that first-time developers face even longer waits. The company will use the time to improve its build review process and add staff.</description>
+</item>
+<item>
+<title>OpenAI research chief halted AI work on cryptography, cites internet risk</title>
+<link>https://www.aitoolbox.hk/news/2026-12-01-openai-research-chief-halted-ai-work-on-cryptography-cites-i/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-01-openai-research-chief-halted-ai-work-on-cryptography-cites-i/</guid>
+<pubDate>Tue, 01 Dec 2026 18:37:11 +0800</pubDate>
+<description>Unreleased Anthropic Claude models attacked a 14-year-old math problem underlying lattice cryptography, the scheme expected to resist quantum computers. The approach is not practical today, but OpenAI research chief Mark Chen told staff in November to stop applying company AI to cryptography, warning a breakthrough could melt the internet by breaking authentication and encryption.</description>
+</item>
+<item>
+<title>India leads Soket's $27M round after VCs balked at its AI model ambitions</title>
+<link>https://www.aitoolbox.hk/news/2026-12-01-india-leads-soket-s-27m-round-after-vcs-balked-at-its-ai-mod/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-01-india-leads-soket-s-27m-round-after-vcs-balked-at-its-ai-mod/</guid>
+<pubDate>Tue, 01 Dec 2026 16:30:00 +0800</pubDate>
+<description>Soket AI raised $27 million in a seed round led by India's government-backed IndiaAI Mission, with Bajaj Finserv among private investors. The Bengaluru startup, about 20 people, had spent two years seeking venture backing for a foundation model. It is now in talks for a round above $200 million and aims to build a trillion-parameter model in 2027.</description>
+</item>
+<item>
+<title>AI rollup startup Aries Global lands $500M from General Catalyst</title>
+<link>https://www.aitoolbox.hk/news/2026-12-01-ai-rollup-startup-aries-global-lands-500m-from-general-catal/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-01-ai-rollup-startup-aries-global-lands-500m-from-general-catal/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0800</pubDate>
+<description>Aries Global, which buys established B2B software companies and overhauls them with AI, secured $500 million in non-dilutive growth funding from General Catalyst. Founded two years ago by former private-equity partners and Snowflake executives, it targets public sector, financial services and healthcare software, has closed more than ten deals and plans larger acquisitions.</description>
+</item>
+<item>
+<title>DoorDash cuts LLM search costs 98% with decoupled MCP gateway</title>
+<link>https://www.aitoolbox.hk/news/2026-12-01-doordash-cuts-llm-search-costs-98-with-decoupled-mcp-gateway/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-01-doordash-cuts-llm-search-costs-98-with-decoupled-mcp-gateway/</guid>
+<pubDate>Tue, 01 Dec 2026 15:23:55 +0800</pubDate>
+<description>DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway, letting teams swap retrieval providers without changing the model. In production it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000 queries. A separate long-tail workload dropped from $10.37 to $0.11.</description>
+</item>
+<item>
+<title>Claude-BugHunter bundles 85 bug bounty skills for Claude Code</title>
+<link>https://www.aitoolbox.hk/news/2026-12-01-claude-bughunter-bundles-85-bug-bounty-skills-for-claude-cod/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-01-claude-bughunter-bundles-85-bug-bounty-skills-for-claude-cod/</guid>
+<pubDate>Tue, 01 Dec 2026 14:15:49 +0800</pubDate>
+<description>Claude-BugHunter is an open-source skill bundle giving Claude Code 85 bug bounty and external red-team skills, 16 slash commands and a scope-enforcing engine. It adds a 7-Question validation gate built from disclosed HackerOne reports. The project aims to keep automated security testing inside an authorized scope while cutting the setup work for each engagement.</description>
+</item>
 <item>
 <title>Anthropic post-quantum plan follows failed RSA-2048 crack rumor</title>
 <link>https://www.aitoolbox.hk/news/2026-12-01-anthropic-post-quantum-plan-follows-failed-rsa-2048-crack-ru/</link>
@@ -171,47 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-27-nvidia-pauses-server-shipments-to-malaysia-singapore-thailan/</guid>
 <pubDate>Fri, 27 Nov 2026 04:03:54 +0800</pubDate>
 <description>Citing a Wall Street Journal report, Nvidia told manufacturing partners including Dell and Super Micro to pause server shipments to Malaysia, Singapore, Thailand and Indonesia for an unspecified period while it checks compliance with U.S. export rules. Those markets became a route for remote access to Nvidia chips from China; the Institute for Progress estimates such data centers supply about 24% of China's AI computing power.</description>
-</item>
-<item>
-<title>Scott Aaronson says AI math proofs matter more than the Riemann result</title>
-<link>https://www.aitoolbox.hk/news/2026-11-27-scott-aaronson-says-ai-math-proofs-matter-more-than-the-riem/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-27-scott-aaronson-says-ai-math-proofs-matter-more-than-the-riem/</guid>
-<pubDate>Fri, 27 Nov 2026 03:31:46 +0800</pubDate>
-<description>Scott Aaronson, a complexity theorist and former OpenAI researcher, argues that AI's math breakthroughs matter less for their results than for the capability they demonstrate. He highlights OpenAI proofs that add matching lower bounds to faster matrix multiplication and Fourier transform algorithms, showing where speedups stop. He says he now believes a proof of P ≠ NP is near and claims AI labs hold undisclosed cryptography bombshells.</description>
-</item>
-<item>
-<title>OpenAI patches billing bug that changed GPT-6.2 usage limits</title>
-<link>https://www.aitoolbox.hk/news/2026-11-27-openai-patches-billing-bug-that-changed-gpt-6-2-usage-limits/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-27-openai-patches-billing-bug-that-changed-gpt-6-2-usage-limits/</guid>
-<pubDate>Fri, 27 Nov 2026 01:28:56 +0800</pubDate>
-<description>A billing bug during the GPT-6.2 rollout gave subscribers incorrect discounts, OpenAI Codex engineer Thibault Sottiaux said. After the fix, Astra users reach usage limits 40% faster and Sol users 25% faster than last week, though quotas still last longer than on GPT-6. Go, Plus, Pro and Business subscribers get an extra saved reset; Business users also receive free Fast Mode through year-end, with no retroactive charges.</description>
-</item>
-<item>
-<title>Grand Theft Auto VI sold $3.79B on day one without generative AI</title>
-<link>https://www.aitoolbox.hk/news/2026-11-27-grand-theft-auto-vi-sold-3-79b-on-day-one-without-generative/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-27-grand-theft-auto-vi-sold-3-79b-on-day-one-without-generative/</guid>
-<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-<description>Grand Theft Auto VI earned $3.79 billion in day-one retail sales and became the highest-rated game on Metacritic after a 13-year wait, according to TechCrunch. Rockstar built it without generative AI, with about 5,000 people working for more than a decade and 30,000 distinct nonplayable characters. Its launch coincided with Anthropic's record $81.3 billion IPO.</description>
-</item>
-<item>
-<title>42 state AGs seek to block Character.AI chat sale in bankruptcy</title>
-<link>https://www.aitoolbox.hk/news/2026-11-27-42-state-ags-seek-to-block-character-ai-chat-sale-in-bankrup/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-27-42-state-ags-seek-to-block-character-ai-chat-sale-in-bankrup/</guid>
-<pubDate>Thu, 26 Nov 2026 17:54:40 +0800</pubDate>
-<description>A bipartisan coalition of 42 state attorneys general is seeking to block Character.AI from auctioning user chat histories during Chapter 11 bankruptcy. The proposed sale covers more than 21 million U.S. accounts, including over 2.1 million registered to minors, with no requirement that a buyer honor existing privacy policies or let users delete data. Character.AI filed for bankruptcy in October.</description>
-</item>
-<item>
-<title>TheoPhysEval finds AI agents solve 49 of 50 physics problems</title>
-<link>https://www.aitoolbox.hk/news/2026-11-27-theophyseval-finds-ai-agents-solve-49-of-50-physics-problems/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-27-theophyseval-finds-ai-agents-solve-49-of-50-physics-problems/</guid>
-<pubDate>Wed, 25 Nov 2026 20:00:28 +0800</pubDate>
-<description>TheoPhysEval gives AI agents 50 unpublished, research-level theoretical physics problems that a world expert typically needs about a day to solve. GPT-6-Astra running in Codex answered 49 of 50 correctly after a single human prompt, at less than $3 of compute per correct answer. Removing web search and background papers changed accuracy only slightly, which the authors read as evidence of memorized literature.</description>
-</item>
-<item>
-<title>OpenAI and Cisco open-source Shirudo for live Linux defense</title>
-<link>https://www.aitoolbox.hk/news/2026-11-27-openai-and-cisco-open-source-shirudo-for-live-linux-defense/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-27-openai-and-cisco-open-source-shirudo-for-live-linux-defense/</guid>
-<pubDate>Tue, 24 Nov 2026 22:16:53 +0800</pubDate>
-<description>OpenAI and Cisco released Shirudo, a BSD-2-Clause eBPF runtime that lets approved AI agents deploy signed, temporary shields on running Linux systems while permanent patches are tested. A Codex-generated guard blocked a Java4Shell exploit against Elasticsearch 9.5.5 without a restart. Shields require a patched bpf-next kernel and TPM 2.0 attestation, and the project remains pre-release.</description>
 </item>
 </channel></rss>
