@@ -8,6 +8,7 @@ data/articles_en.json.
 """
 import json
 import os
+from datetime import date
 
 SNAPSHOT = "data/_pricing_index_snapshot.json"
 HISTORY = "data/_pricing_index_history.json"
@@ -91,7 +92,7 @@ The cheapest entry points cluster in **{cheapest[0]['category']} ({money(cheapes
 
 The expensive end is **{priciest[0]['category']} ({money(priciest[0]['median'])} median), {priciest[1]['category']} ({money(priciest[1]['median'])}) and {priciest[2]['category']} ({money(priciest[2]['median'])})**. In AI SEO and marketing, suites bundle several jobs into one subscription, so a higher sticker price can still replace multiple smaller tools. That is a workflow decision, not a price comparison.
 
-Two patterns are worth flagging. First, "free" is now the default entry point for most categories — the question is what the free tier lets you do before it becomes a paywall. Second, a low entry price often hides the real cost: per-seat billing, credit top-ups, or an API key you pay for separately. The {money(median)} median is a starting point for a budget, not the total cost of ownership.
+Two patterns are worth flagging. First, "free" is now the default entry point for most categories — the question is what the free tier lets you do before it becomes a paywall. Our [AI Tool Free Tier Report](https://www.aitoolbox.hk/articles/ai-tool-free-tier-report-2026/) breaks down what free plans actually include. Second, a low entry price often hides the real cost: per-seat billing, credit top-ups, or an API key you pay for separately. The {money(median)} median is a starting point for a budget, not the total cost of ownership.
 
 ## How we calculated this (methodology)
 

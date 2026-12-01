@@ -37,14 +37,14 @@
     <url><loc>https://www.aitoolbox.hk/category/ai-advertising/</loc><lastmod>2026-09-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
     <url><loc>https://www.aitoolbox.hk/category/ai-data/</loc><lastmod>2026-09-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
     <url><loc>https://www.aitoolbox.hk/category/ai-finance/</loc><lastmod>2026-09-18</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://www.aitoolbox.hk/category/ai-guide/</loc><lastmod>2026-11-18</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://www.aitoolbox.hk/category/ai-guide/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
     <url><loc>https://www.aitoolbox.hk/category/ai-infrastructure/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
     <url><loc>https://www.aitoolbox.hk/category/ai-photo/</loc><lastmod>2026-09-15</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
     <url><loc>https://www.aitoolbox.hk/category/ai-product-analytics/</loc><lastmod>2026-10-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
     <url><loc>https://www.aitoolbox.hk/category/ai-review/</loc><lastmod>2026-05-09</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
     <url><loc>https://www.aitoolbox.hk/category/ai-sales/</loc><lastmod>2026-08-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
     <url><loc>https://www.aitoolbox.hk/category/ai-social-media/</loc><lastmod>2026-09-20</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://www.aitoolbox.hk/category/ai-tools/</loc><lastmod>2026-11-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://www.aitoolbox.hk/category/ai-tools/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
     <url><loc>https://www.aitoolbox.hk/category/ai-web-development/</loc><lastmod>2026-11-05</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
     <url><loc>https://www.aitoolbox.hk/alternatives/chatgpt/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/alternatives/claude/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -535,6 +535,8 @@
     <url><loc>https://www.aitoolbox.hk/tools/assemblyai/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/tools/captions/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/articles/best-email-verification-api-pricing-2026-zerobounce-vs-neverbounce-vs-emailable-vs-hunter/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+    <url><loc>https://www.aitoolbox.hk/articles/ai-tool-pricing-index-2026/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+    <url><loc>https://www.aitoolbox.hk/articles/ai-tool-free-tier-report-2026/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/articles/best-maps-api-pricing-2026-google-maps-vs-mapbox-vs-here-vs-maptiler/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/articles/best-background-removal-api-pricing-2026-removebg-vs-leonardo-vs-photoroom-vs-bria/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/articles/best-translation-api-pricing-2026-azure-vs-google-vs-amazon-vs-deepl/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -548,9 +550,7 @@
     <url><loc>https://www.aitoolbox.hk/articles/best-ai-image-generation-api-pricing-2026-gpt-image-2-6-vs-flux-3-vs-imagen-4-vs-stable-diffusion-3-5/</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/articles/best-video-streaming-pricing-2026-mux-vs-cloudflare-stream-vs-bunny-stream-vs-apivideo/</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/articles/best-speech-to-text-api-pricing-2026-deepgram-vs-assemblyai-vs-openai-vs-elevenlabs/</loc><lastmod>2026-11-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-    <url><loc>https://www.aitoolbox.hk/articles/ai-tool-free-tier-report-2026/</loc><lastmod>2026-11-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/articles/best-llm-inference-pricing-2026-groq-vs-together-vs-fireworks-vs-replicate/</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-    <url><loc>https://www.aitoolbox.hk/articles/ai-tool-pricing-index-2026/</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/articles/how-to-use-ai-at-work-2026/</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/articles/best-serverless-functions-pricing-2026-aws-lambda-vs-cloudflare-workers-vs-vercel-vs-deno-deploy/</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/articles/best-static-hosting-pricing-2026-netlify-vs-vercel-vs-cloudflare-pages-vs-github-pages/</loc><lastmod>2026-11-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>

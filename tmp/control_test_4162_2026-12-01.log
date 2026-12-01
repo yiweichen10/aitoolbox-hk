@@ -1,0 +1,16 @@
+npm warn exec The following package was not found and will be installed: wrangler@4.162.0
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mProxy environment variables detected. We'll use your proxy for fetch requests.[0m
+
+
+
+ ⛅️ wrangler 4.162.0
+────────────────────
+✨ Compiled Worker successfully
+Uploading... (1936/1936)
+✨ Success! Uploaded 0 files (1936 already uploaded) (1.11 sec)
+
+✨ Uploading _headers
+✨ Uploading _redirects
+✨ Uploading Functions bundle
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://f69d195b.aitoolbox-hk.pages.dev

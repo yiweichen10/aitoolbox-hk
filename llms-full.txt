@@ -1761,6 +1761,61 @@ The table below compares the entry paid tier, the rate at that tier, the rate ne
 
 [… full article: see URL above]
 
+### AI Tool Pricing Index 2026: What 336 Tools Actually Cost
+URL: https://www.aitoolbox.hk/articles/ai-tool-pricing-index-2026/ · Published: 2026-12-01 · Category: AI Tools
+We analyzed the published price of 336 AI tools. 257 offer a free tier; the median paid plan is $20/mo. Original data, reproducible method.
+Sections: The headline numbers / What changed since the last update / Entry price by category / What the spread tells buyers / How we calculated this (methodology) / Frequently asked questions / Can I use these numbers?
+The price on an AI tool's homepage is rarely the price you pay. A "$20/mo" plan can mean a seat, a usage bucket, or an annual rate divided to look smaller. We pulled the published monthly price of every tool in our database to see what the market actually charges — and how much of it is free.
+
+This is not a list of our favorite tools. It is a pricing dataset you can quote, with the method written down so you can check it. If you only want the short version: **257 of 336 tools (76%) advertise a free tier, and among the 215 tools with a clearly published USD monthly price, the median entry plan is $20 per month.**
+
+## The headline numbers
+
+We reviewed 336 tools across the categories we track. Here is what the pricing labels actually say:
+
+- **257 tools (76%) advertise a free tier.** That includes limited free plans, open-source and self-hosted options, and free credit allowances. It does not guarantee the free tier is useful for real work.
+- **215 tools (64%) publish a clear USD monthly price** we could extract and verify from their listed plan.
+- **121 tools (36%) do not publish a comparable monthly figure.** These are API/usage-based tools, per-seat or per-builder plans, one-time purchases, non-USD pricing, or free-only products. We left them out of the averages rather than guess.
+- **Median entry price: $20/mo. Mean: $31.26/mo.** The gap between the two is the story — a handful of expensive suites pull the average up, while the typical tool sits near $20.
+
+## What changed since the last update
+
+Compared with our 2026-11-17 snapshot, the database now tracks **336 tools** (up 75). The median entry price is **$20/mo** (up 0.01), the mean is **$31.26/mo** (up 0.06), and the share of tools with a free tier is **76%**. These shifts reflect both new tools entering the database and vendors changing plan prices — we do not treat every move as a market trend.
+
+## Entry price by category
+
+The table below compares the **lowest published monthly plan** in each category. "Priced" is the number of tools in that category with a verifiable USD monthly figure; categories with fewer than three priced tools are excluded because the sample is too small to be meaningful.
+
+[… full article: see URL above]
+
+### AI Tool Free Tier Report 2026: What Free Actually Gets You
+URL: https://www.aitoolbox.hk/articles/ai-tool-free-tier-report-2026/ · Published: 2026-12-01 · Category: AI Guide
+287 of 336 AI tools advertise free access — but 'free' means five different things. Freemium (114), credits (98), open-source (25), free-only (39), trials (11). Original data, reproducible method.
+Sections: The five shapes of free / Freemium: the permanent sample / Credits: renting, not owning / Free-only: read the business model / Open-source: free, with a bill attached / Trials: the countdown / How we classified this / Frequently asked questions / Use this report
+"Free" is the most common word in AI tool pricing — and the least standardized. Across the 336 tools in our catalog, 287 (85%) advertise some form of free access. But the label "free" covers five very different deals: software you can self-host forever, a monthly allowance of credits, a permanent-but-limited plan, a fully free product, and a countdown trial. This report breaks the 287 down by what "free" actually means, using the published price labels in our database on 2026-12-01.
+
+## The five shapes of free
+
+| Shape | Tools | Share of catalog | What it really is |
+|---|---|---|---|
+| Freemium | 114 | 34% | A permanent free tier with hard limits, next to paid plans |
+| Credits-based | 98 | 29% | A monthly allowance that resets — heavy use burns it fast |
+| Free-only | 39 | 12% | No paid tier in the label at all |
+| Open-source / self-host | 25 | 7% | The code is free; you pay in setup time and compute |
+| Time-boxed trial | 11 | 3% | Full access on a countdown — then the paywall |
+
+The median entry price among tools that publish one is covered in our [AI Tool Pricing Index](https://www.aitoolbox.hk/articles/ai-tool-pricing-index-2026/); this report is about the other side of the same question — what you get before you pay anything.
+
+## Freemium: the permanent sample
+
+114 tools — Webflow AI, Kapwing, Jenni AI, Fireflies AI among them — run the freemium model: a free tier that never expires but caps something that matters. The pattern to watch is *which* knob the free tier turns down. Chat assistants usually cap volume (messages per day); image and video generators cap generation counts and export quality; collaboration tools cap seats or history.
+
+The honest read: a freemium tier is a product demo with usage attached. It is genuinely useful for evaluation and light personal work, and almost always annoying at production volume. That is by design — the free tier exists to prove the workflow fits before the upgrade conversation.
+
+## Credits: renting, not owning
+
+[… full article: see URL above]
+
 ### Best Maps API Pricing 2026: Google Maps vs Mapbox vs HERE vs MapTiler
 URL: https://www.aitoolbox.hk/articles/best-maps-api-pricing-2026-google-maps-vs-mapbox-vs-here-vs-maptiler/ · Published: 2026-11-30 · Category: AI Infrastructure
 Google's own billing changelog puts a number on what most engineering teams learn the hard way: the same 2 million monthly geocoding calls cost $7,900 before...
@@ -2047,34 +2102,6 @@ If you want the consumer side of this market — meeting note-takers with apps a
 
 [… full article: see URL above]
 
-### AI Tool Free Tier Report 2026: What Free Actually Gets You
-URL: https://www.aitoolbox.hk/articles/ai-tool-free-tier-report-2026/ · Published: 2026-11-18 · Category: AI Guide
-228 of 266 AI tools advertise free access — but 'free' means five different things. Freemium (100), credits (62), open-source (22), free-only (35), trials (9). Original data, reproducible method.
-Sections: The five shapes of free / Freemium: the permanent sample / Credits: renting, not owning / Free-only: read the business model / Open-source: free, with a bill attached / Trials: the countdown / How we classified this / Frequently asked questions / Use this report
-"Free" is the most common word in AI tool pricing — and the least standardized. Across the 266 tools in our catalog, 228 (86%) advertise some form of free access. But the label "free" covers five very different deals: software you can self-host forever, a monthly allowance of credits, a permanent-but-limited plan, a fully free product, and a countdown trial. This report breaks the 228 down by what "free" actually means, using the published price labels in our database on 2026-11-18.
-
-## The five shapes of free
-
-| Shape | Tools | Share of catalog | What it really is |
-|---|---|---|---|
-| Freemium | 100 | 38% | A permanent free tier with hard limits, next to paid plans |
-| Credits-based | 62 | 23% | A monthly allowance that resets — heavy use burns it fast |
-| Free-only | 35 | 13% | No paid tier in the label at all |
-| Open-source / self-host | 22 | 8% | The code is free; you pay in setup time and compute |
-| Time-boxed trial | 9 | 3% | Full access on a countdown — then the paywall |
-
-The median entry price among tools that publish one is covered in our [AI Tool Pricing Index](https://www.aitoolbox.hk/articles/ai-tool-pricing-index-2026/); this report is about the other side of the same question — what you get before you pay anything.
-
-## Freemium: the permanent sample
-
-100 tools — Gemini, You.com, ChatGPT, Lovable among them — run the freemium model: a free tier that never expires but caps something that matters. The pattern to watch is *which* knob the free tier turns down. Chat assistants usually cap volume (messages per day); image and video generators cap generation counts and export quality; collaboration tools cap seats or history.
-
-The honest read: a freemium tier is a product demo with usage attached. It is genuinely useful for evaluation and light personal work, and almost always annoying at production volume. That is by design — the free tier exists to prove the workflow fits before the upgrade conversation.
-
-## Credits: renting, not owning
-
-[… full article: see URL above]
-
 ### LLM Inference Pricing in 2026: Groq vs Together AI vs Fireworks vs Replicate Compared
 URL: https://www.aitoolbox.hk/articles/best-llm-inference-pricing-2026-groq-vs-together-vs-fireworks-vs-replicate/ · Published: 2026-11-17 · Category: AI Infrastructure
 Groq, Together AI, Fireworks and Replicate rate cards for open-weight models, worked token bills at four volumes, and the math for per-second GPU billing.
@@ -2093,44 +2120,6 @@ Four platforms, four meters. Groq bills tokens on LPU hardware with a single rat
 | Replicate | Per second of GPU time (some models per output) | None published — cheapest hardware is CPU at $0.36/hr | Public models bill only while processing; volume discounts by contract |
 
 Normalized rate cards, per 1M tokens in / out, as of November 2026:
-
-[… full article: see URL above]
-
-### AI Tool Pricing Index 2026: What 261 Tools Actually Cost
-URL: https://www.aitoolbox.hk/articles/ai-tool-pricing-index-2026/ · Published: 2026-11-17 · Category: AI Tools
-We analyzed the published price of 261 AI tools. 208 offer a free tier; the median paid plan is $19.99/mo. Original data, reproducible method.
-Sections: The headline numbers / Entry price by category / What the spread tells buyers / How we calculated this (methodology) / Frequently asked questions / Can I use these numbers?
-The price on an AI tool's homepage is rarely the price you pay. A "$20/mo" plan can mean a seat, a usage bucket, or an annual rate divided to look smaller. We pulled the published monthly price of every tool in our database to see what the market actually charges — and how much of it is free.
-
-This is not a list of our favorite tools. It is a pricing dataset you can quote, with the method written down so you can check it. If you only want the short version: **208 of 261 tools (80%) advertise a free tier, and among the 173 tools with a clearly published USD monthly price, the median entry plan is $19.99 per month.**
-
-## The headline numbers
-
-We reviewed 261 tools across the categories we track. Here is what the pricing labels actually say:
-
-- **208 tools (80%) advertise a free tier.** That includes limited free plans, open-source and self-hosted options, and free credit allowances. It does not guarantee the free tier is useful for real work.
-- **173 tools (66%) publish a clear USD monthly price** we could extract and verify from their listed plan.
-- **88 tools (34%) do not publish a comparable monthly figure.** These are API/usage-based tools, per-seat or per-builder plans, one-time purchases, non-USD pricing, or free-only products. We left them out of the averages rather than guess.
-- **Median entry price: $19.99/mo. Mean: $31.20/mo.** The gap between the two is the story — a handful of expensive suites pull the average up, while the typical tool sits near $19.99.
-
-## Entry price by category
-
-The table below compares the **lowest published monthly plan** in each category. "Priced" is the number of tools in that category with a verifiable USD monthly figure; categories with fewer than three priced tools are excluded because the sample is too small to be meaningful.
-
-| Category | Tools tracked | Priced | Median entry | Mean entry |
-|---|---|---|---|---|
-| AI SEO | 5 | 5 | $95 | $87 |
-| AI Marketing | 11 | 9 | $47 | $68.55 |
-| AI Translation | 5 | 4 | $38.50 | $57.75 |
-| Market Research | 4 | 3 | $38 | $88.67 |
-| AI E-commerce | 6 | 6 | $29 | $28.50 |
-| AI Agents | 9 | 6 | $29 | $31.31 |
-| AI Income | 49 | 10 | $26.99 | $44.90 |
-| AI Development | 19 | 11 | $25 | $32 |
-| AI Coding | 13 | 11 | $20 | $61.64 |
-| AI Search | 7 | 5 | $20 | $17.60 |
-| AI Automation | 8 | 7 | $19 | $26.14 |
-| AI Audio | 13 | 8 | $17.99 | $17.12 |
 
 [… full article: see URL above]
 

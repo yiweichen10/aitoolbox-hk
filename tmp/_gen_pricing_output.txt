@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\27040\WorkBuddy\20260321092139\seo-site-en\scripts\gen_pricing_index_article.py", line 173, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\27040\WorkBuddy\20260321092139\seo-site-en\scripts\gen_pricing_index_article.py", line 155, in main
+    "seo_title": f"AI Tool Pricing Index {date.today().year}",
+                                          ^^^^
+NameError: name 'date' is not defined
