@@ -115,14 +115,18 @@ def upload() -> int:
     # Windows 下 wrangler 是 npm 生成的 .cmd，Python subprocess 不会自动补扩展名，
     # 必须先用 shutil.which 解析出完整路径，否则报 WinError 2。
     #
-    # 2026-12-01 坑：wrangler 4.162.0 对 Cloudflare 当前 Pages Functions publish
-    # API 不兼容，上传完 1936 文件后在 deploy 阶段恒定失败：
-    #   "Failed to publish your Function. Got error: Unknown internal error occurred."
-    # 该错误被下方 TRANSIENT 视为 non-transient（非网络错误），不会自动重试。
-    # 判据：CF status 的 Workers 事件若声明 "Changes to Workers themselves are
-    # working normally"，且 KV 命名空间可读、functions/ 未改、此前部署成功 →
-    # 是 CLI 版本问题，不是数据/平台。修法：npm i -g wrangler@4.169.1（已验证可用）。
-    # 不要为此给 upload() 加盲目重试或绕过 Functions 的兜底路径。
+    # 2026-12-01 排障记录（ Phenomenon: "Failed to publish your Function. Got error:
+    # Unknown internal error occurred."，上传完 1936 文件后在 deploy 阶段失败，
+    # 被下方 TRANSIENT 视为 non-transient 不自动重试）。
+    # 当时误判为「wrangler 4.162.0 与 CF API 不兼容」并升级到 4.169.1 后恢复。
+    # 但事后对照实验证明 4.162.0 在同一环境重跑也能成功（rc=0 + Deployment complete）,
+    # 故真正的根因是 Cloudflare 侧 Functions publish 的瞬时故障，与 CLI 版本无关：
+    #   - 失败窗口 23:15~23:25 UTC 恰逢 CF JAI/JAI 数据中心维护 + Workers/Queues 事件；
+    #   - Workers API 同期一度 503，随后自行恢复；
+    #   - 升级到 4.169.1 成功只是时间上恰好撞上平台恢复，属 post hoc 误判。
+    # 教训：平台类 "Unknown internal error" 应先做「同版本重跑」对照再归因，
+    # 不要因时间先后就断定为 CLI 兼容问题而升级工具链。
+    # 本机现为 4.169.1（保留新版本无害），但不把它当作该故障的修复手段。
     exe = (shutil.which("wrangler")
            or shutil.which("wrangler.cmd")
            or shutil.which("wrangler.exe"))
