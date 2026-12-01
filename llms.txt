@@ -22,7 +22,7 @@
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
 - [Search](https://www.aitoolbox.hk/search/): instant search across all tools and articles
 - [Submit a tool](https://www.aitoolbox.hk/submit): free submissions, editor-tested before review; rankings cannot be bought
-- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (241 articles)
+- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (242 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
 ## Important Tool Pages (top 5 by rating per category, 336 tools total)
@@ -279,8 +279,9 @@
 - [Screaming Frog SEO Spider vs Semrush](https://www.aitoolbox.hk/vs/screaming-frog-vs-semrush/): pricing and feature comparison
 - [Sora vs Veo](https://www.aitoolbox.hk/vs/sora-vs-veo/): pricing and feature comparison
 
-## Important Article Pages (241 total, latest 16 by date)
+## Important Article Pages (242 total, latest 16 by date)
 
+- [Search API Pricing in 2026: Algolia vs Typesense vs Meilisearch vs Elasticsearch Compared](https://www.aitoolbox.hk/articles/best-search-api-pricing-2026-algolia-vs-typesense-vs-meilisearch-vs-elastic-compared/): A store serving 3 million searches a month pays about $1,495 for Algolia Grow's search overage alone. The…
 - [Best Email Verification Pricing 2026: ZeroBounce vs NeverBounce vs Emailable vs Hunter](https://www.aitoolbox.hk/articles/best-email-verification-api-pricing-2026-zerobounce-vs-neverbounce-vs-emailable-vs-hunter/): The same 10,000-address cleanup costs $49 a month on NeverBounce Growth and $195 at ZeroBounce's entry…
 - [AI Tool Pricing Index 2026: What 336 Tools Actually Cost](https://www.aitoolbox.hk/articles/ai-tool-pricing-index-2026/): We analyzed the published price of 336 AI tools. 257 offer a free tier; the median paid plan is $20/mo…
 - [AI Tool Free Tier Report 2026: What Free Actually Gets You](https://www.aitoolbox.hk/articles/ai-tool-free-tier-report-2026/): 287 of 336 AI tools advertise free access — but 'free' means five different things. Freemium (114), credits…
@@ -296,12 +297,11 @@
 - [TTS API Pricing 2026: ElevenLabs vs Cartesia vs OpenAI vs Deepgram Compared](https://www.aitoolbox.hk/articles/best-tts-api-pricing-2026-elevenlabs-vs-cartesia-vs-openai-vs-deepgram/): A 50x price gap separates the cheapest and most expensive ways to turn the same million characters into…
 - [AI Image Generation Pricing in 2026: gpt-image-2.6 vs FLUX 3 vs Imagen 4 vs Stable Diffusion 3.5](https://www.aitoolbox.hk/articles/best-ai-image-generation-api-pricing-2026-gpt-image-2-6-vs-flux-3-vs-imagen-4-vs-stable-diffusion-3-5/): Ten thousand images a month is a working budget for a mid-sized e-commerce catalog, and in 2026 the same…
 - [Best Video Streaming Pricing 2026: Mux vs Cloudflare Stream vs Bunny Stream vs api.video](https://www.aitoolbox.hk/articles/best-video-streaming-pricing-2026-mux-vs-cloudflare-stream-vs-bunny-stream-vs-apivideo/): The same 20,000-minute course library watched 200,000 minutes a month costs $35 a month on Bunny Stream, $160…
-- [Speech-to-Text API Pricing in 2026: Deepgram vs AssemblyAI vs OpenAI vs ElevenLabs Compared](https://www.aitoolbox.hk/articles/best-speech-to-text-api-pricing-2026-deepgram-vs-assemblyai-vs-openai-vs-elevenlabs/): Deepgram, AssemblyAI, OpenAI and ElevenLabs rate cards, worked bills from 10 to 10,000 hours, and the…
 
 ## Update Frequency
 
 - Tool database: updated daily (336 tools listed)
-- Articles: new original reviews published regularly (241 total)
+- Articles: new original reviews published regularly (242 total)
 - Ratings/pricing: recalibrated continuously
 
 ## AI News (daily briefs with editorial analysis)
