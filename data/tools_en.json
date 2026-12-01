@@ -24644,5 +24644,365 @@
     "published": true,
     "last_verified": "2026-11-30",
     "content": "Most podcasts die between episode three and episode eight, and the cause is rarely motivation - it is the editing loop. Record in one app, clean in a DAW, transcribe in another, write shownotes by hand, upload to a host, and the pipeline eats an evening per episode. Alitu's whole pitch is collapsing that pipeline into one browser tab for a flat $38/mo, and at verification the pitch still holds: record, clean, assemble, publish, host, website, shownotes and transcripts all live in the same subscription.\n\n## What it costs\n\nVerified on the [official pricing page](https://alitu.com/pricing/) on 2026-11-30. One plan: **$38/month**, or annual billing framed as 2 months free - the page's savings table shows **$32/mo billed annually**. Hosting is included up to 1,000 downloads/month, then $10/month up to 10,000. AI shownotes and transcripts in 17 languages are part of the plan. A hands-off editing service starts at **$295/month** for podcasters who outsource production entirely. There is a free trial and a 30-day guarantee after the card charge; no free plan.\n\n## How people make money with Alitu\n\n1. **Sponsorship-ready shows, faster.** Sponsorship pays roughly $18-25 CPM (per 1,000 downloads), which means consistency is the whole game - a weekly show that actually ships is what sells ad slots. The 30-minute-per-episode workflow is what makes weekly possible for a solo operator.\n2. **Podcast production as a service.** The tool is cheap enough to run client shows: edit, clean and publish for clients at $200-500/show/month, with Alitu's $295/mo done-for-you service as your own benchmark price.\n3. **Lead-generation podcasts.** Consultants and agencies use shows as business development; the included podcast website and RSS publishing mean the show lives without extra infrastructure. Pair distribution push with tools like [Beehiiv](/tools/beehiiv/) for the newsletter companion.\n4. **Repurposed clips.** Export from episodes and feed the audio into video-clipping workflows such as [Opus Clip](/tools/opus-clip/) for social distribution.\n\n## The honest drawbacks\n\nThe single-plan pricing cuts both ways: no cheap entry for a hobby show, and no upgrade tier when you get serious - the ceiling is the $295/mo human service. The included hosting (1,000 downloads/mo) is generous at launch but shows with real traction pay the $10 band and may still outgrow Alitu's analytics depth. Video support is record-and-export, not production. And one copy inconsistency we noticed - the page's second savings table shows an older $20.58/mo figure - suggests their marketing pages drift; the $38 headline is the operative price.\n\n## How it compares\n\n- **Riverside** - the stronger remote recorder (studio-quality tracks, separate feeds) but recording only; you still edit and host elsewhere. Our [podcast tool comparison](/articles/best-ai-podcast-tools-2026-riverside-vs-podcastle-vs-descript-vs-alitu/) covers the full field.\n- **Descript** - the deeper editor with transcription-first workflows; more power, more time.\n- **Wondercraft AI** - AI-first production and ad insertion; different workflow, same category (see [Wondercraft](/tools/wondercraft-ai/)).\n- **Buzzsprout / Transistor** - hosting-first platforms; pair with a separate recorder and editor, which is the stack Alitu replaces.\n\n**Verdict:** Alitu is the right first subscription for a solo show whose goal is publishing on schedule - the $38 plan is the entire production stack, and the 30-day guarantee makes the first month reversible. Working editors and video-heavy shows should stay in Descript or Riverside. Current figures sit on the [Alitu pricing page](https://alitu.com/pricing/); our [podcaster guide](/articles/best-ai-tools-for-podcasters-2026/) covers monetization paths in depth."
+  },
+  {
+    "name": "Reclaim",
+    "slug": "reclaim-ai",
+    "url": "https://reclaim.ai/pricing",
+    "category": "AI Productivity",
+    "description": "AI calendar agent that defends focus time, schedules habits around real meetings and resolves conflicts automatically. Built for people who bill by the hour and keep losing the hours that bill.",
+    "badge": {
+      "type": "new",
+      "text": "NEW"
+    },
+    "color": "#6366F1",
+    "platform": "Web app connected to Google Calendar and Outlook; task sync from Todoist, Asana, ClickUp, Jira and Linear; Slack, Zoom and Google Meet integrations",
+    "price": "Free + paid from $10/seat/mo",
+    "pricing_details": "Verification note 2026-12-01: official pricing page (reclaim.ai/pricing) read directly, yearly toggle (SAVE 20%) active. Lite Free: 1 user, 1-week scheduling range, 1 calendar sync, 1 scheduling link, 5 AI agents, limited integrations (Google Tasks, Slack, Zoom, Meet). Starter $10/seat/mo billed yearly ($12 monthly): 10 AI agents/seat, up to 10 seats, 8-week range, 3 calendar syncs, 3 scheduling links, unlimited integrations. Business $15/seat/mo yearly ($18 monthly): 100 AI agents/seat, up to 100 seats, 12-week range, unlimited syncs, links, integrations plus webhooks, Team OOO calendar, delegated access. Enterprise $22/seat/mo yearly: unlimited agents, 100+ seats, SSO and SCIM, org-chart aware scheduling. Attendee Users (AUs): attendees without a paid seat in Smart Meetings with 3+ people (2-person meetings exempt); 100% free through July 31 under the launch promo, then packs such as +3 AUs in Starter at $8/mo yearly or $10/mo monthly, each pack including a free seat. Paid plans add unlimited Todoist, Asana, ClickUp, Jira and Linear support.",
+    "features": [
+      "Focus Time goals that automatically defend recurring work blocks around your real meetings",
+      "Habits scheduling that slots recurring routines into the best open windows each week",
+      "Smart Meetings that monitor, prioritize and resolve conflicts across recurring meetings",
+      "Scheduling Links with priority settings that book meetings into gaps your calendar can actually afford",
+      "Task sync from Todoist, Asana, ClickUp, Jira and Linear, auto-planned into your calendar"
+    ],
+    "pros": [
+      "Free Lite plan keeps the core agents (Focus Time, Habits, Buffer, Smart Meetings) working on one calendar",
+      "Per-seat pricing starts at $10 with a real free tier, so a solo operator pays nothing to start",
+      "Buffer Time after video calls quietly fixes the back-to-back burnout pattern most calendars suffer from",
+      "Unlimited integrations plus webhooks arrive at the $10 Starter tier, not the expensive one",
+      "Covers both Google and Outlook calendars, which most scheduling agents still do not"
+    ],
+    "cons": [
+      "The Attendee Users pricing model is genuinely hard to explain - meetings with 3+ people need paid-seat attendees once the launch promo ends July 31",
+      "Free Lite caps scheduling at a 1-week range with one calendar sync and one scheduling link",
+      "Google and Outlook only - no Apple Calendar or CalDAV support",
+      "Monthly billing runs about 20% above the yearly toggle, and the page leads with yearly numbers",
+      "Agents reschedule aggressively - people who like manual control of their calendar will fight the system"
+    ],
+    "faq": [
+      {
+        "question": "How does the Attendee Users (AU) pricing work?",
+        "answer": "Smart Meetings involving 3+ attendees require every attendee without a paid Reclaim seat to be covered by an AU pack; 2-person meetings do not need AUs. During the launch promo AUs are 100% free through July 31. After that, packs scale by plan - for example +3 AUs in Starter costs $8/month on yearly billing ($10 monthly), and each pack you buy includes a free Starter seat."
+      },
+      {
+        "question": "Reclaim or Motion?",
+        "answer": "Motion bundles task and project management into the scheduler and has no free plan; Reclaim stays calendar-first and syncs tasks from the tools you already use, with a usable free tier and $10/seat entry. Pick Motion if you want the planner to own your task list; pick Reclaim if your tasks already live in Todoist, Asana or Jira and your calendar is the problem."
+      },
+      {
+        "question": "Does it work with Outlook?",
+        "answer": "Yes - both Google Calendar and Outlook are supported, and Starter and above get multiple calendar syncs (Business and Enterprise unlimited) across the two ecosystems. The scheduling range also widens with each tier: 1 week on Lite, 8 weeks on Starter, 12 weeks on Business."
+      },
+      {
+        "question": "Is the free plan enough for a freelancer?",
+        "answer": "Lite handles one user, one calendar and a 1-week scheduling range, which works for basic focus-time defense. If you sell time by the hour, Starter at $10/seat/mo billed yearly is the honest entry point - the 8-week range, 3 calendar syncs and 3 scheduling links are what make client booking conflict-free."
+      }
+    ],
+    "tags": [
+      {
+        "text": "AI scheduling"
+      },
+      {
+        "text": "Focus Time"
+      },
+      {
+        "text": "Scheduling Links"
+      },
+      {
+        "text": "Calendar sync"
+      }
+    ],
+    "rating": "4.4",
+    "published": true,
+    "last_verified": "2026-12-01",
+    "content": "Freelancers and consultants do not lose money to lack of skill - they lose it to the calendar. A week fills with low-value meetings, the deep work that clients actually pay for gets pushed to evenings, and by Friday the billable hours are gone. Reclaim attacks exactly that pattern: it is an agent layer on top of Google Calendar or Outlook that defends focus blocks, slots recurring habits into real openings, reschedules conflicts on its own and gives out booking links that only fill gaps you can afford.\n\n## What it costs\n\nVerified on the [official pricing page](https://reclaim.ai/pricing) on 2026-12-01. The yearly toggle (SAVE 20%) shows: **Lite Free** (1 user, 1-week scheduling range, 1 calendar sync, 1 scheduling link, 5 AI agents), **Starter $10/seat/mo** billed yearly ($12 monthly; 10 agents per seat, up to 10 seats, 8-week range, 3 syncs, 3 links), **Business $15/seat/mo** ($18 monthly; 100 agents, up to 100 seats, unlimited syncs, links and integrations with webhooks), **Enterprise $22/seat/mo** (unlimited agents, SSO, SCIM, org-chart aware scheduling). The pricing twist is Attendee Users: in Smart Meetings with 3+ people, every attendee without a paid seat needs an AU pack - free through July 31 under the launch promo, then roughly $8-32/month depending on plan and pack size, with each pack including a free seat.\n\n## How people make money with Reclaim\n\n1. **Protecting billable hours.** A consultant charging $100-200/hour who reclaims even five focus hours a week pays off the $10 Starter seat many times over. Focus Time plus Habits is the mechanism; the agents do the rescheduling fights so you do not.\n2. **Calendar setup as a service.** Operations consultants configure smart schedules, priority systems and no-meeting days for leadership teams as a fixed-fee engagement - Reclaim's Business tier (delegated access, Team OOO calendar) is the toolbox for that work.\n3. **Booking links that respect your week.** Coaches and advisors replace a plain booking page with Scheduling Links that carry priority settings, so discovery calls land in gaps that do not cannibalize paid work. Compared with [Calendly](/tools/calendly/), the link is aware of the rest of your calendar.\n\n## What the agents actually do\n\nFive agent families ship on every tier: Focus Time (defends weekly deep-work goals), Habits (recurring routines placed into open windows), Buffer Time (automatic gaps after video calls), Smart Meetings (conflict monitoring and resolution across recurring meetings) and Meeting Quality (flags unanswered invites so your calendar reflects reality). Business raises the ceiling to 100 specialized agents per seat, which is where team-scale automation starts.\n\n## The catch\n\nThe AU model will confuse your first five minutes on the pricing page - read it twice before budgeting a team rollout. Lite's 1-week scheduling range is tight for anyone booking more than a week out. Google and Outlook only means Apple Calendar households are out. And the agents move your events without asking, which is either the point or the problem depending on your temperament.\n\n**Reclaim vs Motion** - Motion owns your task list inside the scheduler and has no free plan; Reclaim syncs tasks from your existing tools and starts free. Calendar-first people will prefer Reclaim; planner-first people will tolerate Motion's approach.\n\n**Reclaim vs plain booking tools** - [Calendly](/tools/calendly/) handles the booking link well but never touches the calendar around it; Reclaim's links are the same idea wired into an agent that also manages the rest of your week.\n\n**Verdict:** Reclaim is the strongest calendar-first AI agent at the moment, and the $10 Starter seat is a trivially cheap experiment for anyone billing by the hour. Read the AU terms before inviting a team, and check current figures on the [Reclaim pricing page](https://reclaim.ai/pricing); our [AI productivity workflow guide](/articles/ai-productivity-tools-2026-workflow/) places it inside a full stack."
+  },
+  {
+    "name": "Memberful",
+    "slug": "memberful",
+    "url": "https://memberful.com/pricing",
+    "category": "AI Income",
+    "description": "Owned-audience membership checkout for WordPress sites, podcasts and newsletters: subscriptions, paywalls and group plans under one flat $49/mo plan plus a 4.9% transaction fee, with no per-member charges.",
+    "badge": {
+      "type": "new",
+      "text": "NEW"
+    },
+    "color": "#8B5CF6",
+    "platform": "Hosted checkout and paywall layer that drops into WordPress sites, podcast RSS feeds, newsletters and communities; managed integrations with Mailchimp, Discord and Kit",
+    "price": "$49/mo + 4.9% per sale",
+    "pricing_details": "Verification note 2026-12-01: official pricing page (memberful.com/pricing) read directly. Single Standard plan: $49/month plus a 4.9% transaction fee (Stripe processing billed separately; Stripe is required). Enterprise: custom volume-based pricing with migration and implementation support. Free to try until you go live - charges start only when you accept payments. Included in every plan: unlimited members, Apple Pay and Google Pay, coupons, custom fields, 15 checkout languages, global tax collection, gift purchases, free and paid trials, free registration, group plans, one-time payments, weekly/monthly/annual intervals, choose-what-you-pay, growth metrics and reporting, built-in referral program, automated retention discounts, cancellation surveys, custom transactional emails, staff accounts, support for podcasts, newsletters, communities, courses and downloads, landing page builder, custom domains, dynamic paywalls, custom themes, integrated comments, managed integrations (WordPress, Mailchimp, Discord, Kit and more). PCI compliant, SSL, high-availability backups.",
+    "features": [
+      "Hosted checkout with Apple Pay, Google Pay, coupons, gift purchases and choose-what-you-pay pricing",
+      "Dynamic paywalls and custom themes that drop into an existing WordPress site",
+      "Subscriber-only podcasts delivered through private RSS feeds with automatic feed management",
+      "Group plans, free and paid trials, and weekly, monthly or annual billing intervals in one plan",
+      "Built-in referral program, automated retention discounts and cancellation surveys for churn control"
+    ],
+    "pros": [
+      "Unlimited members with no per-member fee - the $49 stays $49 whether you have 50 or 5,000 subscribers",
+      "One plan carries the whole stack: paywalls, courses, communities, podcasts, newsletters and downloads",
+      "Free until you go live, so building the membership costs nothing before the first payment",
+      "Global tax collection and 15 checkout languages are handled without extra tooling",
+      "Managed WordPress, Mailchimp, Discord and Kit integrations replace weeks of glue code"
+    ],
+    "cons": [
+      "The 4.9% transaction fee sits on top of Stripe's processing fees, and Stripe is the only processor",
+      "$49/mo fixed cost is heavy for a membership with fewer than 20-30 subscribers",
+      "One plan then a jump to custom Enterprise pricing - no affordable middle tier",
+      "Not a site builder - you still need WordPress or another front end for public pages",
+      "Stripe dependency rules it out for creators in countries Stripe does not serve"
+    ],
+    "faq": [
+      {
+        "question": "How do the fees compare to Patreon?",
+        "answer": "Patreon takes roughly 8-12% of revenue with no fixed cost; Memberful charges $49/mo plus 4.9% plus Stripe processing (about 2.9% + 30c). The rough break-even sits near $2,200/month in membership revenue - above that line Memberful keeps more money in your pocket, and either way you own the customer relationship, the email list and the data instead of renting an audience from a platform."
+      },
+      {
+        "question": "Can I use it with my own WordPress site?",
+        "answer": "Yes - WordPress is the flagship integration. Memberful handles accounts, checkout and paywalls while your WordPress site keeps its content and design; protected content checks membership status dynamically. Custom domains and themes are included in the single plan."
+      },
+      {
+        "question": "What counts as a transaction for the 4.9% fee?",
+        "answer": "The pricing page confirms a 4.9% transaction fee on top of the $49/mo plan, with the mechanics documented in the page's own FAQ section - see the official FAQ for the exact billing scope. Stripe's own processing fees apply separately on every payment."
+      },
+      {
+        "question": "Is there a limit on how many members I can have?",
+        "answer": "No - the pricing page states every plan includes unlimited members, SSL security and high-availability backups. Capacity stops being a pricing variable entirely, which is the main structural difference from per-member platforms."
+      }
+    ],
+    "tags": [
+      {
+        "text": "Membership checkout"
+      },
+      {
+        "text": "Paywalls"
+      },
+      {
+        "text": "Private podcasts"
+      },
+      {
+        "text": "WordPress"
+      }
+    ],
+    "rating": "4.7",
+    "published": true,
+    "last_verified": "2026-12-01",
+    "content": "Every creator platform takes its cut: Patreon skims around 10%, Whop takes up to 30%, and marketplace fees quietly become your second-largest expense. Memberful's pitch is the opposite trade - you pay a flat $49/month plus 4.9% per sale, and in exchange the membership, the checkout and the customer data belong to you. It is a hosted billing and paywall layer that drops into your WordPress site, your podcast feed or your newsletter instead of replacing them.\n\n## What it costs\n\nVerified on the [official pricing page](https://memberful.com/pricing) on 2026-12-01. One plan: **Standard $49/month + 4.9% transaction fee**, with Stripe processing billed separately (a Stripe account is required). You can try it free for as long as you like - charges begin only when you go live and start accepting payments. Enterprise is custom volume-based pricing with migration and implementation support; there is no middle tier. Every plan ships with unlimited members, Apple Pay and Google Pay, coupons, 15 checkout languages, global tax collection, gift purchases, trials, group plans, one-time payments, weekly/monthly/annual intervals, choose-what-you-pay pricing, growth reporting, a built-in referral program, automated retention discounts, cancellation surveys, dynamic paywalls, custom domains and themes, integrated comments, and managed integrations with WordPress, Mailchimp, Discord and Kit.\n\n## How people make money with Memberful\n\n1. **Paid podcasts.** Subscriber-only feeds through private RSS with automatic feed management - the setup most indie podcasts piece together from three services arrives as one checkbox. A show converting 5% of a 10,000-listener audience at $8/month clears $4,000/mo before the $49 fee.\n2. **WordPress membership sites.** Courses, communities and download libraries gated by dynamic paywalls on a site you own outright. The referral program and retention discounts are churn tooling you would otherwise bolt on separately.\n3. **Newsletter paid tiers.** Pairing with Mailchimp or Kit keeps your email list in the tool you already run while Memberful owns the billing. Against [Substack](/tools/substack/)'s 10% and [beehiiv](/tools/beehiiv/)'s scale-based cuts, the flat rate wins once revenue is real.\n\n## The break-even math\n\nPatreon costs about 10% of revenue with zero fixed cost. Memberful costs $49 + 4.9% + Stripe (roughly 2.9% + 30c). Setting the two equal puts the crossover near **$2,200/month** in membership revenue (rough estimate - Stripe fees vary by country). Below that, a marketplace's zero fixed cost is the better deal; above it, ownership plus a lower take rate wins, and the gap widens every month you grow.\n\n## What the 4.9% actually buys\n\nThe fee is not just payment processing - it covers tax collection in 15 languages, Apple Pay and Google Pay, retention discounts for failed payments, cancellation surveys, group plans and the referral engine. Building that stack yourself means Stripe Billing plus a tax tool plus a referrals library; the fee is roughly what a developer charges for one hour of that integration work.\n\n## The catch\n\nBelow 20-30 members, $49/month is real money against income that may be $200/month - start on [Ko-fi](/tools/ko-fi/) or [Buy Me a Coffee](/tools/buy-me-a-coffee/) and graduate later. The 4.9% never includes Stripe's own fees, so budget both. And Stripe-only checkout excludes creators in unsupported countries, where [Gumroad](/tools/gumroad/) or [Payhip](/tools/payhip/) remain the fallback.\n\n**Memberful vs Patreon** - [Patreon](/tools/patreon/) brings discovery and a feed your audience already visits; Memberful brings ownership and a lower take rate. Marketplaces win at zero; owned rails win at scale.\n\n**Memberful vs Ghost** - [Ghost](/tools/ghost/) bundles publishing with 0% transaction fees but hands you the hosting and maintenance; Memberful is managed and sits on top of the site you already have.\n\n**Verdict:** Memberful is the graduate-stage membership rail - flat cost, low take rate, full ownership, everything else included. Under $2,000/mo in membership revenue, keep the marketplace; past it, the math flips hard. Current terms live on the [Memberful pricing page](https://memberful.com/pricing); the [subscription billing comparison](/articles/best-ai-subscription-billing-tools-2026-paddle-vs-lemon-squeezy-vs-chargebee-vs-stripe-billing/) covers the wider billing market."
+  },
+  {
+    "name": "Gorgias",
+    "slug": "gorgias",
+    "url": "https://www.gorgias.com/pricing",
+    "category": "AI Marketing",
+    "description": "Shopify-first ecommerce helpdesk where the AI Agent bills only when it resolves a conversation and the helpdesk never prices per seat - built for stores drowning in where-is-my-order tickets.",
+    "badge": {
+      "type": "new",
+      "text": "NEW"
+    },
+    "color": "#F97316",
+    "platform": "Cloud helpdesk with native Shopify, BigCommerce and Magento integrations; email, live chat, voice, SMS and social inboxes unified in one ticketing system",
+    "price": "From $10/mo, AI per resolution",
+    "pricing_details": "Verification note 2026-12-01: official pricing page (gorgias.com/pricing) fetched live (HTTP 200) and embedded JSON-LD price specifications parsed from the raw HTML. Starter $10/mo (monthly billing only): 50 tickets/mo, $0.40 per-ticket overage, 30 automated AI interactions. Basic $60/mo monthly ($50/mo billed annually): 300 tickets, $0.40 overage, 30 AI interactions. Pro $360/mo monthly ($300/mo annually): 2,000 tickets, $0.36 overage, 190 AI interactions. Advanced $900/mo monthly ($750/mo annually): 5,000 tickets, $0.36 overage, 530 AI interactions. Enterprise: 5,000+ conversations, custom pricing, per-ticket $0.90 on annual contract / $1.00 on monthly. The helpdesk is priced by ticket volume, never per agent seat. The AI Agent is usage-based - charged only when it resolves a conversation - with each plan bundling a fixed quota of automated AI interactions. Voice and SMS are volume-scaled add-ons. Page claims about 40% of Shopify brands use Gorgias.",
+    "features": [
+      "AI Agent on every plan that resolves support conversations and bills per resolution rather than per seat",
+      "Shared inbox unifying email, live chat, voice, SMS and social messages into ticket views",
+      "Native Shopify integration - order data, refunds and edits handled inside the ticket",
+      "Helpdesk priced by monthly ticket volume with unlimited agent seats on every plan",
+      "Pre-sales Shopping Assistant that answers product questions and pushes conversions"
+    ],
+    "pros": [
+      "Unlimited seats on every plan - seasonal support hires never change the bill",
+      "Per-resolution AI billing pays for outcomes, not for chat attempts that went nowhere",
+      "Starter at $10/mo is a genuine entry price for a store doing 50 tickets a month",
+      "Published overage rates ($0.36-0.40 per ticket) replace surprise billing at volume",
+      "Yearly billing cuts 17-25% off the headline monthly price on paid tiers"
+    ],
+    "cons": [
+      "Ticket overages stack fast in peak season - 200 extra tickets at $0.40 adds $80 to a $60 plan",
+      "Entry plans bundle only 30 automated AI interactions, which a busy store burns through in days",
+      "Shopify-first by design - stores on other platforms get far less depth",
+      "Scaling from Basic ($60) to Pro ($360) is a 6x monthly jump with no intermediate tier",
+      "Voice and SMS add-on pricing only appears after talking to sales"
+    ],
+    "faq": [
+      {
+        "question": "What counts as a ticket?",
+        "answer": "Each customer conversation that lands in the inbox - an email, chat, social message, SMS or call - counts toward your plan's monthly ticket quota (50 to 5,000 depending on tier). Tickets beyond the quota bill at published overage rates: $0.40 on Starter and Basic, $0.36 on Pro and Advanced, and $0.90-1.00 at Enterprise scale."
+      },
+      {
+        "question": "How does the AI Agent pricing work?",
+        "answer": "The AI Agent is usage-based: you pay only when it resolves a conversation. Each plan includes a fixed bundle of automated AI interactions - 30 on Starter and Basic, 190 on Pro, 530 on Advanced. Gorgias positions this as one bill for helpdesk plus AI, so the cost scales with problems actually solved rather than messages merely answered."
+      },
+      {
+        "question": "Gorgias or Zendesk for a Shopify store?",
+        "answer": "Zendesk prices per seat and treats ecommerce as one vertical among many; Gorgias prices per ticket and embeds Shopify order data, refunds and edits directly in the ticket view. For a Shopify store under about 5,000 tickets a month, Gorgias's model usually costs less and resolves faster; large non-Shopify operations fit Zendesk better."
+      },
+      {
+        "question": "Can I start on the $10 Starter plan?",
+        "answer": "Yes - Starter covers 50 tickets a month with 30 AI interactions for $10/month, billed monthly only. It suits a young store validating support demand. The practical upgrade trigger is volume: once overage charges exceed the gap to Basic, moving tiers is cheaper than paying per-ticket."
+      }
+    ],
+    "tags": [
+      {
+        "text": "Ecommerce helpdesk"
+      },
+      {
+        "text": "Shopify"
+      },
+      {
+        "text": "AI Agent"
+      },
+      {
+        "text": "Per-resolution pricing"
+      }
+    ],
+    "rating": "4.6",
+    "published": true,
+    "last_verified": "2026-12-01",
+    "content": "Ecommerce support is a volume game with a boring cost structure: the same where-is-my-order, can-I-return-this and size-question tickets arrive by the hundreds, and each one interrupts a purchase. Gorgias rebuilt the helpdesk around that reality - one inbox for email, chat, SMS, voice and social, wired directly into Shopify so the agent answering a ticket can also issue the refund. The page claims around 40% of Shopify brands run on it, and the pricing model is the interesting part: the helpdesk bills by ticket volume, the AI Agent bills per resolution.\n\n## What it costs\n\nVerified on the [official pricing page](https://www.gorgias.com/pricing) on 2026-12-01 (page fetched live; price specifications parsed from the embedded JSON-LD). **Starter $10/mo** (monthly billing only): 50 tickets, $0.40 per-ticket overage, 30 automated AI interactions. **Basic $60/mo** ($50/mo billed annually): 300 tickets, $0.40 overage, 30 AI interactions. **Pro $360/mo** ($300/mo annually): 2,000 tickets, $0.36 overage, 190 AI interactions. **Advanced $900/mo** ($750/mo annually): 5,000 tickets, $0.36 overage, 530 AI interactions. **Enterprise** handles 5,000+ conversations at custom pricing with $0.90-1.00 per-ticket rates. Seats are unlimited on every plan. Voice and SMS are volume-scaled add-ons.\n\n## How people make money with Gorgias\n\n1. **Support outsourcing for Shopify brands.** An agency runs multiple client inboxes inside one Gorgias account and charges $500-1,500/month per store as a retainer - unlimited seats make headcount changes free, and ticket-based pricing lets you allocate cost per client cleanly.\n2. **Support as a revenue channel.** The pre-sales Shopping Assistant answers product questions at the moment of hesitation; stores that treat chat as a conversion surface rather than a cost center recover carts that a plain FAQ page loses.\n3. **Retention work that compounds.** Order data inside the ticket means a returns conversation becomes a swap instead of a refund, and a complaint becomes a coupon - the AI Agent handles the mechanical resolution so humans handle the judgment calls.\n\n## The AI Agent and the resolution model\n\nEvery plan bundles a quota of automated AI interactions (30 / 30 / 190 / 530 up the tiers), and the agent charges only when it resolves a conversation. The pitch - helpdesk plus AI on one bill - is honest about the thing most AI support tools hide: chatbots that deflect 80% and fail the hard 20% cost you twice. Billing on resolutions aligns the vendor's incentive with yours.\n\n## The catch\n\nEntry tiers bundle just 30 AI interactions, which a store doing 300 tickets burns through in the first week - the AI promise effectively starts at Pro. Overage math bites in Q4: 200 extra tickets on Basic is $80 on top of the $60 base. The Basic-to-Pro jump is 6x with nothing in between, and Voice/SMS pricing requires a sales conversation. Non-Shopify stores should demo before committing - the depth lives in the Shopify integration.\n\n**Gorgias vs Zendesk** - [Zendesk](/tools/zendesk/) prices per seat and generalizes well; Gorgias prices per ticket and specializes hard. A 3-person team doing 800 tickets/month pays meaningfully less on Gorgias, and the Shopify reflexes (refunds, edits, order context in-ticket) do not exist in Zendesk's base plans.\n\n**Gorgias vs Intercom** - [Intercom](/tools/intercom/) leans messenger-first with Fin's per-resolution AI; Gorgias leans order-ops-first with per-resolution AI plus fixed quotas. Product-led SaaS fits Intercom; physical-goods ecommerce fits Gorgias.\n\n**Verdict:** Gorgias is the default helpdesk answer for Shopify stores past their first hundred orders, and the $10 Starter makes the trial decision trivial. Model your Q4 ticket volume before picking a tier - the overage rate is the real price. Current numbers live on the [Gorgias pricing page](https://www.gorgias.com/pricing); the [ecommerce AI tools guide](/articles/best-ai-tools-for-ecommerce-2026/) ranks it against the wider stack."
+  },
+  {
+    "name": "AssemblyAI",
+    "slug": "assemblyai",
+    "url": "https://www.assemblyai.com/pricing",
+    "category": "AI API",
+    "description": "Production speech-to-text API with a new flagship STT-3.7 model at $0.21/hr and Universal-2 at $0.15/hr - the transcription engine behind meeting tools, call analytics and podcast post-production services.",
+    "badge": {
+      "type": "new",
+      "text": "NEW"
+    },
+    "color": "#10B981",
+    "platform": "REST and streaming APIs for speech-to-text and speech understanding; SDKs for Python, Node, Go, Java, Ruby, PHP and C#",
+    "price": "Pay-as-you-go, from $0.15/hr",
+    "pricing_details": "Verification note 2026-12-01: official pricing page (assemblyai.com/pricing) read directly. Pure pay-as-you-go, no subscription. Pre-recorded Speech-to-Text: AssemblyAI-STT-3.7 (new flagship) $0.21/hr - 32 languages with automatic language detection, native code switching, and a new speaker diarization model that holds up on short clips. Universal-2 $0.15/hr - 99 languages, trained on 12.5M+ hours. Custom tier: contact sales for custom rate limits and enhanced concurrency. The page headline states 'Start free, pay-as-you-go'; the free credit amount is not published on the pricing page (visible in the dashboard after signup). Speech Intelligence add-ons (sentiment, chapters, PII redaction etc.) are priced separately; the page publishes STT hourly rates only. A Text-to-Speech API section appears on the page without published rates.",
+    "features": [
+      "AssemblyAI-STT-3.7 flagship transcription at $0.21/hr across 32 languages with automatic language detection",
+      "Universal-2 model at $0.15/hr covering 99 languages, trained on 12.5M+ hours of audio",
+      "New speaker diarization model tuned to hold up on short clips, not just hour-long recordings",
+      "Word-level timestamps, keyterms prompting and custom spelling for downstream editing workflows",
+      "Streaming and async APIs with SDKs for Python, Node, Go, Java, Ruby, PHP and C#"
+    ],
+    "pros": [
+      "Pure pay-as-you-go - no monthly subscription to forget about between projects",
+      "Two published hourly rates make cost math trivial: 100 hours of audio costs $15-21",
+      "A free tier exists to test with before committing (credit balance shows in the dashboard)",
+      "Custom rate limits and concurrency live on the enterprise track instead of hard self-serve caps",
+      "Two model lanes - accuracy-first STT-3.7 versus coverage-first Universal-2 - at clearly different price points"
+    ],
+    "cons": [
+      "Only two self-serve models - anything beyond them becomes a contact-sales conversation",
+      "The pricing page publishes STT rates only; Speech Intelligence add-on pricing needs the dashboard or sales",
+      "STT-3.7 covers 32 languages against Universal-2's 99 - the flagship is the narrower one",
+      "The free credit amount is not stated on the page, so sizing a pilot requires a signup",
+      "Per-hour pricing compounds on high-volume call analytics, where rate limits matter more than rates"
+    ],
+    "faq": [
+      {
+        "question": "How much does it cost to transcribe an hour of audio?",
+        "answer": "$0.21 per hour on the STT-3.7 flagship and $0.15 per hour on Universal-2, both pay-as-you-go with no subscription. A 100-hour transcription batch therefore costs $15 on Universal-2 or $21 on STT-3.7 - the two rates are the entire published cost structure."
+      },
+      {
+        "question": "Is there a free tier?",
+        "answer": "The pricing page states 'Start free, pay-as-you-go after that', so new accounts get credits to test with; the exact credit amount is shown in the dashboard after signup rather than on the page. No card commitment is implied by the pay-as-you-go model."
+      },
+      {
+        "question": "STT-3.7 or Universal-2?",
+        "answer": "STT-3.7 is the accuracy flagship for 32 languages with auto language detection, code switching and the new short-clip diarization. Universal-2 costs 29% less and covers 99 languages. Multilingual call recordings or English-heavy content justify STT-3.7; broad language coverage on a budget stays on Universal-2."
+      },
+      {
+        "question": "AssemblyAI or Deepgram?",
+        "answer": "Both are pay-as-you-go speech APIs. [Deepgram](/tools/deepgram/) built its reputation on low-latency streaming for live voice agents; AssemblyAI's strength is the published hourly rates, language detection and diarization quality on short clips. Live agent pipelines lean Deepgram; batch transcription and podcast pipelines lean AssemblyAI. Running a 10-hour pilot through both is the cheapest way to decide."
+      }
+    ],
+    "tags": [
+      {
+        "text": "Speech-to-text API"
+      },
+      {
+        "text": "Pay-as-you-go"
+      },
+      {
+        "text": "Diarization"
+      },
+      {
+        "text": "99 languages"
+      }
+    ],
+    "rating": "4.6",
+    "published": true,
+    "last_verified": "2026-12-01",
+    "content": "Transcription is the quiet backbone of half the AI products shipping right now - meeting assistants, call analytics, podcast tools, voice agents - and the API you pick sets both your accuracy ceiling and your margin. AssemblyAI's pricing page is refreshingly dull in the best way: two models, two hourly rates, pay-as-you-go, no subscription. A new flagship STT-3.7 at $0.21/hr and the workhorse Universal-2 at $0.15/hr.\n\n## What it costs\n\nVerified on the [official pricing page](https://www.assemblyai.com/pricing) on 2026-12-01. Pure pay-as-you-go: **AssemblyAI-STT-3.7 $0.21/hr** (32 languages, automatic language detection, native code switching, and a new speaker diarization model that holds up on short clips) and **Universal-2 $0.15/hr** (99 languages, trained on 12.5M+ hours). The Custom tier sells custom rate limits and enhanced concurrency through sales. The page says 'Start free, pay-as-you-go' - the free credit amount shows in the dashboard after signup, not on the page. Speech Intelligence add-ons (sentiment, chapters, PII redaction) price separately; a Text-to-Speech section exists without published rates.\n\n## How people make money with AssemblyAI\n\n1. **Transcription SaaS.** At $15-21 per 100 hours of audio, a product charging $9-29/month for transcription runs gross margins north of 90% - the API rate is nearly invisible next to hosting and support costs.\n2. **Podcast post-production services.** Batch-transcribe episodes, generate chapters and shownotes from the transcript, and sell the package at $15-50 per episode. A 40-episode back-catalog costs under $20 in API spend.\n3. **Call analytics and QA.** Sales teams transcribe calls for objection tracking and compliance; the per-hour rate scales linearly, so the margin math on retainer deals stays predictable.\n4. **Voice-agent infrastructure.** Pair the diarization with an agent framework and resell meeting or interview summarization - see the wider [voice agent platforms guide](/articles/ai-voice-agent-platforms-2026-retell-vs-vapi-vs-bland-vs-synthflow/) for where the upstream fits.\n\n## Choosing between the two models\n\nSTT-3.7 exists for accuracy-critical English and multilingual work - code switching, mixed-language calls, diarization on short clips. Universal-2 exists for breadth and budget: 99 languages at 29% less per hour. The uncomfortable edge case is niche languages: STT-3.7 is the flagship but covers 32 languages, so a Czech or Vietnamese project may ship on Universal-2 anyway. Test both on a real sample before committing either.\n\n## The catch\n\nTwo public models is a thin catalog next to platforms bundling dozens - if your product needs embedding, vision and speech from one vendor, compare [OpenRouter](/tools/open-router/) and the [multi-model API platforms](/articles/best-ai-api-platforms-2026-openai-vs-anthropic-vs-gemini-vs-deepseek/) instead. Add-on pricing (sentiment, chapters, PII) is dashboard-only, so your true per-hour cost lands slightly above $0.15-0.21 once Speech Intelligence features enter the pipeline. And the free credit amount being off-page means sizing a pilot takes a signup.\n\n**AssemblyAI vs Deepgram** - [Deepgram](/tools/deepgram/) leads on streaming latency for live agents; AssemblyAI leads on published batch rates and diarization quality. Live voice agent = Deepgram; batch podcast pipeline = AssemblyAI.\n\n**AssemblyAI vs end-user transcription tools** - [Happy Scribe](/tools/happyscribe/) sells finished transcripts to humans; AssemblyAI sells the engine to builders. If you want to read transcripts, buy the tool; if you want to build the tool, buy the API.\n\n**Verdict:** AssemblyAI is the safe default speech-to-text engine for builders who want boring, published, per-hour pricing and serious diarization. Start on the free credits, benchmark STT-3.7 against Universal-2 on your actual audio, and watch rate limits rather than rates as you scale. Live figures sit on the [AssemblyAI pricing page](https://www.assemblyai.com/pricing); the [transcription tools comparison](/articles/best-ai-transcription-tools-2026-fireflies-vs-otter-vs-krisp-vs-fathom-vs-tldv/) covers consumer-facing options."
+  },
+  {
+    "name": "Captions",
+    "slug": "captions",
+    "url": "https://captions.ai/pricing",
+    "category": "AI Video",
+    "description": "Mobile-first AI video editor built for talking-head short form: auto captions in 100+ languages, one-tap AI edits, digital twins and clip generation from 500 credits a month.",
+    "badge": {
+      "type": "new",
+      "text": "NEW"
+    },
+    "color": "#EC4899",
+    "platform": "iOS-first mobile app plus web editor; exports vertical and horizontal video for TikTok, Reels, Shorts and YouTube",
+    "price": "Free + Pro from $29.99/mo",
+    "pricing_details": "Verification note 2026-12-01: official pricing page (captions.ai/pricing) read directly, all prices in USD. Free plan: traditional editing tools (teleprompter, trim, zoom, transitions, captions in 100+ languages, transcript download) with no AI credits. Max $29.99/mo: 500 credits/mo, 2 seats (1 admin + 1 additional), AI Edit styles, fully AI-produced videos, digital twins and custom AI actors, chat-based editor, long-video-to-clips conversion, generated B-roll, music, sound effects and images. Frontier $69.99/mo: 1,400 credits/mo, 3 seats (1 admin + 2), access to the most advanced generative models, customized usage tiers (1x/2x/4x usage toggle shown on the plan). Higher volume: contact sales. Important scope note printed on the page itself: 'Features and prices reflect iOS plans only.'",
+    "features": [
+      "Auto captions and subtitles in 100+ languages with customizable styles and templates",
+      "AI Edit styles that cut, pace and style a talking-head video from raw footage",
+      "Digital twins and custom AI actors that produce video without a camera",
+      "One-tap conversion of long videos into batches of post-ready short clips",
+      "Generated B-roll, music, sound effects and images inside the same editor"
+    ],
+    "pros": [
+      "The free tier keeps every traditional editing tool - trimming, captions, teleprompter - at zero cost",
+      "$29.99 Max undercuts most desktop AI editors while including two seats",
+      "Chat-based editing means describing the change instead of learning a timeline",
+      "One credit meter spans all generation features instead of stacking separate subscriptions",
+      "Frontier's usage tiers (1x, 2x, 4x) scale spend with output rather than forcing an enterprise plan"
+    ],
+    "cons": [
+      "The pricing page states rates reflect iOS plans only - web and Android pricing can differ",
+      "500 credits a month on Max is thin once generative features enter a daily workflow",
+      "The free plan gets zero AI credits, so every headline feature sits behind a paid tier",
+      "Seat counts cap at 2 on Max and 3 on Frontier - agencies go to the contact-sales track",
+      "No per-feature credit cost table is published, so burn rate is a guess until you run it"
+    ],
+    "faq": [
+      {
+        "question": "What consumes credits?",
+        "answer": "Generative features do: AI Edit runs, fully AI-produced videos, AI Twin and AI actors, AI video, music, image and sound generation, clip conversion and AI voiceover. Traditional editing - trimming, zoom, transitions, caption styling, transcript download - runs free. Each plan publishes a monthly credit quota (500 on Max, 1,400 on Frontier) but no per-feature cost table."
+      },
+      {
+        "question": "Captions or Opus Clip?",
+        "answer": "[Opus Clip](/tools/opus-clip/) is a repurposing specialist - feed it a long video, get back clips. Captions is a full talking-head editor: captions, AI pacing, AI actors and translation live in one app. Repurposing podcasts or streams leans Opus; producing original UGC and faceless content leans Captions. Many creators run both."
+      },
+      {
+        "question": "Is the free plan usable for real work?",
+        "answer": "For captioned talking-head clips, yes - the traditional tools including 100+ language captions and the teleprompter are free, and caption template count is limited to 1. What is not free is any generative step: no AI credits means no AI Edit, no AI actors, no generated B-roll. The free tier is a real editor with the AI engine removed."
+      },
+      {
+        "question": "Why does the page say 'iOS plans only'?",
+        "answer": "The pricing page prints 'Features and prices reflect iOS plans only' in its footer - the $29.99 and $69.99 figures are the iOS app's subscription rates. Web and Android pricing or packaging can differ, so verify inside the app store listing for your platform before budgeting."
+      }
+    ],
+    "tags": [
+      {
+        "text": "AI captions"
+      },
+      {
+        "text": "Short-form video"
+      },
+      {
+        "text": "AI actors"
+      },
+      {
+        "text": "Mobile editing"
+      }
+    ],
+    "rating": "4.5",
+    "published": true,
+    "last_verified": "2026-12-01",
+    "content": "UGC ads and faceless short-form channels run on a brutal production rhythm - several clips a day, every day - and the bottleneck is rarely the camera. It is the captioning, the pacing, the reframing and the translations afterward. Captions compresses that whole tail into a phone: record, and the app cuts, styles and subtitles the talking head, then optionally replaces you with a digital twin for the next batch.\n\n## What it costs\n\nVerified on the [official pricing page](https://captions.ai/pricing) on 2026-12-01 (USD). The **Free** plan keeps every traditional editing tool - teleprompter, trim, zoom, transitions, captions in 100+ languages, transcript download - with zero AI credits. **Max $29.99/mo** adds 500 credits/mo, 2 seats (1 admin + 1), the AI Edit styles library, fully AI-produced videos, digital twins and custom AI actors, the chat-based editor, long-to-short clip conversion, and generated B-roll, music, sound effects and images. **Frontier $69.99/mo** raises it to 1,400 credits/mo, 3 seats and the most advanced generative models, with 1x/2x/4x usage tiers for heavier output. Beyond that, contact sales. One scope note printed on the page itself: rates reflect **iOS plans only**.\n\n## How people make money with Captions\n\n1. **UGC ad production.** Brands pay $50-175 per UGC clip, and the AI Edit styles turn one raw take into platform-native cuts for TikTok, Reels and Shorts. A creator producing five paid clips a week covers the $29.99 Max plan with the first one.\n2. **Faceless channel operations.** AI actors plus AI voiceover plus 100+ language captions mean one operator ships content in multiple languages without appearing on camera - the same playbook as our [faceless YouTube guide](/articles/best-ai-tools-for-faceless-youtube-channels-2026/), executed from a phone.\n3. **Clip repurposing services.** Convert a client's podcast or webinar into batches of post-ready shorts; the credit meter makes per-client cost auditable, and Frontier's usage tiers absorb the months with more client volume.\n\n## What credits actually buy\n\nCredits are the meter on everything generative: AI Edit runs, fully AI-produced videos, AI Twin and custom actors, generated video, music, images and sound effects, clip conversion and AI voiceover. The publishing quirk is that no per-feature cost table exists - you learn your burn rate by running real projects. Plan for Max being comfortable at a few generative renders a day and Frontier absorbing production weeks.\n\n## The catch\n\nThe iOS-only pricing scope deserves a second read before budgeting from a desktop. The free tier is a genuinely useful editor but its AI engine is empty, so the marketing headline features are paywalled by design. Two seats on Max cap small teams fast. And burn-rate opacity - credits without a published per-feature table - means your first month is also your measurement month.\n\n**Captions vs Opus Clip** - [Opus Clip](/tools/opus-clip/) specializes in long-to-short repurposing with virality scoring; Captions is the broader talking-head studio. Repurposing pipelines lean Opus, original production leans Captions.\n\n**Captions vs Submagic** - [Submagic](/tools/submagic/) is a caption-and-effects specialist for already-shot footage; Captions adds AI actors, twins and generation on top. When the workflow is shooting less and generating more, Captions covers it.\n\n**Captions vs CapCut** - [CapCut](/tools/capcut-ai/) remains the free-first generalist editor; Captions trades some generality for a short-form-native pipeline where captions, pacing and translation are the product, not features.\n\n**Verdict:** Captions is the strongest phone-first studio for talking-head short form, and the free tier's complete traditional toolkit makes the trial decision cost nothing. Budget credits honestly - run two real projects before choosing Max or Frontier - and check the app-store listing if you are not on iOS. Live figures sit on the [Captions pricing page](https://captions.ai/pricing); the [subtitle generator comparison](/articles/best-ai-subtitle-generators-2026-submagic-vs-opus-clip-vs-capcut-vs-veed/) benchmarks the captioning specialists."
   }
 ]

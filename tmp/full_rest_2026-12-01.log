@@ -1,0 +1,30 @@
+[news_daily_pipeline_en] 计划执行：deploy → verify → backup  (date=2026-12-01)
+
+=== [deploy] $ python scripts/deploy_cf_en.py --upload
+OUT            C:\Users\27040\WorkBuddy\20260321092139\seo-site-en\_deploy_cf
+ROOT_FILES     19/19
+DIR_FILES      1754
+TOTAL_FILES    1940  (CF Pages 免费上限 20000)
+TOTAL_SIZE     88.6 MB
+BIGGEST_FILE   1.21 MB  llms-full.txt  (CF 单文件上限 25 MiB)
+AUTH_MODE      wrangler_oauth（本地已登录态）
+WRANGLER       C:\Users\27040\.workbuddy-ai\binaries\node\versions\22.22.2-6\wrangler.CMD
+RUN C:\Users\27040\.workbuddy-ai\binaries\node\versions\22.22.2-6\wrangler.CMD pages deploy C:\Users\27040\WorkBuddy\20260321092139\seo-site-en\_deploy_cf ...
+⛅️ wrangler 4.169.1
+────────────────────
+✨ Compiled Worker successfully
+Uploading... (1936/1936)
+✨ Success! Uploaded 0 files (1936 already uploaded) (0.90 sec)
+
+✨ Uploading _headers
+✨ Uploading _redirects
+✨ Uploading Functions bundle
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://f6ea3b99.aitoolbox-hk.pages.dev
+DEPLOY attempt 1: OK
+  → 部署 SUCCESS（deploy_cf_en.py rc=0）
+  → 线上验收通过：https://www.aitoolbox.hk/news/2026-12-01/ （am 档 5 条 / 当天累计 5 条，标题命中）
+  → git commit OK：News briefs 2026-12-01 (EN)
+  → git push OK（版本备份完成）
+
+🎉 英文站快讯日更全链路完成（37s）：https://www.aitoolbox.hk/news/2026-12-01/
