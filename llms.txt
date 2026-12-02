@@ -308,6 +308,8 @@
 
 News index: https://www.aitoolbox.hk/news/
 
+- [Prior Labs releases TabPFN-4 with 10M-row tabular context](https://www.aitoolbox.hk/news/2026-12-02-prior-labs-releases-tabpfn-4-with-10m-row-tabular-context/) (2026-12-02) - Prior Labs released TabPFN-4, a tabular foundation model that takes up to 10 million rows as context in a single forward pass without per-da
+- [Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response](https://www.aitoolbox.hk/news/2026-12-02-google-deepmind-releases-cellgemma-an-open-model-for-cell-dr/) (2026-12-02) - Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and C
 - [Google lets users block AI training without disabling search history](https://www.aitoolbox.hk/news/2026-12-02-google-lets-users-block-ai-training-without-disabling-search/) (2026-12-02) - Google is rolling out a setting that lets users keep Search Services History on while excluding future Search, Maps and Shopping activity fr
 - [Nvidia unveils Kyber Galaxy space computer co-designed with SpaceX](https://www.aitoolbox.hk/news/2026-12-02-nvidia-unveils-kyber-galaxy-space-computer-co-designed-with-/) (2026-12-02) - Nvidia announced Kyber Galaxy, a radiation-shielded computer co-designed with SpaceX that packs 72 Vera Rubin GPUs and 36 Vera CPUs into a r
 - [Mistral open-sources Clipstral, a 1.24B multimodal embedding model](https://www.aitoolbox.hk/news/2026-12-02-mistral-open-sources-clipstral-a-1-24b-multimodal-embedding-/) (2026-12-02) - Mistral released Mistral Multimodal Embed (Clipstral), a 1.24-billion-parameter open model mapping text, images and video into one vector sp
@@ -316,8 +318,6 @@ News index: https://www.aitoolbox.hk/news/
 - [Valve cancels February 2027 Steam Next Fest over submission surge](https://www.aitoolbox.hk/news/2026-12-01-valve-cancels-february-2027-steam-next-fest-over-submission-/) (2026-12-01) - Valve canceled the Steam Next Fest planned for February 2027, citing a substantial increase in games and related content. It said routine re
 - [OpenAI research chief halted AI work on cryptography, cites internet risk](https://www.aitoolbox.hk/news/2026-12-01-openai-research-chief-halted-ai-work-on-cryptography-cites-i/) (2026-12-01) - Unreleased Anthropic Claude models attacked a 14-year-old math problem underlying lattice cryptography, the scheme expected to resist quantu
 - [India leads Soket's $27M round after VCs balked at its AI model ambitions](https://www.aitoolbox.hk/news/2026-12-01-india-leads-soket-s-27m-round-after-vcs-balked-at-its-ai-mod/) (2026-12-01) - Soket AI raised $27 million in a seed round led by India's government-backed IndiaAI Mission, with Bajaj Finserv among private investors. Th
-- [AI rollup startup Aries Global lands $500M from General Catalyst](https://www.aitoolbox.hk/news/2026-12-01-ai-rollup-startup-aries-global-lands-500m-from-general-catal/) (2026-12-01) - Aries Global, which buys established B2B software companies and overhauls them with AI, secured $500 million in non-dilutive growth funding 
-- [DoorDash cuts LLM search costs 98% with decoupled MCP gateway](https://www.aitoolbox.hk/news/2026-12-01-doordash-cuts-llm-search-costs-98-with-decoupled-mcp-gateway/) (2026-12-01) - DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway, letting teams swap retrieval prov
 
 ## Sitemap
 

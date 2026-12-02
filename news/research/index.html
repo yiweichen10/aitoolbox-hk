@@ -63,7 +63,7 @@
     <main class="news-page news-category-page">
         <div class="news-header">
             <div class="news-header-top">
-                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">21 briefs &middot; Papers, benchmarks and safety findings.</p></div>
+                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">23 briefs &middot; Papers, benchmarks and safety findings.</p></div>
             <div class="news-share">
                 <span>Share</span>
                 <button class="news-share-btn" onclick="copyNewsLink()">Copy link</button>
@@ -74,6 +74,20 @@
             <div class="news-catnav"><a href="/news/models/" class="news-catnav-link">Models</a> <a href="/news/products/" class="news-catnav-link">Products</a> <a href="/news/industry/" class="news-catnav-link">Industry</a> <a href="/news/research/" class="news-catnav-link active">Research</a> </div>
         </div>
         <div class="news-cards">            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-02T16:38:21+08:00">2026-12-02 16:38</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-02-prior-labs-releases-tabpfn-4-with-10m-row-tabular-context/">Prior Labs releases TabPFN-4 with 10M-row tabular context</a></h2>
+                <p class="news-item-summary">Prior Labs released TabPFN-4, a tabular foundation model that takes up to 10 million rows as context in a single forward pass without per-dataset training, ten times the 1M-row ceiling of TabPFN-3.5. It ranks first on BeyondArena tables above 100,000 rows at 1,560 Elo. The model is live through the Prior Labs API, with open weights planned for 2027.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>The pitch is aimed at teams who currently reach for gradient-boosted trees on large tables: no per-dataset training loop and no tuning. The 38-minute run at 10M rows is measured on a single workstation GPU, but it is self-reported with one estimator scaled by the default count, so treat the 100x speedup claim as a preview rather than a benchmark. API-only access until 2027 also means sensitive data stays with the vendor, a real constraint for regulated users.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-02T14:54:35+08:00">2026-12-02 14:54</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-02-google-deepmind-releases-cellgemma-an-open-model-for-cell-dr/">Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response</a></h2>
+                <p class="news-item-summary">Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. Trained on more than 564 million cell states, it beats a mean-shift baseline on all 32 held-out splits and needs about 18 GB of VRAM in bf16 on a single workstation GPU.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>This matters for wet labs because the model runs on one workstation GPU rather than a compute cluster, putting virtual screening within reach of groups without cloud budgets. The honest caveat is the comparison: the only published baseline is a mean-shift average, and the paper reports no head-to-head numbers against Arc State or C2S-Scale, so the 32-split sweep shows signal extraction, not superiority. The CAR T result is a lab proof-of-concept on thyroid cancer lines, not a clinical finding.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
                 <i class="news-item-dot" style="background:#0f766e"></i>
                 <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-02T00:58:29+08:00">2026-12-02 00:58</time></div>
                 <h2 class="news-item-title"><a href="/news/2026-12-02-google-deepmind-adds-dataset-curation-and-citation-checks-to/">Google DeepMind adds dataset curation and citation checks to Antigravity</a></h2>

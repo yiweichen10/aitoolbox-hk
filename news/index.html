@@ -5,18 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI News 2026 - Model Releases, Tools and Industry Moves</title>
-    <meta name="description" content="Google lets users block AI training without disabling search history: Google is rolling out a setting that lets users keep Search Services History on">
+    <meta name="description" content="Prior Labs releases TabPFN-4 with 10M-row tabular context: Prior Labs released TabPFN-4, a tabular foundation model that takes up to 10 million rows as">
     <link rel="canonical" href="https://www.aitoolbox.hk/news/">
     <link rel="alternate" hreflang="zh-CN" href="https://www.aitoollab.cn/news/">
     <link rel="alternate" hreflang="en"    href="https://www.aitoolbox.hk/news/">
     <link rel="alternate" hreflang="x-default" href="https://www.aitoolbox.hk/news/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="AI News 2026 - Model Releases, Tools and Industry Moves">
-    <meta property="og:description" content="Google lets users block AI training without disabling search history: Google is rolling out a setting that lets users keep Search Services History on">
+    <meta property="og:description" content="Prior Labs releases TabPFN-4 with 10M-row tabular context: Prior Labs released TabPFN-4, a tabular foundation model that takes up to 10 million rows as">
     <meta property="og:image" content="https://www.aitoolbox.hk/images/og/news-en-og.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="AI News 2026 - Model Releases, Tools and Industry Moves">
-    <meta name="twitter:description" content="Google lets users block AI training without disabling search history: Google is rolling out a setting that lets users keep Search Services History on">
+    <meta name="twitter:description" content="Prior Labs releases TabPFN-4 with 10M-row tabular context: Prior Labs released TabPFN-4, a tabular foundation model that takes up to 10 million rows as">
     <meta name="twitter:image" content="https://www.aitoolbox.hk/images/og/news-en-og.png">
     <link rel="stylesheet" href="/css/style.css?v=4b0ba46467">
     <meta name="yandex-verification" content="5ae78527ec9bcb4b" />
@@ -68,7 +68,7 @@
             <div class="news-header-top">
                 <div>
                     <h1 class="news-page-title">AI News</h1>
-                    <p class="news-page-date">83 briefs across 13 days &middot; updated daily</p>
+                    <p class="news-page-date">85 briefs across 13 days &middot; updated daily</p>
                 </div>
             <div class="news-share">
                 <span>Share</span>
@@ -84,8 +84,22 @@
         <div class="news-layout">
             <div class="news-feed">
             <section class="news-day-block" id="d-2026-12-02">
-                <h2 class="news-day-divider"><span>Dec 02, 2026</span><span class="wk">Wednesday</span><a href="/news/2026-12-02/" class="news-day-more">5 items &middot; day page</a></h2>
-                <div class="news-cards">            <article class="news-item" data-category="products">
+                <h2 class="news-day-divider"><span>Dec 02, 2026</span><span class="wk">Wednesday</span><a href="/news/2026-12-02/" class="news-day-more">7 items &middot; day page</a></h2>
+                <div class="news-cards">            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-02T16:38:21+08:00">2026-12-02 16:38</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-02-prior-labs-releases-tabpfn-4-with-10m-row-tabular-context/">Prior Labs releases TabPFN-4 with 10M-row tabular context</a></h2>
+                <p class="news-item-summary">Prior Labs released TabPFN-4, a tabular foundation model that takes up to 10 million rows as context in a single forward pass without per-dataset training, ten times the 1M-row ceiling of TabPFN-3.5. It ranks first on BeyondArena tables above 100,000 rows at 1,560 Elo. The model is live through the Prior Labs API, with open weights planned for 2027.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>The pitch is aimed at teams who currently reach for gradient-boosted trees on large tables: no per-dataset training loop and no tuning. The 38-minute run at 10M rows is measured on a single workstation GPU, but it is self-reported with one estimator scaled by the default count, so treat the 100x speedup claim as a preview rather than a benchmark. API-only access until 2027 also means sensitive data stays with the vendor, a real constraint for regulated users.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-02T14:54:35+08:00">2026-12-02 14:54</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-02-google-deepmind-releases-cellgemma-an-open-model-for-cell-dr/">Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response</a></h2>
+                <p class="news-item-summary">Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. Trained on more than 564 million cell states, it beats a mean-shift baseline on all 32 held-out splits and needs about 18 GB of VRAM in bf16 on a single workstation GPU.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>This matters for wet labs because the model runs on one workstation GPU rather than a compute cluster, putting virtual screening within reach of groups without cloud budgets. The honest caveat is the comparison: the only published baseline is a mean-shift average, and the paper reports no head-to-head numbers against Arc State or C2S-Scale, so the 32-split sweep shows signal extraction, not superiority. The CAR T result is a lab proof-of-concept on thyroid cancer lines, not a clinical finding.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="products">
                 <i class="news-item-dot" style="background:#2563eb"></i>
                 <div class="news-item-meta"><span class="news-item-cat" style="color:#2563eb">Products</span><time datetime="2026-12-02T06:15:33+08:00">2026-12-02 06:15</time></div>
                 <h2 class="news-item-title"><a href="/news/2026-12-02-google-lets-users-block-ai-training-without-disabling-search/">Google lets users block AI training without disabling search history</a></h2>
@@ -719,7 +733,7 @@
             </div>
             <aside class="news-sidebar">
                 <div class="news-side-box"><h3 class="news-side-title">Browse by category</h3><div class="news-catnav"><a href="/news/models/" class="news-catnav-link">Models</a> <a href="/news/products/" class="news-catnav-link">Products</a> <a href="/news/industry/" class="news-catnav-link">Industry</a> <a href="/news/research/" class="news-catnav-link">Research</a> </div></div>
-                <div class="news-side-box"><h3 class="news-side-title">Date index</h3><div class="news-day-list"><a href="/news/2026-12-02/" class="news-day-link"><span>Dec 02, 2026</span><span class="n">5</span></a> <a href="/news/2026-12-01/" class="news-day-link"><span>Dec 01, 2026</span><span class="n">11</span></a> <a href="/news/2026-11-30/" class="news-day-link"><span>Nov 30, 2026</span><span class="n">5</span></a> <a href="/news/2026-11-29/" class="news-day-link"><span>Nov 29, 2026</span><span class="n">7</span></a> <a href="/news/2026-11-28/" class="news-day-link"><span>Nov 28, 2026</span><span class="n">5</span></a> <a href="/news/2026-11-27/" class="news-day-link"><span>Nov 27, 2026</span><span class="n">8</span></a> <a href="/news/2026-11-26/" class="news-day-link"><span>Nov 26, 2026</span><span class="n">8</span></a> <a href="/news/2026-11-25/" class="news-day-link"><span>Nov 25, 2026</span><span class="n">6</span></a> <a href="/news/2026-11-23/" class="news-day-link"><span>Nov 23, 2026</span><span class="n">4</span></a> <a href="/news/2026-11-22/" class="news-day-link"><span>Nov 22, 2026</span><span class="n">5</span></a> <a href="/news/2026-11-21/" class="news-day-link"><span>Nov 21, 2026</span><span class="n">7</span></a> <a href="/news/2026-11-20/" class="news-day-link"><span>Nov 20, 2026</span><span class="n">7</span></a> <a href="/news/2026-11-19/" class="news-day-link"><span>Nov 19, 2026</span><span class="n">5</span></a> </div></div>
+                <div class="news-side-box"><h3 class="news-side-title">Date index</h3><div class="news-day-list"><a href="/news/2026-12-02/" class="news-day-link"><span>Dec 02, 2026</span><span class="n">7</span></a> <a href="/news/2026-12-01/" class="news-day-link"><span>Dec 01, 2026</span><span class="n">11</span></a> <a href="/news/2026-11-30/" class="news-day-link"><span>Nov 30, 2026</span><span class="n">5</span></a> <a href="/news/2026-11-29/" class="news-day-link"><span>Nov 29, 2026</span><span class="n">7</span></a> <a href="/news/2026-11-28/" class="news-day-link"><span>Nov 28, 2026</span><span class="n">5</span></a> <a href="/news/2026-11-27/" class="news-day-link"><span>Nov 27, 2026</span><span class="n">8</span></a> <a href="/news/2026-11-26/" class="news-day-link"><span>Nov 26, 2026</span><span class="n">8</span></a> <a href="/news/2026-11-25/" class="news-day-link"><span>Nov 25, 2026</span><span class="n">6</span></a> <a href="/news/2026-11-23/" class="news-day-link"><span>Nov 23, 2026</span><span class="n">4</span></a> <a href="/news/2026-11-22/" class="news-day-link"><span>Nov 22, 2026</span><span class="n">5</span></a> <a href="/news/2026-11-21/" class="news-day-link"><span>Nov 21, 2026</span><span class="n">7</span></a> <a href="/news/2026-11-20/" class="news-day-link"><span>Nov 20, 2026</span><span class="n">7</span></a> <a href="/news/2026-11-19/" class="news-day-link"><span>Nov 19, 2026</span><span class="n">5</span></a> </div></div>
                 <div class="news-side-box"><h3 class="news-side-title">About this feed</h3><p class="news-side-note">Sourced daily briefs with editorial analysis. Every item keeps its original source; outbound links are nofollow.</p></div>
             </aside>
         </div>

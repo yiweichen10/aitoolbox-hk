@@ -3,7 +3,21 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Wed, 02 Dec 2026 03:02:21 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 12:05:20 GMT</lastBuildDate>
+<item>
+<title>Prior Labs releases TabPFN-4 with 10M-row tabular context</title>
+<link>https://www.aitoolbox.hk/news/2026-12-02-prior-labs-releases-tabpfn-4-with-10m-row-tabular-context/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-02-prior-labs-releases-tabpfn-4-with-10m-row-tabular-context/</guid>
+<pubDate>Wed, 02 Dec 2026 16:38:21 +0800</pubDate>
+<description>Prior Labs released TabPFN-4, a tabular foundation model that takes up to 10 million rows as context in a single forward pass without per-dataset training, ten times the 1M-row ceiling of TabPFN-3.5. It ranks first on BeyondArena tables above 100,000 rows at 1,560 Elo. The model is live through the Prior Labs API, with open weights planned for 2027.</description>
+</item>
+<item>
+<title>Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response</title>
+<link>https://www.aitoolbox.hk/news/2026-12-02-google-deepmind-releases-cellgemma-an-open-model-for-cell-dr/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-02-google-deepmind-releases-cellgemma-an-open-model-for-cell-dr/</guid>
+<pubDate>Wed, 02 Dec 2026 14:54:35 +0800</pubDate>
+<description>Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. Trained on more than 564 million cell states, it beats a mean-shift baseline on all 32 held-out splits and needs about 18 GB of VRAM in bf16 on a single workstation GPU.</description>
+</item>
 <item>
 <title>Google lets users block AI training without disabling search history</title>
 <link>https://www.aitoolbox.hk/news/2026-12-02-google-lets-users-block-ai-training-without-disabling-search/</link>
@@ -199,19 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-29-google-s-create-my-widget-beta-lets-pixel-users-build-ai-wid/</guid>
 <pubDate>Fri, 27 Nov 2026 22:00:00 +0800</pubDate>
 <description>Google's Create My Widget, part of Android's Gemini Intelligence suite, began rolling out in beta to Pixel phones this month after its I/O announcement. Most generated widgets are prompt shortcuts that open Gemini on the home screen, with templates for countdowns, sports scores and daily recipe ideas. Open-ended tasks such as live bus arrivals produce wordy Gemini answers instead of glanceable data, The Verge found.</description>
-</item>
-<item>
-<title>OpenAI countersues Apple over trade secret theft and supplier coercion</title>
-<link>https://www.aitoolbox.hk/news/2026-11-28-openai-countersues-apple-over-trade-secret-theft-and-supplie/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-28-openai-countersues-apple-over-trade-secret-theft-and-supplie/</guid>
-<pubDate>Sat, 28 Nov 2026 03:38:37 +0800</pubDate>
-<description>OpenAI filed a countersuit in a California court on Friday, accusing Apple of stealing trade secrets and coercing shared suppliers. The complaint says a former OpenAI employee brought product plans to Apple after returning there. Apple sued OpenAI in summer over alleged employee poaching. OpenAI closed its $6.4 billion acquisition of Jony Ive's io studio and is building its own devices.</description>
-</item>
-<item>
-<title>Banned Nvidia Blackwell chips found in Shanghai data center, Bloomberg reports</title>
-<link>https://www.aitoolbox.hk/news/2026-11-28-banned-nvidia-blackwell-chips-found-in-shanghai-data-center-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-28-banned-nvidia-blackwell-chips-found-in-shanghai-data-center-/</guid>
-<pubDate>Sat, 28 Nov 2026 02:27:02 +0800</pubDate>
-<description>Two Chinese companies installed Nvidia Blackwell chips at a Shanghai data center linked to Alice Huang, Bloomberg reports, citing regulatory filings. Shanghai Shuoyao pledged a GB300-NVL72 rack as collateral for a 96 million yuan ($14 million) loan; Shanghai Kezhan listed a GB200 server at the same site. Bloomberg traced the rack to Gigabyte through a serial number in a warranty database. Exporting the chips without a US license is banned.</description>
 </item>
 </channel></rss>
