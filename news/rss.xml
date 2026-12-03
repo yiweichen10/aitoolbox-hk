@@ -3,7 +3,35 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Thu, 03 Dec 2026 03:09:18 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 12:04:23 GMT</lastBuildDate>
+<item>
+<title>NSA, CISA, and ONCD warn of AI risks to current encryption systems</title>
+<link>https://www.aitoolbox.hk/news/2026-12-03-nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-sys/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-03-nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-sys/</guid>
+<pubDate>Thu, 03 Dec 2026 18:02:11 +0800</pubDate>
+<description>The NSA, CISA and ONCD warn that frontier AI models can solve the complex math underpinning today's encryption. A joint statement says there is no immediate, widespread threat, but the NSA urges national security systems to move to post-quantum cryptography as adversaries harvest encrypted data for later decryption. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back the guidance.</description>
+</item>
+<item>
+<title>NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases</title>
+<link>https://www.aitoolbox.hk/news/2026-12-03-nvidia-open-sources-kumo-engine-to-train-gnns-on-relational-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-03-nvidia-open-sources-kumo-engine-to-train-gnns-on-relational-/</guid>
+<pubDate>Thu, 03 Dec 2026 16:52:35 +0800</pubDate>
+<description>NVIDIA open-sourced Kumo Engine under Apache 2.0, a Python and Rust engine that turns relational tables into an on-disk graph and samples time-correct neighborhoods from NVMe SSDs instead of RAM. On a 50-billion-node test graph, 2-hop retrieval took 5.3 seconds per million seeds versus 46.9 seconds for DuckDB 2.0.0. Training on a 111-million-node graph used 17 to 37 GiB of memory against about 166 GiB for in-memory PyG.</description>
+</item>
+<item>
+<title>Ai2 releases MolmoWeb 2 open visual web agents trained with reinforcement learning</title>
+<link>https://www.aitoolbox.hk/news/2026-12-03-ai2-releases-molmoweb-2-open-visual-web-agents-trained-with-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-03-ai2-releases-molmoweb-2-open-visual-web-agents-trained-with-/</guid>
+<pubDate>Thu, 03 Dec 2026 14:50:44 +0800</pubDate>
+<description>Ai2 released MolmoWeb 2, open visual web agents in 4B, 9B and 27B sizes fine-tuned from Qwen3.5, with weights, training data and code under Apache 2.0. The agents read browser screenshots and output the next action without needing a page's DOM. Ai2 reports 94.2% on WebVoyager and 75.3% on Online-Mind2Web for the 27B model, which needs 80 GB of GPU memory in BF16.</description>
+</item>
+<item>
+<title>OpenAI reverses Cursor cutoff after new deal with SpaceX</title>
+<link>https://www.aitoolbox.hk/news/2026-12-03-openai-reverses-cursor-cutoff-after-new-deal-with-spacex/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-03-openai-reverses-cursor-cutoff-after-new-deal-with-spacex/</guid>
+<pubDate>Thu, 03 Dec 2026 10:10:36 +0800</pubDate>
+<description>OpenAI reversed its plan to cut off Cursor's model access, announcing a new agreement with SpaceX that keeps OpenAI models in Grok Build, formerly Cursor. The deal expands access to Astra models for more developers and adds stronger protections on how outputs are used. OpenAI first announced the cutoff in August after SpaceX bought the coding product for $60 billion, then delayed it when November 12 arrived.</description>
+</item>
 <item>
 <title>Bernie Sanders urges Congress to pause advanced AI and ban superintelligence</title>
 <link>https://www.aitoolbox.hk/news/2026-12-03-bernie-sanders-urges-congress-to-pause-advanced-ai-and-ban-s/</link>
@@ -185,33 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-30-jensen-huang-to-face-closed-door-house-questioning-and-publi/</guid>
 <pubDate>Mon, 30 Nov 2026 05:43:48 +0800</pubDate>
 <description>Nvidia CEO Jensen Huang will sit for a private session with three House committees on December 1, including the intelligence and foreign affairs panels, then appear publicly before the Senate Banking Committee on December 3. Lawmakers are expected to question him about chip sales to intermediaries and his relationship with Alice Huang. General Counsel Tim Teter faces a separate closed-door House session on December 2.</description>
-</item>
-<item>
-<title>Hedge fund manager used AI transcripts for post-date feedback</title>
-<link>https://www.aitoolbox.hk/news/2026-11-30-hedge-fund-manager-used-ai-transcripts-for-post-date-feedbac/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-30-hedge-fund-manager-used-ai-transcripts-for-post-date-feedbac/</guid>
-<pubDate>Mon, 30 Nov 2026 05:29:31 +0800</pubDate>
-<description>A New York Times profile describes a hedge fund manager in his late twenties who recorded dates with a phone placed face down, transcribed them with Granola and asked Claude for a post-date intelligence report. New York is a one-party consent state, so the recordings were legal, but the people recorded called them creepy. He was later banned from Hinge and other Match Group dating apps.</description>
-</item>
-<item>
-<title>Cryptography review group prepares statement amid AI cryptanalysis claims</title>
-<link>https://www.aitoolbox.hk/news/2026-11-30-cryptography-review-group-prepares-statement-amid-ai-cryptan/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-30-cryptography-review-group-prepares-statement-amid-ai-cryptan/</guid>
-<pubDate>Mon, 30 Nov 2026 03:04:31 +0800</pubDate>
-<description>Anthropic engineer Steve Weis linked to the Cryptography Incident Review Group, a 21-expert body from Stanford, MIT and Johns Hopkins whose site lists a forthcoming statement. Weis said the link was not an announcement and the group is independent of Anthropic. Scott Aaronson repeats that AI labs hold a breakthrough in theoretical cryptanalysis that does not immediately threaten deployed systems, citing the VP not equal to VNP proof.</description>
-</item>
-<item>
-<title>Thomas Nagel dismisses AI consciousness claims as 'just ridiculous'</title>
-<link>https://www.aitoolbox.hk/news/2026-11-30-thomas-nagel-dismisses-ai-consciousness-claims-as-just-ridic/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-30-thomas-nagel-dismisses-ai-consciousness-claims-as-just-ridic/</guid>
-<pubDate>Sun, 29 Nov 2026 22:00:22 +0800</pubDate>
-<description>Wired interviewed Thomas Nagel, the 89-year-old NYU professor emeritus known for What Is It Like to Be a Bat?, shortly after he won the $1 million Berggruen Prize for Philosophy &amp; Culture. He calls attributions of consciousness to current AI just ridiculous and Anthropic's concern for Claude's well-being completely idiotic, arguing that data centers share nothing with biological nervous systems and language models have no inner perspective.</description>
-</item>
-<item>
-<title>LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs</title>
-<link>https://www.aitoolbox.hk/news/2026-11-29-llamaindex-releases-ocria-nano-1-8-1m-parameter-ocr-model-fo/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-11-29-llamaindex-releases-ocria-nano-1-8-1m-parameter-ocr-model-fo/</guid>
-<pubDate>Sun, 29 Nov 2026 13:22:39 +0800</pubDate>
-<description>LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR pipeline that runs on CPUs inside its LiteParse parser. It reads text, rebuilds tables and recovers page layout without a GPU, scoring 59.2 on ParseBench-2 versus 55.1 for Indra, at 426 ms per page on one core.</description>
 </item>
 </channel></rss>

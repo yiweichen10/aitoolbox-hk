@@ -1,0 +1,42 @@
+[
+ {
+  "id": "20261203-101",
+  "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+  "summary": "The NSA, CISA and ONCD warn that frontier AI models can solve the complex math underpinning today's encryption. A joint statement says there is no immediate, widespread threat, but the NSA urges national security systems to move to post-quantum cryptography as adversaries harvest encrypted data for later decryption. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back the guidance.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+  "published_at": "2026-12-03T18:02:11+08:00",
+  "commentary": "For security teams, the meaningful change is from theoretical quantum risk to present-day AI math capability: the threat model now includes adversaries stockpiling ciphertext and decrypting it years later. That raises the value of migrating cryptography early for data with long confidentiality lives. The agencies' stress that there is no immediate widespread threat reads as a deliberate brake on panic, while eight cloud and model providers signing the same guidance shows where compliance attention sits. Anthropic's own finding involved a proposed signature scheme, not deployed internet encryption, a distinction the rumors blurred."
+ },
+ {
+  "id": "20261203-102",
+  "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+  "summary": "NVIDIA open-sourced Kumo Engine under Apache 2.0, a Python and Rust engine that turns relational tables into an on-disk graph and samples time-correct neighborhoods from NVMe SSDs instead of RAM. On a 50-billion-node test graph, 2-hop retrieval took 5.3 seconds per million seeds versus 46.9 seconds for DuckDB 2.0.0. Training on a 111-million-node graph used 17 to 37 GiB of memory against about 166 GiB for in-memory PyG.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
+  "published_at": "2026-12-03T16:52:35+08:00",
+  "commentary": "The practical pitch here is cost and scale, not accuracy: Kumo trades a 0.67-point accuracy drop against PyG for roughly an order-of-magnitude memory reduction and faster neighborhood reads from disk. For teams whose enterprise data already lives in relational tables, that removes the usual flatten-into-features step and its manual joins. The time-correct sampling matters because it prevents future records leaking into training. Self-reported benchmarks and a narrow 0.67-point gap mean this is a workflow tradeoff to measure on your own graph, not a drop-in accuracy win."
+ },
+ {
+  "id": "20261203-103",
+  "title": "Ai2 releases MolmoWeb 2 open visual web agents trained with reinforcement learning",
+  "summary": "Ai2 released MolmoWeb 2, open visual web agents in 4B, 9B and 27B sizes fine-tuned from Qwen3.5, with weights, training data and code under Apache 2.0. The agents read browser screenshots and output the next action without needing a page's DOM. Ai2 reports 94.2% on WebVoyager and 75.3% on Online-Mind2Web for the 27B model, which needs 80 GB of GPU memory in BF16.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
+  "published_at": "2026-12-03T14:50:44+08:00",
+  "commentary": "Shipping training data and RL code alongside weights is the differentiator: teams can inspect and adapt the agent instead of treating it as a black-box API. Pixel-only input means it works on sites without clean accessibility trees, but it also ties the agent to a fixed 1280x720 viewport and coordinate clicks. Ai2's numbers are self-reported, and the 27B model's 80 GB BF16 footprint puts it out of reach for most single-GPU setups; the 4B and 9B variants are the practical entry point. WebTailBench2 shows open web agents still trail closed alternatives on harder tasks."
+ },
+ {
+  "id": "20261203-104",
+  "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+  "summary": "OpenAI reversed its plan to cut off Cursor's model access, announcing a new agreement with SpaceX that keeps OpenAI models in Grok Build, formerly Cursor. The deal expands access to Astra models for more developers and adds stronger protections on how outputs are used. OpenAI first announced the cutoff in August after SpaceX bought the coding product for $60 billion, then delayed it when November 12 arrived.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+  "published_at": "2026-12-03T10:10:36+08:00",
+  "commentary": "The reversal shows access to frontier models has become a commercial asset neither side could afford to leave idle. OpenAI gets continued usage and tighter terms on how its outputs are used ahead of an IPO; SpaceX keeps a popular coding product fully supplied after paying $60 billion for it. For developers on Grok Build, the practical effect is continuity plus wider Astra access after months of uncertainty. The episode also shows how a model supply deal became a leverage point between two long-running rivals once one acquired the other's customer."
+ }
+]
