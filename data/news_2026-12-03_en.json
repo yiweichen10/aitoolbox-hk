@@ -1,0 +1,62 @@
+[
+  {
+    "id": "20261203-001",
+    "title": "Bernie Sanders urges Congress to pause advanced AI and ban superintelligence",
+    "summary": "Senator Bernie Sanders told the Senate floor that AI is a national emergency and urged legislation to pause advanced AI and ban superintelligence. He cited warnings from Yoshua Bengio and Geoffrey Hinton, and noted voters considered 47 AI data-center measures this year, with only one favoring development passing.",
+    "category": "industry",
+    "source": "TechCrunch AI (RSS)",
+    "source_url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "published_at": "2026-12-03T04:46:53+08:00",
+    "commentary": "Read this as a signal about where AI regulation is heading in the US, not as a bill that is already viable. Sanders is borrowing credibility from Hinton and Bengio because his own anti-Big-Tech record makes colleagues discount him. The local ballot figure is the sharper data point: data centers have become a tangible constituency issue, which gives lawmakers a reason to engage even if a federal pause stalls. The unresolved problem is enforceability, since a US-only ban on superintelligence does nothing about labs abroad."
+  },
+  {
+    "id": "20261203-002",
+    "title": "George Hotz says AI now beats him at coding, reversing his earlier stance",
+    "summary": "In a November 30 blog post, George Hotz said current models outperform him on specific coding tasks. He wrote that GPT-6.2 Astra often produces better short code blocks, Gemini 4 Neon writes stronger GPU kernels, and Claude Fable 5.2 coordinated several Opus instances to build a better-performing server under time pressure. Hotz called his earlier dismissal of coding agents dumb.",
+    "category": "products",
+    "source": "The Decoder (RSS)",
+    "source_url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+    "published_at": "2026-12-03T04:37:49+08:00",
+    "commentary": "The useful detail here is not the concession but the level at which it happened: kernel writing and server building, not demo-grade boilerplate. When a respected systems programmer says agents win under time pressure, the practical question shifts from whether to delegate to how to verify what they return. Hotz's reversal also undercuts the familiar claim that coding agents only help juniors. Teams should treat this as a prompt to add review and benchmarking around agent output, not to remove engineers."
+  },
+  {
+    "id": "20261203-003",
+    "title": "Generative recommender report maps 24 systems from 12 companies",
+    "summary": "MarkTechPost's 2026 generative recommender report maps 24 systems from 12 companies, 21 of them tested on live traffic. Kuaishou's OneRec, Tencent's GPR and Pinterest's UniPinRec collapse multiple cascade stages into one production model. Yandex's SONA replaced over 15 candidate generators in a seven-day A/B test and lifted active users 4.53%.",
+    "category": "research",
+    "source": "MarkTechPost (RSS)",
+    "source_url": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
+    "published_at": "2026-12-03T04:27:53+08:00",
+    "commentary": "Recommendation stacks are where generative models can prove economic value without a chatbot in sight. The report's most actionable number is not the 4.53% user lift but OneRec's operating cost at 10.6% of the cascade it replaced: that changes the build-versus-buy math for any platform serving billions of requests. The unresolved experiment is feature-free versus feature-rich inputs, with no head-to-head test. Teams evaluating this shift should demand live-traffic cost data, not offline benchmark wins."
+  },
+  {
+    "id": "20261203-004",
+    "title": "OpenAI report finds business frontier-model requests grew 3.5x",
+    "summary": "OpenAI Economic Research tracked ChatGPT Business and Enterprise users between April 20 and November 22 and found weekly frontier-model requests per active user rose 3.5x, versus 1.4x for all requests. Engineering and IT staff used reasoning models more than sales or administration. Across 19 departments, GDPval gains correlated with usage growth at 0.34.",
+    "category": "models",
+    "source": "OpenAI Blog (RSS)",
+    "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "published_at": "2026-12-03T04:00:00+08:00",
+    "commentary": "This is useful because it separates enthusiasm from allocation: the 3.5x growth is in paid business accounts, not consumer curiosity. The 0.34 correlation is the more interesting finding, since benchmark gains explain part of adoption but not most of it, so procurement decisions still hinge on workflow fit and cost. For vendors, the message is that technical departments will pull reasoning capability first. For buyers, usage caps and model routing will matter more as requests scale."
+  },
+  {
+    "id": "20261203-005",
+    "title": "Leave a Nest CIO's agent flagged an outdated slide before a workshop",
+    "summary": "George Yoshida, CIO of Leave a Nest, said his OpenAI dot flagged an outdated slide the day before a November 2026 workshop and suggested replacement text. The dot connects to Slack, Gmail, Google Calendar and Salesforce, and handles usage-limit requests in one Slack thread. Leave a Nest had 44 active dots by November 10.",
+    "category": "models",
+    "source": "OpenAI Blog (RSS)",
+    "source_url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "published_at": "2026-12-03T04:00:00+08:00",
+    "commentary": "The slide catch is a small example of a bigger shift: agents are moving from answering queries to monitoring context that nobody assigned them to watch. That is useful precisely where busy managers cannot maintain every document and channel. The Slack-thread detail matters more than the anecdote, because approval workflows are where enterprise agents usually get stuck. Leaving the human in the loop for limit changes while letting the agent gather context is a pattern IT teams can copy without granting broad autonomy."
+  },
+  {
+    "id": "20261203-006",
+    "title": "Google launches Gemini 4 Live with faster responses and proactive video",
+    "summary": "Google launched Gemini 4 Live, saying it cuts time to first audio to 0.39 seconds from over a second, more than three times faster than Gemini 3.8 Live. A proactive video mode watches a camera or screen feed and alerts users to changes; Aira is testing it for blind and low-vision users. Gemini 4 Live Translate cuts translation wait from over three seconds to under two across 70+ languages.",
+    "category": "products",
+    "source": "The Verge AI (RSS)",
+    "source_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "published_at": "2026-12-03T03:01:43+08:00",
+    "commentary": "The interesting move is proactive video, not the latency cut. A voice agent that speaks when the scene changes is a different product from one that waits for a prompt, especially for accessibility and eyewear. Google is also bundling translation, voices and API access in one rollout, which lowers the cost of experimenting but raises the stakes on timing errors, since an assistant that interrupts at the wrong moment is worse than a slow one. The 0.39-second figure is a benchmark; field behavior will decide adoption."
+  }
+]
