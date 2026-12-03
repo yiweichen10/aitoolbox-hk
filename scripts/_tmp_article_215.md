@@ -1,4 +1,4 @@
-Heroku ran the developer cloud everyone else spent a decade copying — Salesforce bought it for $212 million in 2010 — and its survey footprint keeps shrinking: Stack Overflow's 2026 survey put Heroku at 3.6% of the 10,889 developers who answered its cloud-platform question, down from 5.4% the year before, while Railway, its most-shopped successor, sits below the 1% threshold needed to print a row at all. (Sample bases shift between survey years; treat the trend as directional.) The catalyst is concrete, though: in February 2026, Salesforce confirmed Heroku was moving to "sustaining engineering" — bug fixes and security patches only — and stopped selling new Enterprise contracts, the contract type that gates the Kubernetes-native Fir generation behind a roughly $1,000-a-month Private Space floor. The hunt for Heroku alternatives is now routine procurement rather than a Hacker News pastime, and the three platforms that absorb most defectors — Railway, Render, and Fly.io — bill in three incompatible ways. This article prices all four the way an operator would: the same workloads, the same arithmetic, list prices pulled from each vendor's own pages in November 2026.
+Heroku ran the developer cloud everyone else spent a decade copying — Salesforce bought it for $212 million in 2010 — and its survey footprint keeps shrinking: Stack Overflow's 2026 survey put Heroku at 3.6% of the 10,889 developers who answered its cloud-platform question, down from 5.4% the year before, while Railway, its most-shopped successor, sits below the 1% threshold needed to print a row at all. The catalyst is concrete, though: in February 2026, Salesforce confirmed Heroku was moving to "sustaining engineering" — bug fixes and security patches only — and stopped selling new Enterprise contracts, the contract type that gates the Kubernetes-native Fir generation behind a roughly $1,000-a-month Private Space floor. The hunt for Heroku alternatives is now routine procurement rather than a Hacker News pastime, and the three platforms that absorb most defectors — Railway, Render, and Fly.io — bill in three incompatible ways. This article prices all four the way an operator would: the same workloads, the same arithmetic, list prices pulled from each vendor's own pages in December 2026.
 
 ## Why developers hunt for Heroku alternatives in 2026
 
@@ -20,7 +20,7 @@ Every platform here sells roughly the same thing — a container, a URL, a deplo
 
 **Render** bills fixed instance rates plus a workspace fee: $0 Hobby (25 services), $25 Pro (autoscaling, unlimited seats, 25 GB of bandwidth). Instances have fixed prices regardless of how idle they sit.
 
-**Fly.io** bills per-second machines with no platform fee and no free tier ($1 trial credit, 7 days). Machines cost the same whether traffic arrives or not; stopped machines still bill their disk.
+**Fly.io** bills per-second machines with no platform fee; its free plan is a $1 credit, $5 monthly once a card is added, capped at three machines. Machines cost the same whether traffic arrives or not; stopped machines still bill their disk.
 
 **Heroku** bills flat per-dyno rates with add-ons priced à la carte.
 
@@ -28,7 +28,7 @@ A "$7 instance," a "$5 minimum," and a "$2.19 machine" are not comparable number
 
 ## Railway pricing: usage-based compute with a $5 floor
 
-Railway's Free plan is the odd one out: after a 30-day trial with $5 of credits, it costs $1 a month — a free plan with an invoice, keeping 1 vCPU and 512 MB per service for experiments.
+Railway's Free plan costs nothing but stays on training wheels: one project, up to 1 vCPU and 0.5 GB per service, sleeping until traffic arrives. The 30-day trial with $5 of credits exists to test the usage model.
 
 The Hobby plan's $5 minimum covers most side projects entirely — a 512 MB service running part-time bills well under it. Pro's $20 minimum is the real production entry point: unlimited seats, a 99.99% availability target, 30-day log retention, and services up to 1,000 vCPU and 1 TB of RAM.
 
@@ -40,7 +40,7 @@ Railway's strengths are transparency and seats: watch the CPU graph, set spend l
 
 Render's web instance ladder runs $7 (0.5 CPU, 512 MB) → $25 (1 CPU, 2 GB) → $85 (2/4) → $135 (2/8) → $175 (4/8) → $225 (4/16) → $450 (8/32) → $1,500 (12 CPU, 96 GB). Paid instances never sleep. That $25 instance is the quiet headline of this comparison: the same price as Heroku's Standard-1X, with four times the RAM and a dedicated CPU.
 
-Render Postgres starts at $19 (0.5 CPU, 1 GB, 100 connections), scales to $100 for 2 CPU / 8 GB, and bills expandable storage at $0.30 per GB. Point-in-time recovery covers 3 days on the Hobby workspace and 7 on paid plans.
+Render Postgres starts at $6 (256 MB, 100 connections), hits $19 for 1 GB and $40 for 2 GB, and bills expandable storage at $0.30 per GB. Point-in-time recovery covers 3 days on the Hobby workspace and 7 on paid plans.
 
 Two line items bite: bandwidth and the workspace fee. Hobby includes 5 GB of egress; beyond that, Render charges $0.15 per GB — the most expensive rate in this comparison. Pro's $25 fee is per workspace, and SAML SSO, HIPAA-eligible workspaces, and 1 TB of bandwidth live on the $499 Scale plan.
 
@@ -50,9 +50,9 @@ For teams that want a fixed, predictable bill with managed Postgres in the same 
 
 Fly.io runs your container in a Firecracker microVM across 30-plus regions, and its shared-CPU ladder is the cheapest always-on compute here: $2.19 a month for 256 MB, $3.69 for 512 MB, $6.70 for 1 GB, $12.70 for 2 GB. Dedicated vCPUs start at performance-1x — $33 a month for 1 vCPU and 2 GB — with extra RAM at $6 per GB-month.
 
-Bandwidth is Fly's other edge: $0.02 per GB in North America and Europe, $0.04 in Asia-Pacific, inbound free. Fly's own worked examples put a 24/7 Discord bot at $2.21 a month and a small web app plus managed Postgres at $43.67.
+Bandwidth is Fly's other edge: $0.02 per GB in North America and Europe, $0.04 in Asia-Pacific, inbound free. Fly's own worked examples put the cheapest always-on app at $2.19 a month and a small web app plus managed Postgres near $9.40.
 
-Two costs deserve a warning label: volumes bill $0.15 per GB-month whether or not a machine is attached, and stopped machines still pay $0.15 per GB-month for their root filesystem. Managed Postgres starts at $38; self-managed Postgres on a $2 machine is possible if you own the backups.
+Two costs deserve a warning label: volumes bill $0.15 per GB-month whether or not a machine is attached, and stopped machines still pay $0.15 per GB-month for their root filesystem. Managed Postgres starts at $4 on the Developer plan; self-managed Postgres on a $2 machine is possible if you own the backups.
 
 A platform-risk footnote: in July 2026, Fly.io raised a $25 million Series D and installed former Docker CEO Scott Johnston, formalizing a pivot toward "computers for agents" — persistent compute for AI coding agents, with about 8,000 customers already building agent products. General app hosting is not going away, but the roadmap's center of gravity moved. The lowest prices in this article come with the newest strategy attached.
 
@@ -66,7 +66,7 @@ For a small app, Heroku means $7 (Basic) plus $9 (Essential-1 Postgres) — $16 
 
 ## Railway vs Render vs Fly.io vs Heroku: three workloads, one arithmetic
 
-Hold the workload constant and the platforms sort themselves out. Assumptions: a 730-hour month, always-on services billed at 100% active on the usage-based platforms, list prices from each vendor's own pages in November 2026.
+Hold the workload constant and the platforms sort themselves out. Assumptions: a 730-hour month, always-on services billed at 100% active on the usage-based platforms, list prices from each vendor's own pages in December 2026.
 
 | Platform | Metering model | Entry paid tier | Production instance | Platform fee |
 | --- | --- | --- | --- | --- |
@@ -77,21 +77,21 @@ Hold the workload constant and the platforms sort themselves out. Assumptions: a
 
 Now the same four platforms against the same four workloads:
 
-| Workload (always-on, Nov 2026 list prices) | Railway | Render | Fly.io | Heroku |
+| Workload (always-on, Dec 2026 list prices) | Railway | Render | Fly.io | Heroku |
 | --- | --- | --- | --- | --- |
 | Side project: 0.5 vCPU / 512 MB, 10 GB egress | ≈ $15.70 | ≈ $7.75 | ≈ $3.89 | $7 Basic (sleeps) / $25 Standard-1X |
 | Production app: 1 vCPU / 2 GB, 50 GB egress | ≈ $43.10 | ≈ $31.75 | ≈ $34.00 ($13.70 shared CPU) | $25 for 0.5 GB; $250 for a real 2.5 GB dyno |
 | Production app: 2 vCPU / 8 GB, 100 GB egress | ≈ $126.70 | ≈ $171.25 | ≈ $134.00 | $250 Performance-M (2.5 GB); no 8 GB dyno under $1,500 |
-| Production database | ≈ $32 (self-managed 1 vCPU / 1 GB + volume) | $19–$40 managed | $38 managed (self-managed from ≈ $2) | $5–$20 Essential / $50 Standard-0 |
+| Production database | ≈ $32 (self-managed 1 vCPU / 1 GB + volume) | $6–$40 managed | $4 managed Developer plan (self-managed from ≈ $2) | $5–$20 Essential / $50 Standard-0 |
 | 1 TB egress, app only | $50 | ≈ $146–$171 | $20 | $0 — not billed |
 
 Read the table as three separate verdicts rather than one winner. The Render vs Railway question resolves on workload shape: Railway's per-second active billing wins when compute sits idle, Render's fixed $25 instance wins when the box runs hot around the clock — until egress pushes the bill back. Fly.io vs Railway on bandwidth is not close: $0.02 versus $0.05 per GB. Fly wins the side-project row outright; Heroku wins only egress and the paperwork.
 
-Zoom out and RAM-per-dollar settles it: the Heroku alternatives undercut Heroku's entry tier four-to-seven on compute, Fly's shared machines thirteen-fold at 512 MB. Heroku keeps two edges — unbilled egress and a Salesforce-grade compliance stack — and both are niche.
+Zoom out and RAM-per-dollar settles it: the Heroku alternatives undercut Heroku's entry tier four-to-seven on compute, Fly's shared machines thirteen-fold at 512 MB. Heroku keeps two edges — unbilled egress and a Salesforce-grade compliance stack — both niche.
 
 ## Which one to pick
 
-**Solo builders and side projects: Fly.io.** A $3.69 machine that never sleeps beats a sleeping $7 dyno and a free tier that spins down after fifteen minutes. Pair it with proper managed Postgres — backups are the first thing you skip and the last thing you can afford to skip.
+**Solo builders and side projects: Fly.io.** A $3.69 machine that never sleeps beats a sleeping $7 dyno and a free tier that spins down after fifteen minutes. Pair it with managed Postgres — backups are the first thing you skip and the last thing you can afford to skip.
 
 **Startups shipping a real product: Railway Pro or Render Pro.** Railway if traffic is spiky and the usage graph doubles as a budget tool; Render for fixed instance bills, autoscaling, and managed Postgres in one console. Run the math above with your own numbers — the gap between them is workload shape, not quality.
 
@@ -115,14 +115,14 @@ Fly.io on price, with a caveat: a shared-CPU machine starts at $2.19 a month for
 
 ### Does Fly.io have a free tier?
 
-No. New organizations get a $1 trial credit valid for seven days — enough to deploy and break something, not to host anything. Inbound traffic, shared IPv4/IPv6, and the first 10 GB of volume snapshots are free; there is no ongoing free compute allowance. The old three-free-VMs allowance died with the legacy plans in October 2024.
+Sort of, and it is thin: a $1 credit with no card, $5 of monthly usage once you add one, capped at three machines — enough for one tiny service, nothing serious. Inbound traffic, shared IPv4/IPv6, and the first 10 GB of volume snapshots stay free. The old three-free-VMs allowance died with the legacy plans in October 2024.
 
 ### How much does Heroku cost per month for a small app?
 
-A sleeping hobby stack is $10: one $5 Eco dyno plus the $5 Essential-0 Postgres. An always-on small app is about $16 ($7 Basic + $9 Essential-1) — but Basic dynos sleep after 30 idle minutes, so real uptime starts at $25 for one Standard-1X. A production-ready setup — two Standard-1X dynos, a Standard-0 database, and basic logging — runs about $107 a month. The Fir generation requires a Private Space at roughly $1,000 a month before the first dyno.
+A sleeping hobby stack is $10: one $5 Eco dyno plus the $5 Essential-0 Postgres. An always-on small app is about $16 ($7 Basic + $9 Essential-1) — but Basic dynos sleep after 30 idle minutes, so real uptime starts at $25 for one Standard-1X. A production-ready setup — two Standard-1X dynos, a Standard-0 database, and basic logging — runs about $107 a month; the Fir generation additionally requires a Private Space priced near $1,000 a month.
 
 ### Should I run my database on the same platform as my app?
 
-For prototypes, yes — it removes a class of networking setup. For production, usually no. Render's $19 Postgres is reasonable and managed; Railway's self-managed database on a 1 vCPU / 1 GB service runs about $30 a month plus your own backup discipline; Fly's managed Postgres starts at $38; Heroku's Essential tiers cap connections at 20 to 40. A dedicated Postgres vendor usually prices better at scale and stays up when the app platform has a bad day — the serverless Postgres comparison above breaks down that market.
+For prototypes, yes — it removes a class of networking setup. For production, usually no. Render's $6-to-$40 Postgres ladder is reasonable and managed; Railway's self-managed database on a 1 vCPU / 1 GB service runs about $30 a month plus your own backup discipline; Fly's managed Postgres starts at $4 on the Developer plan; Heroku's Essential tiers cap connections at 20 to 40. A dedicated Postgres vendor usually prices better at scale and stays up when the app platform has a bad day — the serverless Postgres comparison above breaks down that market.
 
-Bottom line: the market for Heroku alternatives in 2026 splits into three clean lanes — Railway for usage-based pricing that treats idle compute as free, Render for fixed bills with the least configuration surface, Fly.io for the cheapest always-on machines and the cheapest bandwidth. Heroku remains defensible only when the Salesforce relationship or a Shield-grade compliance stack pays the premium for you. Price your workload the way this article did — same box, same bandwidth, same 730-hour month — and the ladder gaps ($0.5 GB dynos, $1,000 Spaces, $0.15 per GB egress) will make the decision faster than any feature matrix.
+Bottom line: the market for Heroku alternatives in 2026 splits into three clean lanes — Railway for usage-based pricing that treats idle compute as free, Render for fixed bills with the least configuration surface, Fly.io for the cheapest always-on machines and the cheapest bandwidth. Heroku remains defensible only when the Salesforce relationship or a Shield-grade compliance stack pays the premium for you. Price your workload the way this article did — same box, same bandwidth, same month — and the ladder gaps will decide faster than any feature matrix.
