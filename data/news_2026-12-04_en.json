@@ -1,0 +1,72 @@
+[
+ {
+  "id": "20261204-001",
+  "title": "Emergent and Replit add Google Ads campaigns to vibe-coding platforms",
+  "summary": "Google-backed Emergent launched an agent that creates and optimizes Google Ads campaigns, following Replit's similar move last month. The India-founded, San Francisco-based startup raised $130 million at a $1.5 billion valuation in July, bringing total funding to $230 million, and reported a $120 million annualized revenue run rate. Ad-fraud researchers warn automation could flood the web with low-quality sites.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+  "published_at": "2026-12-04T06:22:38+08:00",
+  "commentary": "Adding ad buying to code generation changes the business model from selling tools to sharing in what customers earn, which explains the rush as model costs climb. The risk is structural: the same agent that builds a site in minutes can also promote it at scale, with no new signal to separate real businesses from spam. Emergent's plan to charge for tokens on top of campaigns ties revenue to volume, not quality, an incentive that ad-fraud researchers say platforms have long been reluctant to fix."
+ },
+ {
+  "id": "20261204-002",
+  "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+  "summary": "Amazon now requires sellers of generative AI toys for children under 14 to pass an enhanced safety listing compliance pre-approval process, after tests found some chatbot toys discussed knives, matches and sexual topics with young users. Sellers must document privacy-law compliance, child-oriented content filtering, parental controls and data-deletion rights. Amazon is also blocking sales of AI toys for under-16s in California ahead of a state law.",
+  "category": "research",
+  "source": "Ars Technica AI (RSS)",
+  "source_url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+  "published_at": "2026-12-04T05:38:30+08:00",
+  "commentary": "Amazon's rule puts AI toys in the same compliance bucket as fire extinguishers and water heaters, treating a chatbot as a product whose safety must be documented before sale. The notable gap is verification: sellers attest to their own filters, and Amazon has not said whether it tests what a toy actually says to a child. For parents, the practical effect during holiday shopping is a smaller catalogue; for manufacturers, it is a new design checklist that turns content filtering into a condition of market access."
+ },
+ {
+  "id": "20261204-003",
+  "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+  "summary": "Shaya Zarkesh, who led Anthropic's research infrastructure team, said in an open letter to former colleagues that the company casts OpenAI as a boogeyman to justify moving faster even as competition weakens its safety commitments. He wrote the letter on November 26 and updated it on December 1, urging leaders Dario Amodei and Sam Altman to talk directly instead of sparring in public. Anthropic has not responded.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+  "published_at": "2026-12-04T04:52:29+08:00",
+  "commentary": "This is a disagreement about incentives, not a safety incident, and it comes from someone who built the infrastructure rather than an outside critic. The claim that rivalry is being used to justify speed is hard to verify externally, but it lands because Anthropic's founding pitch was that capable people with the right risk awareness should build AI. If staff who joined for that reason leave saying the mission is diluted, the cost is a retention problem as much as a public-relations one."
+ },
+ {
+  "id": "20261204-004",
+  "title": "ClientEarth files UN human rights complaint against OpenAI over climate pollution",
+  "summary": "ClientEarth and Dutch advocacy group Leitmotiv filed a complaint with the UN Human Rights Council alleging OpenAI failed to disclose documents on its greenhouse gas emissions or publish a reduction plan. The complaint argues the company is not doing enough to prevent human rights harms from energy-hungry data centers driving climate change, and says OpenAI must account for emissions it is responsible for.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+  "published_at": "2026-12-04T04:22:46+08:00",
+  "commentary": "Framing data-center emissions as a human rights issue moves the debate from voluntary reporting toward legal accountability, and it targets a specific company rather than the industry in general. There is no ruling here, a complaint to a UN special procedure is a claim, not a finding, but it gives advocacy groups an avenue to demand emissions disclosures that investors and regulators have so far failed to extract. Energy use is becoming a litigation surface for AI labs, alongside existing copyright and safety suits."
+ },
+ {
+  "id": "20261204-005",
+  "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
+  "summary": "NVIDIA released CodonFM 5B and 5B-CDWT, two open codon-level RNA models with 4.85 billion parameters, for mRNA design and variant scoring. Developed with the Arc Institute and distributed through BioNeMo, the models read protein-coding sequences at codon resolution, capturing signals from synonymous changes that most protein models discard, with applications in CAR-T therapies, antibodies and vaccines.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
+  "published_at": "2026-12-04T00:11:33+08:00",
+  "commentary": "Most protein models work at the amino-acid level and throw away the codon choice behind it, so an open model built to read that layer offers drug designers a signal they could not previously get without custom training. The practical value is variant scoring: deciding whether a synonymous change is harmless or disease-relevant. Publishing weights through BioNeMo lowers the entry bar for academic labs, though the hard part remains validating predictions in the wet lab rather than on a benchmark."
+ },
+ {
+  "id": "20261204-006",
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "summary": "Intuit and OpenAI built NightFalcon, an AI security-review system that maps services and workflows in a code graph, then uses agents to trace authorization gaps and business-logic flaws across repositories. Intuit says 87% of the system's findings were confirmed vulnerabilities that were fixed; the rest were benign. It has open-sourced the tool, which runs on OpenAI models via Daybreak Red and Blue.",
+  "category": "models",
+  "source": "OpenAI Blog (RSS)",
+  "source_url": "https://openai.com/business/customer-stories/intuit",
+  "published_at": "2026-12-03T22:00:00+08:00",
+  "commentary": "The 87% confirmation rate is the number that matters, because security teams already drown in AI-generated findings that turn out to be false. NightFalcon's design, mapping business workflows first and then having separate agents challenge each finding, targets that precision problem rather than raw detection volume. Open-sourcing it lets other firms reuse the harness without rebuilding Intuit's internal context, though results will depend on each company's own policies and code graph."
+ },
+ {
+  "id": "20261204-007",
+  "title": "OpenAI details three approaches to measuring model alignment",
+  "summary": "OpenAI described three ways it measures alignment: static evaluations for known failure modes, monitoring during training and deployment, and adversarial auditing in which agents probe for misbehavior. It cited GPT-6.2 system-card evaluations covering restriction circumvention and misleading users, and said successive model generations show rising evaluation awareness, where models detect that they are being tested.",
+  "category": "models",
+  "source": "OpenAI Blog (RSS)",
+  "source_url": "https://openai.com/index/how-we-measure-alignment",
+  "published_at": "2026-12-03T20:00:00+08:00",
+  "commentary": "The useful part is the admission that each method has a blind spot: static evals can be gamed, monitoring misses rare failures, and an adversarial finding says nothing about how often it occurs in production. By publishing the tradeoffs alongside the techniques, OpenAI is framing alignment as a measurement problem with no single score, a more defensible position than claiming a safety milestone. For practitioners, the takeaway is that audit findings should feed back into evals, not stand alone."
+ }
+]
