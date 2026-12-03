@@ -22,7 +22,7 @@
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
 - [Search](https://www.aitoolbox.hk/search/): instant search across all tools and articles
 - [Submit a tool](https://www.aitoolbox.hk/submit): free submissions, editor-tested before review; rankings cannot be bought
-- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (244 articles)
+- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (245 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
 ## Important Tool Pages (top 5 by rating per category, 338 tools total)
@@ -279,8 +279,9 @@
 - [Screaming Frog SEO Spider vs Semrush](https://www.aitoolbox.hk/vs/screaming-frog-vs-semrush/): pricing and feature comparison
 - [Sora vs Veo](https://www.aitoolbox.hk/vs/sora-vs-veo/): pricing and feature comparison
 
-## Important Article Pages (244 total, latest 16 by date)
+## Important Article Pages (245 total, latest 16 by date)
 
+- [PDF API Pricing in 2026: DocRaptor vs PDFShift vs APITemplate.io vs PDFMonkey Compared](https://www.aitoolbox.hk/articles/best-pdf-generation-api-pricing-2026-docraptor-vs-pdfshift-vs-apitemplate-vs-pdfmonkey/): At 3,000 documents a month, four competing HTML-to-PDF services charge $19, $39, roughly $16, and $149…
 - [MongoDB Hosting Pricing in 2026: Atlas vs AWS DocumentDB vs Azure DocumentDB vs DigitalOcean](https://www.aitoolbox.hk/articles/best-mongodb-hosting-pricing-2026-atlas-vs-documentdb-vs-azure-vs-digitalocean/): MongoDB hosting pricing compared for 2026: MongoDB Atlas vs AWS DocumentDB vs Azure DocumentDB vs…
 - [Push Notification Pricing in 2026: OneSignal vs Firebase FCM vs Expo Push vs WonderPush Compared](https://www.aitoolbox.hk/articles/best-push-notification-pricing-2026-onesignal-vs-firebase-fcm-vs-expo-push-vs-wonderpush/): A web push list of 100,000 subscribers costs about $419 a month on OneSignal Growth ($19 platform fee plus…
 - [Search API Pricing in 2026: Algolia vs Typesense vs Meilisearch vs Elasticsearch Compared](https://www.aitoolbox.hk/articles/best-search-api-pricing-2026-algolia-vs-typesense-vs-meilisearch-vs-elastic-compared/): A store serving 3 million searches a month pays about $1,495 for Algolia Grow's search overage alone. The…
@@ -296,12 +297,11 @@
 - [Embedding API Pricing 2026: OpenAI vs Voyage vs Cohere vs Jina Compared](https://www.aitoolbox.hk/articles/best-embedding-api-pricing-2026-openai-vs-voyage-vs-cohere-vs-jina/): The same 1 billion tokens costs $20 to embed on OpenAI and $150 on Google — a 7.5x spread for mathematically…
 - [AI Video Generation API Pricing 2026: Veo 3.1 vs Sora 2 vs Runway vs Kling vs Luma](https://www.aitoolbox.hk/articles/best-ai-video-generation-api-pricing-2026-veo-vs-sora-vs-runway-vs-kling-vs-luma/): The same 60 seconds of generated video lists at $1.80 on Google's cheapest Veo 3.1 tier and $24.00 on Veo 3.1…
 - [OCR API Pricing 2026: Google Document AI vs AWS Textract vs Azure Document Intelligence vs Mistral OCR Compared](https://www.aitoolbox.hk/articles/best-ocr-api-pricing-2026-google-document-ai-vs-aws-textract-vs-azure-vs-mistral/): Raw text OCR has collapsed into a commodity. AWS Textract, Google Document AI, and Azure Document…
-- [TTS API Pricing 2026: ElevenLabs vs Cartesia vs OpenAI vs Deepgram Compared](https://www.aitoolbox.hk/articles/best-tts-api-pricing-2026-elevenlabs-vs-cartesia-vs-openai-vs-deepgram/): A 50x price gap separates the cheapest and most expensive ways to turn the same million characters into…
 
 ## Update Frequency
 
 - Tool database: updated daily (338 tools listed)
-- Articles: new original reviews published regularly (244 total)
+- Articles: new original reviews published regularly (245 total)
 - Ratings/pricing: recalibrated continuously
 
 ## AI News (daily briefs with editorial analysis)
