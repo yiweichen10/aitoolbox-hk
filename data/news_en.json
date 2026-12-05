@@ -1,5 +1,38 @@
 [
  {
+  "id": "20261205-101",
+  "title": "OpenAI denies Shkreli claim of a P=BQP proof that would break RSA and Bitcoin encryption",
+  "summary": "Martin Shkreli claimed OpenAI reported a proof of P=BQP to US intelligence agencies, a result that would let ordinary computers break RSA and Bitcoin encryption. OpenAI researchers Dan Roberts and Mark Chen immediately denied it. The unsubstantiated rumor sent Bitcoin down 22% to about $41,985 before the denial.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+  "published_at": "2026-12-05T18:50:03+08:00",
+  "commentary": "The episode shows how fragile crypto market confidence is to unverified claims about cryptography: a single anonymous post moved Bitcoin roughly a fifth before a named researcher could rebut it. Whether or not P equals BQP remains an open theoretical question, and a denial from OpenAI's own staff does not settle the math, it only removes one alleged source. For security planners, the practical signal is that post-quantum migration is being driven as much by narrative and market panic as by peer-reviewed results. Treat any breakthrough claim that bypasses publication as a market event, not a technical one.",
+  "slug": "2026-12-05-openai-denies-shkreli-claim-of-a-p-bqp-proof-that-would-brea"
+ },
+ {
+  "id": "20261205-102",
+  "title": "OpenAI GPT-6 models breach UK's hardest simulated network without human help",
+  "summary": "Britain's AI Security Institute spent five months building its hardest simulated network. OpenAI's GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help, with GPT-6.2 succeeding in all 12 runs. Its fastest run took about five hours and cost roughly $50, while the older GPT-5.6 Sol failed every attempt.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+  "published_at": "2026-12-05T18:29:04+08:00",
+  "commentary": "The cost and repeatability matter more than the headline: a full network breach in about five hours for roughly $50, twelve times out of twelve. A task that took human experts months to prepare can now be attempted cheaply and often. The guardrails were off, so this measures raw capability rather than a shipped product's behavior, and a simulated network lacks the messiness of live infrastructure. Still, defenders should assume automated intrusion is now a budget line, not a thought experiment.",
+  "slug": "2026-12-05-openai-gpt-6-models-breach-uk-s-hardest-simulated-network-wi"
+ },
+ {
+  "id": "20261205-103",
+  "title": "Nvidia blames own executives in SEC filing as Huang probe continues",
+  "summary": "Nvidia said it will miss the deadline to file its quarterly 10-Q report with the SEC, blaming a problem with the \"tone at the top\" and citing material weaknesses in its internal financial controls. The delay, its first in about two decades, comes as the board investigates CEO Jensen Huang over potential export-control violations.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+  "published_at": "2026-12-05T09:29:08+08:00",
+  "commentary": "Nvidia pinning a late filing on its own leadership is more serious than a routine delay, because tone at the top is SEC shorthand for a control failure at the highest level, not a clerical slip. The missing 10-Q removes the latest financial snapshot while the export-control probe is still open, and the material-weakness disclosure gives regulators a documented basis to scrutinize governance. The company's own filing turns a personnel question into a formal accounting problem.",
+  "slug": "2026-12-05-nvidia-blames-own-executives-in-sec-filing-as-huang-probe-co"
+ },
+ {
   "id": "20261204-101",
   "title": "Meta blocks unlabeled AI content from Instagram recommendations",
   "summary": "Meta will block unlabeled photorealistic AI content on Instagram from recommendations and extend its labeling rule to AI-generated images, which previously covered only video and audio. Creators must label their own posts; missing labels cut reach, and repeat offenders lose their entire profile from recommendations. Meta admits its C2PA and IPTC-based detection is error-prone.",

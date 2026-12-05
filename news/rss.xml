@@ -3,7 +3,28 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Sat, 05 Dec 2026 02:56:32 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 12:05:16 GMT</lastBuildDate>
+<item>
+<title>OpenAI denies Shkreli claim of a P=BQP proof that would break RSA and Bitcoin encryption</title>
+<link>https://www.aitoolbox.hk/news/2026-12-05-openai-denies-shkreli-claim-of-a-p-bqp-proof-that-would-brea/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-05-openai-denies-shkreli-claim-of-a-p-bqp-proof-that-would-brea/</guid>
+<pubDate>Sat, 05 Dec 2026 18:50:03 +0800</pubDate>
+<description>Martin Shkreli claimed OpenAI reported a proof of P=BQP to US intelligence agencies, a result that would let ordinary computers break RSA and Bitcoin encryption. OpenAI researchers Dan Roberts and Mark Chen immediately denied it. The unsubstantiated rumor sent Bitcoin down 22% to about $41,985 before the denial.</description>
+</item>
+<item>
+<title>OpenAI GPT-6 models breach UK's hardest simulated network without human help</title>
+<link>https://www.aitoolbox.hk/news/2026-12-05-openai-gpt-6-models-breach-uk-s-hardest-simulated-network-wi/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-05-openai-gpt-6-models-breach-uk-s-hardest-simulated-network-wi/</guid>
+<pubDate>Sat, 05 Dec 2026 18:29:04 +0800</pubDate>
+<description>Britain's AI Security Institute spent five months building its hardest simulated network. OpenAI's GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help, with GPT-6.2 succeeding in all 12 runs. Its fastest run took about five hours and cost roughly $50, while the older GPT-5.6 Sol failed every attempt.</description>
+</item>
+<item>
+<title>Nvidia blames own executives in SEC filing as Huang probe continues</title>
+<link>https://www.aitoolbox.hk/news/2026-12-05-nvidia-blames-own-executives-in-sec-filing-as-huang-probe-co/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-05-nvidia-blames-own-executives-in-sec-filing-as-huang-probe-co/</guid>
+<pubDate>Sat, 05 Dec 2026 09:29:08 +0800</pubDate>
+<description>Nvidia said it will miss the deadline to file its quarterly 10-Q report with the SEC, blaming a problem with the &quot;tone at the top&quot; and citing material weaknesses in its internal financial controls. The delay, its first in about two decades, comes as the board investigates CEO Jensen Huang over potential export-control violations.</description>
+</item>
 <item>
 <title>Meta blocks unlabeled AI content from Instagram recommendations</title>
 <link>https://www.aitoolbox.hk/news/2026-12-04-meta-blocks-unlabeled-ai-content-from-instagram-recommendati/</link>
@@ -192,26 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-02-google-deepmind-adds-dataset-curation-and-citation-checks-to/</guid>
 <pubDate>Wed, 02 Dec 2026 00:58:29 +0800</pubDate>
 <description>Google DeepMind made Dataset Curator and Citation Checker available in Antigravity, extracting data from papers, figures and supplements while checking whether citations support in-text claims. Across 12 benchmarks and 1,036 papers, Gemini 4 Carbon scored 0.65 F1 at about $1.05 per paper; on 969 references, the citation checker reached 90.2% precision and 70.1% recall.</description>
-</item>
-<item>
-<title>OpenAI and AWS expand partnership with cyber models on Bedrock</title>
-<link>https://www.aitoolbox.hk/news/2026-12-02-openai-and-aws-expand-partnership-with-cyber-models-on-bedro/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-02-openai-and-aws-expand-partnership-with-cyber-models-on-bedro/</guid>
-<pubDate>Wed, 02 Dec 2026 00:30:00 +0800</pubDate>
-<description>OpenAI and AWS expanded their partnership at re:Invent, putting GPT-6 Cyber models on Amazon Bedrock through Daybreak Red and Blue and adding a joint forward-deployed engineering program. Eligible customers in essential services can claim $50,000 in OpenAI-funded AWS credits from a $25 million pool, expiring March 31, 2027; JPMorgan Chase is using the models for red teaming. Amazon Bedrock Managed Agents for OpenAI is in public preview.</description>
-</item>
-<item>
-<title>Valve cancels February 2027 Steam Next Fest over submission surge</title>
-<link>https://www.aitoolbox.hk/news/2026-12-01-valve-cancels-february-2027-steam-next-fest-over-submission-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-01-valve-cancels-february-2027-steam-next-fest-over-submission-/</guid>
-<pubDate>Tue, 01 Dec 2026 19:48:41 +0800</pubDate>
-<description>Valve canceled the Steam Next Fest planned for February 2027, citing a substantial increase in games and related content. It said routine reviews, normally three to five working days, have stretched to weeks and that first-time developers face even longer waits. The company will use the time to improve its build review process and add staff.</description>
-</item>
-<item>
-<title>OpenAI research chief halted AI work on cryptography, cites internet risk</title>
-<link>https://www.aitoolbox.hk/news/2026-12-01-openai-research-chief-halted-ai-work-on-cryptography-cites-i/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-01-openai-research-chief-halted-ai-work-on-cryptography-cites-i/</guid>
-<pubDate>Tue, 01 Dec 2026 18:37:11 +0800</pubDate>
-<description>Unreleased Anthropic Claude models attacked a 14-year-old math problem underlying lattice cryptography, the scheme expected to resist quantum computers. The approach is not practical today, but OpenAI research chief Mark Chen told staff in November to stop applying company AI to cryptography, warning a breakthrough could melt the internet by breaking authentication and encryption.</description>
 </item>
 </channel></rss>
