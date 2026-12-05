@@ -25305,5 +25305,84 @@
     "datePublished": "2026-12-04",
     "dateModified": "2026-12-04",
     "published": true
+  },
+  {
+    "name": "Hotjar",
+    "slug": "hotjar",
+    "color": "#FF3C41",
+    "description": "Behavior analytics - heatmaps, session replays, surveys - now sold through Contentsquare. The friction evidence it produces is what store owners pay $800-2,500 for in a UX audit.",
+    "category": "Market Research",
+    "rating": "4.3",
+    "visits": "Used on 1.3M+ websites per the vendor. Long the default behavior-analytics purchase for Shopify stores, SaaS landing pages and agency client work; post-merger, accounts and billing run through the Contentsquare platform.",
+    "badge": {
+      "type": "recommend",
+      "text": "RECOMMENDED"
+    },
+    "url": "https://www.hotjar.com/",
+    "price": "Free · Growth from $39/mo annual",
+    "pricing_details": "Verified from hotjar.com/pricing (redirects to Contentsquare pricing, Dec 2026) and cross-checked against Userpilot's Oct 2026 breakdown. Hotjar now sells through Contentsquare's three product lines: Experience Analytics, Voice of Customer and Product Analytics. Experience Analytics: Free $0 forever (up to 200k monthly sessions, 1 month data access, 1 project, replays/heatmaps/funnels, basic surveys, error & performance monitoring, MCP up to 300 tool calls/mo); Growth $49-$739/mo monthly by session tier (7k to 10M sessions, higher tiers quoted), about 20% less on annual (from ~$39/mo annual at the lowest tier; pricing page may display EUR, ~EUR39/49 equivalents), 13 months data access, 3 projects, zone-based heatmaps, journey analysis, Sense AI chat, replay & heatmap summaries, Sense Analyst lite (beta); Pro and Enterprise custom. Voice of Customer: Free $0 (100 responses/mo, 3 surveys/widgets, AI survey generator + AI summary); Growth $99-$1,479/mo monthly (500-100k responses, unlimited surveys, advanced targeting, branding); Pro custom. Product Analytics: quote-only at every tier. Annual billing saves 20%; buying two paid Growth products takes 10% off the cheaper one; 15-day Growth trial without payment info. Free/Growth usage stops at tier limits instead of billing overages; session tiers do not inherit the Free plan's 200k headroom; replay capture is throttled on higher tiers (e.g. ~15% capture reported at 100k sessions). Third-party (Vendr) benchmarks put typical enterprise contracts at $30k-$80k/yr, mid-market $80k-$200k/yr, with renewals capped at the greater of 3% or CPI.",
+    "pros": [
+      "The free tier is a real tool, not a demo: 200k sessions a month with heatmaps, replays, funnels, surveys and error monitoring, no card required. Only Microsoft Clarity competes at that volume, and it has no survey capability.",
+      "Three-click install on Shopify, WordPress, Wix or via Google Tag Manager. A client-facing demo takes minutes, which matters more than feature depth when the buyer is a store owner who cannot read a dev console.",
+      "AI survey generation and AI summary reports ship even on the Voice of Customer free tier - raw feedback becomes a presentable one-pager, and presenting is what you are actually billing for in audit work.",
+      "Collection stops at tier limits instead of billing surprise overages. A client site that goes viral cannot turn into an invoice dispute, which agencies care about more than they admit.",
+      "MCP access on the free tier (up to 300 tool calls/mo) lets you query behavior data from an LLM client - unusual at $0 and occasionally replaces a manual export-and-pivot session."
+    ],
+    "cons": [
+      "The Contentsquare merger made pricing worse, not better: three product lines, separate billing, geo-dependent currency, and a Growth 'from' number that differs between the calculator and the comparison table. Budgeting now takes an afternoon.",
+      "Session tiers do not carry over. Moving from Free (200k sessions) to the cheapest Growth tier (7k sessions) means paying to lose headroom unless you deliberately buy a tier that matches your traffic.",
+      "Replay capture is throttled on higher tiers - a 100k-session Growth site may only store roughly 15% of sessions as recordings. You buy sessions; you get a fraction as video.",
+      "When a survey exhausts the account-level response pool it silently stops displaying. Discovering that mid-campaign, from the client, is a bad way to learn the billing model.",
+      "Product Analytics is quote-only at every tier and enterprise deals commonly land at $30k-$80k/yr (Vendr data). The friendly '$39/mo' headline only holds for small sites; the top of the market is a different product entirely."
+    ],
+    "faq": [
+      {
+        "question": "Is Hotjar still Hotjar after the Contentsquare merger?",
+        "answer": "The product you install is unchanged - heatmaps, replays, surveys still work the same. What moved is the commercial layer: new signups, pricing, billing and contracts run through Contentsquare's three product lines (Experience Analytics, Voice of Customer, Product Analytics), each with its own plans. Existing accounts continue working, but expect the billing relationship and renewal conversations to be with Contentsquare."
+      },
+      {
+        "question": "Is the free plan enough for a production site?",
+        "answer": "For traffic, yes - 200,000 sessions a month covers most small and mid-size stores. The real limits are structural: one month of data retention (no trend comparisons across months), one project, and a thin Voice of Customer allowance (100 responses/month across three surveys). If you need month-over-month behavior trends or serious survey volume, that is Growth territory, so pick your session tier against real traffic, not the headline."
+      },
+      {
+        "question": "Can I make money offering Hotjar services?",
+        "answer": "Yes - it is one of the best service wedges among analytics tools precisely because the setup is trivial and the interpretation is not. A one-off UX/conversion audit built on heatmaps, replays and a survey sells for $800-$2,500; monthly CRO retainers with replay review and test recommendations run $1,000-$3,000/mo and renew well. Shopify and WooCommerce store owners are the warmest market. Pair findings with a proper event trail (PostHog or GA4) and you sell answers instead of screenshots."
+      }
+    ],
+    "features": [
+      "Heatmaps (click, move, scroll) with zone-based views on Growth plans",
+      "Session replays with AI summaries; capture rates throttled by tier",
+      "Funnels and journey analysis; impact quantification and 13-month data access on Growth",
+      "On-site surveys and feedback widgets with AI survey generator and AI summary reports",
+      "Sense AI chat: ask plain-language questions of your behavior data (Growth)",
+      "Error and performance monitoring bundled into Experience Analytics",
+      "MCP connector on the free tier (up to 300 tool calls/month) for LLM access to your data",
+      "Integrations with GA4, Slack, HubSpot, Zapier and Google Tag Manager",
+      "15-day Growth trial without payment info; annual billing saves 20%"
+    ],
+    "tags": [
+      {
+        "text": "Heatmaps"
+      },
+      {
+        "text": "Session Replay"
+      },
+      {
+        "text": "Voice of Customer"
+      },
+      {
+        "text": "CRO"
+      }
+    ],
+    "related": [
+      "posthog",
+      "gummysearch",
+      "brandwatch"
+    ],
+    "platform": "Browser snippet - one script tag or Google Tag Manager, no install. One-click apps for Shopify, WordPress, Wix and Squarespace. Integrations with GA4, Slack, HubSpot and Zapier. MCP connection for LLM clients. Web app, no desktop client.",
+    "published": true,
+    "created_date": "2026-12-05",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05"
   }
 ]
