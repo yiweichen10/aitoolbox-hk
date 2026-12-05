@@ -1,0 +1,82 @@
+[
+ {
+  "id": "20261206-001",
+  "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+  "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "published_at": "2026-12-06T04:22:40+08:00",
+  "commentary": ""
+ },
+ {
+  "id": "20261206-002",
+  "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+  "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret. The article OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade appeared first on The Decoder .",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+  "published_at": "2026-12-06T04:04:56+08:00",
+  "commentary": ""
+ },
+ {
+  "id": "20261206-003",
+  "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+  "summary": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The post Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework appeared first on MarkTechPost .",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+  "published_at": "2026-12-05T23:18:20+08:00",
+  "commentary": ""
+ },
+ {
+  "id": "20261206-004",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+  "category": "models",
+  "source": "OpenAI Blog (RSS)",
+  "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "published_at": "2026-12-05T17:00:00+08:00",
+  "commentary": ""
+ },
+ {
+  "id": "20261206-005",
+  "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+  "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+  "category": "research",
+  "source": "Ars Technica AI (RSS)",
+  "source_url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+  "published_at": "2026-12-05T04:37:49+08:00",
+  "commentary": ""
+ },
+ {
+  "id": "20261206-006",
+  "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+  "summary": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January. The post Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model appeared first on MarkTechPost .",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+  "published_at": "2026-12-05T00:37:31+08:00",
+  "commentary": ""
+ },
+ {
+  "id": "20261206-007",
+  "title": "Expanding AI access for California’s public servants",
+  "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+  "category": "models",
+  "source": "OpenAI Blog (RSS)",
+  "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+  "published_at": "2026-12-05T00:00:00+08:00",
+  "commentary": ""
+ },
+ {
+  "id": "20261206-008",
+  "title": "Rethinking governance for AI at scale",
+  "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
+  "category": "industry",
+  "source": "MIT Tech Review AI (RSS)",
+  "source_url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+  "published_at": "2026-12-03T22:00:00+08:00",
+  "commentary": ""
+ }
+]

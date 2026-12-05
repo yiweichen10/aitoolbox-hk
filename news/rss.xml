@@ -3,7 +3,42 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Sat, 05 Dec 2026 12:05:16 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 22:52:46 GMT</lastBuildDate>
+<item>
+<title>Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework</title>
+<link>https://www.aitoolbox.hk/news/2026-12-06-sakana-ai-introduces-hilbnets-a-unified-geometric-deep-learn/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-sakana-ai-introduces-hilbnets-a-unified-geometric-deep-learn/</guid>
+<pubDate>Sat, 05 Dec 2026 23:18:20 +0800</pubDate>
+<description>Sakana AI and four universities released HilbNets, a NeurIPS 2026 Spotlight framework where each point carries an entire function, making graph convolutional, sheaf and gauge networks special cases. Tested models span 5,756 to 190,268 parameters. On METR-LA traffic forecasting, learned alignment cut 60-minute MAE by 14.5% versus a frozen variant, reaching 3.938; on PEMS-BAY the cut was 10.8%. Code is open source under the MIT license.</description>
+</item>
+<item>
+<title>OpenAI and Anthropic confirm AI models found encryption flaws, set 2027 migration deadline</title>
+<link>https://www.aitoolbox.hk/news/2026-12-06-openai-and-anthropic-confirm-ai-models-found-encryption-flaw/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-openai-and-anthropic-confirm-ai-models-found-encryption-flaw/</guid>
+<pubDate>Sat, 05 Dec 2026 17:00:00 +0800</pubDate>
+<description>OpenAI and Anthropic said researchers testing unreleased models separately found weaknesses in the underlying math of some internet cryptography, which they said pose no immediate threat and do not affect NIST post-quantum standards. The two labs are pulling their own systems' migration to those standards forward to the first half of 2027, with critical systems switching earlier, and are restricting access to the findings while withholding their methods.</description>
+</item>
+<item>
+<title>Robo-soldier startup imploding after co-founder firing, missed payrolls</title>
+<link>https://www.aitoolbox.hk/news/2026-12-06-robo-soldier-startup-imploding-after-co-founder-firing-misse/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-robo-soldier-startup-imploding-after-co-founder-firing-misse/</guid>
+<pubDate>Sat, 05 Dec 2026 04:37:49 +0800</pubDate>
+<description>Foundation Future Industries, a Los Angeles robotics startup backed by Eric Trump that says it builds robo-soldiers, missed payrolls after a cash crunch. CEO Sankaet Pathak fired co-founder Mike LeBlanc and four others on November 25, after LeBlanc sought repayment of a company loan used to buy a $4.6 million home. LeBlanc filed a wrongful-termination suit on December 3, calling Pathak a serial fraudster.</description>
+</item>
+<item>
+<title>Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model</title>
+<link>https://www.aitoolbox.hk/news/2026-12-06-mistral-ai-releases-crashtral-a-1-5b-crash-simulation-founda/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-mistral-ai-releases-crashtral-a-1-5b-crash-simulation-founda/</guid>
+<pubDate>Sat, 05 Dec 2026 00:37:31 +0800</pubDate>
+<description>Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain from a finite-element mesh. Trained on 55,049 simulations of ten vehicles, it needs 6.8x to 27x fewer solver runs to fine-tune on new vehicles than training from scratch, and reached 0.56 g mean absolute error on occupant load across 128 held-out crashes. Open weights arrive on Hugging Face in January.</description>
+</item>
+<item>
+<title>OpenAI expands ChatGPT Enterprise access for California's public servants</title>
+<link>https://www.aitoolbox.hk/news/2026-12-06-openai-expands-chatgpt-enterprise-access-for-california-s-pu/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-openai-expands-chatgpt-enterprise-access-for-california-s-pu/</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+<description>OpenAI signed a statewide agreement with California giving state and local agencies access to ChatGPT Enterprise with no monthly platform fee per user and a 50% discount on usage, with no minimum seat count or spending commitment. The deal covers public servants serving nearly 40 million residents and builds on OpenAI's OneGov 2.0 initiative; agencies can request quotes and join a December 10 webinar.</description>
+</item>
 <item>
 <title>OpenAI denies Shkreli claim of a P=BQP proof that would break RSA and Bitcoin encryption</title>
 <link>https://www.aitoolbox.hk/news/2026-12-05-openai-denies-shkreli-claim-of-a-p-bqp-proof-that-would-brea/</link>
@@ -178,40 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-02-prior-labs-releases-tabpfn-4-with-10m-row-tabular-context/</guid>
 <pubDate>Wed, 02 Dec 2026 16:38:21 +0800</pubDate>
 <description>Prior Labs released TabPFN-4, a tabular foundation model that takes up to 10 million rows as context in a single forward pass without per-dataset training, ten times the 1M-row ceiling of TabPFN-3.5. It ranks first on BeyondArena tables above 100,000 rows at 1,560 Elo. The model is live through the Prior Labs API, with open weights planned for 2027.</description>
-</item>
-<item>
-<title>Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response</title>
-<link>https://www.aitoolbox.hk/news/2026-12-02-google-deepmind-releases-cellgemma-an-open-model-for-cell-dr/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-02-google-deepmind-releases-cellgemma-an-open-model-for-cell-dr/</guid>
-<pubDate>Wed, 02 Dec 2026 14:54:35 +0800</pubDate>
-<description>Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. Trained on more than 564 million cell states, it beats a mean-shift baseline on all 32 held-out splits and needs about 18 GB of VRAM in bf16 on a single workstation GPU.</description>
-</item>
-<item>
-<title>Google lets users block AI training without disabling search history</title>
-<link>https://www.aitoolbox.hk/news/2026-12-02-google-lets-users-block-ai-training-without-disabling-search/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-02-google-lets-users-block-ai-training-without-disabling-search/</guid>
-<pubDate>Wed, 02 Dec 2026 06:15:33 +0800</pubDate>
-<description>Google is rolling out a setting that lets users keep Search Services History on while excluding future Search, Maps and Shopping activity from generative AI training, reversing an earlier policy that required switching history off across its services. The option arrives on the Search Services History page in the coming months, with autocomplete and past searches still available.</description>
-</item>
-<item>
-<title>Nvidia unveils Kyber Galaxy space computer co-designed with SpaceX</title>
-<link>https://www.aitoolbox.hk/news/2026-12-02-nvidia-unveils-kyber-galaxy-space-computer-co-designed-with-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-02-nvidia-unveils-kyber-galaxy-space-computer-co-designed-with-/</guid>
-<pubDate>Wed, 02 Dec 2026 05:31:12 +0800</pubDate>
-<description>Nvidia announced Kyber Galaxy, a radiation-shielded computer co-designed with SpaceX that packs 72 Vera Rubin GPUs and 36 Vera CPUs into a rack drawing about 220kW. The chips in one unit cost roughly $4 million versus $7.8 million for a terrestrial NVL72; TechCrunch estimates annual chip spending near $19 billion if SpaceX reaches 1 GW of deployed compute per year. Nvidia targets customer availability in 2027.</description>
-</item>
-<item>
-<title>Mistral open-sources Clipstral, a 1.24B multimodal embedding model</title>
-<link>https://www.aitoolbox.hk/news/2026-12-02-mistral-open-sources-clipstral-a-1-24b-multimodal-embedding-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-02-mistral-open-sources-clipstral-a-1-24b-multimodal-embedding-/</guid>
-<pubDate>Wed, 02 Dec 2026 05:12:55 +0800</pubDate>
-<description>Mistral released Mistral Multimodal Embed (Clipstral), a 1.24-billion-parameter open model mapping text, images and video into one vector space. Across 37 benchmarks against 14 open models, only Qwen3-VL-Embedding, which is 8B, scored higher on retrieval; Mistral reports English-level results in 35 additional languages. Weights and code are Apache 2.0 on Hugging Face, and the model runs on a single H100 or H200.</description>
-</item>
-<item>
-<title>Google DeepMind adds dataset curation and citation checks to Antigravity</title>
-<link>https://www.aitoolbox.hk/news/2026-12-02-google-deepmind-adds-dataset-curation-and-citation-checks-to/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-02-google-deepmind-adds-dataset-curation-and-citation-checks-to/</guid>
-<pubDate>Wed, 02 Dec 2026 00:58:29 +0800</pubDate>
-<description>Google DeepMind made Dataset Curator and Citation Checker available in Antigravity, extracting data from papers, figures and supplements while checking whether citations support in-text claims. Across 12 benchmarks and 1,036 papers, Gemini 4 Carbon scored 0.65 F1 at about $1.05 per paper; on 969 references, the citation checker reached 90.2% precision and 70.1% recall.</description>
 </item>
 </channel></rss>

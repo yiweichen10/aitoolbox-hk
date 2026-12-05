@@ -1,0 +1,52 @@
+[
+  {
+    "id": "20261206-001",
+    "title": "OpenAI and Anthropic confirm AI models found encryption flaws, set 2027 migration deadline",
+    "summary": "OpenAI and Anthropic said researchers testing unreleased models separately found weaknesses in the underlying math of some internet cryptography, which they said pose no immediate threat and do not affect NIST post-quantum standards. The two labs are pulling their own systems' migration to those standards forward to the first half of 2027, with critical systems switching earlier, and are restricting access to the findings while withholding their methods.",
+    "category": "models",
+    "source": "OpenAI Blog (RSS)",
+    "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "published_at": "2026-12-05T17:00:00+08:00",
+    "commentary": "The new information is not the discovery itself but the timeline: moving migration from several years out to the first half of 2027 gives security teams a concrete planning horizon, and the admission that the weaknesses sit in long-standing math reframes this as an AI-accelerated audit rather than a broken cipher. Restricting the findings while citing Goldwasser's warning that secrecy will not stop adversaries is a deliberate middle path: publish the urgency, withhold the method. For defenders, generic post-quantum migration advice now carries a named deadline from the labs themselves."
+  },
+  {
+    "id": "20261206-002",
+    "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+    "summary": "Sakana AI and four universities released HilbNets, a NeurIPS 2026 Spotlight framework where each point carries an entire function, making graph convolutional, sheaf and gauge networks special cases. Tested models span 5,756 to 190,268 parameters. On METR-LA traffic forecasting, learned alignment cut 60-minute MAE by 14.5% versus a frozen variant, reaching 3.938; on PEMS-BAY the cut was 10.8%. Code is open source under the MIT license.",
+    "category": "research",
+    "source": "MarkTechPost (RSS)",
+    "source_url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+    "published_at": "2026-12-05T23:18:20+08:00",
+    "commentary": "HilbNets matters less as a model than as a consolidation: folding GCNs, sheaf and gauge networks into one bundle framework with convergence proofs gives researchers a shared language instead of per-domain convolution theories. The 14.5% gain over frozen alignment is real but comes with a caveat the paper states plainly: a far larger STAEformer still wins on METR-LA. The more interesting claim is train-on-one-sampling, deploy-on-another, which could cut data preparation for sensor networks. The MIT-licensed code makes the framework cheap to test, even if the transformer extension remains speculation."
+  },
+  {
+    "id": "20261206-003",
+    "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+    "summary": "Foundation Future Industries, a Los Angeles robotics startup backed by Eric Trump that says it builds robo-soldiers, missed payrolls after a cash crunch. CEO Sankaet Pathak fired co-founder Mike LeBlanc and four others on November 25, after LeBlanc sought repayment of a company loan used to buy a $4.6 million home. LeBlanc filed a wrongful-termination suit on December 3, calling Pathak a serial fraudster.",
+    "category": "research",
+    "source": "Ars Technica AI (RSS)",
+    "source_url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+    "published_at": "2026-12-05T04:37:49+08:00",
+    "commentary": "The substantive signal here is governance, not robotics: a company pitching hardware for the battlefield is dealing with allegations that a CEO-used company loan bought a $4.6 million home while employees went unpaid. That combination raises questions for any investor or agency counting on the startup's defense ambitions. The wrongful-termination suit may be ordinary litigation, but the timing, firing the co-founder days after he asked for loan documentation, suggests internal controls were the real fault line. For humanoid robotics, it is a reminder that military-facing claims raise the stakes for sloppy financial governance."
+  },
+  {
+    "id": "20261206-004",
+    "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+    "summary": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain from a finite-element mesh. Trained on 55,049 simulations of ten vehicles, it needs 6.8x to 27x fewer solver runs to fine-tune on new vehicles than training from scratch, and reached 0.56 g mean absolute error on occupant load across 128 held-out crashes. Open weights arrive on Hugging Face in January.",
+    "category": "research",
+    "source": "MarkTechPost (RSS)",
+    "source_url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+    "published_at": "2026-12-05T00:37:31+08:00",
+    "commentary": "The number that matters is not 1.5B parameters but the 6.8x-to-27x reduction in solver runs: crash simulation is dominated by expensive finite-element solves, so a foundation model that transfers across vehicles changes the economics of CAE work, where each new car previously meant thousands of fresh runs. The zero-shot gap on an unseen pickup, 106.2 mm versus 16.9 mm after 100 fine-tuning simulations, shows the transfer is real but incomplete. With open weights promised, smaller CAE teams can test it without a solver fleet, though the January release and unverified cross-vehicle claims still warrant caution."
+  },
+  {
+    "id": "20261206-005",
+    "title": "OpenAI expands ChatGPT Enterprise access for California's public servants",
+    "summary": "OpenAI signed a statewide agreement with California giving state and local agencies access to ChatGPT Enterprise with no monthly platform fee per user and a 50% discount on usage, with no minimum seat count or spending commitment. The deal covers public servants serving nearly 40 million residents and builds on OpenAI's OneGov 2.0 initiative; agencies can request quotes and join a December 10 webinar.",
+    "category": "models",
+    "source": "OpenAI Blog (RSS)",
+    "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+    "published_at": "2026-12-05T00:00:00+08:00",
+    "commentary": "The pricing structure is the story: removing the per-user platform fee and minimum seat commitment lets a rural county or small city start with one narrow use case, which is how public-sector AI pilots actually get off the ground. The 50% usage discount is meaningful but still a usage bill, so the agreement lowers the entry bar rather than eliminating cost. Framing it through OneGov 2.0 also signals OpenAI is standardizing state-level terms instead of negotiating agency by agency. For vendors watching, the benchmark to beat is no longer just a discount but the absence of a seat floor."
+  }
+]
