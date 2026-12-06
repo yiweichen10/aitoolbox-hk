@@ -25384,5 +25384,88 @@
     "created_date": "2026-12-05",
     "datePublished": "2026-12-05",
     "dateModified": "2026-12-05"
+  },
+  {
+    "name": "Amplitude",
+    "slug": "amplitude",
+    "url": "https://amplitude.com/",
+    "category": "AI Development",
+    "color": "#1E61F0",
+    "description": "Behavioral product analytics with a genuinely free 2M events/month tier - and the first analytics SKU built to trace what users do inside your AI features.",
+    "rating": "4.5",
+    "visits": "One of the longest-standing product analytics platforms, used by product teams from seed-stage startups to public companies. Its behavioral cohort and retention charts remain the reference implementation in this category.",
+    "badge": {
+      "type": "recommend",
+      "text": "RECOMMENDED"
+    },
+    "price": "Free 2M events/mo · Plus usage-based",
+    "pricing_details": "Verified from amplitude.com/pricing (Dec 2026), new event-based structure. Free: $0 forever, 2M events/mo, no card, includes Product Analytics, Agent Analytics (5K agent sessions/mo), 10K session replays/mo, unlimited team members, Amplitude AI, AI Agents and MCP access; limits: 1-year data retention, 1 active experiment, 10 saved charts per org, community support only. Plus: starts at $0 (first 2M events/mo free, card required), scales to 70M events/mo with a 700K MTU ceiling; custom events and formulas, 20 behavioral cohorts, heatmaps, alerts, 2-year retention, online support; overage billed per event through the in-page bill estimator (rate not published; observed range roughly $49-300/mo at 5M events depending on MTU interaction). Growth: custom event-based pricing - SSO, unlimited retention, 20K replays/mo, 2-business-day SLA, conversion drivers, saved metrics. Enterprise: custom - RBAC, unlimited projects per portfolio, 50K replays/mo, 1-day SLA, data access controls. Startup program: teams with under $10M funding and fewer than 20 employees get one free Growth-plan year. Replay AI summaries, targeted capture, extra experiments/guides and extended retention are paid add-ons.",
+    "pros": [
+      "The free tier is the most generous in the category: 2M events/month forever with no card, unlimited team members, and the whole AI stack included - roughly double PostHog's free event allowance, and it covers Agent Analytics, which no competitor ships at all.",
+      "Behavioral depth is still the benchmark. Cohort retention, 'which actions predict revenue' paths, and side-by-side segment comparison are the questions Amplitude was built for, and the answers come out faster and cleaner than from any general-purpose warehouse query I have run.",
+      "Agent Analytics answers a brand-new problem: tracing what users actually do inside your AI features, with topic clustering, semantic filtering and custom LLM evaluators, starting at 5K agent sessions/month on the free tier.",
+      "Unlimited seats on every plan including Free. The old per-user analytics pricing that punished you for inviting a teammate to a dashboard is gone.",
+      "The startup program (one free Growth year under $10M funding / 20 employees), EU data residency on every plan, and RBAC plus SCIM on Enterprise make procurement short for funded teams."
+    ],
+    "cons": [
+      "Plus hides its overage rate behind an in-page estimator, and the plan caps both 70M events and 700K MTUs - your bill follows whichever your product outgrows first. A consumer app at 800K monthly users gets pushed to quote-only Growth even at modest event volume.",
+      "The free tier's fine print adds up: 1-year data retention means cohort trends older than a year are unrecoverable, you get 1 active experiment, 10 saved charts per org, and community-only support.",
+      "Amplitude rewards disciplined instrumentation. If nobody owns a tracking plan, event naming rots within months and all that analytical depth turns into dashboard junk - Heap's autocapture exists precisely for teams that will not do this work.",
+      "Replay and experimentation depth is gated: 10K replays/month on Free, and AI replay summaries, targeted capture and extra experiments are paid add-ons stacked on top of Plus usage billing.",
+      "For anonymous, content-heavy traffic the event model wastes money - a publishing site belongs in GA4 plus a session-replay tool, not in a product analytics platform."
+    ],
+    "faq": [
+      {
+        "question": "Is the Amplitude free plan actually usable in production?",
+        "answer": "Yes. 2M events/month is permanent, no credit card, unlimited team members, and it includes the full AI stack plus Agent Analytics. The catches are structural: 1-year data retention, 1 active experiment, 10 saved charts per org and community-only support. A product under roughly 50K monthly active users with sane event design stays inside 2M events comfortably - most seed-stage clients I work with never leave this tier."
+      },
+      {
+        "question": "What does it cost once we pass the free 2M events?",
+        "answer": "Plus starts at $0 for the first 2M events each month, then bills per event through Amplitude's in-page estimator - the per-event rate is not published, and the range I have seen lands around $49-300/mo at 5M events depending on how the 700K MTU ceiling interacts with your volume. Remember both caps apply: outgrow 700K monthly tracked users and you are in quote-only Growth territory regardless of events. Set a billing estimate in the dashboard before launch so nothing surprises you."
+      },
+      {
+        "question": "Amplitude or PostHog for an early-stage startup?",
+        "answer": "PostHog if billing transparency and the all-in-one bundle (replays, flags, surveys, error tracking under one SDK) matter more than depth. Amplitude if your core questions are cohort-heavy - retention curves and which actions predict revenue - where its charts are still the best in the category, and you get double the free events plus Agent Analytics. Either way, first check Amplitude's startup program: under $10M funding and fewer than 20 employees gets you a free Growth-plan year, which beats both tools' free tiers outright."
+      },
+      {
+        "question": "Can I make money offering Amplitude services?",
+        "answer": "Yes, and the market is less crowded than GA4 consulting. A clean implementation - event taxonomy, instrumentation, a founder dashboard and one retention model - sells as a $1,500-5,000 fixed project. One-off retention and cohort audits run $800-2,500, and monthly insight retainers ($300-800/mo) renew well because founders ask 'why did activation drop' every month. Two growing niches: migrations off Mixpanel or GA4 ($1,000-3,000), and Agent Analytics setups for teams shipping AI features who have no visibility into those conversations yet."
+      }
+    ],
+    "features": [
+      "Product analytics with funnels, paths, retention and behavioral cohorts; 2M events/mo free forever",
+      "Agent Analytics: session traces, topic clustering and LLM evaluators for AI features (5K agent sessions/mo free)",
+      "Amplitude AI: natural-language querying and automated insight detection across your behavioral data",
+      "AI Agents and MCP access on every plan, so coding agents can query your product data directly",
+      "Feature experimentation: unlimited flags, 1 active A/B experiment on Free, A/B/n and bandits on Growth",
+      "Session replay with data masking; 10K sessions/mo free, AI summaries as a paid add-on",
+      "Guides and Surveys with cohort targeting; 1 active guide on Free",
+      "AI Feedback: 2,000 feedback records/mo with daily analysis of public and uploaded sources",
+      "Data tools: autocapture, retroactive transformation, AI Data Assistant, EU data center option"
+    ],
+    "tags": [
+      {
+        "text": "Product Analytics"
+      },
+      {
+        "text": "Behavioral Cohorts"
+      },
+      {
+        "text": "Agent Analytics"
+      },
+      {
+        "text": "AI Insights"
+      }
+    ],
+    "related": [
+      "posthog",
+      "hotjar"
+    ],
+    "platform": "Web app (browser, no install). SDKs for JavaScript/TypeScript, React Native, Python, Node, Java, Kotlin and Swift, plus 40+ data integrations and an MCP server for AI agent access.",
+    "published": true,
+    "created_date": "2026-12-06",
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06",
+    "content": "I have kept Amplitude in the stack for three client products over the past two years, and the 2026 pricing rewrite is the most interesting thing to happen to this tool since behavioral cohorts. If you still know it by its old reputation - the expensive enterprise analytics platform - that reputation is out of date. The free tier is now the most generous in the category, and the new Agent Analytics product quietly solves a problem every AI feature team currently has.\n\n## What Amplitude actually does\n\nAmplitude is a product analytics platform. You instrument events (with autocapture as a backstop), and it answers questions about people, not pageviews: do users who complete onboarding step 3 retain twice as well? Which actions predict a paying customer? Where does the activation funnel bend? That distinction matters. GA4 tells you which pages got traffic; Amplitude tells you which user behavior makes you money. It has owned the cohort-and-retention question for a decade, and the charts are still the reference implementation - cleaner than anything I have built by hand in a warehouse, faster than any SQL loop.\n\nThe genuinely new piece is Agent Analytics. If you ship an LLM feature, Amplitude captures the agent sessions, clusters what users ask about, filters semantically, and lets you run custom LLM evaluators against real conversations - 5,000 agent sessions/month on the free tier. Most teams building AI features have zero structured visibility into what users actually do inside them. This is the first analytics SKU I have seen built for that question, and it is why the tool earns a slot in a 2026 stack even if you ignore the rest.\n\n## Pricing, verified December 2026\n\nAmplitude rebuilt its pricing in 2026 around events instead of the old monthly-tracked-user tiers:\n\n- **Free** - $0 forever, 2M events/month, no credit card. Includes Product Analytics, Agent Analytics, 10K session replays, unlimited team members, Amplitude AI and AI Agents with MCP access. The fine print: 1-year data retention, 1 active experiment, 10 saved charts per org, community support only.\n- **Plus** - starts at $0 (first 2M events free, card required), scales to 70M events/month with a 700K MTU ceiling. Adds custom events and formulas, 20 behavioral cohorts, heatmaps, alerts and 2-year retention.\n- **Growth / Enterprise** - custom, event-based pricing. SSO, unlimited retention, larger replay allowances, proper SLAs, RBAC on Enterprise.\n\nThe number the pricing page does not print is the per-event overage rate. Plus billing runs through an in-page estimator, and real-world bills I have seen land around $49-300/mo at 5M events depending on how the MTU ceiling interacts with volume. The structural detail that bites: Plus caps both events (70M) and MTUs (700K), and your bill follows whichever your product outgrows first. A consumer app with 800K monthly users has outgrown Plus even at 3M events - that becomes a quote-only Growth conversation.\n\nWorth knowing: startups with under $10M in funding and fewer than 20 employees get one free year of the Growth plan. It is a real program rather than a trial, and I have walked two seed-stage clients through the application.\n\n## The AI layer, honestly\n\nAmplitude AI does natural-language querying and automated insight detection - ask 'which segments churned fastest after pricing change' and it builds the analysis. The AI Data Assistant helps with taxonomy cleanup, which is the chore that actually kills most analytics installs. What it will not do is decide what to build. The AI accelerates the asking and the interpreting; the judgment stays with your team. The sleeper feature is MCP access on every plan including Free: point a coding agent at your Amplitude data and it can pull cohort answers straight into your workflow without a dashboard in sight.\n\n## Amplitude vs PostHog, the question I actually get\n\nI compared all four major tools in detail in [our product analytics guide](/articles/best-ai-product-analytics-tools-2026-amplitude-vs-mixpanel-vs-posthog-vs-heap/), but the short version: [PostHog](/tools/posthog/) wins on billing transparency, bundle breadth and a per-event rate published to the fourth decimal. Amplitude wins on behavioral depth, double the free events, and Agent Analytics, which PostHog does not offer as a distinct product. Pick PostHog if you are engineering-led and hate quote walls; pick Amplitude if retention curves are your core deliverable. For pure heatmaps and rage-click replays without the cohort math, [Hotjar](/tools/hotjar/) is the lighter tool.\n\n## How people make money with it\n\nThe services market around Amplitude is less crowded than GA4 consulting and pays better per project. A clean implementation - event taxonomy, instrumentation, a founder dashboard and one working retention model - sells as a $1,500-5,000 fixed project. One-off retention and cohort audits run $800-2,500 and are easy to scope from a single dashboard review. Monthly insight retainers ($300-800/mo) renew well because founders ask 'why did activation drop' every month and never want to write the query themselves. Two growing niches: migrations off Mixpanel or GA4 at $1,000-3,000, and Agent Analytics setups for teams shipping AI features who currently have no idea what users do inside their chatbot. If you can read a retention chart and write an instrumentation plan, this tool is billable from day one.\n\n## Who should skip it\n\nIf your site is a publishing business living on anonymous traffic, product analytics is the wrong category - GA4 plus a session tool costs less and fits the questions. If nobody on the team will maintain a tracking plan, Amplitude's depth turns into dashboard junk within two quarters; buy Heap's autocapture at its premium or run PostHog instead. And if you need every cost in writing before signing anything, Plus's unpublished overage rate and the quote-only Growth tier will grind on you - PostHog's published per-event math is the honest alternative."
   }
 ]
