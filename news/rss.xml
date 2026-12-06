@@ -3,7 +3,28 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Sun, 06 Dec 2026 02:55:50 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 12:04:58 GMT</lastBuildDate>
+<item>
+<title>Pangram CEO says detector identifies just 65% of mixed human AI texts</title>
+<link>https://www.aitoolbox.hk/news/2026-12-06-pangram-ceo-says-detector-identifies-just-65-of-mixed-human-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-pangram-ceo-says-detector-identifies-just-65-of-mixed-human-/</guid>
+<pubDate>Sun, 06 Dec 2026 19:44:43 +0800</pubDate>
+<description>Pangram CEO Max Spero says users overtrust the detector: its false-positive rate on fully human writing is one in 10,000, but in company tests it labeled only 65.17 percent of mixed human-AI texts as mixed. Nearly 28 percent were called human and about 7 percent fully AI-generated; alternating human and AI sentences were classified correctly at just 75 percent of tokens.</description>
+</item>
+<item>
+<title>Stanford researchers find 12 language models share a reusable factual space</title>
+<link>https://www.aitoolbox.hk/news/2026-12-06-stanford-researchers-find-12-language-models-share-a-reusabl/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-stanford-researchers-find-12-language-models-share-a-reusabl/</guid>
+<pubDate>Sun, 06 Dec 2026 19:10:17 +0800</pubDate>
+<description>Stanford researchers transferred internal signals between 12 language models from eight families, spanning 1.5B to 27B parameters, without retraining. A closed-form rotation and one scale let a donor model's key replace the recipient's, recovering 18 percent of facts the recipient stored but failed to recall. Chained rotations retained 99 percent of a direct map's accuracy, pointing to a shared lower-dimensional factual space.</description>
+</item>
+<item>
+<title>Amazon releases Chronos-3 time series models with 32K context and text steering</title>
+<link>https://www.aitoolbox.hk/news/2026-12-06-amazon-releases-chronos-3-time-series-models-with-32k-contex/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-amazon-releases-chronos-3-time-series-models-with-32k-contex/</guid>
+<pubDate>Sun, 06 Dec 2026 12:15:25 +0800</pubDate>
+<description>Amazon released Chronos-3, an Apache 2.0 time series foundation model family in five sizes from 25M to 1.5B parameters. It forecasts zero-shot with up to 32,768 steps of context, and plain-text notes about holidays or launches can steer predictions through a frozen Qwen3-Embedding-0.6B encoder. Text context cut forecast error about 30 percent on Amazon's fev-text benchmark; the largest model ranked first on fev-bench, GIFT-Eval and TIME.</description>
+</item>
 <item>
 <title>Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework</title>
 <link>https://www.aitoolbox.hk/news/2026-12-06-sakana-ai-introduces-hilbnets-a-unified-geometric-deep-learn/</link>
@@ -192,26 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-03-leave-a-nest-cio-s-agent-flagged-an-outdated-slide-before-a-/</guid>
 <pubDate>Thu, 03 Dec 2026 04:00:00 +0800</pubDate>
 <description>George Yoshida, CIO of Leave a Nest, said his OpenAI dot flagged an outdated slide the day before a November 2026 workshop and suggested replacement text. The dot connects to Slack, Gmail, Google Calendar and Salesforce, and handles usage-limit requests in one Slack thread. Leave a Nest had 44 active dots by November 10.</description>
-</item>
-<item>
-<title>OpenAI report finds business frontier-model requests grew 3.5x</title>
-<link>https://www.aitoolbox.hk/news/2026-12-03-openai-report-finds-business-frontier-model-requests-grew-3-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-03-openai-report-finds-business-frontier-model-requests-grew-3-/</guid>
-<pubDate>Thu, 03 Dec 2026 04:00:00 +0800</pubDate>
-<description>OpenAI Economic Research tracked ChatGPT Business and Enterprise users between April 20 and November 22 and found weekly frontier-model requests per active user rose 3.5x, versus 1.4x for all requests. Engineering and IT staff used reasoning models more than sales or administration. Across 19 departments, GDPval gains correlated with usage growth at 0.34.</description>
-</item>
-<item>
-<title>Google launches Gemini 4 Live with faster responses and proactive video</title>
-<link>https://www.aitoolbox.hk/news/2026-12-03-google-launches-gemini-4-live-with-faster-responses-and-proa/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-03-google-launches-gemini-4-live-with-faster-responses-and-proa/</guid>
-<pubDate>Thu, 03 Dec 2026 03:01:43 +0800</pubDate>
-<description>Google launched Gemini 4 Live, saying it cuts time to first audio to 0.39 seconds from over a second, more than three times faster than Gemini 3.8 Live. A proactive video mode watches a camera or screen feed and alerts users to changes; Aira is testing it for blind and low-vision users. Gemini 4 Live Translate cuts translation wait from over three seconds to under two across 70+ languages.</description>
-</item>
-<item>
-<title>Prior Labs releases TabPFN-4 with 10M-row tabular context</title>
-<link>https://www.aitoolbox.hk/news/2026-12-02-prior-labs-releases-tabpfn-4-with-10m-row-tabular-context/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-02-prior-labs-releases-tabpfn-4-with-10m-row-tabular-context/</guid>
-<pubDate>Wed, 02 Dec 2026 16:38:21 +0800</pubDate>
-<description>Prior Labs released TabPFN-4, a tabular foundation model that takes up to 10 million rows as context in a single forward pass without per-dataset training, ten times the 1M-row ceiling of TabPFN-3.5. It ranks first on BeyondArena tables above 100,000 rows at 1,560 Elo. The model is live through the Prior Labs API, with open weights planned for 2027.</description>
 </item>
 </channel></rss>
