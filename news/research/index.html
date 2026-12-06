@@ -63,7 +63,7 @@
     <main class="news-page news-category-page">
         <div class="news-header">
             <div class="news-header-top">
-                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">34 briefs &middot; Papers, benchmarks and safety findings.</p></div>
+                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">35 briefs &middot; Papers, benchmarks and safety findings.</p></div>
             <div class="news-share">
                 <span>Share</span>
                 <button class="news-share-btn" onclick="copyNewsLink()">Copy link</button>
@@ -74,6 +74,13 @@
             <div class="news-catnav"><a href="/news/models/" class="news-catnav-link">Models</a> <a href="/news/products/" class="news-catnav-link">Products</a> <a href="/news/industry/" class="news-catnav-link">Industry</a> <a href="/news/research/" class="news-catnav-link active">Research</a> </div>
         </div>
         <div class="news-cards">            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-04T13:28:03+08:00">2026-12-07 13:28</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-07-minimax-releases-m4-a-2-74t-parameter-open-weight-moe-model-/">MiniMax releases M4, a 2.74T-parameter open-weight MoE model with a 1M-token context</a></h2>
+                <p class="news-item-summary">MiniMax released M4, a 2.74-trillion-parameter open-weight mixture-of-experts model that activates 66 billion parameters per token and supports a one-million-token context. The model offloads its KV cache to SSDs to reduce hardware demands and costs $0.80 per million input tokens and $3.10 per million output tokens. MiniMax says it leads open-weight rivals on 27 of 30 benchmarks.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>M4 is less a raw scale play than an engineering bet on memory: moving KV cache to SSDs targets the bandwidth wall that makes long contexts expensive on real hardware. At 66 billion active parameters, inference stays far cheaper than the 2.74 trillion total suggests, and the sub-dollar input price undercuts most closed frontier APIs. The 27-of-30 benchmark claim needs a caveat, since MiniMax compared only a handful of open-weight rivals; it says little about parity with the best closed models. For teams priced out of long-context work, that trade-off is worth measuring.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
                 <i class="news-item-dot" style="background:#0f766e"></i>
                 <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-06T12:15:25+08:00">2026-12-06 12:15</time></div>
                 <h2 class="news-item-title"><a href="/news/2026-12-06-amazon-releases-chronos-3-time-series-models-with-32k-contex/">Amazon releases Chronos-3 time series models with 32K context and text steering</a></h2>

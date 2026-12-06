@@ -3,7 +3,42 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Sun, 06 Dec 2026 12:04:58 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 23:34:41 GMT</lastBuildDate>
+<item>
+<title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</title>
+<link>https://www.aitoolbox.hk/news/2026-12-07-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-07-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a/</guid>
+<pubDate>Mon, 07 Dec 2026 05:42:49 +0800</pubDate>
+<description>Vibe-coding startup Anything is shutting down its AI app builder a year after a $100 million valuation and is telling customers to migrate to rival Replit. Users can export their code, databases and resources as a ZIP file, but the company gave no reason for the closure.</description>
+</item>
+<item>
+<title>Apple could build an App Store for AI agents</title>
+<link>https://www.aitoolbox.hk/news/2026-12-07-apple-could-build-an-app-store-for-ai-agents/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-07-apple-could-build-an-app-store-for-ai-agents/</guid>
+<pubDate>Mon, 07 Dec 2026 03:11:59 +0800</pubDate>
+<description>Apple is discussing an App Store for AI agents, according to Bloomberg's Mark Gurman. One idea would automatically install a companion agent when a user downloads an iPhone app, similar to how iMessage extensions work today. The plan fits Apple's push to make Siri a fully agentic chatbot linked to third-party services, though the company has not publicly confirmed it.</description>
+</item>
+<item>
+<title>Less news coverage pushed Claude users to seek more voting guidance</title>
+<link>https://www.aitoolbox.hk/news/2026-12-07-less-news-coverage-pushed-claude-users-to-seek-more-voting-g/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-07-less-news-coverage-pushed-claude-users-to-seek-more-voting-g/</guid>
+<pubDate>Sun, 06 Dec 2026 22:01:43 +0800</pubDate>
+<description>About 10 percent of US conversations on Claude.ai touched politics on Election Day, the highest share Anthropic has seen during a US election. The company examined roughly a million conversations a week and found that people asked for voting guidance more often in less-covered races: 73 percent of judicial-election chats sought help weighing options, versus about 11 percent for Senate races.</description>
+</item>
+<item>
+<title>MiniMax releases M4, a 2.74T-parameter open-weight MoE model with a 1M-token context</title>
+<link>https://www.aitoolbox.hk/news/2026-12-07-minimax-releases-m4-a-2-74t-parameter-open-weight-moe-model-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-07-minimax-releases-m4-a-2-74t-parameter-open-weight-moe-model-/</guid>
+<pubDate>Fri, 04 Dec 2026 13:28:03 +0800</pubDate>
+<description>MiniMax released M4, a 2.74-trillion-parameter open-weight mixture-of-experts model that activates 66 billion parameters per token and supports a one-million-token context. The model offloads its KV cache to SSDs to reduce hardware demands and costs $0.80 per million input tokens and $3.10 per million output tokens. MiniMax says it leads open-weight rivals on 27 of 30 benchmarks.</description>
+</item>
+<item>
+<title>Sierra completes 3 months of work in 2 days with Codex</title>
+<link>https://www.aitoolbox.hk/news/2026-12-07-sierra-completes-3-months-of-work-in-2-days-with-codex/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-07-sierra-completes-3-months-of-work-in-2-days-with-codex/</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+<description>Sierra used OpenAI's Codex to build Pinecone, an internal AI platform for finding answers, preparing meetings and shipping code. The company had an end-to-end cloud agent running in one week, and more than 90 percent of staff used Pinecone within three months. An engineer says Codex rebuilt role-based access control covering 80 permissions in two days, work he estimated would otherwise take three months.</description>
+</item>
 <item>
 <title>Pangram CEO says detector identifies just 65% of mixed human AI texts</title>
 <link>https://www.aitoolbox.hk/news/2026-12-06-pangram-ceo-says-detector-identifies-just-65-of-mixed-human-/</link>
@@ -178,40 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-03-ai2-releases-molmoweb-2-open-visual-web-agents-trained-with-/</guid>
 <pubDate>Thu, 03 Dec 2026 14:50:44 +0800</pubDate>
 <description>Ai2 released MolmoWeb 2, open visual web agents in 4B, 9B and 27B sizes fine-tuned from Qwen3.5, with weights, training data and code under Apache 2.0. The agents read browser screenshots and output the next action without needing a page's DOM. Ai2 reports 94.2% on WebVoyager and 75.3% on Online-Mind2Web for the 27B model, which needs 80 GB of GPU memory in BF16.</description>
-</item>
-<item>
-<title>OpenAI reverses Cursor cutoff after new deal with SpaceX</title>
-<link>https://www.aitoolbox.hk/news/2026-12-03-openai-reverses-cursor-cutoff-after-new-deal-with-spacex/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-03-openai-reverses-cursor-cutoff-after-new-deal-with-spacex/</guid>
-<pubDate>Thu, 03 Dec 2026 10:10:36 +0800</pubDate>
-<description>OpenAI reversed its plan to cut off Cursor's model access, announcing a new agreement with SpaceX that keeps OpenAI models in Grok Build, formerly Cursor. The deal expands access to Astra models for more developers and adds stronger protections on how outputs are used. OpenAI first announced the cutoff in August after SpaceX bought the coding product for $60 billion, then delayed it when November 12 arrived.</description>
-</item>
-<item>
-<title>Bernie Sanders urges Congress to pause advanced AI and ban superintelligence</title>
-<link>https://www.aitoolbox.hk/news/2026-12-03-bernie-sanders-urges-congress-to-pause-advanced-ai-and-ban-s/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-03-bernie-sanders-urges-congress-to-pause-advanced-ai-and-ban-s/</guid>
-<pubDate>Thu, 03 Dec 2026 04:46:53 +0800</pubDate>
-<description>Senator Bernie Sanders told the Senate floor that AI is a national emergency and urged legislation to pause advanced AI and ban superintelligence. He cited warnings from Yoshua Bengio and Geoffrey Hinton, and noted voters considered 47 AI data-center measures this year, with only one favoring development passing.</description>
-</item>
-<item>
-<title>George Hotz says AI now beats him at coding, reversing his earlier stance</title>
-<link>https://www.aitoolbox.hk/news/2026-12-03-george-hotz-says-ai-now-beats-him-at-coding-reversing-his-ea/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-03-george-hotz-says-ai-now-beats-him-at-coding-reversing-his-ea/</guid>
-<pubDate>Thu, 03 Dec 2026 04:37:49 +0800</pubDate>
-<description>In a November 30 blog post, George Hotz said current models outperform him on specific coding tasks. He wrote that GPT-6.2 Astra often produces better short code blocks, Gemini 4 Neon writes stronger GPU kernels, and Claude Fable 5.2 coordinated several Opus instances to build a better-performing server under time pressure. Hotz called his earlier dismissal of coding agents dumb.</description>
-</item>
-<item>
-<title>Generative recommender report maps 24 systems from 12 companies</title>
-<link>https://www.aitoolbox.hk/news/2026-12-03-generative-recommender-report-maps-24-systems-from-12-compan/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-03-generative-recommender-report-maps-24-systems-from-12-compan/</guid>
-<pubDate>Thu, 03 Dec 2026 04:27:53 +0800</pubDate>
-<description>MarkTechPost's 2026 generative recommender report maps 24 systems from 12 companies, 21 of them tested on live traffic. Kuaishou's OneRec, Tencent's GPR and Pinterest's UniPinRec collapse multiple cascade stages into one production model. Yandex's SONA replaced over 15 candidate generators in a seven-day A/B test and lifted active users 4.53%.</description>
-</item>
-<item>
-<title>Leave a Nest CIO's agent flagged an outdated slide before a workshop</title>
-<link>https://www.aitoolbox.hk/news/2026-12-03-leave-a-nest-cio-s-agent-flagged-an-outdated-slide-before-a-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-03-leave-a-nest-cio-s-agent-flagged-an-outdated-slide-before-a-/</guid>
-<pubDate>Thu, 03 Dec 2026 04:00:00 +0800</pubDate>
-<description>George Yoshida, CIO of Leave a Nest, said his OpenAI dot flagged an outdated slide the day before a November 2026 workshop and suggested replacement text. The dot connects to Slack, Gmail, Google Calendar and Salesforce, and handles usage-limit requests in one Slack thread. Leave a Nest had 44 active dots by November 10.</description>
 </item>
 </channel></rss>
