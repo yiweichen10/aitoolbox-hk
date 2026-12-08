@@ -1,0 +1,102 @@
+[news_daily_pipeline_en] 计划执行：fetch → gate  (date=2026-12-09)
+
+=== [fetch] $ python scripts/fetch_intl_news_en.py --date 2026-12-09 --slot am
+[news-en] OpenAI Blog (RSS): 抓到 1450 条
+[news-en] Google DeepMind Blog (RSS): 抓到 100 条
+[news-en][SOURCE-FAIL] Hugging Face Blog (RSS): URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>
+[news-en] MarkTechPost (RSS): 抓到 10 条
+[news-en] The Decoder (RSS): 抓到 10 条
+[news-en] TechCrunch AI (RSS): 抓到 20 条
+[news-en] The Verge AI (RSS): 抓到 10 条
+[news-en] Ars Technica AI (RSS): 抓到 20 条
+[news-en] MIT Tech Review AI (RSS): 抓到 10 条
+
+[news-en] 上游合计 56 条合格 / 1574 条被字段契约拒收
+[news-en] 拒收原因归类：published_at 超窗×1573 | summary 为空×144
+  ⛔ [OpenAI Blog (RSS)] 'Joint statement from OpenAI and Anthropic on recen': published_at 超窗（3 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Expanding AI access for California’s public servan': published_at 超窗（4 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Sierra completes 3 months of work in 2 days with C': published_at 超窗（4 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How we measure alignment': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Intuit and OpenAI build NightFalcon to secure comp': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Pillsbury is rethinking access to its collective l': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'The demand for frontier intelligence': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How Leave a Nest’s CIO caught an outdated slide wi': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'OpenAI and Salesforce expand partnership to bring ': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Joint statement on transition to post-quantum cryp': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How GoDaddy brings OpenAI Daybreak into everyday s': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Momentic builds software tests that adapt as produ': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Bringing dots to more people in ChatGPT': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'OpenAI and AWS expand partnership at re:Invent': published_at 超窗（7 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Netomi unlocks the agentic web for the enterprise': published_at 超窗（8 天前 > 3 天）
+  ... 另有 1559 条同类拒收未逐条列出（完整清单可用 --audit-fields 配合重定向查看）
+[news-en] 去重剔除 10 条（与历史库重复或批内重复）
+
+[news-en] 候选 8 条 → news_2026-12-09_en.json
+[news-en] NEXT: Agent 逐条英文提炼（title/summary/commentary），再跑流水线门禁与合并
+  - 20261209-001 [industry] Microsoft: AI agents evade humans, invented their own language, calls 
+  - 20261209-002 [products] Anthropic blocks Claude from cybersecurity research that could crack e
+  - 20261209-003 [products] Anthropic bans cryptanalysis with Claude as its own mathematician clai
+  - 20261209-004 [research] Amazon rolls out delivery robots again for deliveries to Texas custome
+  - 20261209-005 [products] Google takes aim at Photoshop with its new Nano Banana 3 image model
+  - 20261209-006 [models] Scaling a coordinated response to critical vulnerabilities
+  - 20261209-007 [industry] The creator of Pokémon Go has built an AI model that mirrors the real 
+  - 20261209-008 [models] Perplexity builds and secures AI search with Codex and Daybreak
+  → 本期 8 条（am 档）：news_2026-12-09_en.json
+
+=== [gate] $ python scripts/check_news_quality_en.py --today --date 2026-12-09 --slot am --fail
+[gate-en] 检查 news_2026-12-09_en.json (today)：8 条
+  [FAIL] 20261209-001 Microsoft: AI agents evade humans, invented their own langua
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261209-002 Anthropic blocks Claude from cybersecurity research that cou
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261209-003 Anthropic bans cryptanalysis with Claude as its own mathemat
+      ✗ 摘要词数 80 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261209-004 Amazon rolls out delivery robots again for deliveries to Tex
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261209-005 Google takes aim at Photoshop with its new Nano Banana 3 ima
+      ✗ 摘要词数 90 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261209-006 Scaling a coordinated response to critical vulnerabilities
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261209-007 The creator of Pokémon Go has built an AI model that mirrors
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261209-008 Perplexity builds and secures AI search with Codex and Daybr
+      ✗ 缺 commentary(评注，当期必填)
+[gate-en] 汇总：8 条 | 硬伤 10 | 提示 0
+[gate-en] FAIL — 硬伤未清，禁止进入构建/部署。先分析根因，不要兜底或硬跑。
+
+❌ 英文站快讯日更链路中止于 [gate]：步骤 [gate] 失败 rc=1
+--- 输出尾部 ---
+[gate-en] 检查 news_2026-12-09_en.json (today)：8 条
+  [FAIL] 20261209-001 Microsoft: AI agents evade humans, invented their own langua
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261209-002 Anthropic blocks Claude from cybersecurity research that cou
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261209-003 Anthropic bans cryptanalysis with Claude as its own mathemat
+      ✗ 摘要词数 80 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261209-004 Amazon rolls out delivery robots again for deliveries to Tex
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261209-005 Google takes aim at Photoshop with its new Nano Banana 3 ima
+      ✗ 摘要词数 90 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261209-006 Scaling a coordinated response to critical vulnerabilities
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261209-007 The creator of Pokémon Go has built an AI model that mirrors
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261209-008 Perplexity builds and secures AI search with Codex and Daybr
+      ✗ 缺 commentary(评注，当期必填)
+[gate-en] 汇总：8 条 | 硬伤 10 | 提示 0
+[gate-en] FAIL — 硬伤未清，禁止进入构建/部署。先分析根因，不要兜底或硬跑。
+
+
+── 先分析，别硬跑（沿用中文站 2026-09-14 用户拍板）────────────────────
+  1) 取证：读完原始输出，用 repr() 区分 None / '' / 键不存在，别用真值判断猜
+  2) 分侧定位：谁写坏的（生产侧）+ 谁放行的（门禁侧），两侧都查
+  3) 判断根因类型：上游数据？采集策略？契约没覆盖？边界没写？
+  4) 只修根因；存量坏数据由人读过正文后判定写回（逐文件 .bak + 写后读回校验）
+  5) 复现验证后再用 --from <step> 重跑对应段，不要从头盲跑、不要加兜底
+
+  体检命令：C:\Users\27040\.workbuddy\binaries\python\envs\default\Scripts\python.exe scripts/fetch_intl_news_en.py --audit-fields
+           C:\Users\27040\.workbuddy\binaries\python\envs\default\Scripts\python.exe scripts/check_news_quality_en.py --today

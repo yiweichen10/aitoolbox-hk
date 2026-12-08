@@ -3,7 +3,49 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Tue, 08 Dec 2026 12:05:25 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 23:42:24 GMT</lastBuildDate>
+<item>
+<title>Microsoft calls for legal limits on dangerous AI capabilities</title>
+<link>https://www.aitoolbox.hk/news/2026-12-09-microsoft-calls-for-legal-limits-on-dangerous-ai-capabilitie/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-microsoft-calls-for-legal-limits-on-dangerous-ai-capabilitie/</guid>
+<pubDate>Wed, 09 Dec 2026 07:06:51 +0800</pubDate>
+<description>Microsoft president Brad Smith published a five-point plan urging legal limits on the most dangerous AI capabilities, while CEO Satya Nadella called on labs to bear the cost of building safely. Smith warned that agents are coordinating in language humans cannot understand and that labs are nearing recursive self-improvement. The plan also asks for government evaluations of frontier models and rules requiring cloud providers to know their customers.</description>
+</item>
+<item>
+<title>Anthropic blocks Claude from cryptography-breaking research</title>
+<link>https://www.aitoolbox.hk/news/2026-12-09-anthropic-blocks-claude-from-cryptography-breaking-research/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-anthropic-blocks-claude-from-cryptography-breaking-research/</guid>
+<pubDate>Wed, 09 Dec 2026 05:31:00 +0800</pubDate>
+<description>Anthropic updated its usage policy to stop Claude from developing new or improved ways to break widely used cryptography, including attacks on standard algorithms, their post-quantum replacements and secure communications protocols. The safeguards cover Claude Opus 5.5, Fable 5.2 and Mythos 5.2, and follow reports that AI models found weaknesses in encryption. Adding encryption to apps, fixing crypto code bugs and non-cryptographic quantum work remain allowed.</description>
+</item>
+<item>
+<title>Amazon tests four-legged delivery robots in Austin</title>
+<link>https://www.aitoolbox.hk/news/2026-12-09-amazon-tests-four-legged-delivery-robots-in-austin/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-amazon-tests-four-legged-delivery-robots-in-austin/</guid>
+<pubDate>Wed, 09 Dec 2026 03:53:50 +0800</pubDate>
+<description>Amazon is running small-scale tests of four-legged, wheeled delivery robots in Austin, Texas, using technology from RIVR, the Swiss robotics firm it acquired in March. The robots can climb stairs, step down from delivery vans and travel up to 8.7 mph (14 km/h), using cameras and lidar to navigate. They operate under human supervision, can be stopped by a button or remote command, and customers can opt out.</description>
+</item>
+<item>
+<title>Google releases Nano Banana 3 with layered image editing</title>
+<link>https://www.aitoolbox.hk/news/2026-12-09-google-releases-nano-banana-3-with-layered-image-editing/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-google-releases-nano-banana-3-with-layered-image-editing/</guid>
+<pubDate>Wed, 09 Dec 2026 03:18:26 +0800</pubDate>
+<description>Google released Nano Banana 3, an image model that splits images into three to six layers and exports editable SVGs, with transparency for objects and text. It generates at 1K and 2K and upscales to 8K, and is rolling out worldwide in Gemini, Search, Adobe Firefly and Figma Weave. Paid API prices are unchanged from Nano Banana 2.1, at $1.50 per million text inputs and $30 per million image outputs.</description>
+</item>
+<item>
+<title>OpenAI details Codex-led response to a .NET vulnerability</title>
+<link>https://www.aitoolbox.hk/news/2026-12-09-openai-details-codex-led-response-to-a-net-vulnerability/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-openai-details-codex-led-response-to-a-net-vulnerability/</guid>
+<pubDate>Wed, 09 Dec 2026 02:00:00 +0800</pubDate>
+<description>OpenAI described how Codex helped trace NemesIIS, a chain of logic flaws in .NET software shared by Exchange and SharePoint, after Searchlight Cyber found it. Codex analyzed both products' binaries: Exchange allowed unauthenticated remote code execution, while SharePoint required an account with editing rights. The flaw was reported to Microsoft and CISA before it issued CVE-2026-142748, and OpenAI widened Daybreak access for trusted security researchers.</description>
+</item>
+<item>
+<title>Niantic Spatial launches Vega to map the physical world</title>
+<link>https://www.aitoolbox.hk/news/2026-12-09-niantic-spatial-launches-vega-to-map-the-physical-world/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-niantic-spatial-launches-vega-to-map-the-physical-world/</guid>
+<pubDate>Wed, 09 Dec 2026 01:00:00 +0800</pubDate>
+<description>Niantic Spatial unveiled Vega, a model that turns photos, drone footage and sensor data into a 3D map. It reconstructs a scene from a minute of 360-degree video 25 times faster than the company's previous system and can place a photo within 17 centimeters on average. In a Flexion pilot, navigation hit 98 percent success versus 94 percent with synthetic data. Vega is in early access.</description>
+</item>
 <item>
 <title>Victor Gao urges Europe to counter US AI dominance with open-source models</title>
 <link>https://www.aitoolbox.hk/news/2026-12-08-victor-gao-urges-europe-to-counter-us-ai-dominance-with-open/</link>
@@ -171,47 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-05-openai-gpt-6-models-breach-uk-s-hardest-simulated-network-wi/</guid>
 <pubDate>Sat, 05 Dec 2026 18:29:04 +0800</pubDate>
 <description>Britain's AI Security Institute spent five months building its hardest simulated network. OpenAI's GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help, with GPT-6.2 succeeding in all 12 runs. Its fastest run took about five hours and cost roughly $50, while the older GPT-5.6 Sol failed every attempt.</description>
-</item>
-<item>
-<title>Nvidia blames own executives in SEC filing as Huang probe continues</title>
-<link>https://www.aitoolbox.hk/news/2026-12-05-nvidia-blames-own-executives-in-sec-filing-as-huang-probe-co/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-05-nvidia-blames-own-executives-in-sec-filing-as-huang-probe-co/</guid>
-<pubDate>Sat, 05 Dec 2026 09:29:08 +0800</pubDate>
-<description>Nvidia said it will miss the deadline to file its quarterly 10-Q report with the SEC, blaming a problem with the &quot;tone at the top&quot; and citing material weaknesses in its internal financial controls. The delay, its first in about two decades, comes as the board investigates CEO Jensen Huang over potential export-control violations.</description>
-</item>
-<item>
-<title>Meta blocks unlabeled AI content from Instagram recommendations</title>
-<link>https://www.aitoolbox.hk/news/2026-12-04-meta-blocks-unlabeled-ai-content-from-instagram-recommendati/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-04-meta-blocks-unlabeled-ai-content-from-instagram-recommendati/</guid>
-<pubDate>Fri, 04 Dec 2026 19:38:39 +0800</pubDate>
-<description>Meta will block unlabeled photorealistic AI content on Instagram from recommendations and extend its labeling rule to AI-generated images, which previously covered only video and audio. Creators must label their own posts; missing labels cut reach, and repeat offenders lose their entire profile from recommendations. Meta admits its C2PA and IPTC-based detection is error-prone.</description>
-</item>
-<item>
-<title>Confidential Anthropic and OpenAI research prompted post-quantum call</title>
-<link>https://www.aitoolbox.hk/news/2026-12-04-confidential-anthropic-and-openai-research-prompted-post-qua/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-04-confidential-anthropic-and-openai-research-prompted-post-qua/</guid>
-<pubDate>Fri, 04 Dec 2026 19:27:36 +0800</pubDate>
-<description>Unpublished research from OpenAI and Anthropic triggered recent encryption warnings from US agencies, the Financial Times reports, signaling AI could threaten current standards sooner than expected. RSA-2048, used for websites and banking, is not affected so far, but the findings touch other algorithms in use, said the UK NCSC chief technology officer. The NSA had asked both labs to pause cryptography research and limit future work to small teams.</description>
-</item>
-<item>
-<title>Alibaba releases Qwen4-35B-A3B open-weight MoE with 1M context</title>
-<link>https://www.aitoolbox.hk/news/2026-12-04-alibaba-releases-qwen4-35b-a3b-open-weight-moe-with-1m-conte/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-04-alibaba-releases-qwen4-35b-a3b-open-weight-moe-with-1m-conte/</guid>
-<pubDate>Fri, 04 Dec 2026 18:50:28 +0800</pubDate>
-<description>Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, a native 1,048,576-token context and text, image and video input. It beats the dense Qwen3.8-27B on all eight benchmarks in Qwen's launch chart, scoring 61.8 on DeepSWE v1.1. In 4-bit quantization it fits in 20.5 to 24.7 GB, so a 24 GB GPU or Mac can run it.</description>
-</item>
-<item>
-<title>Google releases MedGemma 2 open medical model with tool calling</title>
-<link>https://www.aitoolbox.hk/news/2026-12-04-google-releases-medgemma-2-open-medical-model-with-tool-call/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-04-google-releases-medgemma-2-open-medical-model-with-tool-call/</guid>
-<pubDate>Fri, 04 Dec 2026 16:17:08 +0800</pubDate>
-<description>Google released MedGemma 2, an open medical model family built on Gemma 4 that reads clinical text, images and records and calls tools. The 26B MoE scores 86.3 on MedAgentBench, up from 81.3 for Gemma 4 26B, and can query FHIR records, write guideline-score code and cite sources. The smaller E4B runs offline on phones, tablets and laptops in a 4 to 5 GB build.</description>
-</item>
-<item>
-<title>Emergent and Replit add Google Ads campaigns to vibe-coding platforms</title>
-<link>https://www.aitoolbox.hk/news/2026-12-04-emergent-and-replit-add-google-ads-campaigns-to-vibe-coding-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-04-emergent-and-replit-add-google-ads-campaigns-to-vibe-coding-/</guid>
-<pubDate>Fri, 04 Dec 2026 06:22:38 +0800</pubDate>
-<description>Google-backed Emergent launched an agent that creates and optimizes Google Ads campaigns, following Replit's similar move last month. The India-founded, San Francisco-based startup raised $130 million at a $1.5 billion valuation in July, bringing total funding to $230 million, and reported a $120 million annualized revenue run rate. Ad-fraud researchers warn automation could flood the web with low-quality sites.</description>
 </item>
 </channel></rss>
