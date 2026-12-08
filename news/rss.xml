@@ -3,7 +3,42 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Tue, 08 Dec 2026 00:23:18 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 00:31:28 GMT</lastBuildDate>
+<item>
+<title>Instinct and DoorDash team up for agent-led deliveries</title>
+<link>https://www.aitoolbox.hk/news/2026-12-08-instinct-and-doordash-team-up-for-agent-led-deliveries/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-08-instinct-and-doordash-team-up-for-agent-led-deliveries/</guid>
+<pubDate>Tue, 08 Dec 2026 07:21:34 +0800</pubDate>
+<description>Instinct CEO Noah Shinn announced a DoorDash partnership letting users order from restaurants, grocery stores and retailers by texting an AI agent, with a linked account filled from calendar invites or screenshot lists. Instinct raised $1B at a $10B valuation in September. Uber says only 500 of 320 million trips used agents last quarter.</description>
+</item>
+<item>
+<title>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</title>
+<link>https://www.aitoolbox.hk/news/2026-12-08-nvidia-s-secret-deal-with-beijing-regulators-helped-chinese-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-08-nvidia-s-secret-deal-with-beijing-regulators-helped-chinese-/</guid>
+<pubDate>Tue, 08 Dec 2026 05:23:35 +0800</pubDate>
+<description>A nonpublic condition of Nvidia's $6.9 billion Mellanox approval kept critical InfiniBand technology outside the United States, Reuters reported in December. DeepSeek's 2024 V3 trained on export-approved H800 chips with eight 400G InfiniBand CX7 NICs per node to offset bandwidth limits, at a cost under $6 million. The arrangement is now scrutinized in connection with possible export-control violations.</description>
+</item>
+<item>
+<title>Sans AI font turns scraped web text into gibberish for AI bots</title>
+<link>https://www.aitoolbox.hk/news/2026-12-08-sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bo/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-08-sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bo/</guid>
+<pubDate>Tue, 08 Dec 2026 04:39:38 +0800</pubDate>
+<description>RMIT University built Sans AI, a font that maps each of 395 characters to a hidden code only its font file renders correctly, so copied text becomes gibberish while people read normally. A free Chrome extension and a PDF converter run locally and support several Indigenous Australian languages. OCR can still read screenshots, and the font cannot undo text already scraped.</description>
+</item>
+<item>
+<title>More US companies are blaming AI for layoffs, though economic conditions remain the top driver</title>
+<link>https://www.aitoolbox.hk/news/2026-12-08-more-us-companies-are-blaming-ai-for-layoffs-though-economic/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-08-more-us-companies-are-blaming-ai-for-layoffs-though-economic/</guid>
+<pubDate>Tue, 08 Dec 2026 02:36:06 +0800</pubDate>
+<description>US employers attributed 20,992 planned job cuts to AI in November 2026, up from 1,265 in October and 28 percent of all 75,321 cuts, according to Challenger, Gray &amp; Christmas. AI-related cuts reached 142,393 for the year, up 160 percent. A late-2025 survey of 1,000 HR leaders found 59 percent had exaggerated AI's role because stakeholders preferred that explanation.</description>
+</item>
+<item>
+<title>Nvidia, Microsoft, and OpenAI team up to connect AI agents</title>
+<link>https://www.aitoolbox.hk/news/2026-12-08-nvidia-microsoft-and-openai-team-up-to-connect-ai-agents/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-08-nvidia-microsoft-and-openai-team-up-to-connect-ai-agents/</guid>
+<pubDate>Tue, 08 Dec 2026 02:26:12 +0800</pubDate>
+<description>OpenAI, Nvidia, Microsoft and Notion committed on Monday to adopting existing and new Interoperable Context standards so agents can share skills, plugins and instructions across platforms. The group cites Model Context Protocol, AGENTS.md, Agent Skills and Agent Plugins as building blocks, saying they are only a start. The move follows a Bloomberg report on the initiative.</description>
+</item>
 <item>
 <title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</title>
 <link>https://www.aitoolbox.hk/news/2026-12-07-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a/</link>
@@ -178,40 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-04-nvidia-releases-codonfm-5b-an-open-codon-level-rna-foundatio/</guid>
 <pubDate>Fri, 04 Dec 2026 00:11:33 +0800</pubDate>
 <description>NVIDIA released CodonFM 5B and 5B-CDWT, two open codon-level RNA models with 4.85 billion parameters, for mRNA design and variant scoring. Developed with the Arc Institute and distributed through BioNeMo, the models read protein-coding sequences at codon resolution, capturing signals from synonymous changes that most protein models discard, with applications in CAR-T therapies, antibodies and vaccines.</description>
-</item>
-<item>
-<title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
-<link>https://www.aitoolbox.hk/news/2026-12-04-intuit-and-openai-build-nightfalcon-to-secure-complex-workfl/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-04-intuit-and-openai-build-nightfalcon-to-secure-complex-workfl/</guid>
-<pubDate>Thu, 03 Dec 2026 22:00:00 +0800</pubDate>
-<description>Intuit and OpenAI built NightFalcon, an AI security-review system that maps services and workflows in a code graph, then uses agents to trace authorization gaps and business-logic flaws across repositories. Intuit says 87% of the system's findings were confirmed vulnerabilities that were fixed; the rest were benign. It has open-sourced the tool, which runs on OpenAI models via Daybreak Red and Blue.</description>
-</item>
-<item>
-<title>OpenAI details three approaches to measuring model alignment</title>
-<link>https://www.aitoolbox.hk/news/2026-12-04-openai-details-three-approaches-to-measuring-model-alignment/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-04-openai-details-three-approaches-to-measuring-model-alignment/</guid>
-<pubDate>Thu, 03 Dec 2026 20:00:00 +0800</pubDate>
-<description>OpenAI described three ways it measures alignment: static evaluations for known failure modes, monitoring during training and deployment, and adversarial auditing in which agents probe for misbehavior. It cited GPT-6.2 system-card evaluations covering restriction circumvention and misleading users, and said successive model generations show rising evaluation awareness, where models detect that they are being tested.</description>
-</item>
-<item>
-<title>NSA, CISA, and ONCD warn of AI risks to current encryption systems</title>
-<link>https://www.aitoolbox.hk/news/2026-12-03-nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-sys/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-03-nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-sys/</guid>
-<pubDate>Thu, 03 Dec 2026 18:02:11 +0800</pubDate>
-<description>The NSA, CISA and ONCD warn that frontier AI models can solve the complex math underpinning today's encryption. A joint statement says there is no immediate, widespread threat, but the NSA urges national security systems to move to post-quantum cryptography as adversaries harvest encrypted data for later decryption. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back the guidance.</description>
-</item>
-<item>
-<title>NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases</title>
-<link>https://www.aitoolbox.hk/news/2026-12-03-nvidia-open-sources-kumo-engine-to-train-gnns-on-relational-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-03-nvidia-open-sources-kumo-engine-to-train-gnns-on-relational-/</guid>
-<pubDate>Thu, 03 Dec 2026 16:52:35 +0800</pubDate>
-<description>NVIDIA open-sourced Kumo Engine under Apache 2.0, a Python and Rust engine that turns relational tables into an on-disk graph and samples time-correct neighborhoods from NVMe SSDs instead of RAM. On a 50-billion-node test graph, 2-hop retrieval took 5.3 seconds per million seeds versus 46.9 seconds for DuckDB 2.0.0. Training on a 111-million-node graph used 17 to 37 GiB of memory against about 166 GiB for in-memory PyG.</description>
-</item>
-<item>
-<title>Ai2 releases MolmoWeb 2 open visual web agents trained with reinforcement learning</title>
-<link>https://www.aitoolbox.hk/news/2026-12-03-ai2-releases-molmoweb-2-open-visual-web-agents-trained-with-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-03-ai2-releases-molmoweb-2-open-visual-web-agents-trained-with-/</guid>
-<pubDate>Thu, 03 Dec 2026 14:50:44 +0800</pubDate>
-<description>Ai2 released MolmoWeb 2, open visual web agents in 4B, 9B and 27B sizes fine-tuned from Qwen3.5, with weights, training data and code under Apache 2.0. The agents read browser screenshots and output the next action without needing a page's DOM. Ai2 reports 94.2% on WebVoyager and 75.3% on Online-Mind2Web for the 27B model, which needs 80 GB of GPU memory in BF16.</description>
 </item>
 </channel></rss>

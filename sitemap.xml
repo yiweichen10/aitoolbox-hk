@@ -792,7 +792,12 @@
     <url><loc>https://www.aitoolbox.hk/articles/best-ai-tools-for-students-2026/</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/about</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
     <url><loc>https://www.aitoolbox.hk/author/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://www.aitoolbox.hk/news/</loc><lastmod>2026-12-07</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+    <url><loc>https://www.aitoolbox.hk/news/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+    <url><loc>https://www.aitoolbox.hk/news/2026-12-08-instinct-and-doordash-team-up-for-agent-led-deliveries/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+    <url><loc>https://www.aitoolbox.hk/news/2026-12-08-nvidia-s-secret-deal-with-beijing-regulators-helped-chinese-/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+    <url><loc>https://www.aitoolbox.hk/news/2026-12-08-sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bo/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+    <url><loc>https://www.aitoolbox.hk/news/2026-12-08-more-us-companies-are-blaming-ai-for-layoffs-though-economic/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+    <url><loc>https://www.aitoolbox.hk/news/2026-12-08-nvidia-microsoft-and-openai-team-up-to-connect-ai-agents/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/news/2026-12-07-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/news/2026-12-07-apple-could-build-an-app-store-for-ai-agents/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/news/2026-12-07-less-news-coverage-pushed-claude-users-to-seek-more-voting-g/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -915,6 +920,7 @@
     <url><loc>https://www.aitoolbox.hk/news/2026-11-19-tencent-hunyuan-opens-hy4-flash-weights/</loc><lastmod>2026-11-19</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/news/2026-11-19-openai-reports-model-generated-email-bcc-script-during-rl-tr/</loc><lastmod>2026-11-19</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/news/2026-11-19-anthropic-prices-ipo-at-83-debuts-on-nasdaq/</loc><lastmod>2026-11-19</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+    <url><loc>https://www.aitoolbox.hk/news/2026-12-08/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
     <url><loc>https://www.aitoolbox.hk/news/2026-12-07/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
     <url><loc>https://www.aitoolbox.hk/news/2026-12-06/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
     <url><loc>https://www.aitoolbox.hk/news/2026-12-05/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -933,8 +939,8 @@
     <url><loc>https://www.aitoolbox.hk/news/2026-11-21/</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
     <url><loc>https://www.aitoolbox.hk/news/2026-11-20/</loc><lastmod>2026-11-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
     <url><loc>https://www.aitoolbox.hk/news/2026-11-19/</loc><lastmod>2026-11-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-    <url><loc>https://www.aitoolbox.hk/news/models/</loc><lastmod>2026-12-07</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-    <url><loc>https://www.aitoolbox.hk/news/products/</loc><lastmod>2026-12-07</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-    <url><loc>https://www.aitoolbox.hk/news/industry/</loc><lastmod>2026-12-07</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-    <url><loc>https://www.aitoolbox.hk/news/research/</loc><lastmod>2026-12-07</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+    <url><loc>https://www.aitoolbox.hk/news/models/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+    <url><loc>https://www.aitoolbox.hk/news/products/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+    <url><loc>https://www.aitoolbox.hk/news/industry/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+    <url><loc>https://www.aitoolbox.hk/news/research/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
 </urlset>

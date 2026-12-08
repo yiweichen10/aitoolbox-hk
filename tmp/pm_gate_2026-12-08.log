@@ -1,0 +1,37 @@
+[news_daily_pipeline_en] 计划执行：fetch → gate  (date=2026-12-08)
+
+=== [fetch] $ python scripts/fetch_intl_news_en.py --date 2026-12-08 --slot pm --since 2026-12-08T08:40:00+08:00
+[news-en] 增量模式：只收 published_at >= 2026-12-08T08:40:00+08:00（北京时间）
+[news-en] OpenAI Blog (RSS): 抓到 1447 条
+[news-en][RETRY] Google DeepMind Blog (RSS) XML 解析失败（第 1 次）：not well-formed (invalid token): line 1, column 0
+[news-en] Google DeepMind Blog (RSS): 抓到 100 条
+[news-en] Hugging Face Blog (RSS): 抓到 929 条
+[news-en] MarkTechPost (RSS): 抓到 10 条
+[news-en] The Decoder (RSS): 抓到 10 条
+[news-en] TechCrunch AI (RSS): 抓到 20 条
+[news-en] The Verge AI (RSS): 抓到 10 条
+[news-en] Ars Technica AI (RSS): 抓到 20 条
+[news-en] MIT Tech Review AI (RSS): 抓到 10 条
+
+[news-en] 上游合计 0 条合格 / 2556 条被字段契约拒收
+[news-en] 拒收原因归类：published_at 超窗×2514 | summary 为空×1072 | 早于增量起点 2026-12-08T08:40:00+08:00×41
+  ⛔ [OpenAI Blog (RSS)] 'Joint statement from OpenAI and Anthropic on recen': 早于增量起点 2026-12-08T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'Expanding AI access for California’s public servan': published_at 超窗（3 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Sierra completes 3 months of work in 2 days with C': published_at 超窗（4 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How we measure alignment': published_at 超窗（4 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Intuit and OpenAI build NightFalcon to secure comp': published_at 超窗（4 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Pillsbury is rethinking access to its collective l': published_at 超窗（4 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'The demand for frontier intelligence': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How Leave a Nest’s CIO caught an outdated slide wi': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'OpenAI and Salesforce expand partnership to bring ': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Joint statement on transition to post-quantum cryp': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How GoDaddy brings OpenAI Daybreak into everyday s': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Momentic builds software tests that adapt as produ': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Bringing dots to more people in ChatGPT': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'OpenAI and AWS expand partnership at re:Invent': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Netomi unlocks the agentic web for the enterprise': published_at 超窗（7 天前 > 3 天）
+  ... 另有 2541 条同类拒收未逐条列出（完整清单可用 --audit-fields 配合重定向查看）
+[news-en] 增量档无合格新稿 → 今晚无新增，正常退出（不写候选、不触发构建）
+  → 晚间增量无新稿（今晚无新增），链路正常结束，不触发构建/部署
+
+✅ 晚间增量链路正常结束（40s）：今晚无新稿，未触发构建/部署（非故障）

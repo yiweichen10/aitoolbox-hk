@@ -1,0 +1,52 @@
+[
+ {
+  "id": "20261208-001",
+  "title": "Instinct and DoorDash team up for agent-led deliveries",
+  "summary": "Instinct CEO Noah Shinn announced a DoorDash partnership letting users order from restaurants, grocery stores and retailers by texting an AI agent, with a linked account filled from calendar invites or screenshot lists. Instinct raised $1B at a $10B valuation in September. Uber says only 500 of 320 million trips used agents last quarter.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+  "published_at": "2026-12-08T07:21:34+08:00",
+  "commentary": "The deal is less about delivery speed than about who owns the ordering interface. Instinct is betting that a text thread can replace the DoorDash app, turning an agent into the storefront and DoorDash into a back-end fulfillment layer. That would put pressure on every consumer app whose main value is its ordering flow. The Uber figure is the reality check: agent-led ordering is still a rounding error, so this is a distribution experiment, not evidence of demand yet."
+ },
+ {
+  "id": "20261208-002",
+  "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+  "summary": "A nonpublic condition of Nvidia's $6.9 billion Mellanox approval kept critical InfiniBand technology outside the United States, Reuters reported in December. DeepSeek's 2024 V3 trained on export-approved H800 chips with eight 400G InfiniBand CX7 NICs per node to offset bandwidth limits, at a cost under $6 million. The arrangement is now scrutinized in connection with possible export-control violations.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+  "published_at": "2026-12-08T05:23:35+08:00",
+  "commentary": "Export controls were built around chips, but the bottleneck that mattered for DeepSeek was networking. Keeping Mellanox's InfiniBand gear outside US jurisdiction preserved a path Chinese labs could still use, and V3 showed how much performance can be recovered by compensating for slower links in software. That complicates any policy aimed only at accelerator speeds: the stack has many layers, and each one becomes a control point. It also explains why lawmakers are now treating a 2019 antitrust remedy as a live enforcement question."
+ },
+ {
+  "id": "20261208-003",
+  "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+  "summary": "RMIT University built Sans AI, a font that maps each of 395 characters to a hidden code only its font file renders correctly, so copied text becomes gibberish while people read normally. A free Chrome extension and a PDF converter run locally and support several Indigenous Australian languages. OCR can still read screenshots, and the font cannot undo text already scraped.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+  "published_at": "2026-12-08T04:39:38+08:00",
+  "commentary": "This is a defensive tool with a clear cost: obfuscating the underlying text also breaks search, copy-paste and machine translation, exactly the affordances that make web pages useful. For writers publishing contracts, screenplays or paid research, that trade-off may be acceptable; for ordinary pages it is hostile by design. It also only works before a crawler arrives, so it functions as a fence, not a fix. The more interesting signal is that publishers are moving from legal threats to technical friction at the rendering layer."
+ },
+ {
+  "id": "20261208-004",
+  "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+  "summary": "US employers attributed 20,992 planned job cuts to AI in November 2026, up from 1,265 in October and 28 percent of all 75,321 cuts, according to Challenger, Gray & Christmas. AI-related cuts reached 142,393 for the year, up 160 percent. A late-2025 survey of 1,000 HR leaders found 59 percent had exaggerated AI's role because stakeholders preferred that explanation.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+  "published_at": "2026-12-08T02:36:06+08:00",
+  "commentary": "The headline number invites a simple story, but the survey underneath it is the more useful data point: if nearly six in ten HR leaders admit to overstating AI's role, layoff announcements are partly a narrative choice, not a measurement. Blaming automation reframes a cost decision as a technological inevitability, which is easier to defend to investors and staff. For workers, that means the official reason may be the least reliable part of any cut announcement."
+ },
+ {
+  "id": "20261208-005",
+  "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+  "summary": "OpenAI, Nvidia, Microsoft and Notion committed on Monday to adopting existing and new Interoperable Context standards so agents can share skills, plugins and instructions across platforms. The group cites Model Context Protocol, AGENTS.md, Agent Skills and Agent Plugins as building blocks, saying they are only a start. The move follows a Bloomberg report on the initiative.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+  "published_at": "2026-12-08T02:26:12+08:00",
+  "commentary": "A shared context format is the least glamorous and most consequential part of the agent stack. If skills and instructions travel with the user, switching agents stops meaning rebuilding the same setup from scratch, which lowers a real adoption barrier. But a commitment letter is not an implementation: interoperability only works if each company exports the same objects with the same permissions. With four different platforms signing on, the agreement is a statement of intent rather than a working standard today."
+ }
+]
