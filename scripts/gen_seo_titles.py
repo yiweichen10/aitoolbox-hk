@@ -29,6 +29,30 @@ def cut_word_boundary(s: str, limit: int) -> str:
     return cut
 
 
+def looks_truncated(s: str) -> bool:
+    """Detect SERP titles that end mid-phrase (2026-12-08 audit: 14 cases)."""
+    if not s:
+        return False
+    if s.count("(") != s.count(")"):
+        return True
+    if re.search(r"[(\-–—&,:]$", s):
+        return True
+    if re.search(r"\b(vs|for|with|and|of|to|in)$", s, re.I):
+        return True
+    return False
+
+
+def tidy_title(s: str) -> str:
+    s = re.sub(r"\s+", " ", s).strip()
+    # drop an unmatched trailing parenthetical ("...(Tested &")
+    if s.count("(") > s.count(")"):
+        s = s[:s.rfind("(")].rstrip(" ,-–—:")
+    # drop dangling "vs" chains ("... remove.bg vs")
+    s = re.sub(r"\s+vs$", "", s, flags=re.I).strip()
+    s = re.sub(r"\b(for|with|and|of|to|in)$", "", s, flags=re.I).strip(" ,-–—:")
+    return s
+
+
 def make_seo_title(title: str) -> str:
     # 1) main part before colon (keeps the primary keyword, drops the long
     #    "vs A vs B vs C — The Real Cost" tail that Google would cut anyway)
@@ -39,10 +63,8 @@ def make_seo_title(title: str) -> str:
     # 2) "in 2026" carries the freshness signal — keep it if present in main
     # 3) word-boundary cut to the budget
     short = cut_word_boundary(main, SEO_TITLE_MAX)
-    # tidy: collapse spaces, strip dangling prepositions
-    short = re.sub(r"\s+", " ", short).strip()
-    short = re.sub(r"\b(for|with|and|of|to|in)$", "", short).strip()
-    return short
+    # tidy: collapse spaces, strip dangling prepositions / vs chains / open parens
+    return tidy_title(short)
 
 
 def main():
@@ -56,13 +78,13 @@ def main():
     for a in arts:
         t = a.get("title", "")
         st = a.get("seo_title", "")
-        if st and len(st) <= SEO_TITLE_MAX:
+        if st and len(st) <= SEO_TITLE_MAX and not looks_truncated(st):
             continue  # existing seo_title is compliant
         if len(t) <= SEO_TITLE_MAX:
             continue  # full title already fits (build will show it bare or with suffix)
-        new = st if st else make_seo_title(t)
+        new = make_seo_title(t) if (not st or looks_truncated(st)) else st
         if len(new) > SEO_TITLE_MAX:
-            new = cut_word_boundary(new, SEO_TITLE_MAX)
+            new = tidy_title(cut_word_boundary(new, SEO_TITLE_MAX))
         if new != t:
             a["seo_title"] = new
             changed += 1

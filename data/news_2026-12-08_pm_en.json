@@ -1,0 +1,42 @@
+[
+ {
+  "id": "20261208-101",
+  "title": "Victor Gao urges Europe to counter US AI dominance with open-source models",
+  "summary": "Victor Gao, chair of the China Energy Security Institute, told journalist Jacob Ward that open-source AI is the main counterweight to US dominance and that countries relying on closed foreign systems risk losing sovereignty. He cited a European financial institution that cut AI costs by up to 90 percent after switching to open models, and called for binding bans on AI handling nuclear launch codes.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
+  "published_at": "2026-12-08T20:00:06+08:00",
+  "commentary": "The sovereignty framing matters more than the specific numbers: it recasts the open-versus-closed model debate as a question of national control rather than raw capability. Even if the unnamed bank's 90 percent saving is unverified, the argument gives procurement teams a concrete reason to demand open-weight alternatives. The nuclear-launch-code proposal is the sharper ask, since it moves from procurement preference to a binding prohibition. Read together, the remarks show how open-source advocacy is being absorbed into state-level risk language, where technical choices are judged by who holds the switch."
+ },
+ {
+  "id": "20261208-102",
+  "title": "New York Times sues Elon Musk's SpaceX over Grok copyright infringement",
+  "summary": "The New York Times sued SpaceX in a San Francisco federal court on Monday, alleging the company used its articles to train and run the Grok chatbot. The complaint says Grok reproduces verbatim extracts and closely paraphrases Times content, diverting web traffic and reducing subscription demand. The Times says a well-established licensing market generates millions annually, yet SpaceX sought no permission or payment.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+  "published_at": "2026-12-08T19:35:34+08:00",
+  "commentary": "The Times is extending the same complaint it brought against OpenAI, Microsoft and Perplexity, but the defendant's name is the notable detail: the case targets SpaceX, the corporate entity now housing Grok, rather than a separate AI unit. That choice tests whether restructuring changes anything about training-data liability. The filing's emphasis on verbatim output, not just training, follows a theory courts have been weighing in parallel publisher suits. For newsrooms, the question is whether a demonstrated licensing market is enough to have chatbot answers treated as a substitute for the original article."
+ },
+ {
+  "id": "20261208-103",
+  "title": "Inco AI raises $45 million to speed up inference using AI agents",
+  "summary": "Inco AI, a six-month-old Palo Alto startup, raised $45 million in seed funding led by B Capital, E14 and Tectonic. It runs customers' AI workloads on its own servers and uses agents to tune speculative decoding built on DFlash, a free open-source framework from co-founder Zhijian Liu's UC San Diego lab. Inco says it serves about four trillion tokens a day.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+  "published_at": "2026-12-08T19:00:00+08:00",
+  "commentary": "The funding backs a bet that the scarce resource in inference is not the model but the engineering around it. Speculative decoding is public research, and DFlash is free, so Inco's defensible layer is the tuning it applies while serving real workloads. That makes the four-trillion-token figure the more interesting claim: it signals scale, but it also means buying and idling expensive chips. Selling some capacity at a discount to smooth utilization is a familiar cloud-economics problem, and the open research base means competitors can copy the technique faster than Inco can build a proprietary moat."
+ },
+ {
+  "id": "20261208-104",
+  "title": "Suno adds human-effort labels to AI music but won't explain how it measures creativity",
+  "summary": "Suno is rolling out Liner Notes, private read-only links showing how much human effort went into a track, which users choose to share with platforms or collaborators. Tracks meeting a verifiable minimum of human creativity can earn a Human-authored badge. Suno does not explain how it measures that contribution. The move follows YouTube removing fully AI-generated tracks from Music and Premium payouts and Tidal banning them outright.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
+  "published_at": "2026-12-08T16:52:05+08:00",
+  "commentary": "A badge certifying human effort only helps if the standard is legible to the platforms deciding payouts, and Suno published the label without the measurement. That leaves distributors judging the claim on trust or their own detection. The sequencing is telling: YouTube and Tidal moved on monetization first, and Suno responded with a signal rather than disputing the premise. For artists, sharing is optional and private; for platforms, an unaudited badge solves little. What counts as a verifiable minimum stays undefined."
+ }
+]

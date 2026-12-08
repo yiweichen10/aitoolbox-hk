@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-08T09:53:06",
+  "pages": {
+    "source_pages": 962,
+    "deployed_pages": 1141,
+    "sitemap_urls": 942,
+    "deployed_not_in_sitemap": 204,
+    "deployed_not_in_sitemap_sample": [
+      "https://www.aitoolbox.hk/alternatives/10web/",
+      "https://www.aitoolbox.hk/alternatives/activepieces/",
+      "https://www.aitoolbox.hk/alternatives/beacons-ai/",
+      "https://www.aitoolbox.hk/alternatives/beehiiv/",
+      "https://www.aitoolbox.hk/alternatives/buffer/",
+      "https://www.aitoolbox.hk/alternatives/cartesia/",
+      "https://www.aitoolbox.hk/alternatives/claude-code/",
+      "https://www.aitoolbox.hk/alternatives/cline/",
+      "https://www.aitoolbox.hk/alternatives/crowdin/",
+      "https://www.aitoolbox.hk/alternatives/d-id/"
+    ]
+  },
+  "crawl": {
+    "source_orphans": 0,
+    "deploy_orphans": 179,
+    "deploy_orphan_sample": [
+      "/alternatives/10web/",
+      "/alternatives/activepieces/",
+      "/alternatives/beacons-ai/",
+      "/alternatives/beehiiv/",
+      "/alternatives/buffer/",
+      "/alternatives/cartesia/",
+      "/alternatives/claude-code/",
+      "/alternatives/cline/",
+      "/alternatives/crowdin/",
+      "/alternatives/d-id/"
+    ],
+    "stale_deploy_files": 179,
+    "stale_deploy_sample": [
+      "alternatives/10web/index.html",
+      "alternatives/activepieces/index.html",
+      "alternatives/beacons-ai/index.html",
+      "alternatives/beehiiv/index.html",
+      "alternatives/buffer/index.html",
+      "alternatives/cartesia/index.html",
+      "alternatives/claude-code/index.html",
+      "alternatives/cline/index.html",
+      "alternatives/crowdin/index.html",
+      "alternatives/d-id/index.html"
+    ],
+    "indexnow_pushed": 1189,
+    "indexnow_pushed_not_in_sitemap": 257,
+    "sitemap_never_pushed": 10
+  },
+  "keywords": {
+    "files": 523,
+    "by_source": {
+      "template": 503,
+      "serp-validated": 20
+    },
+    "serp_validated_rate": 0.0382
+  },
+  "content": {
+    "articles": 249,
+    "tools": 344,
+    "articles_with_2plus_citations": 13,
+    "articles_zero_citations": 232,
+    "avg_external_citations": 0.29,
+    "articles_with_dateModified": 60,
+    "tools_with_last_verified": 82
+  },
+  "machine_readable": {
+    "pages_with_jsonld": 910,
+    "pages_with_faqpage": 745,
+    "pages_with_hreflang": 230,
+    "llms_txt_bytes": 39477,
+    "llms_txt_links": 239,
+    "llms_full_bytes": 1308085
+  },
+  "search_console": {
+    "configured": false,
+    "note": "local baseline only; pass --with-search to inspect credentials"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-08T12:50:05",
+  "source": "Bing Webmaster API (JSON/REST)",
+  "site": "https://www.aitoolbox.hk/",
+  "verified_sites": [
+    {
+      "url": "https://www.aitoolbox.hk/",
+      "verified": true
+    },
+    {
+      "url": "https://www.aitoollab.cn/",
+      "verified": true
+    },
+    {
+      "url": "https://www.aitoollab.top/",
+      "verified": true
+    }
+  ],
+  "totals": {
+    "clicks": 2532,
+    "impressions": 85842
+  },
+  "date_range": {
+    "start": "2026-03-30",
+    "end": "2026-12-05"
+  },
+  "top_pages": [
+    {
+      "key": "https://www.aitoolbox.hk/articles/local-ai-model-deployment-guide-2026/",
+      "clicks": 368,
+      "impressions": 2985
+    },
+    {
+      "key": "https://www.aitoolbox.hk/articles/ai-model-arena-ranking-april-2026/",
+      "clicks": 176,
+      "impressions": 2361
+    },
+    {
+      "key": "https://www.aitoolbox.hk/articles/ai-personal-knowledge-base-guide-2026/",
+      "clicks": 149,
+      "impressions": 1239
+    },
+    {
+      "key": "https://www.aitoolbox.hk/articles/ai-video-generator-guide-2026/",
+      "clicks": 84,
+      "impressions": 725
+    },
+    {
+      "key": "https://www.aitoolbox.hk/articles/cursor-alternatives-2026-test",
+      "clicks": 55,
+      "impressions": 398
+    },
+    {
+      "key": "https://www.aitoolbox.hk/articles/ai-translation-tools-2026-guide/",
+      "clicks": 55,
+      "impressions": 1133
+    },
+    {
+      "key": "https://www.aitoolbox.hk/articles/best-ai-video-generators-2026-sora-vs-runway-vs-pika-vs-kling/",
+      "clicks": 47,
+      "impressions": 1361
+    },
+    {
+      "key": "https://www.aitoolbox.hk/articles/ai-agent-tools-guide-2026/",
+      "clicks": 45,
+      "impressions": 632
+    },
+    {
+      "key": "https://www.aitoolbox.hk/articles/how-to-use-claude-in-china-2026/",
+      "clicks": 35,
+      "impressions": 1498
+    },
+    {
+      "key": "https://www.aitoolbox.hk/articles/notebooklm-complete-guide-2026/",
+      "clicks": 33,
+      "impressions": 1959
+    }
+  ],
+  "top_queries": [
+    {
+      "key": "arc浏览器",
+      "clicks": 18,
+      "impressions": 217
+    },
+    {
+      "key": "canva ai",
+      "clicks": 12,
+      "impressions": 2524
+    },
+    {
+      "key": "大模型排名",
+      "clicks": 12,
+      "impressions": 276
+    },
+    {
+      "key": "you.com",
+      "clicks": 9,
+      "impressions": 1109
+    },
+    {
+      "key": "youtube ai technology trending today 2026",
+      "clicks": 9,
+      "impressions": 12
+    },
+    {
+      "key": "obsidian notebooklm",
+      "clicks": 8,
+      "impressions": 16
+    },
+    {
+      "key": "crow5 编程工具",
+      "clicks": 7,
+      "impressions": 23
+    },
+    {
+      "key": "elevenlabs免费版",
+      "clicks": 5,
+      "impressions": 29
+    },
+    {
+      "key": "grammarly ai：语法检查、风格优化和写作建议，提升学术和英语写作能力。",
+      "clicks": 4,
+      "impressions": 1
+    },
+    {
+      "key": "anthropic console",
+      "clicks": 4,
+      "impressions": 446
+    }
+  ],
+  "row_counts": {
+    "daily": 251,
+    "pages": 1711,
+    "queries": 3457
+  }
+}

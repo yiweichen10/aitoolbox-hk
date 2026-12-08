@@ -78,3 +78,43 @@ for slug, kws in topics.items():
     if issues:
         for i in issues: print(f'  !! {i}')
     print()
+
+# ── GEO citation gate (2026-12-08) ────────────────────────────────────────────
+# Claim-checkable sources are the main reason an AI engine can cite a review.
+# This gate is intentionally additive: it checks every article, not only the
+# three legacy topics above, and never rewrites content.
+MIN_EXTERNAL_CITATIONS = 2
+OWN_DOMAINS = ('aitoolbox.hk', 'aitoollab.cn', 'localhost', '127.0.0.1')
+
+
+def _external_citations(content: str) -> list[str]:
+    urls = re.findall(r'\]\((https?://[^)\s]+)\)', content)
+    urls += re.findall(r'(?<!\()\bhttps?://[^\s)\]<>]+', content)
+    out = []
+    for u in urls:
+        u = u.rstrip('.,;:')
+        host = re.sub(r'^https?://', '', u).split('/')[0].lower()
+        if not any(host == d or host.endswith('.' + d) for d in OWN_DOMAINS):
+            out.append(u)
+    return list(dict.fromkeys(out))
+
+
+citation_fails = []
+citation_counts = []
+for a in articles:
+    cites = _external_citations(a.get('content', '') or '')
+    citation_counts.append(len(cites))
+    if len(cites) < MIN_EXTERNAL_CITATIONS:
+        citation_fails.append((a.get('slug', ''), len(cites)))
+
+print('=' * 60)
+print(f'[CITATION GATE] min={MIN_EXTERNAL_CITATIONS} external sources per article')
+print(f'[CITATION GATE] articles={len(articles)} avg={sum(citation_counts)/len(citation_counts):.2f} '
+      f'pass={len(articles)-len(citation_fails)} fail={len(citation_fails)}')
+for slug, n in citation_fails[:15]:
+    print(f'  !! {slug}: {n} external citation(s)')
+if len(citation_fails) > 15:
+    print(f'  ... and {len(citation_fails)-15} more')
+if '--strict' in sys.argv and citation_fails:
+    print('[CITATION GATE] STRICT FAIL — do not publish new articles without citations.')
+    sys.exit(1)

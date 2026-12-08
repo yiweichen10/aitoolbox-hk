@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-12-08T09:56:41",
+  "pages": {
+    "source_pages": 962,
+    "deployed_pages": 962,
+    "sitemap_urls": 942,
+    "deployed_not_in_sitemap": 25,
+    "deployed_not_in_sitemap_sample": [
+      "https://www.aitoolbox.hk/articles/page/10/",
+      "https://www.aitoolbox.hk/articles/page/11/",
+      "https://www.aitoolbox.hk/articles/page/12/",
+      "https://www.aitoolbox.hk/articles/page/13/",
+      "https://www.aitoolbox.hk/articles/page/14/",
+      "https://www.aitoolbox.hk/articles/page/15/",
+      "https://www.aitoolbox.hk/articles/page/16/",
+      "https://www.aitoolbox.hk/articles/page/17/",
+      "https://www.aitoolbox.hk/articles/page/18/",
+      "https://www.aitoolbox.hk/articles/page/19/"
+    ]
+  },
+  "crawl": {
+    "source_orphans": 0,
+    "deploy_orphans": 0,
+    "deploy_orphan_sample": [],
+    "stale_deploy_files": 0,
+    "stale_deploy_sample": [],
+    "indexnow_pushed": 932,
+    "indexnow_pushed_not_in_sitemap": 0,
+    "sitemap_never_pushed": 10
+  },
+  "keywords": {
+    "files": 523,
+    "by_source": {
+      "template": 503,
+      "serp-validated": 20
+    },
+    "serp_validated_rate": 0.0382
+  },
+  "content": {
+    "articles": 249,
+    "tools": 344,
+    "articles_with_2plus_citations": 13,
+    "articles_zero_citations": 232,
+    "avg_external_citations": 0.29,
+    "articles_with_dateModified": 60,
+    "tools_with_last_verified": 82
+  },
+  "machine_readable": {
+    "pages_with_jsonld": 910,
+    "pages_with_faqpage": 745,
+    "pages_with_hreflang": 230,
+    "llms_txt_bytes": 40052,
+    "llms_txt_links": 245,
+    "llms_full_bytes": 1308085
+  },
+  "search_console": {
+    "configured": false,
+    "note": "local baseline only; pass --with-search to inspect credentials"
+  }
+}

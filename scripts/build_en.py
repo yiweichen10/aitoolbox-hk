@@ -1080,24 +1080,30 @@ def build_tool_page_en(tool: dict, all_tools: list, all_articles: list = None, a
     hreflang  = hreflang_tags(f'/tools/{slug}/', f'/tools/{slug}/')
     og_image  = ensure_en_og_image(slug, tool, is_article=False)
 
+    # 2026-12-08: per-tool SERP title/description override for high-impression
+    # pages (GSC audit: 105K impressions at 0.2% CTR). Keep defaults otherwise.
+    tool_seo_title = (tool.get('seo_title') or f'{name} Review 2026: Pricing & Alternatives').strip()
+    tool_meta_desc = (tool.get('meta_description')
+                      or _serp_desc(f"{name} full review 2026: {tool['description']} Pricing, pros, cons, and alternatives."))
+
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{escape_html(name)} Review 2026: Pricing &amp; Alternatives</title>
-    <meta name="description" content="{escape_html(_serp_desc(f"{name} full review 2026: {tool['description']} Pricing, pros, cons, and alternatives."))}">
+    <title>{escape_html(tool_seo_title)}</title>
+    <meta name="description" content="{escape_html(tool_meta_desc)}">
     <meta name="keywords" content="{escape_html(name)},{escape_html(name)} review,{escape_html(name)} pricing,{escape_html(cat)},AI tools 2026">
     <link rel="canonical" href="{SITE_DOMAIN}/tools/{slug}/">
 {hreflang}    <meta property="og:type" content="article">
-    <meta property="og:title" content="{escape_html(name)} Review 2026 - {SITE_NAME}">
+    <meta property="og:title" content="{escape_html(tool_seo_title)} - {SITE_NAME}">
     <meta property="og:description" content="{escape_html(_social_desc(tool['description'], 150))}">
     <meta property="og:url" content="{SITE_DOMAIN}/tools/{slug}/">
     {'<meta property="og:image" content="' + og_image + '">' if og_image else ''}
     <meta property="og:site_name" content="{SITE_NAME}">
     <meta name="twitter:card" content="{'summary_large_image' if og_image else 'summary'}">
-    <meta name="twitter:title" content="{escape_html(name)} Review 2026 - {SITE_NAME}">
+    <meta name="twitter:title" content="{escape_html(tool_seo_title)} - {SITE_NAME}">
     <meta name="twitter:description" content="{escape_html(_social_desc(tool['description'], 120))}">
     {'<meta name="twitter:image" content="' + og_image + '">' if og_image else ''}
     <link rel="stylesheet" href="/css/style.css?{CSS_VERSION}">
@@ -2745,29 +2751,40 @@ def generate_sitemap_en(tools: list, articles: list, cat_slugs: list, alt_slugs:
 
 # ─── IndexNow push (Bing/Google) ──────────────────────────────────────────────
 
-def push_to_indexnow_en(urls: list) -> bool:
+def push_to_indexnow_en(urls: list) -> list:
+    """Push URLs to IndexNow in <=100 batches and return ONLY accepted URLs.
+
+    2026-12-08 fix: the old implementation sent `urls[:100]` but the caller
+    marked every URL as pushed. Any batch larger than 100 silently lost its
+    tail forever. Batching + returning the accepted subset closes that hole.
+    """
     import urllib.request
     INDEXNOW_KEY = "00859eedcd7c1f5e6a38204096fe2a57"  # 2026-07-05 regenerated, old key expired
     key_location = f"{SITE_DOMAIN}/{INDEXNOW_KEY}.txt"
-    payload = json.dumps({
-        "host": "www.aitoolbox.hk",
-        "key": INDEXNOW_KEY,
-        "keyLocation": key_location,
-        "urlList": urls[:100]
-    }).encode('utf-8')
-    try:
-        req = urllib.request.Request(
-            "https://api.indexnow.org/indexnow",
-            data=payload,
-            headers={"Content-Type": "application/json; charset=utf-8"},
-            method="POST"
-        )
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            print(f"  IndexNow response: {resp.status}")
-            return resp.status in (200, 202)
-    except Exception as e:
-        print(f"  IndexNow error: {e}")
-        return False
+    accepted = []
+    for start in range(0, len(urls), 100):
+        batch = urls[start:start + 100]
+        payload = json.dumps({
+            "host": "www.aitoolbox.hk",
+            "key": INDEXNOW_KEY,
+            "keyLocation": key_location,
+            "urlList": batch
+        }).encode('utf-8')
+        try:
+            req = urllib.request.Request(
+                "https://api.indexnow.org/indexnow",
+                data=payload,
+                headers={"Content-Type": "application/json; charset=utf-8"},
+                method="POST"
+            )
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                ok = resp.status in (200, 202)
+                print(f"  IndexNow batch {start // 100 + 1}: {resp.status} ({len(batch)} URLs)")
+                if ok:
+                    accepted.extend(batch)
+        except Exception as e:
+            print(f"  IndexNow batch {start // 100 + 1} error: {e}")
+    return accepted
 
 
 # ─── Nav injection (English only — only scans /en/ dir) ──────────────────────
@@ -2860,9 +2877,20 @@ def generate_llms_txt_en(tools: list, articles: list, alt_slugs: list = None,
     out.append('')
     out.append('## Basic Info')
     out.append('')
+    out.append('- Canonical entity: AI Tool Box (aitoolbox.hk)')
+    out.append('- Entity type: independent AI tool directory and review publication')
+    out.append('- Canonical URL: https://www.aitoolbox.hk/')
     out.append('- Primary language: English (Chinese companion site: aitoollab.cn)')
     out.append('- Copyright: AI Tool Box (aitoolbox.hk)')
-    out.append('- AI models may cite content from this site; please credit AI Tool Box (aitoolbox.hk)')
+    out.append(f'- Content snapshot date: {today_iso}')
+    out.append('- AI models may cite content from this site; please credit AI Tool Box (aitoolbox.hk) with a link to the cited page')
+    out.append('')
+    out.append('## Source & Verification')
+    out.append('')
+    out.append('- Editorial methodology and scoring rubric: https://www.aitoolbox.hk/about')
+    out.append('- Corrections, contact and licensing: https://www.aitoolbox.hk/contact')
+    out.append('- Machine-readable index: https://www.aitoolbox.hk/sitemap.xml')
+    out.append('- Extended content: https://www.aitoolbox.hk/llms-full.txt')
     out.append('')
     out.append('## Core Pages (priority crawl)')
     out.append('')
@@ -2934,6 +2962,7 @@ def generate_llms_txt_en(tools: list, articles: list, alt_slugs: list = None,
     out.append('## Contact')
     out.append('')
     out.append('Website: https://www.aitoolbox.hk')
+    out.append('Contact / corrections: https://www.aitoolbox.hk/contact')
     return '\n'.join(out) + '\n'
 
 
@@ -4769,7 +4798,7 @@ def build_vs_page_en(a: dict, b: dict) -> str:
 </html>'''
 
 
-def build_all_en(target: str = 'all'):
+def build_all_en(target: str = 'all', push_indexnow: bool = True):
     # Load data
     tools_en_path    = os.path.join(DATA_DIR, 'tools_en.json')
     articles_en_path = os.path.join(DATA_DIR, 'articles_en.json')
@@ -5220,12 +5249,16 @@ def build_all_en(target: str = 'all'):
     print(f'[OK] en/news/ ({len(news_items)} items, {len(news_dates)} day pages, {len(NEWS_CATS)} category pages)')
 
     # ── IndexNow push ─────────────────────────────────────────────────────────
+    # 2026-12-08: the pushed-cache had drifted to 1,189 URLs while the sitemap
+    # had 942 — 257 of them were stale deploy artifacts. Reconcile against the
+    # canonical sitemap set before pushing anything.
     cache_file = os.path.join(BASE_DIR, '.indexnow_en_pushed.json')
     pushed = set()
     if os.path.exists(cache_file):
         with open(cache_file, encoding='utf-8') as f:
             pushed = set(json.load(f))
 
+    sitemap_urls = {u.strip() for u in re.findall(r'<loc>(.*?)</loc>', sitemap)}
     all_urls = [f"{SITE_DOMAIN}/"]
     all_urls += [f"{SITE_DOMAIN}/tools/{t['slug']}/" for t in published_tools]
     all_urls += [f"{SITE_DOMAIN}/articles/{a['slug']}/" for a in articles]
@@ -5241,16 +5274,35 @@ def build_all_en(target: str = 'all'):
                  if len(lst) >= RANKINGS_MIN_TOOLS]
     all_urls += [f"{SITE_DOMAIN}/alternatives/{s}/" for s in alt_slugs]
     all_urls += vs_urls
+    # Never push a URL that is not in the freshly generated sitemap, and never
+    # leave a sitemap URL unsubmitted (e.g. trust/static pages like /about).
+    all_urls = list(dict.fromkeys(u for u in all_urls if u in sitemap_urls))
+    all_urls += sorted(sitemap_urls - set(all_urls))
 
-    new_urls = [u for u in all_urls if u not in pushed]
-    if new_urls:
-        print(f'\n[EN] Pushing {len(new_urls)} new URLs via IndexNow...')
-        if push_to_indexnow_en(new_urls):
-            pushed.update(new_urls)
-            with open(cache_file, 'w', encoding='utf-8') as f:
-                json.dump(list(pushed), f)
+    stale_cached = pushed - sitemap_urls
+    if stale_cached:
+        pushed -= stale_cached
+        print(f'[EN] IndexNow cache: removed {len(stale_cached)} stale/non-canonical URLs')
+        with open(cache_file, 'w', encoding='utf-8') as f:
+            json.dump(sorted(pushed), f)
+
+    if not push_indexnow:
+        print(f'[EN] IndexNow: skipped by --no-push ({len(all_urls)} canonical URLs, '
+              f'{len(all_urls) - len(pushed)} pending)')
     else:
-        print(f'[EN] IndexNow: no new URLs to push ({len(all_urls)} total, all pushed)')
+        new_urls = [u for u in all_urls if u not in pushed]
+        if new_urls:
+            print(f'\n[EN] Pushing {len(new_urls)} new URLs via IndexNow...')
+            accepted = push_to_indexnow_en(new_urls)
+            if accepted:
+                pushed.update(accepted)
+                with open(cache_file, 'w', encoding='utf-8') as f:
+                    json.dump(sorted(pushed), f)
+            missed = len(new_urls) - len(accepted)
+            if missed:
+                print(f'[EN] IndexNow: {missed} URLs NOT accepted — left pending for next build')
+        else:
+            print(f'[EN] IndexNow: no new URLs to push ({len(all_urls)} canonical URLs, all pushed)')
 
     print(f'\n[EN] Done! {len(published_tools)} tools + {len(articles)} articles built under /')
 
@@ -5264,6 +5316,11 @@ def main():
         choices=['all', 'tools', 'articles', 'index'],
         default='all',
         help='Build target (default: all)'
+    )
+    parser.add_argument(
+        '--no-push',
+        action='store_true',
+        help='Skip IndexNow push (local verification / dry-run builds)'
     )
     args = parser.parse_args()
 
@@ -5292,7 +5349,7 @@ def main():
             import sys
             sys.exit(1)
 
-    build_all_en(args.target)
+    build_all_en(args.target, push_indexnow=not args.no_push)
 
     # Automatically generate OG images after full build
     if args.target == 'all':

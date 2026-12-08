@@ -1,0 +1,47 @@
+{
+  "source": "Google Search Console UI (manual export path blocked; values read from Performance report)",
+  "property": "https://www.aitoolbox.hk/",
+  "captured_at": "2026-12-08T12:50:00+08:00",
+  "window": {
+    "range": "3 months",
+    "start": "2026-09-06",
+    "end": "2026-12-03",
+    "search_type": "Web (text)",
+    "last_update": "3.5 hours ago"
+  },
+  "totals": {
+    "clicks": 172,
+    "impressions": 105000,
+    "ctr": 0.002,
+    "average_position": 12
+  },
+  "top_queries": [
+    {"query": "bảng giá dự án", "clicks": 4, "impressions": 4},
+    {"query": "what are some eco-friendly web analytics platforms available in 2026?", "clicks": 4, "impressions": 4},
+    {"query": "you.com ai", "clicks": 3, "impressions": 518},
+    {"query": "you ai search engine", "clicks": 2, "impressions": 17},
+    {"query": "you ai search", "clicks": 2, "impressions": 15},
+    {"query": "best ai translation tools 2026", "clicks": 2, "impressions": 2},
+    {"query": "canva ai", "clicks": 1, "impressions": 632},
+    {"query": "mulerun", "clicks": 1, "impressions": 236},
+    {"query": "activepieces", "clicks": 1, "impressions": 133},
+    {"query": "you com free chat", "clicks": 1, "impressions": 83}
+  ],
+  "top_pages": [
+    {"page": "/tools/you.com/", "clicks": 18, "impressions": 8572},
+    {"page": "/tools/tensor.art/", "clicks": 7, "impressions": 2912},
+    {"page": "/articles/best-ai-mental-health-tools-2026-woebot-vs-wysa-vs-youper-vs-talkspace/", "clicks": 7, "impressions": 567},
+    {"page": "/articles/free-ai-image-generators-no-watermark/", "clicks": 7, "impressions": 434},
+    {"page": "/tools/d-id/", "clicks": 5, "impressions": 959},
+    {"page": "/articles/best-free-chatgpt-alternatives-2026/", "clicks": 5, "impressions": 700},
+    {"page": "/tools/capcut-ai/", "clicks": 5, "impressions": 106},
+    {"page": "/articles/best-ai-video-generation-tools-2026-runway-vs-pika-vs-kling-vs-luma/", "clicks": 4, "impressions": 4592},
+    {"page": "/articles/best-ai-translation-tools-2026/", "clicks": 4, "impressions": 1940},
+    {"page": "/tools/coze/", "clicks": 4, "impressions": 1903}
+  ],
+  "notes": [
+    "CTR 0.2% with average position 12 means the site is being seen but snippets/titles are not earning clicks.",
+    "Impressions are concentrated on brand/tool pages (you.com 8,572; tensor.art 2,912) and a few comparison articles.",
+    "172 clicks over 3 months is the real baseline; any '100x' traffic claim must be measured against this, not against zero."
+  ]
+}

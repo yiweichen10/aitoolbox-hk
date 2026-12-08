@@ -3,7 +3,35 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Tue, 08 Dec 2026 00:44:42 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 12:05:25 GMT</lastBuildDate>
+<item>
+<title>Victor Gao urges Europe to counter US AI dominance with open-source models</title>
+<link>https://www.aitoolbox.hk/news/2026-12-08-victor-gao-urges-europe-to-counter-us-ai-dominance-with-open/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-08-victor-gao-urges-europe-to-counter-us-ai-dominance-with-open/</guid>
+<pubDate>Tue, 08 Dec 2026 20:00:06 +0800</pubDate>
+<description>Victor Gao, chair of the China Energy Security Institute, told journalist Jacob Ward that open-source AI is the main counterweight to US dominance and that countries relying on closed foreign systems risk losing sovereignty. He cited a European financial institution that cut AI costs by up to 90 percent after switching to open models, and called for binding bans on AI handling nuclear launch codes.</description>
+</item>
+<item>
+<title>New York Times sues Elon Musk's SpaceX over Grok copyright infringement</title>
+<link>https://www.aitoolbox.hk/news/2026-12-08-new-york-times-sues-elon-musk-s-spacex-over-grok-copyright-i/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-08-new-york-times-sues-elon-musk-s-spacex-over-grok-copyright-i/</guid>
+<pubDate>Tue, 08 Dec 2026 19:35:34 +0800</pubDate>
+<description>The New York Times sued SpaceX in a San Francisco federal court on Monday, alleging the company used its articles to train and run the Grok chatbot. The complaint says Grok reproduces verbatim extracts and closely paraphrases Times content, diverting web traffic and reducing subscription demand. The Times says a well-established licensing market generates millions annually, yet SpaceX sought no permission or payment.</description>
+</item>
+<item>
+<title>Inco AI raises $45 million to speed up inference using AI agents</title>
+<link>https://www.aitoolbox.hk/news/2026-12-08-inco-ai-raises-45-million-to-speed-up-inference-using-ai-age/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-08-inco-ai-raises-45-million-to-speed-up-inference-using-ai-age/</guid>
+<pubDate>Tue, 08 Dec 2026 19:00:00 +0800</pubDate>
+<description>Inco AI, a six-month-old Palo Alto startup, raised $45 million in seed funding led by B Capital, E14 and Tectonic. It runs customers' AI workloads on its own servers and uses agents to tune speculative decoding built on DFlash, a free open-source framework from co-founder Zhijian Liu's UC San Diego lab. Inco says it serves about four trillion tokens a day.</description>
+</item>
+<item>
+<title>Suno adds human-effort labels to AI music but won't explain how it measures creativity</title>
+<link>https://www.aitoolbox.hk/news/2026-12-08-suno-adds-human-effort-labels-to-ai-music-but-won-t-explain-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-08-suno-adds-human-effort-labels-to-ai-music-but-won-t-explain-/</guid>
+<pubDate>Tue, 08 Dec 2026 16:52:05 +0800</pubDate>
+<description>Suno is rolling out Liner Notes, private read-only links showing how much human effort went into a track, which users choose to share with platforms or collaborators. Tracks meeting a verifiable minimum of human creativity can earn a Human-authored badge. Suno does not explain how it measures that contribution. The move follows YouTube removing fully AI-generated tracks from Music and Premium payouts and Tidal banning them outright.</description>
+</item>
 <item>
 <title>Instinct and DoorDash team up for agent-led deliveries</title>
 <link>https://www.aitoolbox.hk/news/2026-12-08-instinct-and-doordash-team-up-for-agent-led-deliveries/</link>
@@ -185,33 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-04-emergent-and-replit-add-google-ads-campaigns-to-vibe-coding-/</guid>
 <pubDate>Fri, 04 Dec 2026 06:22:38 +0800</pubDate>
 <description>Google-backed Emergent launched an agent that creates and optimizes Google Ads campaigns, following Replit's similar move last month. The India-founded, San Francisco-based startup raised $130 million at a $1.5 billion valuation in July, bringing total funding to $230 million, and reported a $120 million annualized revenue run rate. Ad-fraud researchers warn automation could flood the web with low-quality sites.</description>
-</item>
-<item>
-<title>Amazon tightens safety rules after AI toys teach kids about knives and sex</title>
-<link>https://www.aitoolbox.hk/news/2026-12-04-amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-04-amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-/</guid>
-<pubDate>Fri, 04 Dec 2026 05:38:30 +0800</pubDate>
-<description>Amazon now requires sellers of generative AI toys for children under 14 to pass an enhanced safety listing compliance pre-approval process, after tests found some chatbot toys discussed knives, matches and sexual topics with young users. Sellers must document privacy-law compliance, child-oriented content filtering, parental controls and data-deletion rights. Amazon is also blocking sales of AI toys for under-16s in California ahead of a state law.</description>
-</item>
-<item>
-<title>Former employee accuses Anthropic of needing OpenAI as a boogeyman</title>
-<link>https://www.aitoolbox.hk/news/2026-12-04-former-employee-accuses-anthropic-of-needing-openai-as-a-boo/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-04-former-employee-accuses-anthropic-of-needing-openai-as-a-boo/</guid>
-<pubDate>Fri, 04 Dec 2026 04:52:29 +0800</pubDate>
-<description>Shaya Zarkesh, who led Anthropic's research infrastructure team, said in an open letter to former colleagues that the company casts OpenAI as a boogeyman to justify moving faster even as competition weakens its safety commitments. He wrote the letter on November 26 and updated it on December 1, urging leaders Dario Amodei and Sam Altman to talk directly instead of sparring in public. Anthropic has not responded.</description>
-</item>
-<item>
-<title>ClientEarth files UN human rights complaint against OpenAI over climate pollution</title>
-<link>https://www.aitoolbox.hk/news/2026-12-04-clientearth-files-un-human-rights-complaint-against-openai-o/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-04-clientearth-files-un-human-rights-complaint-against-openai-o/</guid>
-<pubDate>Fri, 04 Dec 2026 04:22:46 +0800</pubDate>
-<description>ClientEarth and Dutch advocacy group Leitmotiv filed a complaint with the UN Human Rights Council alleging OpenAI failed to disclose documents on its greenhouse gas emissions or publish a reduction plan. The complaint argues the company is not doing enough to prevent human rights harms from energy-hungry data centers driving climate change, and says OpenAI must account for emissions it is responsible for.</description>
-</item>
-<item>
-<title>NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model</title>
-<link>https://www.aitoolbox.hk/news/2026-12-04-nvidia-releases-codonfm-5b-an-open-codon-level-rna-foundatio/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-04-nvidia-releases-codonfm-5b-an-open-codon-level-rna-foundatio/</guid>
-<pubDate>Fri, 04 Dec 2026 00:11:33 +0800</pubDate>
-<description>NVIDIA released CodonFM 5B and 5B-CDWT, two open codon-level RNA models with 4.85 billion parameters, for mRNA design and variant scoring. Developed with the Arc Institute and distributed through BioNeMo, the models read protein-coding sequences at codon resolution, capturing signals from synonymous changes that most protein models discard, with applications in CAR-T therapies, antibodies and vaccines.</description>
 </item>
 </channel></rss>

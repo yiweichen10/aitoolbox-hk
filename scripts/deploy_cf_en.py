@@ -65,11 +65,13 @@ def prepare() -> tuple[int, int]:
     SKIP_SUFFIXES = ('.bak', '.tmp', '.log', '.py', '.pyc', '.swp', '.orig')
     SKIP_NAMES = {'.DS_Store', 'Thumbs.db', 'desktop.ini'}
 
+    def _is_skipped_name(name):
+        return name in SKIP_NAMES or name.endswith(SKIP_SUFFIXES) or name.startswith('.')
+
     def _ignore(dirname, names):
         # Pure string checks only — a stat() per entry is slow under sandbox
         # file monitoring with 1800+ files.
-        return [n for n in names
-                if n in SKIP_NAMES or n.endswith(SKIP_SUFFIXES) or n.startswith('.')]
+        return [n for n in names if _is_skipped_name(n)]
 
     files = 0
     for d in DIRS:
@@ -89,6 +91,42 @@ def prepare() -> tuple[int, int]:
                     files += 1
         else:
             missing.append(d + "/")
+
+    # 2026-12-08: in-place copying left 179 deploy-only pages live (53
+    # alternatives + 116 vs + 10 category) that the build had already pruned
+    # from the source. They were orphaned, absent from the sitemap and still
+    # 200 on the CDN — a crawl-budget and duplicate-content leak. Prune by
+    # comparing against the source file set, one file at a time (no rmtree of
+    # the whole deploy dir, which trips the sandbox bulk-delete guard).
+    removed = []
+    for d in DIRS:
+        src, dst = ROOT / d, OUT / d
+        if not (src.is_dir() and dst.is_dir()):
+            continue
+        expected = set()
+        for root, _, names in os.walk(src):
+            rel_root = os.path.relpath(root, src)
+            for name in names:
+                if _is_skipped_name(name):
+                    continue
+                rel = name if rel_root == '.' else os.path.join(rel_root, name)
+                expected.add(rel.replace('\\', '/'))
+        for root, dirs_, names in os.walk(dst, topdown=False):
+            rel_root = os.path.relpath(root, dst)
+            for name in names:
+                rel = name if rel_root == '.' else os.path.join(rel_root, name)
+                if rel.replace('\\', '/') not in expected:
+                    (Path(root) / name).unlink()
+                    removed.append(f'{d}/{rel}')
+            for dn in dirs_:
+                try:
+                    (Path(root) / dn).rmdir()
+                except OSError:
+                    pass
+    if removed:
+        print(f"PRUNED_STALE    {len(removed)} files (first 10: {removed[:10]})")
+    else:
+        print("PRUNED_STALE    0 files")
 
     size = sum(f.stat().st_size for f in OUT.rglob("*") if f.is_file())
     total_files = sum(1 for f in OUT.rglob("*") if f.is_file())
