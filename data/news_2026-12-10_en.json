@@ -1,0 +1,62 @@
+[
+ {
+  "id": "20261210-001",
+  "title": "Nikita Bier launches Foil to separate legitimate AI agents from fraud bots",
+  "summary": "Foil, a startup co-founded by former X product chief Nikita Bier and ex-Plaid fraud head Alan Meier, launched Foil Detection and Foil Agent Browser. The tools aim to distinguish fraudulent bots from legitimate AI agents, with the browser routing agent traffic through specialized network connections to keep automated tasks uninterrupted.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+  "published_at": "2026-12-10T06:26:39+08:00",
+  "commentary": "Foil enters a crowded field where human-verification vendors and browser infrastructure providers are converging on agent commerce. The founders' fraud and identity backgrounds give the launch credibility, but the company has published no pricing, customers or detection results, so both products remain claims rather than demonstrated capability. The more consequential design choice is treating compliant agents as first-class traffic instead of blocking automation wholesale, a stance that differs sharply from the bot-filtering default most web platforms still use."
+ },
+ {
+  "id": "20261210-002",
+  "title": "US charges three over $2.5B Nvidia chip smuggling scheme to China",
+  "summary": "A US indictment charged Shuwei Shao, Yih-Shyan Liaw and Ruei-Tsang Chang with diverting about $2.5 billion in Supermicro servers holding Nvidia B200 and H200 GPUs to China. Unsealed texts allege former Megaspeed executive Alice Huang sped deliveries; she is not charged. The scheme used dummy servers with swapped labels and a 100-person operation; each defendant faces up to 30 years.",
+  "category": "research",
+  "source": "Ars Technica AI (RSS)",
+  "source_url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+  "published_at": "2026-12-10T05:15:28+08:00",
+  "commentary": "The case converts a long-running export-control investigation into a criminal conspiracy with named operators and courtroom evidence. For chipmakers and vendors, the dummy-server detail is the sharpest warning: checks tied to declared storage sites can be defeated by physical replicas, so verification has to follow serial numbers into the actual supply chain. It also shows how one well-connected intermediary could redirect billions in hardware; leaving the alleged middleman and the buyer uncharged raises questions about the reach of the prosecution."
+ },
+ {
+  "id": "20261210-003",
+  "title": "OpenAI textGrain watermark loses accuracy on lightly edited GPT-5.4 text",
+  "summary": "OpenAI's textGrain watermark is detected in about 90% of unedited GPT-5.4 samples, but detection falls to 47.26% after randomly deleting 20% of words and to 80.37% after replacing about 6% with synonyms. In the same test, DeepMind's SynthID-Text reached 43.45% under deletion and TextSeal 38.78%. OpenAI released the code under Apache 2.0 and says detection strength trades off against response quality.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+  "published_at": "2026-12-10T04:27:00+08:00",
+  "commentary": "A watermark that survives clean text but collapses after casual editing is of little use to the institutions now being asked to label AI writing. The numbers also resist simple ranking: textGrain beats the alternatives under word deletion yet cannot be compared with them across every design goal. The Apache 2.0 release makes that trade-off auditable, which matters more than the headline accuracy rate. For regulators, the practical lesson is that detection claims need edit-resistance benchmarks rather than clean-sample scores."
+ },
+ {
+  "id": "20261210-004",
+  "title": "OpenAI adds violence warnings and 24-hour account pauses with Moonshot",
+  "summary": "OpenAI and violence-prevention group Moonshot introduced in-chat warnings, conversation endings and temporary 24-hour account pauses for ChatGPT users showing persistent interest in violence. OpenAI estimates 60% of accounts flagged for expert review would have been caught earlier by the measures; in rollout testing, accounts with the protections sent 43% fewer messages indicating potential harm to others. The interventions are expanding gradually.",
+  "category": "models",
+  "source": "OpenAI Blog (RSS)",
+  "source_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "published_at": "2026-12-10T02:00:00+08:00",
+  "commentary": "The 43% reduction is the first public number attached to OpenAI's escalation path, and it shifts the safety debate from model refusals to product design. A 24-hour pause sits between a warning and permanent deactivation, but it also hands an automated system real power over account access. The figure comes from a controlled comparison whose size is not published, so it should be read as directional. Bringing an outside violence-prevention group into the design adds scrutiny that model-policy changes alone do not get."
+ },
+ {
+  "id": "20261210-005",
+  "title": "OpenAI Astra finds 9.3% drag cut in Mazda CX-5 simulation",
+  "summary": "OpenAI and Mazda used Astra in Codex to design a crash can that absorbed nearly twice the energy of a rectangular blank at the same peak force. Four teams of four agents found a CX-5 design with an estimated 9.3% lower drag; a front-panel redesign cut local pressure deficit 12.8% in about 24 hours. A surrogate trained on 400 simulations cut drag prediction error to 0.95%.",
+  "category": "models",
+  "source": "OpenAI Blog (RSS)",
+  "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "published_at": "2026-12-10T00:00:00+08:00",
+  "commentary": "This case study is unusually specific, and its most useful result is a failure: improving airflow at the nose increased total drag because the wake shifted rearward. That is a direct argument for coordinating agents across a whole vehicle rather than optimizing parts in isolation. The surrogate results show where the bottleneck moves next; once designs can be generated freely, prediction accuracy and the risk of agents exploiting a model's errors become the limiting factors. Simulated gains here are search results, not validated hardware."
+ },
+ {
+  "id": "20261210-006",
+  "title": "Meta ships Muse Ember 1.1 at 30% lower price for agent subtasks",
+  "summary": "Meta released Muse Ember 1.1, its smallest Muse model, priced at $0.07 per million input tokens and $0.35 output, down 30% from Ember 1.0, with the long-prompt surcharge removed. The hosted-only model scores 41 on the Artificial Analysis Intelligence Index, up from 36, and 54.0 on Terminal-Bench 4.1-AA versus 33.3 for Claude Haiku 5.5. It has a 1M-token context and 512K output limit.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
+  "published_at": "2026-12-09T20:11:22+08:00",
+  "commentary": "Ember 1.1 is priced as a high-volume worker, not a flagship, and the benchmark spread shows the trade-off: it leads on agentic and terminal tasks while trailing Claude Haiku 5.5 on FrontierCode. Removing the long-prompt surcharge may matter more for subagent workloads than the headline rate cut, because repeated long-context calls are where costs compound. The reported 24% hallucination rate is the counterweight; cheaper, more willing answers increase the verification burden on whoever supervises the agent."
+ }
+]

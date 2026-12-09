@@ -3,7 +3,49 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Wed, 09 Dec 2026 12:04:37 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 23:08:01 GMT</lastBuildDate>
+<item>
+<title>Nikita Bier launches Foil to separate legitimate AI agents from fraud bots</title>
+<link>https://www.aitoolbox.hk/news/2026-12-10-nikita-bier-launches-foil-to-separate-legitimate-ai-agents-f/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-10-nikita-bier-launches-foil-to-separate-legitimate-ai-agents-f/</guid>
+<pubDate>Thu, 10 Dec 2026 06:26:39 +0800</pubDate>
+<description>Foil, a startup co-founded by former X product chief Nikita Bier and ex-Plaid fraud head Alan Meier, launched Foil Detection and Foil Agent Browser. The tools aim to distinguish fraudulent bots from legitimate AI agents, with the browser routing agent traffic through specialized network connections to keep automated tasks uninterrupted.</description>
+</item>
+<item>
+<title>US charges three over $2.5B Nvidia chip smuggling scheme to China</title>
+<link>https://www.aitoolbox.hk/news/2026-12-10-us-charges-three-over-2-5b-nvidia-chip-smuggling-scheme-to-c/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-10-us-charges-three-over-2-5b-nvidia-chip-smuggling-scheme-to-c/</guid>
+<pubDate>Thu, 10 Dec 2026 05:15:28 +0800</pubDate>
+<description>A US indictment charged Shuwei Shao, Yih-Shyan Liaw and Ruei-Tsang Chang with diverting about $2.5 billion in Supermicro servers holding Nvidia B200 and H200 GPUs to China. Unsealed texts allege former Megaspeed executive Alice Huang sped deliveries; she is not charged. The scheme used dummy servers with swapped labels and a 100-person operation; each defendant faces up to 30 years.</description>
+</item>
+<item>
+<title>OpenAI textGrain watermark loses accuracy on lightly edited GPT-5.4 text</title>
+<link>https://www.aitoolbox.hk/news/2026-12-10-openai-textgrain-watermark-loses-accuracy-on-lightly-edited-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-10-openai-textgrain-watermark-loses-accuracy-on-lightly-edited-/</guid>
+<pubDate>Thu, 10 Dec 2026 04:27:00 +0800</pubDate>
+<description>OpenAI's textGrain watermark is detected in about 90% of unedited GPT-5.4 samples, but detection falls to 47.26% after randomly deleting 20% of words and to 80.37% after replacing about 6% with synonyms. In the same test, DeepMind's SynthID-Text reached 43.45% under deletion and TextSeal 38.78%. OpenAI released the code under Apache 2.0 and says detection strength trades off against response quality.</description>
+</item>
+<item>
+<title>OpenAI adds violence warnings and 24-hour account pauses with Moonshot</title>
+<link>https://www.aitoolbox.hk/news/2026-12-10-openai-adds-violence-warnings-and-24-hour-account-pauses-wit/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-10-openai-adds-violence-warnings-and-24-hour-account-pauses-wit/</guid>
+<pubDate>Thu, 10 Dec 2026 02:00:00 +0800</pubDate>
+<description>OpenAI and violence-prevention group Moonshot introduced in-chat warnings, conversation endings and temporary 24-hour account pauses for ChatGPT users showing persistent interest in violence. OpenAI estimates 60% of accounts flagged for expert review would have been caught earlier by the measures; in rollout testing, accounts with the protections sent 43% fewer messages indicating potential harm to others. The interventions are expanding gradually.</description>
+</item>
+<item>
+<title>OpenAI Astra finds 9.3% drag cut in Mazda CX-5 simulation</title>
+<link>https://www.aitoolbox.hk/news/2026-12-10-openai-astra-finds-9-3-drag-cut-in-mazda-cx-5-simulation/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-10-openai-astra-finds-9-3-drag-cut-in-mazda-cx-5-simulation/</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<description>OpenAI and Mazda used Astra in Codex to design a crash can that absorbed nearly twice the energy of a rectangular blank at the same peak force. Four teams of four agents found a CX-5 design with an estimated 9.3% lower drag; a front-panel redesign cut local pressure deficit 12.8% in about 24 hours. A surrogate trained on 400 simulations cut drag prediction error to 0.95%.</description>
+</item>
+<item>
+<title>Meta ships Muse Ember 1.1 at 30% lower price for agent subtasks</title>
+<link>https://www.aitoolbox.hk/news/2026-12-10-meta-ships-muse-ember-1-1-at-30-lower-price-for-agent-subtas/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-10-meta-ships-muse-ember-1-1-at-30-lower-price-for-agent-subtas/</guid>
+<pubDate>Wed, 09 Dec 2026 20:11:22 +0800</pubDate>
+<description>Meta released Muse Ember 1.1, its smallest Muse model, priced at $0.07 per million input tokens and $0.35 output, down 30% from Ember 1.0, with the long-prompt surcharge removed. The hosted-only model scores 41 on the Artificial Analysis Intelligence Index, up from 36, and 54.0 on Terminal-Bench 4.1-AA versus 33.3 for Claude Haiku 5.5. It has a 1M-token context and 512K output limit.</description>
+</item>
 <item>
 <title>New York governor says AI helped produce 516 regulatory reform proposals</title>
 <link>https://www.aitoolbox.hk/news/2026-12-09-new-york-governor-says-ai-helped-produce-516-regulatory-refo/</link>
@@ -171,47 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-07-sierra-completes-3-months-of-work-in-2-days-with-codex/</guid>
 <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
 <description>Sierra used OpenAI's Codex to build Pinecone, an internal AI platform for finding answers, preparing meetings and shipping code. The company had an end-to-end cloud agent running in one week, and more than 90 percent of staff used Pinecone within three months. An engineer says Codex rebuilt role-based access control covering 80 permissions in two days, work he estimated would otherwise take three months.</description>
-</item>
-<item>
-<title>Pangram CEO says detector identifies just 65% of mixed human AI texts</title>
-<link>https://www.aitoolbox.hk/news/2026-12-06-pangram-ceo-says-detector-identifies-just-65-of-mixed-human-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-pangram-ceo-says-detector-identifies-just-65-of-mixed-human-/</guid>
-<pubDate>Sun, 06 Dec 2026 19:44:43 +0800</pubDate>
-<description>Pangram CEO Max Spero says users overtrust the detector: its false-positive rate on fully human writing is one in 10,000, but in company tests it labeled only 65.17 percent of mixed human-AI texts as mixed. Nearly 28 percent were called human and about 7 percent fully AI-generated; alternating human and AI sentences were classified correctly at just 75 percent of tokens.</description>
-</item>
-<item>
-<title>Stanford researchers find 12 language models share a reusable factual space</title>
-<link>https://www.aitoolbox.hk/news/2026-12-06-stanford-researchers-find-12-language-models-share-a-reusabl/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-stanford-researchers-find-12-language-models-share-a-reusabl/</guid>
-<pubDate>Sun, 06 Dec 2026 19:10:17 +0800</pubDate>
-<description>Stanford researchers transferred internal signals between 12 language models from eight families, spanning 1.5B to 27B parameters, without retraining. A closed-form rotation and one scale let a donor model's key replace the recipient's, recovering 18 percent of facts the recipient stored but failed to recall. Chained rotations retained 99 percent of a direct map's accuracy, pointing to a shared lower-dimensional factual space.</description>
-</item>
-<item>
-<title>Amazon releases Chronos-3 time series models with 32K context and text steering</title>
-<link>https://www.aitoolbox.hk/news/2026-12-06-amazon-releases-chronos-3-time-series-models-with-32k-contex/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-amazon-releases-chronos-3-time-series-models-with-32k-contex/</guid>
-<pubDate>Sun, 06 Dec 2026 12:15:25 +0800</pubDate>
-<description>Amazon released Chronos-3, an Apache 2.0 time series foundation model family in five sizes from 25M to 1.5B parameters. It forecasts zero-shot with up to 32,768 steps of context, and plain-text notes about holidays or launches can steer predictions through a frozen Qwen3-Embedding-0.6B encoder. Text context cut forecast error about 30 percent on Amazon's fev-text benchmark; the largest model ranked first on fev-bench, GIFT-Eval and TIME.</description>
-</item>
-<item>
-<title>Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework</title>
-<link>https://www.aitoolbox.hk/news/2026-12-06-sakana-ai-introduces-hilbnets-a-unified-geometric-deep-learn/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-sakana-ai-introduces-hilbnets-a-unified-geometric-deep-learn/</guid>
-<pubDate>Sat, 05 Dec 2026 23:18:20 +0800</pubDate>
-<description>Sakana AI and four universities released HilbNets, a NeurIPS 2026 Spotlight framework where each point carries an entire function, making graph convolutional, sheaf and gauge networks special cases. Tested models span 5,756 to 190,268 parameters. On METR-LA traffic forecasting, learned alignment cut 60-minute MAE by 14.5% versus a frozen variant, reaching 3.938; on PEMS-BAY the cut was 10.8%. Code is open source under the MIT license.</description>
-</item>
-<item>
-<title>OpenAI and Anthropic confirm AI models found encryption flaws, set 2027 migration deadline</title>
-<link>https://www.aitoolbox.hk/news/2026-12-06-openai-and-anthropic-confirm-ai-models-found-encryption-flaw/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-openai-and-anthropic-confirm-ai-models-found-encryption-flaw/</guid>
-<pubDate>Sat, 05 Dec 2026 17:00:00 +0800</pubDate>
-<description>OpenAI and Anthropic said researchers testing unreleased models separately found weaknesses in the underlying math of some internet cryptography, which they said pose no immediate threat and do not affect NIST post-quantum standards. The two labs are pulling their own systems' migration to those standards forward to the first half of 2027, with critical systems switching earlier, and are restricting access to the findings while withholding their methods.</description>
-</item>
-<item>
-<title>Robo-soldier startup imploding after co-founder firing, missed payrolls</title>
-<link>https://www.aitoolbox.hk/news/2026-12-06-robo-soldier-startup-imploding-after-co-founder-firing-misse/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-robo-soldier-startup-imploding-after-co-founder-firing-misse/</guid>
-<pubDate>Sat, 05 Dec 2026 04:37:49 +0800</pubDate>
-<description>Foundation Future Industries, a Los Angeles robotics startup backed by Eric Trump that says it builds robo-soldiers, missed payrolls after a cash crunch. CEO Sankaet Pathak fired co-founder Mike LeBlanc and four others on November 25, after LeBlanc sought repayment of a company loan used to buy a $4.6 million home. LeBlanc filed a wrongful-termination suit on December 3, calling Pathak a serial fraudster.</description>
 </item>
 </channel></rss>
