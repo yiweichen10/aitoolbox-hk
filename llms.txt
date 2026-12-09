@@ -1,6 +1,6 @@
 # AI Tool Box (aitoolbox.hk)
 
-> A curated AI tool directory & review platform for Hong Kong and global English-speaking users. Currently lists 344 AI tools across 22 categories (AI Income, AI Video, AI Development, AI Image, AI Marketing, AI Writing, AI Productivity, AI Audio, AI Design, AI Coding, AI Chat, AI Automation, AI E-commerce, AI Agents, AI SEO, AI Office, AI Search, AI Translation, Market Research, AI API, AI Website Builder, AI Research), with editor-tested reviews covering features, pricing, pros/cons and use cases. The site is updated daily.
+> A curated AI tool directory & review platform for Hong Kong and global English-speaking users. Currently lists 345 AI tools across 22 categories (AI Income, AI Video, AI Development, AI Image, AI Marketing, AI Writing, AI Productivity, AI Audio, AI Design, AI Coding, AI Chat, AI Automation, AI E-commerce, AI Agents, AI SEO, AI Office, AI Search, AI Translation, Market Research, AI API, AI Website Builder, AI Research), with editor-tested reviews covering features, pricing, pros/cons and use cases. The site is updated daily.
 
 <!-- llms.txt — machine-readable site description for AI models -->
 <!-- Spec: https://llmstxt.org -->
@@ -27,7 +27,7 @@
 ## Core Pages (priority crawl)
 
 - [Home](https://www.aitoolbox.hk/): featured, latest and hot AI tools
-- [All Tools](https://www.aitoolbox.hk/tools/): flat catalog of all 344 tools with search and price filters
+- [All Tools](https://www.aitoolbox.hk/tools/): flat catalog of all 345 tools with search and price filters
 - [Category Overview](https://www.aitoolbox.hk/category/): all 22 category pages with a quick-reference table
 - [Top Rated](https://www.aitoolbox.hk/best/): top tools ranked by the public scoring rubric
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
@@ -36,7 +36,7 @@
 - [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (250 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
-## Important Tool Pages (top 5 by rating per category, 344 tools total)
+## Important Tool Pages (top 5 by rating per category, 345 tools total)
 
 ### AI Income (62)
 - [Substack](https://www.aitoolbox.hk/tools/substack/): Substack is a newsletter platform with billing built in - you write posts, they go out by email and live on…
@@ -45,7 +45,7 @@
 - [Udemy](https://www.aitoolbox.hk/tools/udemy/): The world's biggest online course marketplace: publish free, teach 70M+ students, and earn 97% on students…
 - [Etsy](https://www.aitoolbox.hk/tools/etsy/): The marketplace where you can sell digital products - templates, printables, wall art - to 80M+ existing…
 
-### AI Video (33)
+### AI Video (34)
 - [Vidu AI](https://www.aitoolbox.hk/tools/vidu-ai/): Vidu is the AI video generator that wins on one specific thing most models are bad at: keeping the same…
 - [Kapwing](https://www.aitoolbox.hk/tools/kapwing/): Browser-based video and content editor that cuts, captions, resizes, and generates short-form social clips in…
 - [Kaiber](https://www.aitoolbox.hk/tools/kaiber/): Kaiber is the AI video platform that musicians and artists actually use, because it started with the one…
@@ -311,7 +311,7 @@
 
 ## Update Frequency
 
-- Tool database: updated daily (344 tools listed)
+- Tool database: updated daily (345 tools listed)
 - Articles: new original reviews published regularly (250 total)
 - Ratings/pricing: recalibrated continuously
 
