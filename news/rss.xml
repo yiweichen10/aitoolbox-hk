@@ -3,7 +3,35 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Wed, 09 Dec 2026 03:02:57 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 12:04:37 GMT</lastBuildDate>
+<item>
+<title>New York governor says AI helped produce 516 regulatory reform proposals</title>
+<link>https://www.aitoolbox.hk/news/2026-12-09-new-york-governor-says-ai-helped-produce-516-regulatory-refo/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-new-york-governor-says-ai-helped-produce-516-regulatory-refo/</guid>
+<pubDate>Wed, 09 Dec 2026 20:00:00 +0800</pubDate>
+<description>New York Governor Kathy Hochul outlined 516 proposed regulatory changes across 42 state agencies in a draft document targeting outdated rules and fees. Staff used AI to sift 18 million words of statute and regulation for candidates, which agency experts reviewed and expanded. Proposals include dropping physical-photo requirements for check-cashing licenses and replacing telegraph notices. The state calls it the broadest such effort, with more changes planned.</description>
+</item>
+<item>
+<title>Reflection Robotics unveils RM-1 robot foundation model for factory arms</title>
+<link>https://www.aitoolbox.hk/news/2026-12-09-reflection-robotics-unveils-rm-1-robot-foundation-model-for-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-reflection-robotics-unveils-rm-1-robot-foundation-model-for-/</guid>
+<pubDate>Wed, 09 Dec 2026 20:00:00 +0800</pubDate>
+<description>Reflection Robotics revealed RM-1, a transformer-based foundation model it says can learn precise factory tasks from a brief demonstration and run on millions of existing robot arms. The startup closed a $12 million seed round in July co-led by Cota Capital and Fusion Fund. RM-1 was trained on tens of thousands of hours of video and uses a custom arm-mounted camera for what the company calls sub-millimeter precision.</description>
+</item>
+<item>
+<title>Google releases Gemini 4 Live and Live Translate with 0.39s voice latency</title>
+<link>https://www.aitoolbox.hk/news/2026-12-09-google-releases-gemini-4-live-and-live-translate-with-0-39s-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-google-releases-gemini-4-live-and-live-translate-with-0-39s-/</guid>
+<pubDate>Wed, 09 Dec 2026 19:34:21 +0800</pubDate>
+<description>Google DeepMind released Gemini 4 Live, a real-time voice model reaching first audio in 0.39 seconds versus 1.18 for Gemini 3.8 Live, plus Gemini 4 Live Translate covering over 70 languages and 4,900 language pairs. Both run on the Gemini Live API with 128K context at unchanged prices. Artificial Analysis scored the model 84.7 on its speech-to-speech index, fourth overall, and 75.0 percent on tau-Voice behind Phonic 1.1.</description>
+</item>
+<item>
+<title>SACR finds unclear ownership leaves firms weeks behind AI-driven attackers</title>
+<link>https://www.aitoolbox.hk/news/2026-12-09-sacr-finds-unclear-ownership-leaves-firms-weeks-behind-ai-dr/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-sacr-finds-unclear-ownership-leaves-firms-weeks-behind-ai-dr/</guid>
+<pubDate>Wed, 09 Dec 2026 17:49:28 +0800</pubDate>
+<description>Software Analyst Cyber Research found companies remain weeks behind fixing vulnerabilities that autonomous AI agents now discover cheaply. The analysis, by former US Marine Corps intelligence analyst Sean Sosnowski, traces the gap to unclear ownership of fixes, security checks that create a false sense of protection, and a fragmented security market. Its underlying report is published by an independent research firm and was summarized by The Decoder.</description>
+</item>
 <item>
 <title>Microsoft calls for legal limits on dangerous AI capabilities</title>
 <link>https://www.aitoolbox.hk/news/2026-12-09-microsoft-calls-for-legal-limits-on-dangerous-ai-capabilitie/</link>
@@ -185,33 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-robo-soldier-startup-imploding-after-co-founder-firing-misse/</guid>
 <pubDate>Sat, 05 Dec 2026 04:37:49 +0800</pubDate>
 <description>Foundation Future Industries, a Los Angeles robotics startup backed by Eric Trump that says it builds robo-soldiers, missed payrolls after a cash crunch. CEO Sankaet Pathak fired co-founder Mike LeBlanc and four others on November 25, after LeBlanc sought repayment of a company loan used to buy a $4.6 million home. LeBlanc filed a wrongful-termination suit on December 3, calling Pathak a serial fraudster.</description>
-</item>
-<item>
-<title>Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model</title>
-<link>https://www.aitoolbox.hk/news/2026-12-06-mistral-ai-releases-crashtral-a-1-5b-crash-simulation-founda/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-mistral-ai-releases-crashtral-a-1-5b-crash-simulation-founda/</guid>
-<pubDate>Sat, 05 Dec 2026 00:37:31 +0800</pubDate>
-<description>Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain from a finite-element mesh. Trained on 55,049 simulations of ten vehicles, it needs 6.8x to 27x fewer solver runs to fine-tune on new vehicles than training from scratch, and reached 0.56 g mean absolute error on occupant load across 128 held-out crashes. Open weights arrive on Hugging Face in January.</description>
-</item>
-<item>
-<title>OpenAI expands ChatGPT Enterprise access for California's public servants</title>
-<link>https://www.aitoolbox.hk/news/2026-12-06-openai-expands-chatgpt-enterprise-access-for-california-s-pu/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-06-openai-expands-chatgpt-enterprise-access-for-california-s-pu/</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
-<description>OpenAI signed a statewide agreement with California giving state and local agencies access to ChatGPT Enterprise with no monthly platform fee per user and a 50% discount on usage, with no minimum seat count or spending commitment. The deal covers public servants serving nearly 40 million residents and builds on OpenAI's OneGov 2.0 initiative; agencies can request quotes and join a December 10 webinar.</description>
-</item>
-<item>
-<title>OpenAI denies Shkreli claim of a P=BQP proof that would break RSA and Bitcoin encryption</title>
-<link>https://www.aitoolbox.hk/news/2026-12-05-openai-denies-shkreli-claim-of-a-p-bqp-proof-that-would-brea/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-05-openai-denies-shkreli-claim-of-a-p-bqp-proof-that-would-brea/</guid>
-<pubDate>Sat, 05 Dec 2026 18:50:03 +0800</pubDate>
-<description>Martin Shkreli claimed OpenAI reported a proof of P=BQP to US intelligence agencies, a result that would let ordinary computers break RSA and Bitcoin encryption. OpenAI researchers Dan Roberts and Mark Chen immediately denied it. The unsubstantiated rumor sent Bitcoin down 22% to about $41,985 before the denial.</description>
-</item>
-<item>
-<title>OpenAI GPT-6 models breach UK's hardest simulated network without human help</title>
-<link>https://www.aitoolbox.hk/news/2026-12-05-openai-gpt-6-models-breach-uk-s-hardest-simulated-network-wi/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-05-openai-gpt-6-models-breach-uk-s-hardest-simulated-network-wi/</guid>
-<pubDate>Sat, 05 Dec 2026 18:29:04 +0800</pubDate>
-<description>Britain's AI Security Institute spent five months building its hardest simulated network. OpenAI's GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help, with GPT-6.2 succeeding in all 12 runs. Its fastest run took about five hours and cost roughly $50, while the older GPT-5.6 Sol failed every attempt.</description>
 </item>
 </channel></rss>
