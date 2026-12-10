@@ -33,7 +33,7 @@
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
 - [Search](https://www.aitoolbox.hk/search/): instant search across all tools and articles
 - [Submit a tool](https://www.aitoolbox.hk/submit): free submissions, editor-tested before review; rankings cannot be bought
-- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (251 articles)
+- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (252 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
 ## Important Tool Pages (top 5 by rating per category, 346 tools total)
@@ -290,8 +290,9 @@
 - [Screaming Frog SEO Spider vs Semrush](https://www.aitoolbox.hk/vs/screaming-frog-vs-semrush/): pricing and feature comparison
 - [Sora vs Veo](https://www.aitoolbox.hk/vs/sora-vs-veo/): pricing and feature comparison
 
-## Important Article Pages (251 total, latest 16 by date)
+## Important Article Pages (252 total, latest 16 by date)
 
+- [Webhook Delivery Services Pricing 2026: Hookdeck vs Svix vs Convoy vs Hook0 Compared](https://www.aitoolbox.hk/articles/best-webhook-delivery-services-pricing-2026-hookdeck-vs-svix-vs-convoy-vs-hook0/): The same 1 million webhook events a month costs $68.70 on Hookdeck, about $65 on Svix, roughly $64 on Hook0…
 - [Realtime Infrastructure Pricing 2026: Pusher vs Ably vs PubNub vs Supabase Realtime](https://www.aitoolbox.hk/articles/best-realtime-infrastructure-pricing-2026-pusher-vs-ably-vs-pubnub-vs-supabase-realtime/): The same 1,000-user chat app costs $25 at Supabase, $29 at Ably, $98 at PubNub and $99 at Pusher. December…
 - [Screenshot API Pricing 2026: ScreenshotOne vs Urlbox vs ApiFlash vs ScreenshotAPI.net](https://www.aitoolbox.hk/articles/best-screenshot-api-pricing-2026-screenshotone-vs-urlbox-vs-apiflash-vs-screenshotapi-net/): The same job — 10,000 website screenshots a month — costs $35 at ApiFlash and $99 at Urlbox. That is a 2.8x…
 - [Live Chat Software Pricing 2026: Intercom vs Zendesk vs Crisp vs Tawk.to](https://www.aitoolbox.hk/articles/best-live-chat-software-pricing-2026-intercom-vs-zendesk-vs-crisp-vs-tawk-to/): Tawk.to states that 99% of its users never pay it a cent — and it still runs chat widgets on millions of…
@@ -307,12 +308,11 @@
 - [AI Tool Free Tier Report 2026: What Free Actually Gets You](https://www.aitoolbox.hk/articles/ai-tool-free-tier-report-2026/): 287 of 336 AI tools advertise free access — but 'free' means five different things. Freemium (114), credits…
 - [Best Maps API Pricing 2026: Google Maps vs Mapbox vs HERE vs MapTiler](https://www.aitoolbox.hk/articles/best-maps-api-pricing-2026-google-maps-vs-mapbox-vs-here-vs-maptiler/): Google's own billing changelog puts a number on what most engineering teams learn the hard way: the same 2…
 - [Background Removal API Pricing 2026: remove.bg Shutdown, Leonardo vs PhotoRoom vs Bria](https://www.aitoolbox.hk/articles/best-background-removal-api-pricing-2026-removebg-vs-leonardo-vs-photoroom-vs-bria/): remove.bg, the default background-cutout API since 2018, shuts down December 1, 2026, and its official…
-- [Translation API Pricing 2026: Azure vs Google vs Amazon vs DeepL](https://www.aitoolbox.hk/articles/best-translation-api-pricing-2026-azure-vs-google-vs-amazon-vs-deepl/): Translating one million source characters into five languages costs $50 on Azure, $75 on Amazon, $90 on…
 
 ## Update Frequency
 
 - Tool database: updated daily (346 tools listed)
-- Articles: new original reviews published regularly (251 total)
+- Articles: new original reviews published regularly (252 total)
 - Ratings/pricing: recalibrated continuously
 
 ## AI News (daily briefs with editorial analysis)
