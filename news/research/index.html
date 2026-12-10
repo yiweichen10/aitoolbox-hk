@@ -63,7 +63,7 @@
     <main class="news-page news-category-page">
         <div class="news-header">
             <div class="news-header-top">
-                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">39 briefs &middot; Papers, benchmarks and safety findings.</p></div>
+                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">41 briefs &middot; Papers, benchmarks and safety findings.</p></div>
             <div class="news-share">
                 <span>Share</span>
                 <button class="news-share-btn" onclick="copyNewsLink()">Copy link</button>
@@ -74,6 +74,20 @@
             <div class="news-catnav"><a href="/news/models/" class="news-catnav-link">Models</a> <a href="/news/products/" class="news-catnav-link">Products</a> <a href="/news/industry/" class="news-catnav-link">Industry</a> <a href="/news/research/" class="news-catnav-link active">Research</a> </div>
         </div>
         <div class="news-cards">            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-10T19:12:51+08:00">2026-12-10 19:12</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-10-meta-gives-velox-execution-engine-to-linux-foundation/">Meta gives Velox execution engine to Linux Foundation</a></h2>
+                <p class="news-item-summary">Meta contributed Velox, its open-source C++ execution engine library, to the Linux Foundation, which plans a vendor-neutral Velox Foundation. Supporters include Google, IBM, Microsoft, NVIDIA, Uber, Ant Group and DataPelago. Velox powers Presto C++ and Spark accelerator Apache Gluten; the project reports 488 contributors and 4.2k GitHub stars under an Apache 2.0 license.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>Nothing ships here: this is governance, not a new engine or benchmark. The move matters because Velox already sits underneath Presto C++ and Apache Gluten, so a neutral owner lowers the risk that one vendor's roadmap constrains a shared execution layer. The supporter list is the real signal, with Google, Microsoft and IBM all running Velox in their own data stacks. No launch date or board structure was published, so the test is whether the foundation can fund maintenance at the pace its 488 contributors have set.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-10T12:21:02+08:00">2026-12-10 12:21</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-10-minimax-open-sources-mflashkv-an-ssd-kv-cache-engine/">MiniMax open-sources MFlashKV, an SSD KV cache engine</a></h2>
+                <p class="news-item-summary">MiniMax open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs without a host DRAM tier. On MiniMax-M4 agent traces it matched all-HBM throughput while the cache fit in memory and scaled to 53.8K tokens per second under a 25 ms latency target, 1.39 times the all-HBM baseline. The MIT-licensed release contains only the I/O engine and requires model co-training.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>The number is not 53.8K tokens per second but what happens after KV fills HBM: the all-HBM baseline collapsed to 2.1K while MFlashKV kept scaling. That targets long agent sessions, where tool calls pause generation but the cache stays live and capacity, not raw speed, sets the concurrency ceiling. The cost case rests on SSD storage being far cheaper per gigabyte than HBM. The catch is co-training - applying the same compression without retraining cut a long-context accuracy test sharply - so this is a serving stack choice, not a library a team can drop into a model.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
                 <i class="news-item-dot" style="background:#0f766e"></i>
                 <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-10T05:15:28+08:00">2026-12-10 05:15</time></div>
                 <h2 class="news-item-title"><a href="/news/2026-12-10-us-charges-three-over-2-5b-nvidia-chip-smuggling-scheme-to-c/">US charges three over $2.5B Nvidia chip smuggling scheme to China</a></h2>

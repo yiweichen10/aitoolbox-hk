@@ -1,0 +1,91 @@
+[news_daily_pipeline_en] 计划执行：fetch → gate  (date=2026-12-10)
+
+=== [fetch] $ python scripts/fetch_intl_news_en.py --date 2026-12-10 --slot pm --since 2026-12-10T08:40:00+08:00
+[news-en] 增量模式：只收 published_at >= 2026-12-10T08:40:00+08:00（北京时间）
+[news-en] OpenAI Blog (RSS): 抓到 1453 条
+[news-en][RETRY] Google DeepMind Blog (RSS) XML 解析失败（第 1 次）：not well-formed (invalid token): line 1, column 0
+[news-en] Google DeepMind Blog (RSS): 抓到 100 条
+[news-en] Hugging Face Blog (RSS): 抓到 932 条
+[news-en] MarkTechPost (RSS): 抓到 10 条
+[news-en] The Decoder (RSS): 抓到 10 条
+[news-en] TechCrunch AI (RSS): 抓到 20 条
+[news-en] The Verge AI (RSS): 抓到 10 条
+[news-en] Ars Technica AI (RSS): 抓到 20 条
+[news-en] MIT Tech Review AI (RSS): 抓到 10 条
+
+[news-en] 上游合计 5 条合格 / 2560 条被字段契约拒收
+[news-en] 拒收原因归类：published_at 超窗×2493 | summary 为空×1076 | 早于增量起点 2026-12-10T08:40:00+08:00×60
+  ⛔ [OpenAI Blog (RSS)] 'OpenAI and Moonshot partner to introduce earlier i': 早于增量起点 2026-12-10T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'How Mazda and OpenAI are rethinking automotive des': 早于增量起点 2026-12-10T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'How much water and electricity does AI use?': 早于增量起点 2026-12-10T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'Scaling a coordinated response to critical vulnera': 早于增量起点 2026-12-10T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'Perplexity builds and secures AI search with Codex': 早于增量起点 2026-12-10T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'Millennium expands access to OpenAI models and exp': 早于增量起点 2026-12-10T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'Joint statement from OpenAI and Anthropic on recen': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Expanding AI access for California’s public servan': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Sierra completes 3 months of work in 2 days with C': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How we measure alignment': published_at 超窗（7 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Intuit and OpenAI build NightFalcon to secure comp': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Pillsbury is rethinking access to its collective l': published_at 超窗（7 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'The demand for frontier intelligence': published_at 超窗（7 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How Leave a Nest’s CIO caught an outdated slide wi': published_at 超窗（7 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'OpenAI and Salesforce expand partnership to bring ': published_at 超窗（8 天前 > 3 天）
+  ... 另有 2545 条同类拒收未逐条列出（完整清单可用 --audit-fields 配合重定向查看）
+[news-en] 去重剔除 0 条（与历史库重复或批内重复）
+
+[news-en] 候选 5 条 → news_2026-12-10_pm_en.json
+[news-en] NEXT: Agent 逐条英文提炼（title/summary/commentary），再跑流水线门禁与合并
+  - 20261210-101 [research] Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance
+  - 20261210-102 [products] Anthropic's unreleased internal model reasoned about how its answers w
+  - 20261210-103 [products] Meta brings the foundation model approach behind modern AI to brain re
+  - 20261210-104 [research] MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed
+  - 20261210-105 [industry] Nothing plans to be more than a challenger in AI wearables, says Carl
+  → 本期 5 条（pm 档）：news_2026-12-10_pm_en.json
+
+=== [gate] $ python scripts/check_news_quality_en.py --today --date 2026-12-10 --slot pm --fail
+[gate-en] 检查 news_2026-12-10_pm_en.json (today)：5 条
+  [FAIL] 20261210-101 Meta Moves Velox, Its C++ Execution Engine, to Neutral Gover
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261210-102 Anthropic's unreleased internal model reasoned about how its
+      ✗ 摘要词数 85 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+      ! 标题过长(139 字符)
+  [FAIL] 20261210-103 Meta brings the foundation model approach behind modern AI t
+      ✗ 摘要词数 84 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261210-104 MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261210-105 Nothing plans to be more than a challenger in AI wearables, 
+      ✗ 缺 commentary(评注，当期必填)
+[gate-en] 汇总：5 条 | 硬伤 7 | 提示 1
+[gate-en] FAIL — 硬伤未清，禁止进入构建/部署。先分析根因，不要兜底或硬跑。
+
+❌ 英文站快讯日更链路中止于 [gate]：步骤 [gate] 失败 rc=1
+--- 输出尾部 ---
+[gate-en] 检查 news_2026-12-10_pm_en.json (today)：5 条
+  [FAIL] 20261210-101 Meta Moves Velox, Its C++ Execution Engine, to Neutral Gover
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261210-102 Anthropic's unreleased internal model reasoned about how its
+      ✗ 摘要词数 85 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+      ! 标题过长(139 字符)
+  [FAIL] 20261210-103 Meta brings the foundation model approach behind modern AI t
+      ✗ 摘要词数 84 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261210-104 MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261210-105 Nothing plans to be more than a challenger in AI wearables, 
+      ✗ 缺 commentary(评注，当期必填)
+[gate-en] 汇总：5 条 | 硬伤 7 | 提示 1
+[gate-en] FAIL — 硬伤未清，禁止进入构建/部署。先分析根因，不要兜底或硬跑。
+
+
+── 先分析，别硬跑（沿用中文站 2026-09-14 用户拍板）────────────────────
+  1) 取证：读完原始输出，用 repr() 区分 None / '' / 键不存在，别用真值判断猜
+  2) 分侧定位：谁写坏的（生产侧）+ 谁放行的（门禁侧），两侧都查
+  3) 判断根因类型：上游数据？采集策略？契约没覆盖？边界没写？
+  4) 只修根因；存量坏数据由人读过正文后判定写回（逐文件 .bak + 写后读回校验）
+  5) 复现验证后再用 --from <step> 重跑对应段，不要从头盲跑、不要加兜底
+
+  体检命令：C:\Users\27040\.workbuddy\binaries\python\envs\default\Scripts\python.exe scripts/fetch_intl_news_en.py --audit-fields
+           C:\Users\27040\.workbuddy\binaries\python\envs\default\Scripts\python.exe scripts/check_news_quality_en.py --today

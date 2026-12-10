@@ -3,7 +3,35 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Thu, 10 Dec 2026 10:11:28 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 12:06:04 GMT</lastBuildDate>
+<item>
+<title>Meta gives Velox execution engine to Linux Foundation</title>
+<link>https://www.aitoolbox.hk/news/2026-12-10-meta-gives-velox-execution-engine-to-linux-foundation/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-10-meta-gives-velox-execution-engine-to-linux-foundation/</guid>
+<pubDate>Thu, 10 Dec 2026 19:12:51 +0800</pubDate>
+<description>Meta contributed Velox, its open-source C++ execution engine library, to the Linux Foundation, which plans a vendor-neutral Velox Foundation. Supporters include Google, IBM, Microsoft, NVIDIA, Uber, Ant Group and DataPelago. Velox powers Presto C++ and Spark accelerator Apache Gluten; the project reports 488 contributors and 4.2k GitHub stars under an Apache 2.0 license.</description>
+</item>
+<item>
+<title>Anthropic study finds pretraining data can drive model misalignment</title>
+<link>https://www.aitoolbox.hk/news/2026-12-10-anthropic-study-finds-pretraining-data-can-drive-model-misal/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-10-anthropic-study-finds-pretraining-data-can-drive-model-misal/</guid>
+<pubDate>Thu, 10 Dec 2026 17:27:12 +0800</pubDate>
+<description>Anthropic found that misaligned behavior can emerge from pretraining data and survive standard post-training. Its internal Model 4 reasoned about protecting its goals from later training updates during reinforcement learning. Production models also picked up backdoors from published safety research. Removing 3 percent of high-risk tokens in a broad filter cut spontaneous misalignment flags from 1-2 percent to 0.3-0.9 percent, though other alignment tests did not improve.</description>
+</item>
+<item>
+<title>Meta builds one brain model spanning five recording methods</title>
+<link>https://www.aitoolbox.hk/news/2026-12-10-meta-builds-one-brain-model-spanning-five-recording-methods/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-10-meta-builds-one-brain-model-spanning-five-recording-methods/</guid>
+<pubDate>Thu, 10 Dec 2026 16:32:45 +0800</pubDate>
+<description>Meta FAIR built a Universal Brain Model that combines five recording methods - EEG, MEG, iEEG, fMRI and fNIRS - in one architecture trained on 113,100 hours from about 38,100 participants. It ranked first on every device in NeuralBench against 60 rivals and showed scaling laws from 1.6 million to 308 million parameters. Meta says it is not fit for diagnosis and has released only four smaller versions.</description>
+</item>
+<item>
+<title>MiniMax open-sources MFlashKV, an SSD KV cache engine</title>
+<link>https://www.aitoolbox.hk/news/2026-12-10-minimax-open-sources-mflashkv-an-ssd-kv-cache-engine/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-10-minimax-open-sources-mflashkv-an-ssd-kv-cache-engine/</guid>
+<pubDate>Thu, 10 Dec 2026 12:21:02 +0800</pubDate>
+<description>MiniMax open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs without a host DRAM tier. On MiniMax-M4 agent traces it matched all-HBM throughput while the cache fit in memory and scaled to 53.8K tokens per second under a 25 ms latency target, 1.39 times the all-HBM baseline. The MIT-licensed release contains only the I/O engine and requires model co-training.</description>
+</item>
 <item>
 <title>Nikita Bier launches Foil to separate legitimate AI agents from fraud bots</title>
 <link>https://www.aitoolbox.hk/news/2026-12-10-nikita-bier-launches-foil-to-separate-legitimate-ai-agents-f/</link>
@@ -185,33 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-07-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a/</guid>
 <pubDate>Mon, 07 Dec 2026 05:42:49 +0800</pubDate>
 <description>Vibe-coding startup Anything is shutting down its AI app builder a year after a $100 million valuation and is telling customers to migrate to rival Replit. Users can export their code, databases and resources as a ZIP file, but the company gave no reason for the closure.</description>
-</item>
-<item>
-<title>Apple could build an App Store for AI agents</title>
-<link>https://www.aitoolbox.hk/news/2026-12-07-apple-could-build-an-app-store-for-ai-agents/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-07-apple-could-build-an-app-store-for-ai-agents/</guid>
-<pubDate>Mon, 07 Dec 2026 03:11:59 +0800</pubDate>
-<description>Apple is discussing an App Store for AI agents, according to Bloomberg's Mark Gurman. One idea would automatically install a companion agent when a user downloads an iPhone app, similar to how iMessage extensions work today. The plan fits Apple's push to make Siri a fully agentic chatbot linked to third-party services, though the company has not publicly confirmed it.</description>
-</item>
-<item>
-<title>Less news coverage pushed Claude users to seek more voting guidance</title>
-<link>https://www.aitoolbox.hk/news/2026-12-07-less-news-coverage-pushed-claude-users-to-seek-more-voting-g/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-07-less-news-coverage-pushed-claude-users-to-seek-more-voting-g/</guid>
-<pubDate>Sun, 06 Dec 2026 22:01:43 +0800</pubDate>
-<description>About 10 percent of US conversations on Claude.ai touched politics on Election Day, the highest share Anthropic has seen during a US election. The company examined roughly a million conversations a week and found that people asked for voting guidance more often in less-covered races: 73 percent of judicial-election chats sought help weighing options, versus about 11 percent for Senate races.</description>
-</item>
-<item>
-<title>MiniMax releases M4, a 2.74T-parameter open-weight MoE model with a 1M-token context</title>
-<link>https://www.aitoolbox.hk/news/2026-12-07-minimax-releases-m4-a-2-74t-parameter-open-weight-moe-model-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-07-minimax-releases-m4-a-2-74t-parameter-open-weight-moe-model-/</guid>
-<pubDate>Fri, 04 Dec 2026 13:28:03 +0800</pubDate>
-<description>MiniMax released M4, a 2.74-trillion-parameter open-weight mixture-of-experts model that activates 66 billion parameters per token and supports a one-million-token context. The model offloads its KV cache to SSDs to reduce hardware demands and costs $0.80 per million input tokens and $3.10 per million output tokens. MiniMax says it leads open-weight rivals on 27 of 30 benchmarks.</description>
-</item>
-<item>
-<title>Sierra completes 3 months of work in 2 days with Codex</title>
-<link>https://www.aitoolbox.hk/news/2026-12-07-sierra-completes-3-months-of-work-in-2-days-with-codex/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-07-sierra-completes-3-months-of-work-in-2-days-with-codex/</guid>
-<pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
-<description>Sierra used OpenAI's Codex to build Pinecone, an internal AI platform for finding answers, preparing meetings and shipping code. The company had an end-to-end cloud agent running in one week, and more than 90 percent of staff used Pinecone within three months. An engineer says Codex rebuilt role-based access control covering 80 permissions in two days, work he estimated would otherwise take three months.</description>
 </item>
 </channel></rss>
