@@ -4056,14 +4056,16 @@ def build_news_list_page_en(news_items, tools_list=None):
         f'<a href="#d-{escape_html(d)}">{escape_html(_news_day_label(d)[0].replace(",", ""))}</a> '
         for d in index_dates[:14]
     )
-    latest = news_items[0] if news_items else None
+    # SERP 稳定描述：不再用当天第一条新闻拼接（日期化内容在搜索结果里显得过期、
+    # 且摘要与搜索意图错位）。改为稳定关键词导向描述，与中文站 /news/ 同口径。
+    # 站内仍展示每日条目，只是 meta description 固定为栏目主题。
     desc = (
-        f'{latest.get("title", "")}: {latest.get("summary", "")}'
-        if latest else
-        'Daily AI news with editorial analysis: model releases, product launches, industry moves and research findings.'
+        'Daily AI news and briefs: latest model releases from OpenAI, Google, DeepSeek, Qwen and Claude, '
+        'AI product launches, funding and policy moves, with editorial analysis and official sources. '
+        'Updated daily to help you track AI industry trends.'
     )
     head = _news_head(
-        'AI News 2026 - Model Releases, Tools and Industry Moves',
+        'AI News Daily - Model Releases, Product Launches & Industry Briefs',
         desc,
         f'{SITE_DOMAIN}/news/',
         hreflang_tags('/news/', '/news/'),
