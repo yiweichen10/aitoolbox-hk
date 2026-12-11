@@ -3,7 +3,35 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Fri, 11 Dec 2026 02:58:34 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 12:03:39 GMT</lastBuildDate>
+<item>
+<title>Chamberlain revises MyQ terms, says it does not own your data</title>
+<link>https://www.aitoolbox.hk/news/2026-12-11-chamberlain-revises-myq-terms-says-it-does-not-own-your-data/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-11-chamberlain-revises-myq-terms-says-it-does-not-own-your-data/</guid>
+<pubDate>Fri, 11 Dec 2026 17:07:13 +0800</pubDate>
+<description>Chamberlain Group edited its MyQ Terms of Service effective January 6 after public backlash, removing a clause that had granted it a perpetual, irrevocable, freely sublicensable license to customer content. The revised terms say users retain all ownership rights in their content and that AI training on home camera videos is opt-in, changeable any time in the myQ app. Customers can also turn off video search and event descriptions.</description>
+</item>
+<item>
+<title>Instinct launches own app and RCS access as WhatsApp removes its agent</title>
+<link>https://www.aitoolbox.hk/news/2026-12-11-instinct-launches-own-app-and-rcs-access-as-whatsapp-removes/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-11-instinct-launches-own-app-and-rcs-access-as-whatsapp-removes/</guid>
+<pubDate>Fri, 11 Dec 2026 15:41:20 +0800</pubDate>
+<description>Meta will remove Instinct's AI agent from WhatsApp on December 14 in most markets, though it stays in Europe, Brazil and Turkey where regulators blocked the change. Instinct this week launched on RCS in the United States and shipped an Android app plus an early-access iOS test; the agent is also on Telegram and Signal. Rival Twin, which has raised over 9 million dollars, was also told to leave WhatsApp.</description>
+</item>
+<item>
+<title>Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code</title>
+<link>https://www.aitoolbox.hk/news/2026-12-11-sakana-ai-autosim-turns-physical-data-into-executable-simula/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-11-sakana-ai-autosim-turns-physical-data-into-executable-simula/</guid>
+<pubDate>Fri, 11 Dec 2026 11:32:19 +0800</pubDate>
+<description>Sakana AI released AutoSim, an open-source system where coding agents write physics simulators from observed data and return editable executable code instead of neural-network weights. On 20 physical datasets it posted the lowest final-step error on 9, ahead of ShinkaEvolve's 6 and DISCO's 3, though ShinkaEvolve led at shorter horizons. Searches run CPU-only, taking a median 10 hours on 8 cores and about 90 million tokens.</description>
+</item>
+<item>
+<title>Nvidia stock erases the rally from Huang's return</title>
+<link>https://www.aitoolbox.hk/news/2026-12-11-nvidia-stock-erases-the-rally-from-huang-s-return/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-11-nvidia-stock-erases-the-rally-from-huang-s-return/</guid>
+<pubDate>Fri, 11 Dec 2026 08:55:42 +0800</pubDate>
+<description>Nvidia closed Thursday at 125 dollars and 57 cents, down 5.5 percent and four cents above its level before Jensen Huang returned as CEO on November 23. The rally that added nearly one trillion dollars in market value after his reinstatement has all but vanished in under three weeks. A Wednesday filing flagged export-rule fines, and neocloud partner Nscale will pause a major West Virginia data center over financing.</description>
+</item>
 <item>
 <title>Apple HomeView smart display gains third-party AI chatbots in version 27.3</title>
 <link>https://www.aitoolbox.hk/news/2026-12-11-apple-homeview-smart-display-gains-third-party-ai-chatbots-i/</link>
@@ -185,33 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-niantic-spatial-launches-vega-to-map-the-physical-world/</guid>
 <pubDate>Wed, 09 Dec 2026 01:00:00 +0800</pubDate>
 <description>Niantic Spatial unveiled Vega, a model that turns photos, drone footage and sensor data into a 3D map. It reconstructs a scene from a minute of 360-degree video 25 times faster than the company's previous system and can place a photo within 17 centimeters on average. In a Flexion pilot, navigation hit 98 percent success versus 94 percent with synthetic data. Vega is in early access.</description>
-</item>
-<item>
-<title>Victor Gao urges Europe to counter US AI dominance with open-source models</title>
-<link>https://www.aitoolbox.hk/news/2026-12-08-victor-gao-urges-europe-to-counter-us-ai-dominance-with-open/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-08-victor-gao-urges-europe-to-counter-us-ai-dominance-with-open/</guid>
-<pubDate>Tue, 08 Dec 2026 20:00:06 +0800</pubDate>
-<description>Victor Gao, chair of the China Energy Security Institute, told journalist Jacob Ward that open-source AI is the main counterweight to US dominance and that countries relying on closed foreign systems risk losing sovereignty. He cited a European financial institution that cut AI costs by up to 90 percent after switching to open models, and called for binding bans on AI handling nuclear launch codes.</description>
-</item>
-<item>
-<title>New York Times sues Elon Musk's SpaceX over Grok copyright infringement</title>
-<link>https://www.aitoolbox.hk/news/2026-12-08-new-york-times-sues-elon-musk-s-spacex-over-grok-copyright-i/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-08-new-york-times-sues-elon-musk-s-spacex-over-grok-copyright-i/</guid>
-<pubDate>Tue, 08 Dec 2026 19:35:34 +0800</pubDate>
-<description>The New York Times sued SpaceX in a San Francisco federal court on Monday, alleging the company used its articles to train and run the Grok chatbot. The complaint says Grok reproduces verbatim extracts and closely paraphrases Times content, diverting web traffic and reducing subscription demand. The Times says a well-established licensing market generates millions annually, yet SpaceX sought no permission or payment.</description>
-</item>
-<item>
-<title>Inco AI raises $45 million to speed up inference using AI agents</title>
-<link>https://www.aitoolbox.hk/news/2026-12-08-inco-ai-raises-45-million-to-speed-up-inference-using-ai-age/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-08-inco-ai-raises-45-million-to-speed-up-inference-using-ai-age/</guid>
-<pubDate>Tue, 08 Dec 2026 19:00:00 +0800</pubDate>
-<description>Inco AI, a six-month-old Palo Alto startup, raised $45 million in seed funding led by B Capital, E14 and Tectonic. It runs customers' AI workloads on its own servers and uses agents to tune speculative decoding built on DFlash, a free open-source framework from co-founder Zhijian Liu's UC San Diego lab. Inco says it serves about four trillion tokens a day.</description>
-</item>
-<item>
-<title>Suno adds human-effort labels to AI music but won't explain how it measures creativity</title>
-<link>https://www.aitoolbox.hk/news/2026-12-08-suno-adds-human-effort-labels-to-ai-music-but-won-t-explain-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-08-suno-adds-human-effort-labels-to-ai-music-but-won-t-explain-/</guid>
-<pubDate>Tue, 08 Dec 2026 16:52:05 +0800</pubDate>
-<description>Suno is rolling out Liner Notes, private read-only links showing how much human effort went into a track, which users choose to share with platforms or collaborators. Tracks meeting a verifiable minimum of human creativity can earn a Human-authored badge. Suno does not explain how it measures that contribution. The move follows YouTube removing fully AI-generated tracks from Music and Premium payouts and Tidal banning them outright.</description>
 </item>
 </channel></rss>

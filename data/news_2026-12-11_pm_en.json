@@ -1,0 +1,42 @@
+[
+ {
+  "id": "20261211-101",
+  "title": "Chamberlain revises MyQ terms, says it does not own your data",
+  "summary": "Chamberlain Group edited its MyQ Terms of Service effective January 6 after public backlash, removing a clause that had granted it a perpetual, irrevocable, freely sublicensable license to customer content. The revised terms say users retain all ownership rights in their content and that AI training on home camera videos is opt-in, changeable any time in the myQ app. Customers can also turn off video search and event descriptions.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+  "published_at": "2026-12-11T17:07:13+08:00",
+  "commentary": "For MyQ owners, the reversal restores a property right that should never have been in doubt: footage of your own home stays yours. The episode shows how terms-of-service drafting has become a de facto AI data pipeline, with training rights buried in legal text rather than presented as a choice. Opt-in is the right default, but the burden now shifts to Chamberlain to make that control visible inside the app, not just on paper. Regulators watching connected-camera data now have a clear precedent for how training rights must be presented."
+ },
+ {
+  "id": "20261211-102",
+  "title": "Instinct launches own app and RCS access as WhatsApp removes its agent",
+  "summary": "Meta will remove Instinct's AI agent from WhatsApp on December 14 in most markets, though it stays in Europe, Brazil and Turkey where regulators blocked the change. Instinct this week launched on RCS in the United States and shipped an Android app plus an early-access iOS test; the agent is also on Telegram and Signal. Rival Twin, which has raised over 9 million dollars, was also told to leave WhatsApp.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+  "published_at": "2026-12-11T15:41:20+08:00",
+  "commentary": "Distribution, not model quality, is the real battleground for consumer agents. Instinct's pivot to RCS, Android and iOS within days of Meta's cutoff shows how quickly a useful assistant must become platform-independent when one messaging giant can revoke access. The regional carve-outs matter too: regulators in Europe and Brazil have already forced WhatsApp to allow rivals, so the same app now faces different rules by geography. For users, the practical lesson is that agent access is fragile; reach across platforms is now a feature."
+ },
+ {
+  "id": "20261211-103",
+  "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+  "summary": "Sakana AI released AutoSim, an open-source system where coding agents write physics simulators from observed data and return editable executable code instead of neural-network weights. On 20 physical datasets it posted the lowest final-step error on 9, ahead of ShinkaEvolve's 6 and DISCO's 3, though ShinkaEvolve led at shorter horizons. Searches run CPU-only, taking a median 10 hours on 8 cores and about 90 million tokens.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+  "published_at": "2026-12-11T11:32:19+08:00",
+  "commentary": "AutoSim's value is not a leaderboard win but the form of its output: a simulator whose equations and assumptions stay readable, runnable and editable by a scientist. Black-box neural surrogates may fit better in some settings, but they cannot be audited or reasoned about, which limits their use in scientific work. Trading some short-horizon accuracy for inspectable code is a deliberate trade-off. CPU-only searches also lower the entry barrier, letting teams without GPU clusters experiment with programmatic regression."
+ },
+ {
+  "id": "20261211-104",
+  "title": "Nvidia stock erases the rally from Huang's return",
+  "summary": "Nvidia closed Thursday at 125 dollars and 57 cents, down 5.5 percent and four cents above its level before Jensen Huang returned as CEO on November 23. The rally that added nearly one trillion dollars in market value after his reinstatement has all but vanished in under three weeks. A Wednesday filing flagged export-rule fines, and neocloud partner Nscale will pause a major West Virginia data center over financing.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+  "published_at": "2026-12-11T08:55:42+08:00",
+  "commentary": "Markets price expectations, not personalities, and this round trip shows how thin the Huang premium was. A near-trillion-dollar rally built on a leadership change could not survive renewed export-rule risk and funding stress at the neoclouds that buy Nvidia's chips. For investors, the more useful signal is the chain: if partners like Nscale cannot finance data centers, chip demand assumptions weaken regardless of who runs the company. The three-week reversal is a reminder that sentiment driven by a single executive is not a durable valuation floor."
+ }
+]

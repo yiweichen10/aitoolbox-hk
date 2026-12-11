@@ -1,0 +1,9 @@
+[news_daily_pipeline_en] 计划执行：gate  (date=2026-12-11)
+
+=== [gate] $ python scripts/check_news_quality_en.py --today --date 2026-12-11 --slot pm --fail
+[gate-en] 检查 news_2026-12-11_pm_en.json (today)：4 条
+[gate-en] 汇总：4 条 | 硬伤 0 | 提示 0
+[gate-en] 契约通过：4 条，字段齐全，英文标题/摘要/评注在位
+  → 门禁通过：4 条（pm 档）
+
+🎉 英文站快讯日更全链路完成（0s）：https://www.aitoolbox.hk/news/2026-12-11/
