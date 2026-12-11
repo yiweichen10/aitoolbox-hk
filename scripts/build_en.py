@@ -2746,6 +2746,23 @@ def generate_sitemap_en(tools: list, articles: list, cat_slugs: list, alt_slugs:
     for loc, prio, freq in static_trust_pages:
         urls.append(f'    <url><loc>{loc}</loc><lastmod>{today}</lastmod><changefreq>{freq}</changefreq><priority>{prio}</priority></url>')
 
+    # 2026-12-11: hand-authored task pages under /rankings/ are committed as
+    # static HTML (no generator script). This build regenerates sitemap.xml
+    # from scratch, so any manual sitemap entry would be wiped on the next
+    # daily build. Keep them discoverable by listing them here explicitly.
+    # lastmod is the original publish date, not today (see note above re:
+    # training crawlers to ignore lastmod).
+    task_pages = [
+        'ai-design-tools-for-web-designers',
+        'ai-design-tools-for-web-designers/wireframes',
+        'ai-design-tools-for-web-designers/logos',
+        'ai-design-tools-for-web-designers/presentations',
+        'ai-design-tools-for-web-designers/3d-visuals',
+        'ai-design-tools-for-web-designers/ad-creatives',
+    ]
+    for _tp in task_pages:
+        urls.append(f'    <url><loc>{SITE_DOMAIN}/rankings/{_tp}/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>')
+
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(urls) + '\n</urlset>'
 
 
