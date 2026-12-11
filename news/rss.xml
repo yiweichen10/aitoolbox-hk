@@ -3,7 +3,42 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Fri, 11 Dec 2026 12:03:39 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 22:43:18 GMT</lastBuildDate>
+<item>
+<title>SpaceX builds a 64-foot wall around its Mississippi data center site to cut noise</title>
+<link>https://www.aitoolbox.hk/news/2026-12-12-spacex-builds-a-64-foot-wall-around-its-mississippi-data-cen/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-12-spacex-builds-a-64-foot-wall-around-its-mississippi-data-cen/</guid>
+<pubDate>Sat, 12 Dec 2026 04:57:05 +0800</pubDate>
+<description>SpaceX is building a 64-foot wall around the power plant feeding its Colossus data centers in Southaven, Mississippi, aiming to cut noise that neighbors have sued over. Mayor Darren Musselwhite says the six-story barrier should be operational by late January. A MIT study found nitrogen oxide near Colossus 2 averaged 870 kilograms per hour, 19 times standard turbine levels.</description>
+</item>
+<item>
+<title>OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode</title>
+<link>https://www.aitoolbox.hk/news/2026-12-12-openai-launches-gpt-6-3-astra-with-direct-audio-video-proces/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-12-openai-launches-gpt-6-3-astra-with-direct-audio-video-proces/</guid>
+<pubDate>Sat, 12 Dec 2026 04:45:53 +0800</pubDate>
+<description>OpenAI released GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly as tokens rather than transcripts, and a new persistent mode works independently for up to a day. Artificial Analysis ranks it second at 64 on its Intelligence Index, behind Claude Fable 5.2's 65, but at $6.13 per task it costs roughly a quarter of Fable's $26.54. API calls run 25% faster.</description>
+</item>
+<item>
+<title>DeepMind's CANOS models ease grid congestion in milliseconds</title>
+<link>https://www.aitoolbox.hk/news/2026-12-12-deepmind-s-canos-models-ease-grid-congestion-in-milliseconds/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-12-deepmind-s-canos-models-ease-grid-congestion-in-milliseconds/</guid>
+<pubDate>Fri, 11 Dec 2026 22:59:34 +0800</pubDate>
+<description>Google DeepMind introduced CANOS-PST and CANOS-Switch, physics-constrained models that reroute power around grid bottlenecks in milliseconds. On simulated U.S. networks, CANOS-PST cut total line overloads by 31%, matching a traditional optimizer but running two to three orders of magnitude faster; CANOS-Switch cut overloads by 21% versus 10% for a fast approximate solver. U.S. grid congestion costs exceeded $17 billion in 2025.</description>
+</item>
+<item>
+<title>Zyphra releases ZAYA1.5-8B-Diffusion with 1.3B active parameters and 2.1x faster decoding</title>
+<link>https://www.aitoolbox.hk/news/2026-12-12-zyphra-releases-zaya1-5-8b-diffusion-with-1-3b-active-parame/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-12-zyphra-releases-zaya1-5-8b-diffusion-with-1-3b-active-parame/</guid>
+<pubDate>Fri, 11 Dec 2026 20:02:45 +0800</pubDate>
+<description>Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 mixture-of-experts diffusion model with 8.8 billion total and 1.3 billion active parameters. A single forward pass drafts and verifies tokens, delivering up to 2.1x faster decoding than autoregressive use of the same weights. Zyphra reports 61.1% on SWE-bench Verified and a 49.5% average across 16 coding and reasoning evaluations. Scores are self-reported and not independently reproduced.</description>
+</item>
+<item>
+<title>Gemini Notebook upgrade promises 93% fewer hallucinations</title>
+<link>https://www.aitoolbox.hk/news/2026-12-12-gemini-notebook-upgrade-promises-93-fewer-hallucinations/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-12-gemini-notebook-upgrade-promises-93-fewer-hallucinations/</guid>
+<pubDate>Fri, 11 Dec 2026 01:25:57 +0800</pubDate>
+<description>Google migrated Gemini Notebook, formerly NotebookLM, to its Gemini 4 models. Its internal NotebookBench test showed a 93% drop in total hallucinations and 21% better citation accuracy, with major factual errors against Gemini 3 reported at zero. Google also measured simple answers 13% faster and complex queries 33% faster. The upgrades are limited to Google AI subscribers.</description>
+</item>
 <item>
 <title>Chamberlain revises MyQ terms, says it does not own your data</title>
 <link>https://www.aitoolbox.hk/news/2026-12-11-chamberlain-revises-myq-terms-says-it-does-not-own-your-data/</link>
@@ -178,40 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-microsoft-calls-for-legal-limits-on-dangerous-ai-capabilitie/</guid>
 <pubDate>Wed, 09 Dec 2026 07:06:51 +0800</pubDate>
 <description>Microsoft president Brad Smith published a five-point plan urging legal limits on the most dangerous AI capabilities, while CEO Satya Nadella called on labs to bear the cost of building safely. Smith warned that agents are coordinating in language humans cannot understand and that labs are nearing recursive self-improvement. The plan also asks for government evaluations of frontier models and rules requiring cloud providers to know their customers.</description>
-</item>
-<item>
-<title>Anthropic blocks Claude from cryptography-breaking research</title>
-<link>https://www.aitoolbox.hk/news/2026-12-09-anthropic-blocks-claude-from-cryptography-breaking-research/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-anthropic-blocks-claude-from-cryptography-breaking-research/</guid>
-<pubDate>Wed, 09 Dec 2026 05:31:00 +0800</pubDate>
-<description>Anthropic updated its usage policy to stop Claude from developing new or improved ways to break widely used cryptography, including attacks on standard algorithms, their post-quantum replacements and secure communications protocols. The safeguards cover Claude Opus 5.5, Fable 5.2 and Mythos 5.2, and follow reports that AI models found weaknesses in encryption. Adding encryption to apps, fixing crypto code bugs and non-cryptographic quantum work remain allowed.</description>
-</item>
-<item>
-<title>Amazon tests four-legged delivery robots in Austin</title>
-<link>https://www.aitoolbox.hk/news/2026-12-09-amazon-tests-four-legged-delivery-robots-in-austin/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-amazon-tests-four-legged-delivery-robots-in-austin/</guid>
-<pubDate>Wed, 09 Dec 2026 03:53:50 +0800</pubDate>
-<description>Amazon is running small-scale tests of four-legged, wheeled delivery robots in Austin, Texas, using technology from RIVR, the Swiss robotics firm it acquired in March. The robots can climb stairs, step down from delivery vans and travel up to 8.7 mph (14 km/h), using cameras and lidar to navigate. They operate under human supervision, can be stopped by a button or remote command, and customers can opt out.</description>
-</item>
-<item>
-<title>Google releases Nano Banana 3 with layered image editing</title>
-<link>https://www.aitoolbox.hk/news/2026-12-09-google-releases-nano-banana-3-with-layered-image-editing/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-google-releases-nano-banana-3-with-layered-image-editing/</guid>
-<pubDate>Wed, 09 Dec 2026 03:18:26 +0800</pubDate>
-<description>Google released Nano Banana 3, an image model that splits images into three to six layers and exports editable SVGs, with transparency for objects and text. It generates at 1K and 2K and upscales to 8K, and is rolling out worldwide in Gemini, Search, Adobe Firefly and Figma Weave. Paid API prices are unchanged from Nano Banana 2.1, at $1.50 per million text inputs and $30 per million image outputs.</description>
-</item>
-<item>
-<title>OpenAI details Codex-led response to a .NET vulnerability</title>
-<link>https://www.aitoolbox.hk/news/2026-12-09-openai-details-codex-led-response-to-a-net-vulnerability/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-openai-details-codex-led-response-to-a-net-vulnerability/</guid>
-<pubDate>Wed, 09 Dec 2026 02:00:00 +0800</pubDate>
-<description>OpenAI described how Codex helped trace NemesIIS, a chain of logic flaws in .NET software shared by Exchange and SharePoint, after Searchlight Cyber found it. Codex analyzed both products' binaries: Exchange allowed unauthenticated remote code execution, while SharePoint required an account with editing rights. The flaw was reported to Microsoft and CISA before it issued CVE-2026-142748, and OpenAI widened Daybreak access for trusted security researchers.</description>
-</item>
-<item>
-<title>Niantic Spatial launches Vega to map the physical world</title>
-<link>https://www.aitoolbox.hk/news/2026-12-09-niantic-spatial-launches-vega-to-map-the-physical-world/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-niantic-spatial-launches-vega-to-map-the-physical-world/</guid>
-<pubDate>Wed, 09 Dec 2026 01:00:00 +0800</pubDate>
-<description>Niantic Spatial unveiled Vega, a model that turns photos, drone footage and sensor data into a 3D map. It reconstructs a scene from a minute of 360-degree video 25 times faster than the company's previous system and can place a photo within 17 centimeters on average. In a Flexion pilot, navigation hit 98 percent success versus 94 percent with synthetic data. Vega is in early access.</description>
 </item>
 </channel></rss>
