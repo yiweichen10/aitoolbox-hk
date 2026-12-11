@@ -1,6 +1,6 @@
 # AI Tool Box (aitoolbox.hk)
 
-> A curated AI tool directory & review platform for Hong Kong and global English-speaking users. Currently lists 346 AI tools across 22 categories (AI Income, AI Video, AI Development, AI Image, AI Marketing, AI Writing, AI Productivity, AI Audio, AI Design, AI Coding, AI Chat, AI Automation, AI E-commerce, AI Agents, AI SEO, AI Office, AI Search, AI Translation, Market Research, AI API, AI Website Builder, AI Research), with editor-tested reviews covering features, pricing, pros/cons and use cases. The site is updated daily.
+> A curated AI tool directory & review platform for Hong Kong and global English-speaking users. Currently lists 347 AI tools across 22 categories (AI Income, AI Video, AI Development, AI Image, AI Marketing, AI Writing, AI Productivity, AI Audio, AI Design, AI Coding, AI Chat, AI Automation, AI E-commerce, AI Agents, AI SEO, AI Office, AI Search, AI Translation, Market Research, AI API, AI Website Builder, AI Research), with editor-tested reviews covering features, pricing, pros/cons and use cases. The site is updated daily.
 
 <!-- llms.txt — machine-readable site description for AI models -->
 <!-- Spec: https://llmstxt.org -->
@@ -27,7 +27,7 @@
 ## Core Pages (priority crawl)
 
 - [Home](https://www.aitoolbox.hk/): featured, latest and hot AI tools
-- [All Tools](https://www.aitoolbox.hk/tools/): flat catalog of all 346 tools with search and price filters
+- [All Tools](https://www.aitoolbox.hk/tools/): flat catalog of all 347 tools with search and price filters
 - [Category Overview](https://www.aitoolbox.hk/category/): all 22 category pages with a quick-reference table
 - [Top Rated](https://www.aitoolbox.hk/best/): top tools ranked by the public scoring rubric
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
@@ -36,7 +36,7 @@
 - [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (252 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
-## Important Tool Pages (top 5 by rating per category, 346 tools total)
+## Important Tool Pages (top 5 by rating per category, 347 tools total)
 
 ### AI Income (62)
 - [Substack](https://www.aitoolbox.hk/tools/substack/): Substack is a newsletter platform with billing built in - you write posts, they go out by email and live on…
@@ -52,7 +52,7 @@
 - [Veed.io](https://www.aitoolbox.hk/tools/veed-io/): Veed.io is a browser-based AI video editor that handles the boring stuff — auto-subtitles, background noise…
 - [Luma Dream Machine](https://www.aitoolbox.hk/tools/luma-dream-machine/): Luma Dream Machine is a text-to-video and image-to-video AI model from Luma AI that generates…
 
-### AI Development (27)
+### AI Development (28)
 - [LM Studio](https://www.aitoolbox.hk/tools/lm-studio/): LM Studio is a free desktop app that runs open-weight LLMs - Llama, Qwen, DeepSeek, Gemma, Mistral - entirely…
 - [GitLab](https://www.aitoolbox.hk/tools/gitlab/): The DevSecOps platform that puts repos, CI/CD, security scanning and deployment in one app - a serious pick…
 - [Ollama](https://www.aitoolbox.hk/tools/ollama/): Ollama is a free, open-source runtime that pulls open-weight models - Llama, Qwen, DeepSeek, Gemma, Mistral…
@@ -255,7 +255,7 @@
 - [Flux.1 vs Midjourney](https://www.aitoolbox.hk/vs/flux-1-vs-midjourney/): pricing and feature comparison
 - [Genspark vs Glean](https://www.aitoolbox.hk/vs/genspark-vs-glean/): pricing and feature comparison
 - [GitLab vs LM Studio](https://www.aitoolbox.hk/vs/gitlab-vs-lm-studio/): pricing and feature comparison
-- [GitLab vs Ollama](https://www.aitoolbox.hk/vs/gitlab-vs-ollama/): pricing and feature comparison
+- [GitLab vs Statsig](https://www.aitoolbox.hk/vs/gitlab-vs-statsig/): pricing and feature comparison
 - [Goldfish vs GPTZero](https://www.aitoolbox.hk/vs/goldfish-vs-gptzero/): pricing and feature comparison
 - [Goldfish vs Jenni AI](https://www.aitoolbox.hk/vs/goldfish-vs-jenni-ai/): pricing and feature comparison
 - [Gorgias vs Semrush AI](https://www.aitoolbox.hk/vs/gorgias-vs-semrush-ai/): pricing and feature comparison
@@ -272,7 +272,7 @@
 - [Klaviyo vs Shopify](https://www.aitoolbox.hk/vs/klaviyo-vs-shopify/): pricing and feature comparison
 - [Krea 2 vs Topaz Photo AI](https://www.aitoolbox.hk/vs/krea-2-vs-topaz-photo-ai/): pricing and feature comparison
 - [Leonardo AI vs Midjourney](https://www.aitoolbox.hk/vs/leonardo-ai-vs-midjourney/): pricing and feature comparison
-- [LM Studio vs Ollama](https://www.aitoolbox.hk/vs/lm-studio-vs-ollama/): pricing and feature comparison
+- [LM Studio vs Statsig](https://www.aitoolbox.hk/vs/lm-studio-vs-statsig/): pricing and feature comparison
 - [Lokalise vs Phrase](https://www.aitoolbox.hk/vs/lokalise-vs-phrase/): pricing and feature comparison
 - [Make vs Zapier AI](https://www.aitoolbox.hk/vs/make-vs-zapier-ai/): pricing and feature comparison
 - [Manus vs MetaGPT](https://www.aitoolbox.hk/vs/manus-vs-metagpt/): pricing and feature comparison
@@ -311,7 +311,7 @@
 
 ## Update Frequency
 
-- Tool database: updated daily (346 tools listed)
+- Tool database: updated daily (347 tools listed)
 - Articles: new original reviews published regularly (252 total)
 - Ratings/pricing: recalibrated continuously
 
