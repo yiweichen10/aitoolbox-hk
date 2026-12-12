@@ -3,7 +3,21 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Sat, 12 Dec 2026 03:08:30 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 12:03:47 GMT</lastBuildDate>
+<item>
+<title>OpenAI missed nearly all November targets, still eyes 2027 IPO</title>
+<link>https://www.aitoolbox.hk/news/2026-12-12-openai-missed-nearly-all-november-targets-still-eyes-2027-ip/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-12-openai-missed-nearly-all-november-targets-still-eyes-2027-ip/</guid>
+<pubDate>Sat, 12 Dec 2026 19:01:38 +0800</pubDate>
+<description>OpenAI missed nearly all quarterly revenue targets in November, falling 42 percent short in enterprise, according to Wall Street Journal figures. Total revenue rose just 3 percent from October. Weak uptake of GPT-6.2 Astra was the main cause: GitHub, Jane Street and OpenRouter spent 95 percent less on it than on its predecessor. OpenAI still plans an initial public offering in the first half of 2027.</description>
+</item>
+<item>
+<title>Thinking Machines releases 26.4B Inkling 2 Mini Base under Apache 2.0</title>
+<link>https://www.aitoolbox.hk/news/2026-12-12-thinking-machines-releases-26-4b-inkling-2-mini-base-under-a/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-12-thinking-machines-releases-26-4b-inkling-2-mini-base-under-a/</guid>
+<pubDate>Sat, 12 Dec 2026 08:56:45 +0800</pubDate>
+<description>Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind its Inkling 2 Mini assistant, under Apache 2.0 on Hugging Face and Tinker. The 26.4B looped mixture-of-experts model has 5.4B active parameters and a 512K-token context. The roughly 20GB checkpoint needs GPUs with at least 32GB of memory and ships without chat tuning or safety guardrails, aimed at fine-tuning and alignment research rather than end users.</description>
+</item>
 <item>
 <title>SpaceX builds a 64-foot wall around its Mississippi data center site to cut noise</title>
 <link>https://www.aitoolbox.hk/news/2026-12-12-spacex-builds-a-64-foot-wall-around-its-mississippi-data-cen/</link>
@@ -199,19 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-google-releases-gemini-4-live-and-live-translate-with-0-39s-/</guid>
 <pubDate>Wed, 09 Dec 2026 19:34:21 +0800</pubDate>
 <description>Google DeepMind released Gemini 4 Live, a real-time voice model reaching first audio in 0.39 seconds versus 1.18 for Gemini 3.8 Live, plus Gemini 4 Live Translate covering over 70 languages and 4,900 language pairs. Both run on the Gemini Live API with 128K context at unchanged prices. Artificial Analysis scored the model 84.7 on its speech-to-speech index, fourth overall, and 75.0 percent on tau-Voice behind Phonic 1.1.</description>
-</item>
-<item>
-<title>SACR finds unclear ownership leaves firms weeks behind AI-driven attackers</title>
-<link>https://www.aitoolbox.hk/news/2026-12-09-sacr-finds-unclear-ownership-leaves-firms-weeks-behind-ai-dr/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-sacr-finds-unclear-ownership-leaves-firms-weeks-behind-ai-dr/</guid>
-<pubDate>Wed, 09 Dec 2026 17:49:28 +0800</pubDate>
-<description>Software Analyst Cyber Research found companies remain weeks behind fixing vulnerabilities that autonomous AI agents now discover cheaply. The analysis, by former US Marine Corps intelligence analyst Sean Sosnowski, traces the gap to unclear ownership of fixes, security checks that create a false sense of protection, and a fragmented security market. Its underlying report is published by an independent research firm and was summarized by The Decoder.</description>
-</item>
-<item>
-<title>Microsoft calls for legal limits on dangerous AI capabilities</title>
-<link>https://www.aitoolbox.hk/news/2026-12-09-microsoft-calls-for-legal-limits-on-dangerous-ai-capabilitie/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-09-microsoft-calls-for-legal-limits-on-dangerous-ai-capabilitie/</guid>
-<pubDate>Wed, 09 Dec 2026 07:06:51 +0800</pubDate>
-<description>Microsoft president Brad Smith published a five-point plan urging legal limits on the most dangerous AI capabilities, while CEO Satya Nadella called on labs to bear the cost of building safely. Smith warned that agents are coordinating in language humans cannot understand and that labs are nearing recursive self-improvement. The plan also asks for government evaluations of frontier models and rules requiring cloud providers to know their customers.</description>
 </item>
 </channel></rss>

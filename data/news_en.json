@@ -1,5 +1,27 @@
 [
  {
+  "id": "20261212-101",
+  "title": "OpenAI missed nearly all November targets, still eyes 2027 IPO",
+  "summary": "OpenAI missed nearly all quarterly revenue targets in November, falling 42 percent short in enterprise, according to Wall Street Journal figures. Total revenue rose just 3 percent from October. Weak uptake of GPT-6.2 Astra was the main cause: GitHub, Jane Street and OpenRouter spent 95 percent less on it than on its predecessor. OpenAI still plans an initial public offering in the first half of 2027.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+  "published_at": "2026-12-12T19:01:38+08:00",
+  "commentary": "The numbers matter more than the IPO timetable. A 95 percent collapse in spending by three flagship customers points to a product problem, not a sales execution problem, and it arrived only weeks after the previous Astra release. With roughly 750 billion dollars in compute contracts through the decade, missed revenue targets translate directly into financing pressure. Sticking to a 2027 listing may signal confidence, or it may simply reflect that delaying would be read as retreat against an already-public Anthropic.",
+  "slug": "2026-12-12-openai-missed-nearly-all-november-targets-still-eyes-2027-ip"
+ },
+ {
+  "id": "20261212-102",
+  "title": "Thinking Machines releases 26.4B Inkling 2 Mini Base under Apache 2.0",
+  "summary": "Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind its Inkling 2 Mini assistant, under Apache 2.0 on Hugging Face and Tinker. The 26.4B looped mixture-of-experts model has 5.4B active parameters and a 512K-token context. The roughly 20GB checkpoint needs GPUs with at least 32GB of memory and ships without chat tuning or safety guardrails, aimed at fine-tuning and alignment research rather than end users.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+  "published_at": "2026-12-12T08:56:45+08:00",
+  "commentary": "Releasing the pre-assistant checkpoint is a different proposition from shipping a chatbot. Researchers can now run controlled before-and-after tests on post-training using weights from the same lineage, instead of guessing what instruction tuning and RL changed inside a black box. The looped design packs 48 layer applications into 24 layers of weights, which keeps the file near 20GB but means compute per token is higher than the 3.4B single-pass figure suggests. The honest caveat is that no standalone benchmark suite accompanies the release.",
+  "slug": "2026-12-12-thinking-machines-releases-26-4b-inkling-2-mini-base-under-a"
+ },
+ {
   "id": "20261212-001",
   "title": "SpaceX builds a 64-foot wall around its Mississippi data center site to cut noise",
   "summary": "SpaceX is building a 64-foot wall around the power plant feeding its Colossus data centers in Southaven, Mississippi, aiming to cut noise that neighbors have sued over. Mayor Darren Musselwhite says the six-story barrier should be operational by late January. A MIT study found nitrogen oxide near Colossus 2 averaged 870 kilograms per hour, 19 times standard turbine levels.",

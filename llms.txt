@@ -319,6 +319,8 @@
 
 News index: https://www.aitoolbox.hk/news/
 
+- [OpenAI missed nearly all November targets, still eyes 2027 IPO](https://www.aitoolbox.hk/news/2026-12-12-openai-missed-nearly-all-november-targets-still-eyes-2027-ip/) (2026-12-12) - OpenAI missed nearly all quarterly revenue targets in November, falling 42 percent short in enterprise, according to Wall Street Journal fig
+- [Thinking Machines releases 26.4B Inkling 2 Mini Base under Apache 2.0](https://www.aitoolbox.hk/news/2026-12-12-thinking-machines-releases-26-4b-inkling-2-mini-base-under-a/) (2026-12-12) - Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind its Inkling 2 Mini assistant, under Apache 2.0 on Huggi
 - [SpaceX builds a 64-foot wall around its Mississippi data center site to cut noise](https://www.aitoolbox.hk/news/2026-12-12-spacex-builds-a-64-foot-wall-around-its-mississippi-data-cen/) (2026-12-12) - SpaceX is building a 64-foot wall around the power plant feeding its Colossus data centers in Southaven, Mississippi, aiming to cut noise th
 - [OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode](https://www.aitoolbox.hk/news/2026-12-12-openai-launches-gpt-6-3-astra-with-direct-audio-video-proces/) (2026-12-12) - OpenAI released GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly as tokens rather than transcrip
 - [DeepMind's CANOS models ease grid congestion in milliseconds](https://www.aitoolbox.hk/news/2026-12-12-deepmind-s-canos-models-ease-grid-congestion-in-milliseconds/) (2026-12-12) - Google DeepMind introduced CANOS-PST and CANOS-Switch, physics-constrained models that reroute power around grid bottlenecks in milliseconds
@@ -327,8 +329,6 @@ News index: https://www.aitoolbox.hk/news/
 - [Chamberlain revises MyQ terms, says it does not own your data](https://www.aitoolbox.hk/news/2026-12-11-chamberlain-revises-myq-terms-says-it-does-not-own-your-data/) (2026-12-11) - Chamberlain Group edited its MyQ Terms of Service effective January 6 after public backlash, removing a clause that had granted it a perpetu
 - [Instinct launches own app and RCS access as WhatsApp removes its agent](https://www.aitoolbox.hk/news/2026-12-11-instinct-launches-own-app-and-rcs-access-as-whatsapp-removes/) (2026-12-11) - Meta will remove Instinct's AI agent from WhatsApp on December 14 in most markets, though it stays in Europe, Brazil and Turkey where regula
 - [Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code](https://www.aitoolbox.hk/news/2026-12-11-sakana-ai-autosim-turns-physical-data-into-executable-simula/) (2026-12-11) - Sakana AI released AutoSim, an open-source system where coding agents write physics simulators from observed data and return editable execut
-- [Nvidia stock erases the rally from Huang's return](https://www.aitoolbox.hk/news/2026-12-11-nvidia-stock-erases-the-rally-from-huang-s-return/) (2026-12-11) - Nvidia closed Thursday at 125 dollars and 57 cents, down 5.5 percent and four cents above its level before Jensen Huang returned as CEO on N
-- [Apple HomeView smart display gains third-party AI chatbots in version 27.3](https://www.aitoolbox.hk/news/2026-12-11-apple-homeview-smart-display-gains-third-party-ai-chatbots-i/) (2026-12-11) - Apple released HomeView Software Version 27.3, the first major update for its recently launched smart display. Supported third-party voice c
 
 ## Sitemap
 
