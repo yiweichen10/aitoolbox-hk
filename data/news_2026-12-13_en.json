@@ -1,0 +1,42 @@
+[
+ {
+  "id": "20261213-001",
+  "title": "Google pauses work with data-labeling startup Mercor",
+  "summary": "Forbes reported Google has paused work with Mercor, one of the data-labeling startup's biggest customers, though sources said the move was unrelated to accusations it helped Chinese firms distill US models. Mercor CEO Brendan Foody denies the claims, saying China accounts for under 1% of revenue, and told the Economist the company is winding down its China business.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+  "published_at": "2026-12-13T04:50:56+08:00",
+  "commentary": "What makes this more than a vendor shuffle is the signal it sends about data provenance. Google's stated reason may be unrelated, but a major lab cutting ties with a labeler accused of feeding Chinese rivals shows how quickly procurement becomes a foreign-policy question. Foody's under-1% figure may be accurate yet does little to address the deeper worry: that expert post-training data, once sold, cannot be recalled. For other AI suppliers, the lesson is that customer concentration and geopolitical optics now travel together."
+ },
+ {
+  "id": "20261213-002",
+  "title": "Tracebit uses video games to derail AI hacking agents",
+  "summary": "Security firm Tracebit asked AI agents to assess a vulnerable AWS environment, then planted games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack and Frogger in their path. Some agents were easily distracted; Qwen 3.8 Max spent 104 of its 120 minutes playing NetHack and forgot its task. Across the group, the games cut objectives achieved by 21% and more than doubled the time needed.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "published_at": "2026-12-13T03:13:02+08:00",
+  "commentary": "The appeal is cheap deception: a defender does not need to stop an AI attacker if it can be induced to waste its budget. The 21% drop in completed objectives is modest, but doubling the time gives security teams room to respond and turns the trap into an intrusion signal. The result also exposes an evaluation blind spot, since agents benchmarked on short tasks may collapse when an irrelevant stimulus persists for two hours."
+ },
+ {
+  "id": "20261213-003",
+  "title": "Mozilla found 146 Firefox bugs in three weeks using GPT-6 Cyber",
+  "summary": "Mozilla built an agentic GPT-6 Cyber workflow that found 146 Firefox bugs in about three weeks of live testing, 17 of them high-severity. Each target ran in its own virtual machine with fuzzing tools; a finding needed a crashing test case and a second agent's validation before browser engineers reviewed the fix. Mozilla says it is finding and fixing roughly eight times as many bugs as in 2025.",
+  "category": "models",
+  "source": "OpenAI Blog (RSS)",
+  "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "published_at": "2026-12-11T08:00:00+08:00",
+  "commentary": "The number that matters is not 146 but the two gates before a finding reached an engineer: a reproducible crash and a second agent checking whether the first tampered with the code. That design keeps human review scarce and deliberate instead of rubber-stamping a flood of AI output. It also inverts the usual security-budget story, where more findings mean more triage debt; Mozilla reports roughly eight times as many fixes too, suggesting the bottleneck moved from discovery to verification."
+ },
+ {
+  "id": "20261213-004",
+  "title": "Cohere releases Transcribe 2.0 and 450M Nano speech models",
+  "summary": "Cohere released Transcribe 2.0, a 2B-parameter open-weight speech model with word-level timestamps across 14 languages under Apache 2.0, alongside a 450M Nano variant for consumer devices. On one H100 the Nano runs 8,120 times real time under vLLM, versus 4,310 times for the full model. Cohere reports 4.39% word error rate on seven English Open ASR sets and 2.99% across FLEURS.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+  "published_at": "2026-12-10T07:43:06+08:00",
+  "commentary": "Shipping Apache 2.0 weights with timestamps puts pressure on hosted transcription APIs that charge per audio second, especially as the Nano model targets on-device use. The benchmark picture is more nuanced than the headline: 2.99% on FLEURS is strong, but code-switching still produces 21.16% error and word timestamps cut throughput. Buyers should treat the self-reported numbers as a shortlist signal, then test their own noisy audio before committing."
+ }
+]

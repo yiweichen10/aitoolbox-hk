@@ -63,7 +63,7 @@
     <main class="news-page news-category-page">
         <div class="news-header">
             <div class="news-header-top">
-                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">48 briefs &middot; Papers, benchmarks and safety findings.</p></div>
+                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">49 briefs &middot; Papers, benchmarks and safety findings.</p></div>
             <div class="news-share">
                 <span>Share</span>
                 <button class="news-share-btn" onclick="copyNewsLink()">Copy link</button>
@@ -74,6 +74,13 @@
             <div class="news-catnav"><a href="/news/models/" class="news-catnav-link">Models</a> <a href="/news/products/" class="news-catnav-link">Products</a> <a href="/news/industry/" class="news-catnav-link">Industry</a> <a href="/news/research/" class="news-catnav-link active">Research</a> </div>
         </div>
         <div class="news-cards">            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-10T07:43:06+08:00">2026-12-13 07:43</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-13-cohere-releases-transcribe-2-0-and-450m-nano-speech-models/">Cohere releases Transcribe 2.0 and 450M Nano speech models</a></h2>
+                <p class="news-item-summary">Cohere released Transcribe 2.0, a 2B-parameter open-weight speech model with word-level timestamps across 14 languages under Apache 2.0, alongside a 450M Nano variant for consumer devices. On one H100 the Nano runs 8,120 times real time under vLLM, versus 4,310 times for the full model. Cohere reports 4.39% word error rate on seven English Open ASR sets and 2.99% across FLEURS.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>Shipping Apache 2.0 weights with timestamps puts pressure on hosted transcription APIs that charge per audio second, especially as the Nano model targets on-device use. The benchmark picture is more nuanced than the headline: 2.99% on FLEURS is strong, but code-switching still produces 21.16% error and word timestamps cut throughput. Buyers should treat the self-reported numbers as a shortlist signal, then test their own noisy audio before committing.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
                 <i class="news-item-dot" style="background:#0f766e"></i>
                 <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-12T08:56:45+08:00">2026-12-12 08:56</time></div>
                 <h2 class="news-item-title"><a href="/news/2026-12-12-thinking-machines-releases-26-4b-inkling-2-mini-base-under-a/">Thinking Machines releases 26.4B Inkling 2 Mini Base under Apache 2.0</a></h2>
