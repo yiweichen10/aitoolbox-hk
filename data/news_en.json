@@ -1,5 +1,27 @@
 [
  {
+  "id": "20261213-101",
+  "title": "OpenAI releases 12 math manuscripts including 150-page extended Riemann hypothesis proof",
+  "summary": "OpenAI released 12 math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha notes it draws heavily on two other AI-generated papers, over 200 and 100 pages, calling the proof unlike recognisable human mathematics. MIT mathematician Andrew Sutherland used Claude Code to independently check the Lean proofs; the extended Riemann proof and several abc conjecture variants passed every test he ran.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+  "published_at": "2026-12-13T19:22:52+08:00",
+  "commentary": "Formal verification and human comprehension are drifting apart. Sutherland confirms the Lean statements check out but explicitly notes that matching them to the manuscripts' claims is a separate question, and Saha describes a proof no recognizable human mathematician could reproduce. For working mathematicians, a passed test is not the same as an understood result, echoing the Clay Institute's insistence on human review. The practical effect is a verification bottleneck: machines can emit proofs far faster than the community can certify that they mean what they appear to.",
+  "slug": "2026-12-13-openai-releases-12-math-manuscripts-including-150-page-exten"
+ },
+ {
+  "id": "20261213-102",
+  "title": "Stanford and Northeastern researchers apply management science to AI agent teams",
+  "summary": "Stanford and Northeastern researchers proposed Agent Management Science, applying decades of management research to how AI agent teams are organized. In early tests on hard ArXivMath problems, a system built on management principles solved 78 percent, versus 35 percent for agents working alone. Reported by the Agent Sciences Research Initiative, the system cost nearly three times as much to run as a four-agent team.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+  "published_at": "2026-12-13T18:41:16+08:00",
+  "commentary": "The result treats coordination as a design variable rather than an afterthought. Doubling success on hard math by restructuring agents around management principles suggests that how a team communicates and resolves disagreement matters as much as the model behind it. The cost caveat is the honest part: nearly three times the spend buys those gains, so the approach pays off only where accuracy outweighs inference budget. For practitioners, this reframes agent scaling as an organizational question, with clear roles, independent verification and backtracking beating a larger unstructured swarm.",
+  "slug": "2026-12-13-stanford-and-northeastern-researchers-apply-management-scien"
+ },
+ {
   "id": "20261213-001",
   "title": "Google pauses work with data-labeling startup Mercor",
   "summary": "Forbes reported Google has paused work with Mercor, one of the data-labeling startup's biggest customers, though sources said the move was unrelated to accusations it helped Chinese firms distill US models. Mercor CEO Brendan Foody denies the claims, saying China accounts for under 1% of revenue, and told the Economist the company is winding down its China business.",

@@ -319,6 +319,8 @@
 
 News index: https://www.aitoolbox.hk/news/
 
+- [OpenAI releases 12 math manuscripts including 150-page extended Riemann hypothesis proof](https://www.aitoolbox.hk/news/2026-12-13-openai-releases-12-math-manuscripts-including-150-page-exten/) (2026-12-13) - OpenAI released 12 math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek
+- [Stanford and Northeastern researchers apply management science to AI agent teams](https://www.aitoolbox.hk/news/2026-12-13-stanford-and-northeastern-researchers-apply-management-scien/) (2026-12-13) - Stanford and Northeastern researchers proposed Agent Management Science, applying decades of management research to how AI agent teams are o
 - [Google pauses work with data-labeling startup Mercor](https://www.aitoolbox.hk/news/2026-12-13-google-pauses-work-with-data-labeling-startup-mercor/) (2026-12-13) - Forbes reported Google has paused work with Mercor, one of the data-labeling startup's biggest customers, though sources said the move was u
 - [Tracebit uses video games to derail AI hacking agents](https://www.aitoolbox.hk/news/2026-12-13-tracebit-uses-video-games-to-derail-ai-hacking-agents/) (2026-12-13) - Security firm Tracebit asked AI agents to assess a vulnerable AWS environment, then planted games modeled on Tetris, Space Invaders, Breakou
 - [Mozilla found 146 Firefox bugs in three weeks using GPT-6 Cyber](https://www.aitoolbox.hk/news/2026-12-13-mozilla-found-146-firefox-bugs-in-three-weeks-using-gpt-6-cy/) (2026-12-13) - Mozilla built an agentic GPT-6 Cyber workflow that found 146 Firefox bugs in about three weeks of live testing, 17 of them high-severity. Ea
@@ -327,8 +329,6 @@ News index: https://www.aitoolbox.hk/news/
 - [Thinking Machines releases 26.4B Inkling 2 Mini Base under Apache 2.0](https://www.aitoolbox.hk/news/2026-12-12-thinking-machines-releases-26-4b-inkling-2-mini-base-under-a/) (2026-12-12) - Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind its Inkling 2 Mini assistant, under Apache 2.0 on Huggi
 - [SpaceX builds a 64-foot wall around its Mississippi data center site to cut noise](https://www.aitoolbox.hk/news/2026-12-12-spacex-builds-a-64-foot-wall-around-its-mississippi-data-cen/) (2026-12-12) - SpaceX is building a 64-foot wall around the power plant feeding its Colossus data centers in Southaven, Mississippi, aiming to cut noise th
 - [OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode](https://www.aitoolbox.hk/news/2026-12-12-openai-launches-gpt-6-3-astra-with-direct-audio-video-proces/) (2026-12-12) - OpenAI released GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly as tokens rather than transcrip
-- [DeepMind's CANOS models ease grid congestion in milliseconds](https://www.aitoolbox.hk/news/2026-12-12-deepmind-s-canos-models-ease-grid-congestion-in-milliseconds/) (2026-12-12) - Google DeepMind introduced CANOS-PST and CANOS-Switch, physics-constrained models that reroute power around grid bottlenecks in milliseconds
-- [Zyphra releases ZAYA1.5-8B-Diffusion with 1.3B active parameters and 2.1x faster decoding](https://www.aitoolbox.hk/news/2026-12-12-zyphra-releases-zaya1-5-8b-diffusion-with-1-3b-active-parame/) (2026-12-12) - Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 mixture-of-experts diffusion model with 8.8 billion total and 1.3 billion active paramet
 
 ## Sitemap
 
