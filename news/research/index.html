@@ -63,7 +63,7 @@
     <main class="news-page news-category-page">
         <div class="news-header">
             <div class="news-header-top">
-                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">49 briefs &middot; Papers, benchmarks and safety findings.</p></div>
+                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">50 briefs &middot; Papers, benchmarks and safety findings.</p></div>
             <div class="news-share">
                 <span>Share</span>
                 <button class="news-share-btn" onclick="copyNewsLink()">Copy link</button>
@@ -74,6 +74,13 @@
             <div class="news-catnav"><a href="/news/models/" class="news-catnav-link">Models</a> <a href="/news/products/" class="news-catnav-link">Products</a> <a href="/news/industry/" class="news-catnav-link">Industry</a> <a href="/news/research/" class="news-catnav-link active">Research</a> </div>
         </div>
         <div class="news-cards">            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-14T00:54:20+08:00">2026-12-14 00:54</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-14-aleph-alpha-releases-bienenelfe-mini-11-9b-moe-with-0-65b-ac/">Aleph Alpha releases Bienenelfe-Mini: 11.9B MoE with 0.65B active parameters</a></h2>
+                <p class="news-item-summary">Aleph Alpha released Bienenelfe-Mini, an English-German mixture-of-experts model with 11.9 billion total parameters and 0.65 billion active per token. It runs on a single GPU, uses an Apache 2.0 license and supports a 262,144-token native context. Aleph Alpha also opened checkpoints from every training stage, with a self-reported suite score of 65.5, ahead of Qwen3.5 4B's 59.4.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>The value here is less the benchmark than the release practice. By publishing RL checkpoints at 500-step intervals plus separate base and SFT repositories, Aleph Alpha gives researchers a rare view into how a small model changes through post-training, which is normally hidden behind a final weight drop. Fitting 11.9 billion parameters onto one GPU in FP8 also lowers the cost of experimentation, though the 65.5 score is vendor-measured and should not be read as a neutral ranking.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
                 <i class="news-item-dot" style="background:#0f766e"></i>
                 <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-10T07:43:06+08:00">2026-12-13 07:43</time></div>
                 <h2 class="news-item-title"><a href="/news/2026-12-13-cohere-releases-transcribe-2-0-and-450m-nano-speech-models/">Cohere releases Transcribe 2.0 and 450M Nano speech models</a></h2>
