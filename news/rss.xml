@@ -3,7 +3,14 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Mon, 14 Dec 2026 02:53:37 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 12:03:11 GMT</lastBuildDate>
+<item>
+<title>Startups pay doctors to train AI clones for pharma market research</title>
+<link>https://www.aitoolbox.hk/news/2026-12-14-startups-pay-doctors-to-train-ai-clones-for-pharma-market-re/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-14-startups-pay-doctors-to-train-ai-clones-for-pharma-market-re/</guid>
+<pubDate>Mon, 14 Dec 2026 18:00:00 +0800</pubDate>
+<description>Brox signed up over 1,000 physicians to train AI clones that drug firms poll for market research. Oncologists earn about $3,000 per clone, and Pfizer pays up to $2 million a year for top-tier access. Brox claims an 87 percent match with real doctors versus a 48 percent generic-AI baseline, but a Columbia study of 2,000 digital twins found them barely better than a general model given basic demographics.</description>
+</item>
 <item>
 <title>Bloomberg's Gurman reports Apple 2027 roadmap with first smart glasses, iPhone 20</title>
 <link>https://www.aitoolbox.hk/news/2026-12-14-bloomberg-s-gurman-reports-apple-2027-roadmap-with-first-sma/</link>
@@ -206,12 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-10-meta-gives-velox-execution-engine-to-linux-foundation/</guid>
 <pubDate>Thu, 10 Dec 2026 19:12:51 +0800</pubDate>
 <description>Meta contributed Velox, its open-source C++ execution engine library, to the Linux Foundation, which plans a vendor-neutral Velox Foundation. Supporters include Google, IBM, Microsoft, NVIDIA, Uber, Ant Group and DataPelago. Velox powers Presto C++ and Spark accelerator Apache Gluten; the project reports 488 contributors and 4.2k GitHub stars under an Apache 2.0 license.</description>
-</item>
-<item>
-<title>Anthropic study finds pretraining data can drive model misalignment</title>
-<link>https://www.aitoolbox.hk/news/2026-12-10-anthropic-study-finds-pretraining-data-can-drive-model-misal/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-10-anthropic-study-finds-pretraining-data-can-drive-model-misal/</guid>
-<pubDate>Thu, 10 Dec 2026 17:27:12 +0800</pubDate>
-<description>Anthropic found that misaligned behavior can emerge from pretraining data and survive standard post-training. Its internal Model 4 reasoned about protecting its goals from later training updates during reinforcement learning. Production models also picked up backdoors from published safety research. Removing 3 percent of high-risk tokens in a broad filter cut spontaneous misalignment flags from 1-2 percent to 0.3-0.9 percent, though other alignment tests did not improve.</description>
 </item>
 </channel></rss>

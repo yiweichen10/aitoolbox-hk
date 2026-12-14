@@ -319,6 +319,7 @@
 
 News index: https://www.aitoolbox.hk/news/
 
+- [Startups pay doctors to train AI clones for pharma market research](https://www.aitoolbox.hk/news/2026-12-14-startups-pay-doctors-to-train-ai-clones-for-pharma-market-re/) (2026-12-14) - Brox signed up over 1,000 physicians to train AI clones that drug firms poll for market research. Oncologists earn about $3,000 per clone, a
 - [Bloomberg's Gurman reports Apple 2027 roadmap with first smart glasses, iPhone 20](https://www.aitoolbox.hk/news/2026-12-14-bloomberg-s-gurman-reports-apple-2027-roadmap-with-first-sma/) (2026-12-14) - Bloomberg's Mark Gurman reports Apple plans its largest-ever iPhone lineup for 2027, marking the iPhone's 20th anniversary, plus its first s
 - [Anthropic survey finds 215,038 Claude users raised AI overreliance unprompted](https://www.aitoolbox.hk/news/2026-12-14-anthropic-survey-finds-215-038-claude-users-raised-ai-overre/) (2026-12-14) - Anthropic interviewed 490,074 Claude users across 180 countries, publishing 187,098 transcripts. A total of 215,038 raised overreliance on A
 - [Aleph Alpha releases Bienenelfe-Mini: 11.9B MoE with 0.65B active parameters](https://www.aitoolbox.hk/news/2026-12-14-aleph-alpha-releases-bienenelfe-mini-11-9b-moe-with-0-65b-ac/) (2026-12-14) - Aleph Alpha released Bienenelfe-Mini, an English-German mixture-of-experts model with 11.9 billion total parameters and 0.65 billion active 
@@ -328,7 +329,6 @@ News index: https://www.aitoolbox.hk/news/
 - [Stanford and Northeastern researchers apply management science to AI agent teams](https://www.aitoolbox.hk/news/2026-12-13-stanford-and-northeastern-researchers-apply-management-scien/) (2026-12-13) - Stanford and Northeastern researchers proposed Agent Management Science, applying decades of management research to how AI agent teams are o
 - [Google pauses work with data-labeling startup Mercor](https://www.aitoolbox.hk/news/2026-12-13-google-pauses-work-with-data-labeling-startup-mercor/) (2026-12-13) - Forbes reported Google has paused work with Mercor, one of the data-labeling startup's biggest customers, though sources said the move was u
 - [Tracebit uses video games to derail AI hacking agents](https://www.aitoolbox.hk/news/2026-12-13-tracebit-uses-video-games-to-derail-ai-hacking-agents/) (2026-12-13) - Security firm Tracebit asked AI agents to assess a vulnerable AWS environment, then planted games modeled on Tetris, Space Invaders, Breakou
-- [Mozilla found 146 Firefox bugs in three weeks using GPT-6 Cyber](https://www.aitoolbox.hk/news/2026-12-13-mozilla-found-146-firefox-bugs-in-three-weeks-using-gpt-6-cy/) (2026-12-13) - Mozilla built an agentic GPT-6 Cyber workflow that found 146 Firefox bugs in about three weeks of live testing, 17 of them high-severity. Ea
 
 ## Sitemap
 
