@@ -3,7 +3,35 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Mon, 14 Dec 2026 12:03:11 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 23:27:45 GMT</lastBuildDate>
+<item>
+<title>Perplexity raises at $35 billion valuation with Nvidia backing</title>
+<link>https://www.aitoolbox.hk/news/2026-12-15-perplexity-raises-at-35-billion-valuation-with-nvidia-backin/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-15-perplexity-raises-at-35-billion-valuation-with-nvidia-backin/</guid>
+<pubDate>Tue, 15 Dec 2026 04:41:52 +0800</pubDate>
+<description>Perplexity closed a funding round at a $35 billion valuation with substantial backing from Nvidia, CEO Aravind Srinivas said, without disclosing the round size. It last raised $200 million at a $20 billion valuation in September 2025. Enterprise now makes up 48% of revenue across 52 of the Fortune 100, and Perplexity says it has processed over a quadrillion tokens this year, 74% of them agent tasks.</description>
+</item>
+<item>
+<title>OpenAI debuts Skydive, a faster computer-use mode for ChatGPT on macOS</title>
+<link>https://www.aitoolbox.hk/news/2026-12-15-openai-debuts-skydive-a-faster-computer-use-mode-for-chatgpt/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-15-openai-debuts-skydive-a-faster-computer-use-mode-for-chatgpt/</guid>
+<pubDate>Tue, 15 Dec 2026 03:00:00 +0800</pubDate>
+<description>OpenAI is rolling out Skydive, a computer-use mode for ChatGPT's macOS app powered by GPT-6.1 Terra. Instead of reading screenshots one by one, it takes a live video feed and processes voice directly, which OpenAI says runs 17 times faster than before. On OSWorld 2.1, a task took about two minutes versus 11 minutes previously. Skydive adds on-screen annotations, asks permission for sensitive actions and will reach Windows.</description>
+</item>
+<item>
+<title>DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls</title>
+<link>https://www.aitoolbox.hk/news/2026-12-15-deepseek-v4-1-flash-1214-adds-computer-use-and-parallel-tool/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-15-deepseek-v4-1-flash-1214-adds-computer-use-and-parallel-tool/</guid>
+<pubDate>Tue, 15 Dec 2026 02:23:33 +0800</pubDate>
+<description>DeepSeek released V4.1-Flash-1214, an MIT-licensed open-weight update adding desktop computer use and parallel tool calls. Its Terminal-Bench 4.1 score rose to 61.1 from 39.2 on the prior 1017 release, with all figures self-reported. The multimodal MoE model keeps a 1M-token context and unchanged API pricing of $0.15 to $0.30 per million input tokens. Weights are on Hugging Face and ModelScope; self-hosting needs roughly 614 GB of VRAM.</description>
+</item>
+<item>
+<title>Google rolls out Gemini Agent to all accounts, including free tier</title>
+<link>https://www.aitoolbox.hk/news/2026-12-15-google-rolls-out-gemini-agent-to-all-accounts-including-free/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-15-google-rolls-out-gemini-agent-to-all-accounts-including-free/</guid>
+<pubDate>Tue, 15 Dec 2026 01:00:04 +0800</pubDate>
+<description>Google began rolling out Gemini Agent, a conversational assistant in one continuous chat across mobile, web, macOS and Windows. It spans all accounts from free to Ultra, shares existing compute limits, and launches first in the US, Canada, Australia and South Korea. With permission it can read and send email, access Drive and manage calendars; calling and Google Pay purchases, its most capable features, are limited to the US.</description>
+</item>
 <item>
 <title>Startups pay doctors to train AI clones for pharma market research</title>
 <link>https://www.aitoolbox.hk/news/2026-12-14-startups-pay-doctors-to-train-ai-clones-for-pharma-market-re/</link>
@@ -185,33 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-11-google-ships-gemini-transcribe-1-and-live-1-with-lower-price/</guid>
 <pubDate>Fri, 11 Dec 2026 04:55:33 +0800</pubDate>
 <description>Google launched Gemini Transcribe 1 and Gemini Transcribe Live 1, speech models it says are faster, more accurate and cheaper. Live 1 ranks third on Artificial Analysis's streaming leaderboard, cutting word error rate from 4.00 to 2.58 percent, at $6.40 per 1,000 minutes, 29 percent less. Transcribe 1 cuts error rate 16 percent to 2.18 percent and costs $3.20 per 1,000 minutes, 36 percent less.</description>
-</item>
-<item>
-<title>Amazon plans mobile AI gadgets for 2027, Panay says customers want them</title>
-<link>https://www.aitoolbox.hk/news/2026-12-11-amazon-plans-mobile-ai-gadgets-for-2027-panay-says-customers/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-11-amazon-plans-mobile-ai-gadgets-for-2027-panay-says-customers/</guid>
-<pubDate>Fri, 11 Dec 2026 03:48:22 +0800</pubDate>
-<description>Amazon will enter the mobile AI gadget market in 2027, devices chief Panos Panay told Bloomberg's Power On podcast, promising new devices in different form factors. He declined to confirm a smartphone but said he likes smart glasses, hinting at an Echo Frames revival. Alexa+ users talk two to three times more and shop three times as much, he said, as Amazon pushes to monetise the assistant beyond the home.</description>
-</item>
-<item>
-<title>OpenAI commits up to $100 million in loans to build San Francisco housing</title>
-<link>https://www.aitoolbox.hk/news/2026-12-11-openai-commits-up-to-100-million-in-loans-to-build-san-franc/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-11-openai-commits-up-to-100-million-in-loans-to-build-san-franc/</guid>
-<pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
-<description>OpenAI pledged up to $100 million in loans to the SF Housing Catalyst Fund, led by the Housing Accelerator Fund, to help approved housing projects break ground. Many have stalled amid high construction and financing costs; the cheaper capital targets affordable, mixed-income and market-rate builds. The first planned investment is $30 million for Mercy Housing California to build senior homes on Treasure Island.</description>
-</item>
-<item>
-<title>DeepMind releases AlphaFold Kinome to map how cells send signals</title>
-<link>https://www.aitoolbox.hk/news/2026-12-11-deepmind-releases-alphafold-kinome-to-map-how-cells-send-sig/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-11-deepmind-releases-alphafold-kinome-to-map-how-cells-send-sig/</guid>
-<pubDate>Thu, 10 Dec 2026 21:59:25 +0800</pubDate>
-<description>DeepMind and EMBL's European Bioinformatics Institute released AlphaFold Kinome, a model that predicts how kinases switch proteins on and off. Built on AlphaFold 3, it produced over 150 million signalling predictions across six species. Tested against 372 active human kinases, a known kinase ranked in the top 12 versus top 33 for wet-lab peptide screens, cutting the shortlist by nearly two-thirds. It also generalizes to species unseen in training.</description>
-</item>
-<item>
-<title>Meta gives Velox execution engine to Linux Foundation</title>
-<link>https://www.aitoolbox.hk/news/2026-12-10-meta-gives-velox-execution-engine-to-linux-foundation/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-10-meta-gives-velox-execution-engine-to-linux-foundation/</guid>
-<pubDate>Thu, 10 Dec 2026 19:12:51 +0800</pubDate>
-<description>Meta contributed Velox, its open-source C++ execution engine library, to the Linux Foundation, which plans a vendor-neutral Velox Foundation. Supporters include Google, IBM, Microsoft, NVIDIA, Uber, Ant Group and DataPelago. Velox powers Presto C++ and Spark accelerator Apache Gluten; the project reports 488 contributors and 4.2k GitHub stars under an Apache 2.0 license.</description>
 </item>
 </channel></rss>

@@ -63,7 +63,7 @@
     <main class="news-page news-category-page">
         <div class="news-header">
             <div class="news-header-top">
-                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">50 briefs &middot; Papers, benchmarks and safety findings.</p></div>
+                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">52 briefs &middot; Papers, benchmarks and safety findings.</p></div>
             <div class="news-share">
                 <span>Share</span>
                 <button class="news-share-btn" onclick="copyNewsLink()">Copy link</button>
@@ -74,6 +74,20 @@
             <div class="news-catnav"><a href="/news/models/" class="news-catnav-link">Models</a> <a href="/news/products/" class="news-catnav-link">Products</a> <a href="/news/industry/" class="news-catnav-link">Industry</a> <a href="/news/research/" class="news-catnav-link active">Research</a> </div>
         </div>
         <div class="news-cards">            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-15T02:23:33+08:00">2026-12-15 02:23</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-15-deepseek-v4-1-flash-1214-adds-computer-use-and-parallel-tool/"><a href="/tools/deepseek/" class="news-inlink">DeepSeek</a>-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls</a></h2>
+                <p class="news-item-summary"><a href="/tools/deepseek/" class="news-inlink">DeepSeek</a> released V4.1-Flash-1214, an MIT-licensed open-weight update adding desktop computer use and parallel tool calls. Its Terminal-Bench 4.1 score rose to 61.1 from 39.2 on the prior 1017 release, with all figures self-reported. The multimodal MoE model keeps a 1M-token context and unchanged API pricing of $0.15 to $0.30 per million input tokens. Weights are on <a href="/tools/hugging-face/" class="news-inlink">Hugging Face</a> and ModelScope; self-hosting needs roughly 614 GB of VRAM.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>A 21-point jump on Terminal-Bench 4.1 from adding parallel tool calls is a strong signal that agent latency, not just model reasoning, is where gains now come from: fewer round trips cut wall-clock time at similar output length. Keeping the API ID and prices fixed makes this a drop-in upgrade for existing coding agents, which matters more for adoption than a headline benchmark. The 614 GB self-hosting floor, however, means the MIT license mostly benefits well-funded teams; most users will take the API. Treat the scores as self-reported until third parties reproduce them.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-15T01:00:04+08:00">2026-12-15 01:00</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-15-google-rolls-out-gemini-agent-to-all-accounts-including-free/">Google rolls out <a href="/tools/gemini/" class="news-inlink">Gemini</a> Agent to all accounts, including free tier</a></h2>
+                <p class="news-item-summary">Google began rolling out <a href="/tools/gemini/" class="news-inlink">Gemini</a> Agent, a conversational assistant in one continuous chat across mobile, web, macOS and Windows. It spans all accounts from free to Ultra, shares existing compute limits, and launches first in the US, Canada, Australia and South Korea. With permission it can read and send email, access Drive and manage calendars; calling and Google Pay purchases, its most capable features, are limited to the US.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>Making an agent available to free accounts is a distribution play, not generosity: Google wants agentic behavior to become the default way people use <a href="/tools/gemini/" class="news-inlink">Gemini</a>, and the shared compute limits are the guardrail. The four-country rollout and US-only calling and payments show how slowly high-trust actions cross borders. The more interesting design choice is the single continuous chat, which merges information retrieval and task execution into one thread and removes the context-switching that made earlier assistants feel disjointed. If it works, agent stops being a separate mode and becomes simply how the app behaves.</div>
+                <div class="news-item-foot"><span>Source: Ars Technica AI (RSS)</span><a href="https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
                 <i class="news-item-dot" style="background:#0f766e"></i>
                 <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-14T00:54:20+08:00">2026-12-14 00:54</time></div>
                 <h2 class="news-item-title"><a href="/news/2026-12-14-aleph-alpha-releases-bienenelfe-mini-11-9b-moe-with-0-65b-ac/">Aleph Alpha releases Bienenelfe-Mini: 11.9B MoE with 0.65B active parameters</a></h2>
