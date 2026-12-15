@@ -1,5 +1,71 @@
 [
  {
+  "id": "20261216-001",
+  "title": "Gemini's computer use is now free on Mac",
+  "summary": "Google is making Gemini's computer use feature free in the macOS app, previously limited to AI Plus, Pro and Ultra subscribers. It runs in a background window with a live preview for tasks such as filling web forms from PDFs and batch-editing photos. The free rollout covers English-language personal accounts for adults in the US, India, Japan and Korea.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+  "published_at": "2026-12-16T05:45:14+08:00",
+  "commentary": "Dropping the paywall turns computer use from a demo into a default surface, putting Gemini directly against OpenAI's Skydive on the same macOS desktop. Limiting the rollout to four countries and English suggests Google is still testing reliability before a wider push. The real signal is distribution: bundling an agent into a free consumer app reaches far more people than a subscription tier ever could.",
+  "slug": "2026-12-16-gemini-s-computer-use-is-now-free-on-mac"
+ },
+ {
+  "id": "20261216-002",
+  "title": "Nvidia releases Nemotron 3.5 Decision, an open-weight 8B decision model",
+  "summary": "Nvidia released Nemotron 3.5 Decision, an open-weight, customizable 8-billion-parameter model for fast, cheap agent decisions. Unlike TypeSafe AI's closed Jev model, it can be post-trained on a company's own data and is tuned for Nvidia hardware. Decision models accounted for a quarter of model requests on Vercel's AI gateway in November, and Nvidia says firms including CrowdStrike and SAP use its version.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+  "published_at": "2026-12-16T05:34:10+08:00",
+  "commentary": "Open weights are the differentiating bet here: Jev defined the category with a closed model, while Nvidia gives developers a small decision engine they can post-train on proprietary data. That matters for enterprises unwilling to send routing logic to a vendor API. The Vercel figure shows how fast the category grew, and Nvidia's hardware tuning is a deliberate pull through to its own chips.",
+  "slug": "2026-12-16-nvidia-releases-nemotron-3-5-decision-an-open-weight-8b-deci"
+ },
+ {
+  "id": "20261216-003",
+  "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+  "summary": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report, declining even a confidential review and offering a briefing instead. In a December 11 letter to committee chair Liam Byrne, the company said releasing the material could help rivals move faster and posed safety and business risks. METR says the redacted passages contain its most important findings on Anthropic's progress.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+  "published_at": "2026-12-16T03:56:35+08:00",
+  "commentary": "Refusing even a confidential look sets a precedent that outside evaluation can be published but not inspected, weakening Parliament's ability to verify safety claims. The stated business-risk rationale is notable: it treats evaluation evidence as competitively sensitive. That tension sits at the centre of frontier-model oversight, where independent auditors and the labs they assess have directly opposing incentives.",
+  "slug": "2026-12-16-anthropic-rejects-uk-parliament-s-second-request-for-unredac"
+ },
+ {
+  "id": "20261216-004",
+  "title": "Wikipedia's AI woes: Hardware demand triples costs, while scraping strains servers",
+  "summary": "The Wikimedia Foundation says its annual hardware purchases jumped from $4-5 million to $13 million this fiscal year, with costs tripling since December 2025 as AI data centers drive up chip prices. The nonprofit runs about 2,500 of its own servers and is also absorbing more bandwidth costs from bot scraping. It has sought new suppliers and licensing deals with Microsoft, Meta and Amazon.",
+  "category": "research",
+  "source": "Ars Technica AI (RSS)",
+  "source_url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+  "published_at": "2026-12-16T02:49:20+08:00",
+  "commentary": "This is a concrete example of AI infrastructure costs landing on a nonprofit that never bought a GPU. Self-hosting was a privacy and budget choice; now the hardware market that trains frontier models sets Wikimedia's bill. Licensing deals with large AI firms are a pragmatic offset, but they also make a public knowledge commons financially dependent on the companies scraping it.",
+  "slug": "2026-12-16-wikipedia-s-ai-woes-hardware-demand-triples-costs-while-scra"
+ },
+ {
+  "id": "20261216-005",
+  "title": "OpenAI GPT-6 Cyber exploits NGINX HTTP/2 flaw in every test run",
+  "summary": "OpenAI tested GPT-6 Cyber against an NGINX HTTP/2 vulnerability, CVE-2026-123007, found by Ikotas Labs using Codex. With a technique it calls dynamic weird machine programming, the model reads live heap memory and adapts its payload at runtime. A hardcoded exploit failed in every run on a loaded Rocky Linux server, while the model-driven one achieved code execution in every trial.",
+  "category": "models",
+  "source": "OpenAI Blog (RSS)",
+  "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "published_at": "2026-12-16T02:00:00+08:00",
+  "commentary": "The takeaway for defenders is that exploit reliability is no longer fixed: a model can react to the target's live state instead of shipping one brittle payload. That argues for re-running exploitability tests under realistic load and revisiting CVSS scores, as OpenAI recommends. It also blurs the line between finding a bug and weaponising it, since the same model can do both.",
+  "slug": "2026-12-16-openai-gpt-6-cyber-exploits-nginx-http-2-flaw-in-every-test-"
+ },
+ {
+  "id": "20261216-006",
+  "title": "Genmo releases Mochi 2, a 45B world model for robot control",
+  "summary": "Genmo released Mochi 2, a 45-billion-parameter sparse mixture-of-experts world model trained on video of more than 70 human and robot embodiments. It scores 59.6% on MolmoSpaces in Genmo's self-run comparison and controls bimanual arms and a Unitree G1 zero-shot. Real-time pipelined control runs on one Nvidia B200; four cut latency further.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
+  "published_at": "2026-12-15T20:30:29+08:00",
+  "commentary": "Mochi 2 pushes the world-model bet into robotics: one frozen backbone that imagines a future frame and reads off actions, rather than a policy trained per robot. The self-reported numbers are promising but conditional, since prompt rewriting lifted MolmoSpaces from 45.8% to 59.6% and a rival method was omitted. The more useful claim is data efficiency: 28 hours of teleoperation matched DINOv3's 113.",
+  "slug": "2026-12-16-genmo-releases-mochi-2-a-45b-world-model-for-robot-control"
+ },
+ {
   "id": "20261215-001",
   "title": "Perplexity raises at $35 billion valuation with Nvidia backing",
   "summary": "Perplexity closed a funding round at a $35 billion valuation with substantial backing from Nvidia, CEO Aravind Srinivas said, without disclosing the round size. It last raised $200 million at a $20 billion valuation in September 2025. Enterprise now makes up 48% of revenue across 52 of the Fortune 100, and Perplexity says it has processed over a quadrillion tokens this year, 74% of them agent tasks.",

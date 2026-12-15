@@ -3,7 +3,49 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Tue, 15 Dec 2026 03:05:21 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 23:11:33 GMT</lastBuildDate>
+<item>
+<title>Gemini's computer use is now free on Mac</title>
+<link>https://www.aitoolbox.hk/news/2026-12-16-gemini-s-computer-use-is-now-free-on-mac/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-gemini-s-computer-use-is-now-free-on-mac/</guid>
+<pubDate>Wed, 16 Dec 2026 05:45:14 +0800</pubDate>
+<description>Google is making Gemini's computer use feature free in the macOS app, previously limited to AI Plus, Pro and Ultra subscribers. It runs in a background window with a live preview for tasks such as filling web forms from PDFs and batch-editing photos. The free rollout covers English-language personal accounts for adults in the US, India, Japan and Korea.</description>
+</item>
+<item>
+<title>Nvidia releases Nemotron 3.5 Decision, an open-weight 8B decision model</title>
+<link>https://www.aitoolbox.hk/news/2026-12-16-nvidia-releases-nemotron-3-5-decision-an-open-weight-8b-deci/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-nvidia-releases-nemotron-3-5-decision-an-open-weight-8b-deci/</guid>
+<pubDate>Wed, 16 Dec 2026 05:34:10 +0800</pubDate>
+<description>Nvidia released Nemotron 3.5 Decision, an open-weight, customizable 8-billion-parameter model for fast, cheap agent decisions. Unlike TypeSafe AI's closed Jev model, it can be post-trained on a company's own data and is tuned for Nvidia hardware. Decision models accounted for a quarter of model requests on Vercel's AI gateway in November, and Nvidia says firms including CrowdStrike and SAP use its version.</description>
+</item>
+<item>
+<title>Anthropic rejects UK Parliament's second request for unredacted AI safety report</title>
+<link>https://www.aitoolbox.hk/news/2026-12-16-anthropic-rejects-uk-parliament-s-second-request-for-unredac/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-anthropic-rejects-uk-parliament-s-second-request-for-unredac/</guid>
+<pubDate>Wed, 16 Dec 2026 03:56:35 +0800</pubDate>
+<description>Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report, declining even a confidential review and offering a briefing instead. In a December 11 letter to committee chair Liam Byrne, the company said releasing the material could help rivals move faster and posed safety and business risks. METR says the redacted passages contain its most important findings on Anthropic's progress.</description>
+</item>
+<item>
+<title>Wikipedia's AI woes: Hardware demand triples costs, while scraping strains servers</title>
+<link>https://www.aitoolbox.hk/news/2026-12-16-wikipedia-s-ai-woes-hardware-demand-triples-costs-while-scra/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-wikipedia-s-ai-woes-hardware-demand-triples-costs-while-scra/</guid>
+<pubDate>Wed, 16 Dec 2026 02:49:20 +0800</pubDate>
+<description>The Wikimedia Foundation says its annual hardware purchases jumped from $4-5 million to $13 million this fiscal year, with costs tripling since December 2025 as AI data centers drive up chip prices. The nonprofit runs about 2,500 of its own servers and is also absorbing more bandwidth costs from bot scraping. It has sought new suppliers and licensing deals with Microsoft, Meta and Amazon.</description>
+</item>
+<item>
+<title>OpenAI GPT-6 Cyber exploits NGINX HTTP/2 flaw in every test run</title>
+<link>https://www.aitoolbox.hk/news/2026-12-16-openai-gpt-6-cyber-exploits-nginx-http-2-flaw-in-every-test-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-openai-gpt-6-cyber-exploits-nginx-http-2-flaw-in-every-test-/</guid>
+<pubDate>Wed, 16 Dec 2026 02:00:00 +0800</pubDate>
+<description>OpenAI tested GPT-6 Cyber against an NGINX HTTP/2 vulnerability, CVE-2026-123007, found by Ikotas Labs using Codex. With a technique it calls dynamic weird machine programming, the model reads live heap memory and adapts its payload at runtime. A hardcoded exploit failed in every run on a loaded Rocky Linux server, while the model-driven one achieved code execution in every trial.</description>
+</item>
+<item>
+<title>Genmo releases Mochi 2, a 45B world model for robot control</title>
+<link>https://www.aitoolbox.hk/news/2026-12-16-genmo-releases-mochi-2-a-45b-world-model-for-robot-control/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-genmo-releases-mochi-2-a-45b-world-model-for-robot-control/</guid>
+<pubDate>Tue, 15 Dec 2026 20:30:29 +0800</pubDate>
+<description>Genmo released Mochi 2, a 45-billion-parameter sparse mixture-of-experts world model trained on video of more than 70 human and robot embodiments. It scores 59.6% on MolmoSpaces in Genmo's self-run comparison and controls bimanual arms and a Unitree G1 zero-shot. Real-time pipelined control runs on one Nvidia B200; four cut latency further.</description>
+</item>
 <item>
 <title>Perplexity raises at $35 billion valuation with Nvidia backing</title>
 <link>https://www.aitoolbox.hk/news/2026-12-15-perplexity-raises-at-35-billion-valuation-with-nvidia-backin/</link>
@@ -171,47 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-11-chamberlain-revises-myq-terms-says-it-does-not-own-your-data/</guid>
 <pubDate>Fri, 11 Dec 2026 17:07:13 +0800</pubDate>
 <description>Chamberlain Group edited its MyQ Terms of Service effective January 6 after public backlash, removing a clause that had granted it a perpetual, irrevocable, freely sublicensable license to customer content. The revised terms say users retain all ownership rights in their content and that AI training on home camera videos is opt-in, changeable any time in the myQ app. Customers can also turn off video search and event descriptions.</description>
-</item>
-<item>
-<title>Instinct launches own app and RCS access as WhatsApp removes its agent</title>
-<link>https://www.aitoolbox.hk/news/2026-12-11-instinct-launches-own-app-and-rcs-access-as-whatsapp-removes/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-11-instinct-launches-own-app-and-rcs-access-as-whatsapp-removes/</guid>
-<pubDate>Fri, 11 Dec 2026 15:41:20 +0800</pubDate>
-<description>Meta will remove Instinct's AI agent from WhatsApp on December 14 in most markets, though it stays in Europe, Brazil and Turkey where regulators blocked the change. Instinct this week launched on RCS in the United States and shipped an Android app plus an early-access iOS test; the agent is also on Telegram and Signal. Rival Twin, which has raised over 9 million dollars, was also told to leave WhatsApp.</description>
-</item>
-<item>
-<title>Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code</title>
-<link>https://www.aitoolbox.hk/news/2026-12-11-sakana-ai-autosim-turns-physical-data-into-executable-simula/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-11-sakana-ai-autosim-turns-physical-data-into-executable-simula/</guid>
-<pubDate>Fri, 11 Dec 2026 11:32:19 +0800</pubDate>
-<description>Sakana AI released AutoSim, an open-source system where coding agents write physics simulators from observed data and return editable executable code instead of neural-network weights. On 20 physical datasets it posted the lowest final-step error on 9, ahead of ShinkaEvolve's 6 and DISCO's 3, though ShinkaEvolve led at shorter horizons. Searches run CPU-only, taking a median 10 hours on 8 cores and about 90 million tokens.</description>
-</item>
-<item>
-<title>Nvidia stock erases the rally from Huang's return</title>
-<link>https://www.aitoolbox.hk/news/2026-12-11-nvidia-stock-erases-the-rally-from-huang-s-return/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-11-nvidia-stock-erases-the-rally-from-huang-s-return/</guid>
-<pubDate>Fri, 11 Dec 2026 08:55:42 +0800</pubDate>
-<description>Nvidia closed Thursday at 125 dollars and 57 cents, down 5.5 percent and four cents above its level before Jensen Huang returned as CEO on November 23. The rally that added nearly one trillion dollars in market value after his reinstatement has all but vanished in under three weeks. A Wednesday filing flagged export-rule fines, and neocloud partner Nscale will pause a major West Virginia data center over financing.</description>
-</item>
-<item>
-<title>Apple HomeView smart display gains third-party AI chatbots in version 27.3</title>
-<link>https://www.aitoolbox.hk/news/2026-12-11-apple-homeview-smart-display-gains-third-party-ai-chatbots-i/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-11-apple-homeview-smart-display-gains-third-party-ai-chatbots-i/</guid>
-<pubDate>Fri, 11 Dec 2026 05:59:56 +0800</pubDate>
-<description>Apple released HomeView Software Version 27.3, the first major update for its recently launched smart display. Supported third-party voice conversation apps such as ChatGPT, Gemini and Claude now appear automatically on HomeView when connected. The update also adds a Soundscapes app for ambient audio and fixes a flaw that let users bypass restrictions on the device.</description>
-</item>
-<item>
-<title>Jensen Huang outlines end-to-end compliance plan to stop Nvidia chip diversion</title>
-<link>https://www.aitoolbox.hk/news/2026-12-11-jensen-huang-outlines-end-to-end-compliance-plan-to-stop-nvi/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-11-jensen-huang-outlines-end-to-end-compliance-plan-to-stop-nvi/</guid>
-<pubDate>Fri, 11 Dec 2026 05:20:03 +0800</pubDate>
-<description>Testifying for the third time this month before a closed-door House Intelligence Committee briefing, Nvidia CEO Jensen Huang said the company will adopt an end-to-end compliance business model for AI infrastructure. Nvidia will ship complete systems rather than parts, retain ownership, require disclosure of all end-users and obtain Commerce Department licences where needed. Non-US neoclouds must use its Fleet monitoring software, and Nvidia will run physical inspections.</description>
-</item>
-<item>
-<title>Google ships Gemini Transcribe 1 and Live 1 with lower prices and fewer errors</title>
-<link>https://www.aitoolbox.hk/news/2026-12-11-google-ships-gemini-transcribe-1-and-live-1-with-lower-price/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-11-google-ships-gemini-transcribe-1-and-live-1-with-lower-price/</guid>
-<pubDate>Fri, 11 Dec 2026 04:55:33 +0800</pubDate>
-<description>Google launched Gemini Transcribe 1 and Gemini Transcribe Live 1, speech models it says are faster, more accurate and cheaper. Live 1 ranks third on Artificial Analysis's streaming leaderboard, cutting word error rate from 4.00 to 2.58 percent, at $6.40 per 1,000 minutes, 29 percent less. Transcribe 1 cuts error rate 16 percent to 2.18 percent and costs $3.20 per 1,000 minutes, 36 percent less.</description>
 </item>
 </channel></rss>
