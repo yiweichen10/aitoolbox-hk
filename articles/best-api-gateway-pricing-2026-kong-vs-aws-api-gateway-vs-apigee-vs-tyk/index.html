@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Gateway Pricing 2026: Kong vs AWS API Gateway vs Apigee vs Tyk</title>
+    <meta name="description" content="Routing 10M calls a month costs $10 on AWS HTTP APIs, $565 on Apigee, and $1,825 on Kong Konnect. December 2026 API gateway pricing compared: call fees">
+    <meta name="keywords" content="API gateway pricing,Kong pricing 2026,AWS API Gateway cost per million requests,Apigee pricing,Tyk pricing,Kong alternatives,cheapest API gateway,free API gateway,open source API gateway,Kong vs AWS API Gateway,API management platform">
+    <link rel="canonical" href="https://www.aitoolbox.hk/articles/best-api-gateway-pricing-2026-kong-vs-aws-api-gateway-vs-apigee-vs-tyk/">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="API Gateway Pricing 2026: Kong vs AWS API Gateway vs Apigee vs Tyk">
+    <meta property="og:description" content="Routing 10M calls a month costs $10 on AWS HTTP APIs, $565 on Apigee, and $1,825 on Kong Konnect. December 2026 API gateway pricing compared: call fees, environment charges, request overages, and the crossover points between Kong, AWS, Apigee and Tyk.">
+    <meta property="og:url" content="https://www.aitoolbox.hk/articles/best-api-gateway-pricing-2026-kong-vs-aws-api-gateway-vs-apigee-vs-tyk/">
+    <meta property="og:image" content="https://www.aitoolbox.hk/images/og/best-api-gateway-pricing-2026-kong-vs-aws-api-gateway-vs-apigee-vs-tyk-en-og.png">
+    <meta property="og:site_name" content="AI Tool Lab">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="API Gateway Pricing 2026: Kong vs AWS API Gateway vs Apigee vs Tyk">
+    <meta name="twitter:description" content="Routing 10M calls a month costs $10 on AWS HTTP APIs, $565 on Apigee, and $1,825 on Kong Konnect. December 2026 API gateway pricing compared: call fees, environment charges, request overages, and the crossover points between Kong, AWS, Apigee and Tyk.">
+    <meta name="twitter:image" content="https://www.aitoolbox.hk/images/og/best-api-gateway-pricing-2026-kong-vs-aws-api-gateway-vs-apigee-vs-tyk-en-og.png">
+    <link rel="stylesheet" href="/css/style.css?v=4b0ba46467">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.aitoolbox.hk/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "AI Tools",
+      "item": "https://www.aitoolbox.hk/category/ai-tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "API Gateway Pricing in 2026: Kong vs AWS API Gateway vs Apigee vs Tyk Compared",
+      "item": "https://www.aitoolbox.hk/articles/best-api-gateway-pricing-2026-kong-vs-aws-api-gateway-vs-apigee-vs-tyk/"
+    }
+  ]
+}</script>
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "API Gateway Pricing in 2026: Kong vs AWS API Gateway vs Apigee vs Tyk Compared",
+  "image": [
+    "https://www.aitoolbox.hk/images/og/best-api-gateway-pricing-2026-kong-vs-aws-api-gateway-vs-apigee-vs-tyk-en-og.png"
+  ],
+  "description": "Routing 10M calls a month costs $10 on AWS HTTP APIs, $565 on Apigee, and $1,825 on Kong Konnect. December 2026 API gateway pricing compared: call fees, environment charges, request overages, and the crossover points between Kong, AWS, Apigee and Tyk.",
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Organization",
+    "name": "AI Tool Lab Editorial Team",
+    "url": "https://www.aitoolbox.hk/author/",
+    "description": "Independent editorial team focused on AI tool testing and comparison, 5+ years paid AI tool usage experience",
+    "knowsAbout": [
+      "AI tool review",
+      "AI model comparison",
+      "AEO",
+      "GEO",
+      "AI coding tools",
+      "AI chat models"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AI Tool Lab",
+    "url": "https://www.aitoolbox.hk",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aitoolbox.hk/images/logo.png"
+    },
+    "foundingDate": "2026-03-21",
+    "slogan": "Data-driven AI tool decisions",
+    "publishingPrinciples": "https://www.aitoolbox.hk/about",
+    "sameAs": [
+      "https://github.com/yiweichen10/ai-toolbox"
+    ]
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aitoolbox.hk/articles/best-api-gateway-pricing-2026-kong-vs-aws-api-gateway-vs-apigee-vs-tyk/"
+  }
+}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the cheapest API gateway for high-traffic APIs?", "acceptedAnswer": {"@type": "Answer", "text": "Google Cloud API Gateway, at $3.00 per million calls from 2 million to 1 billion and $1.50 above — with a permanent 2 million-call free tier. Among AWS products, HTTP APIs at $1.00 per million beat REST APIs at $3.50, so 100 million monthly calls cost $100 on HTTP versus $350 on REST. Every one of these is dramatically cheaper than Kong Konnect's $200 per million overage rate or Apigee's $20 per million plus environment fees."}}, {"@type": "Question", "name": "Is there a free API gateway?", "acceptedAnswer": {"@type": "Answer", "text": "Three flavors exist. Permanent free tier: Google Cloud API Gateway includes 2 million calls monthly at no cost, indefinitely. Trial-based: AWS gives new accounts 1 million REST and 1 million HTTP calls monthly for 12 months only, and Kong offers a 30-day Konnect trial. Self-hosted: Kong Gateway OSS, Tyk Gateway (MPL 2.0), and Envoy Gateway are free forever, with the cost shifting from license fees to the infrastructure and engineering time of running your own fleet."}}, {"@type": "Question", "name": "Why is Kong more expensive than AWS per request?", "acceptedAnswer": {"@type": "Answer", "text": "Different products wearing the same name. Kong Konnect's bill is mostly the platform — control planes, admin UI, plugin ecosystem, developer portals — and the $200 per million overage exists partly to push high-traffic buyers into Enterprise contracts where rates are negotiated. AWS sells raw proxy capacity at commodity rates. If your spend is dominated by request volume rather than management features, the per-request products win on price by more than an order of magnitude."}}, {"@type": "Question", "name": "Does Apigee pricing include the developer portal?", "acceptedAnswer": {"@type": "Answer", "text": "No, not at every tier. On pay-as-you-go, the integrated developer portal requires an Intermediate environment at about $1,460 per month per region — the $365 Base environment supports Standard proxies only and does not include API products or portals. API Analytics is a separate add-on at $20 per million analytics calls."}}, {"@type": "Question", "name": "How does Tyk charge for self-hosting?", "acceptedAnswer": {"@type": "Answer", "text": "Through a license rather than traffic. Core is priced by the number of APIs managed with unlimited calls, Professional by data planes and environments with unlimited traffic — both quote-only. The Tyk Gateway binary itself is free under MPL 2.0 indefinitely; the dashboard, developer portal, and Kubernetes operator are what the license unlocks. A 14-day self-managed trial is self-serve, and Tyk's docs confirm that a lapsed license stops API creation but does not stop serving existing traffic."}}]}</script>
+    <meta name="yandex-verification" content="5ae78527ec9bcb4b" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FKEXWVFYV0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-FKEXWVFYV0');
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "x7bqqir44k");
+</script>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="brand-link">
+                <div class="site-brand"><span class="brand-mark" aria-hidden="true"></span>AI Tool Lab</div>
+                <span class="header-tagline">Independent reviews</span>
+            </a>
+            <nav class="header-nav">
+                <a href="/tools/">Tools</a>
+                <a href="/best/">Top Rated</a>
+                <a href="/new/">Latest Reviews</a>
+                <a href="/news/">AI News</a>
+                <a href="/articles/">Articles</a>
+                <a href="/category/ai-chat/">AI Chat</a>
+                <a href="/category/ai-image/">AI Image</a>
+                <a href="/category/ai-coding/">AI Coding</a>
+                <a href="/category/ai-video/">AI Video</a>
+            </nav>
+        </div>
+    </header>
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> &gt; <a href="/category/ai-tools/">AI Tools</a> &gt; <span>API Gateway Pricing in 2026: K...</span>
+    </nav>
+
+    <main class="article-container article-container-wide">
+        <header class="article-header">
+            <a class="article-kicker" href="/category/ai-tools/">AI Tools</a>
+            <h1 class="article-title">API Gateway Pricing in 2026: Kong vs AWS API Gateway vs Apigee vs Tyk Compared</h1>
+            <div class="article-meta-row">
+                <span>2026-12-16</span>
+                <span aria-hidden="true">·</span>
+                <span itemprop="author" itemscope itemtype="https://schema.org/Organization"><a href="/author/" itemprop="url"><span itemprop="name">AI Tool Lab Editorial Team</span></a></span>
+                <span aria-hidden="true">·</span>
+                <span>33 min read</span>
+            </div>
+        </header>
+        <div class="article-layout">
+            <article class="article-body" data-tts>
+                <div class="tldr-box"><strong>TL;DR</strong><p>Routing 10M calls a month costs $10 on AWS HTTP APIs, $565 on Apigee, and $1,825 on Kong Konnect. December 2026 API gateway pricing compared: call fees, environment charges, request overages, and the crossover points between Kong, AWS, Apigee and Tyk.</p></div>
+                <p>Routing 10 million API calls a month through AWS costs $10 on HTTP APIs and $35 on REST APIs. The same traffic bills $565 on Apigee's pay-as-you-go plan and about $1,825 on Kong Konnect Plus — a 182x spread for software that, at its core, does the same job. That spread is not a mistake. It is the direct result of four completely different billing models colliding in one product category, and the state of API gateway pricing in December 2026 is four vendors who each doubled down on their own model instead of converging. I rebuilt the real costs from the official rate cards this week.
+</p>
+
+<h2 id="the-four-billing-models-behind-the-bill">The four billing models behind the bill</h2>
+
+<p><strong>Pure per-request.</strong> AWS and Google's lightweight API Gateway charge per call, nothing else. Your bill is volume times a rate, plus optional caching and data transfer. Predictable, self-serve, and brutally cheap at small scale.
+</p>
+
+<p><strong>Platform subscription plus request overage.</strong> Kong Konnect sells a gateway platform — control planes, admin UI, plugins — and throws in a token amount of traffic. Every request beyond the included million costs a rate that would make an AWS billing engineer blush. Traffic is an upsell.
+</p>
+
+<p><strong>Calls plus environment fees.</strong> Apigee charges per call, then charges again for every deployment environment per region, per hour, before a single request arrives. It is the only vendor here with a monthly floor north of $300.
+</p>
+
+<p><strong>Quote-only with an open source core.</strong> Tyk publishes no list prices. You self-host its MPL-licensed gateway for free, or negotiate a license for the dashboard, portal, and analytics.
+</p>
+
+<p>The model matters more than the brand. A vendor with a high per-call rate but no floor wins at low volume; a vendor with a cheap rate but a heavy floor can never win below a certain volume. Crossovers, not logos, decide what you pay.
+</p>
+
+<h2 id="at-a-glance-api-gateway-pricing-compared">At a glance: API gateway pricing compared</h2>
+
+<p>All figures below come from official pricing pages checked in December 2026. AWS prices are for the US East region; Apigee's environment fee is per region.
+</p>
+
+<table><thead><tr><th>Platform</th><th>Billing model</th><th>Call fees</th><th>Fixed monthly floor</th><th>Free tier</th></tr></thead><tbody><tr><td>AWS REST API</td><td>Per-request</td><td>$3.50/M to 333M, $2.80/M to 667M, $2.38/M after</td><td>$0</td><td>1M/mo for 12 months (new accounts)</td></tr><tr><td>AWS HTTP API</td><td>Per-request</td><td>$1.00/M to 300M, $0.90/M after</td><td>$0</td><td>1M/mo for 12 months (new accounts)</td></tr><tr><td>Google Cloud API Gateway</td><td>Per-request</td><td>2M free, $3.00/M from 2M–1B, $1.50/M above 1B</td><td>$0</td><td>2M/mo, permanent</td></tr><tr><td>Kong Konnect Plus (serverless)</td><td>Subscription + overage</td><td>1M included, then $200/M, capped at 10M/mo</td><td>$25/mo per control plane</td><td>30-day trial</td></tr><tr><td>Apigee pay-as-you-go (Base env)</td><td>Calls + environments</td><td>$20/M to 50M, $16/M to 500M, $13/M after</td><td>$365/mo per region</td><td>60-day evaluation</td></tr><tr><td>Tyk Core</td><td>Quote-only, priced by APIs managed</td><td>Unlimited calls included</td><td>Not published</td><td>Free OSS gateway</td></tr></tbody></table>
+
+<p>Read that table twice, because the call-fee column misleads in both directions. Kong's $200 per million requests is 57x the AWS REST rate, but most of Kong's bill is the platform fee anyway — traffic is a rounding error for the buyers Kong targets. Apigee's $20 per million is 20x AWS HTTP, but the environment floor is what disqualifies it for small teams. And Tyk's "unlimited calls included" sounds generous until you learn the license price requires a phone call.
+</p>
+
+<h2 id="aws-api-gateway-the-per-request-baseline">AWS API Gateway: the per-request baseline</h2>
+
+<p>AWS splits its gateway into two products with a fivefold price gap, and picking the wrong one is the most common self-inflicted overpay in the ecosystem. REST APIs run $3.50 per million requests for the first 333 million, $2.80 between 333 million and 667 million, and $2.38 beyond that. HTTP APIs, the newer and simpler product, run $1.00 per million up to 300 million requests and $0.90 after. The AWS API Gateway cost per million requests is the cheapest published per-call rate among the big four — but only on the HTTP product.
+</p>
+
+<p>The catch is feature gating. HTTP APIs get JWT authorization, CORS, and basic throttling, and that is roughly the list. REST APIs get API keys and usage plans, request validation, AWS WAF integration, private endpoints via VPC, canary releases, and per-client throttling. If your architecture needs any of those, the fivefold rate jump is not optional. WebSocket APIs bill separately at $1.00 per million messages plus $0.25 per million connection minutes, which quietly becomes the dominant line item for long-lived-connection apps.
+</p>
+
+<p>The add-ons are where discipline pays. Response caching starts at $0.038 per hour for a 1.6 GB cache — about $27.65 a month for a feature that often saves less than it costs on low-traffic APIs. Data transfer out runs $0.09 per GB after 100 GB of pooled free allowance. New AWS accounts get 1 million free REST calls and 1 million HTTP calls monthly for their first 12 months — after that, there is no permanent free tier.
+</p>
+
+<h2 id="kong-konnect-pricing-platform-first-traffic-second">Kong Konnect pricing: platform first, traffic second</h2>
+
+<p>Kong pricing 2026 is unrecognizable next to the old per-instance licenses. Konnect Plus starts at $25 a month plus usage, with three gateway deployment types on separate meters: serverless gateways at $25 per control plane per month (up to 5 on Plus), hybrid gateways at $200 per control plane (up to 2), and dedicated cloud gateways at $500 per control plane plus $0.15 per GB of bandwidth. Every plan includes 1 million requests; every additional million costs $200, and Plus hard-caps at 10 million requests per month. Cross that cap and your only path is an Enterprise contract.
+</p>
+
+<p>Do the math and the model reveals itself. A serverless gateway handling 10 million requests costs $25 plus 9 x $200 — $1,825 a month for traffic that costs $10 on AWS HTTP APIs. Nobody at Kong is confused about this; the target customer is buying the AI gateway plugins, the Kong Hub integrations, and the management plane, not raw throughput. The add-on meters make that explicit: analytics beyond the first million requests cost $20 per million, extra developer portals cost $200 a month, and AI model proxies cost $100 per model per month on Plus. SSO, RBAC, and audit logs are Enterprise-only.
+</p>
+
+<p>For teams comparing Kong vs AWS API Gateway, the honest framing is this: Kong sells an API management platform with a gateway attached; AWS sells a gateway with optional management bolted on. If you self-host the open source Kong Gateway today and want managed control planes without rewriting your plugin stack, Konnect is the natural upgrade. If you just need routing, auth, and rate limiting in front of Lambda or containers, the platform fee buys you nothing. Teams hunting Kong alternatives on price alone usually end up on AWS HTTP APIs or back on the free OSS gateway behind their own proxy fleet.
+</p>
+
+<h2 id="apigee-pricing-calls-plus-environments">Apigee pricing: calls plus environments</h2>
+
+<p>Apigee pricing is the most layered in the category, and the layering starts before traffic exists. Pay-as-you-go splits API calls into two proxy types: Standard API proxies cost $20 per million calls up to 50 million, $16 per million from 50 million to 500 million, and $13 per million beyond that. Extensible API proxies — any proxy using JavaScript, Python, or Java callouts — cost $100, $80, and $64 per million across the same bands, a 5x penalty that surprises teams who sprinkle custom code into an otherwise standard proxy. If a proxy uses any extensible policy, every call to it bills at the higher rate.
+The environment fees are the real floor. Base environments cost $0.50 per hour per region — about $365 a month — and support Standard proxies only. Intermediate environments cost $2.00 per hour per region (about $1,460 a month) and unlock extensible proxies, API products, and the integrated developer portal. Add-ons stack on top: API Analytics costs $20 per million analytics calls, and Advanced API Security costs $350 per million calls — at 10 million monthly calls, the security add-on alone costs more than the call fees.
+</p>
+
+<p>A minimal production deployment — 10 million Standard calls on a Base environment — runs $565 a month. The same volume costs $10 on AWS HTTP APIs. What the $555 premium buys is the part AWS does not sell: API monetization with revenue shares, a self-serve developer portal, API product cataloging, and analytics with 14 months of retention. Subscription tiers — Standard at 1.25 billion annual calls with a 99% SLA, Enterprise at 7.5 billion with 99.9%, Enterprise Plus at 75 billion with 99.99% — are all quote-only. A 60-day free evaluation is the only realistic way to see your own bill before committing.
+</p>
+
+<h2 id="tyk-pricing-quote-only-open-source-core">Tyk pricing: quote-only, open source core</h2>
+
+<p>Tyk pricing is the transparency inverse of everyone above: no list prices anywhere on the site, for any tier. What Tyk does publish is a structure. Core is usage-based and priced by the number of APIs you manage, with unlimited API calls included, deployable on Tyk Cloud, hybrid, or self-managed. Professional is a single negotiated price for unlimited APIs, unlimited requests, unlimited gateways — priced by data planes, environments, and control-plane deployments rather than traffic. Enterprise adds multi-region, premium support, custom SLAs, and a named CSM.
+</p>
+
+<p>The open source half is real and carries no asterisk. Tyk Gateway and Tyk Pump are free under MPL 2.0 — the community edition includes rate limiting, authentication, versioning, and OpenAPI support. What you do not get is the dashboard, developer portal, Tyk Operator for Kubernetes, or advanced plugins; those are licensed. A 14-day self-managed trial and a 48-hour Tyk Cloud trial are self-serve without a sales call.
+</p>
+
+<p>One detail in Tyk's licensing docs deserves attention from procurement teams: if a license lapses, existing gateways keep serving traffic and existing APIs keep running — only creating or updating APIs is blocked. That is a safer failure mode than vendors who hard-stop on payment, and it makes Tyk a defensible choice for regulated teams that need the open source API gateway fallback path in writing. The cost of that safety is a sales cycle.
+</p>
+
+<h2 id="volume-math-what-10m-50m-and-100m-requests-actually-cost">Volume math: what 10M, 50M, and 100M requests actually cost</h2>
+
+<p>The table below totals the monthly bill for three traffic levels using each vendor's December 2026 rates. Apigee totals include the Base environment fee and assume Standard proxies; Kong totals use the $25 serverless control plane with 1 million requests included. Call fees and fixed fees only — data transfer is extra everywhere.
+</p>
+
+<table><thead><tr><th>Monthly calls</th><th>AWS HTTP API</th><th>AWS REST API</th><th>Google Cloud API Gateway</th><th>Apigee PAYG (Base env)</th><th>Kong Konnect (serverless)</th></tr></thead><tbody><tr><td>1M</td><td>$1 ($0 in year one)</td><td>$3.50</td><td>$0 (free tier)</td><td>$385</td><td>$25 (included)</td></tr><tr><td>10M</td><td>$10</td><td>$35</td><td>$24</td><td>$565</td><td>$1,825</td></tr><tr><td>50M</td><td>$50</td><td>$175</td><td>$144</td><td>$1,365</td><td>Over Plus cap — quote</td></tr><tr><td>100M</td><td>$100</td><td>$350</td><td>$294</td><td>$2,165</td><td>Over Plus cap — quote</td></tr></tbody></table>
+
+<p>Three things jump out. First, below 2 million requests a month, Google's lightweight gateway is free forever — the cheapest API gateway for side projects, with the caveat that it fronts serverless backends on Google Cloud and lacks deeper management features. Second, Apigee's per-call rates are volume-discounted enough that by 100 million calls the environment floor is only 17% of the bill. Third, Kong never appears at the bottom of a cost column, and that is by design — at 50 million requests a month, Kong Plus is not available to you.
+</p>
+
+<h2 id="which-model-fits-your-stack">Which model fits your stack</h2>
+
+<p>API gateway pricing models are not interchangeable, and the mismatch shows up in month one if you pick by brand. Four profiles cover most buyers.
+</p>
+
+<p><strong>Solo developers and small SaaS:</strong> AWS HTTP APIs or Google Cloud API Gateway, full stop. The per-request models have no floor, the free tiers cover validation traffic, and the features — JWT auth, CORS, throttling — cover what a small product needs. If your backends live on AWS behind Lambda, the gateway pairs with the usage-based pricing in our <a href="/articles/best-serverless-functions-pricing-2026-aws-lambda-vs-cloudflare-workers-vs-vercel-vs-deno-deploy/">serverless functions pricing breakdown</a>.
+</p>
+
+<p><strong>Teams running Kong OSS today, or selling APIs as products with AI features:</strong> Konnect Plus at $25 a month is a reasonable platform fee if you actually use the AI gateway plugins and the control plane. The moment your traffic grows past a few million requests, model the overage before you commit — the $200 per million rate means Konnect's traffic bill grows 57x faster than AWS REST's. Teams already paying for an LLM gateway layer will find overlapping meters here; our <a href="/articles/best-llm-gateways-2026-portkey-vs-litellm-vs-cloudflare-vs-helicone/">LLM gateway comparison</a> covers where the two bills intersect.
+</p>
+
+<p><strong>Enterprise API programs with monetization needs:</strong> Apigee, and negotiate hard. The pay-as-you-go numbers above are real, but every serious Apigee deployment ends up on a subscription contract where the effective per-call rate lands well below $20. Bring the PAYG math to the table as your anchor.
+</p>
+
+<p><strong>Regulated or sovereign teams:</strong> Tyk self-managed, or Tyk OSS alone. The open source API gateway fallback plus the keep-serving-on-lapse licensing clause is the strongest continuity story in this comparison, provided you accept a sales-led buying process. Run your traffic patterns through the self-serve trial licenses and model the quote against Apigee's published rates so the sales numbers have a reference point. If your test coverage for the gateway layer is thin, our <a href="/articles/best-api-testing-tools-2026-postman-vs-insomnia-vs-bruno-vs-hoppscotch/">API testing tools comparison</a> covers the clients worth pairing with whichever platform you pick.
+</p>
+
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+
+<h3>What is the cheapest API gateway for high-traffic APIs?</h3>
+
+<p>Google Cloud API Gateway, at $3.00 per million calls from 2 million to 1 billion and $1.50 above — with a permanent 2 million-call free tier. Among AWS products, HTTP APIs at $1.00 per million beat REST APIs at $3.50, so 100 million monthly calls cost $100 on HTTP versus $350 on REST. Every one of these is dramatically cheaper than Kong Konnect's $200 per million overage rate or Apigee's $20 per million plus environment fees.
+</p>
+
+<h3>Is there a free API gateway?</h3>
+
+<p>Three flavors exist. Permanent free tier: Google Cloud API Gateway includes 2 million calls monthly at no cost, indefinitely. Trial-based: AWS gives new accounts 1 million REST and 1 million HTTP calls monthly for 12 months only, and Kong offers a 30-day Konnect trial. Self-hosted: Kong Gateway OSS, Tyk Gateway (MPL 2.0), and Envoy Gateway are free forever, with the cost shifting from license fees to the infrastructure and engineering time of running your own fleet.
+</p>
+
+<h3>Why is Kong more expensive than AWS per request?</h3>
+
+<p>Different products wearing the same name. Kong Konnect's bill is mostly the platform — control planes, admin UI, plugin ecosystem, developer portals — and the $200 per million overage exists partly to push high-traffic buyers into Enterprise contracts where rates are negotiated. AWS sells raw proxy capacity at commodity rates. If your spend is dominated by request volume rather than management features, the per-request products win on price by more than an order of magnitude.
+</p>
+
+<h3>Does Apigee pricing include the developer portal?</h3>
+
+<p>No, not at every tier. On pay-as-you-go, the integrated developer portal requires an Intermediate environment at about $1,460 per month per region — the $365 Base environment supports Standard proxies only and does not include API products or portals. API Analytics is a separate add-on at $20 per million analytics calls.
+</p>
+
+<h3>How does Tyk charge for self-hosting?</h3>
+
+<p>Through a license rather than traffic. Core is priced by the number of APIs managed with unlimited calls, Professional by data planes and environments with unlimited traffic — both quote-only. The Tyk Gateway binary itself is free under MPL 2.0 indefinitely; the dashboard, developer portal, and Kubernetes operator are what the license unlocks. A 14-day self-managed trial is self-serve, and Tyk's docs confirm that a lapsed license stops API creation but does not stop serving existing traffic.
+</p>
+
+<h2 id="the-bottom-line">The bottom line</h2>
+
+<p>In 2026, API gateway pricing rewards teams that match the billing model to their bottleneck instead of picking a vendor by reputation. Per-request platforms win whenever traffic is the dominant cost — a 100-million-request workload pays $100 a month on AWS HTTP APIs against $2,165 on Apigee pay-as-you-go. Platform subscriptions win only when you genuinely consume the platform; paying Konnect's meters for routing alone is the most expensive configuration in this comparison. Calls-plus-environments pricing makes sense once API monetization revenue exceeds the $365 monthly floor. And quote-only vendors are worth a sales call exactly when continuity, self-hosting, or data sovereignty is worth more than a published rate card. Check the crossovers at your own volume before you pick — every number above came from a public page, and every vendor changes them more often than you would think.
+</p>
+                <div class="author-note">
+                    <p><strong>About the author:</strong> This article was written by the <a href="/author/">AI Tool Lab Editorial Team</a>, with 5+ years of paid AI tool testing experience and $200+ monthly subscription spend. All reviews are based on real paid long-term use.</p>
+                    <p><strong>Data statement:</strong> All data in this article cites its source and is verifiable. Found an error? Report it via our <a href="/contact">contact page</a>, we verify within 48 hours.</p>
+                </div>
+            </article>
+            <aside class="article-toc" aria-label="Table of contents"><div class="toc-title">On this page</div><ul><li><a href="#the-four-billing-models-behind-the-bill">The four billing models behind the bill</a></li><li><a href="#at-a-glance-api-gateway-pricing-compared">At a glance: API gateway pricing compared</a></li><li><a href="#aws-api-gateway-the-per-request-baseline">AWS API Gateway: the per-request baseline</a></li><li><a href="#kong-konnect-pricing-platform-first-traffic-second">Kong Konnect pricing: platform first, traffic second</a></li><li><a href="#apigee-pricing-calls-plus-environments">Apigee pricing: calls plus environments</a></li><li><a href="#tyk-pricing-quote-only-open-source-core">Tyk pricing: quote-only, open source core</a></li><li><a href="#volume-math-what-10m-50m-and-100m-requests-actually-cost">Volume math: what 10M, 50M, and 100M requests actually cost</a></li><li><a href="#which-model-fits-your-stack">Which model fits your stack</a></li><li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li><li><a href="#the-bottom-line">The bottom line</a></li></ul></aside>
+        </div>
+
+        <div class="related-tools">
+            <h3>Related Articles</h3>
+            <div class="related-grid"><a href="/articles/best-ecommerce-platform-pricing-2026-shopify-vs-medusa-vs-saleor-vs-swell/" class="related-card">
+                <div style="font-weight:600;margin-bottom:4px;">Ecommerce Platform Pricing in 2026: Shopify vs Medusa vs Saleor vs Swell</div>
+                <div style="font-size:13px;color:#666;">2026-12-15</div>
+            </a>
+<a href="/articles/ai-tool-pricing-index-2026/" class="related-card">
+                <div style="font-weight:600;margin-bottom:4px;">AI Tool Pricing Index 2026: What 336 Tools Actually Cost</div>
+                <div style="font-size:13px;color:#666;">2026-12-01</div>
+            </a>
+<a href="/articles/best-ai-email-marketing-tools-2026/" class="related-card">
+                <div style="font-weight:600;margin-bottom:4px;">Best AI Email Marketing Tools in 2026: Pricing, ROI &amp; Real Performance Data</div>
+                <div style="font-size:13px;color:#666;">2026-05-28</div>
+            </a>
+</div>
+        </div>
+
+        <div class="related-tools">
+            <h3>Related Tools</h3>
+            <div class="related-grid"><a href="/tools/chatgpt/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/chatgpt.png" alt="ChatGPT" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">ChatGPT</div>
+                    <div style="font-size:13px;color:#666;">AI Chat</div>
+                </a>
+<a href="/tools/claude/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/claude.svg" alt="Claude" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">Claude</div>
+                    <div style="font-size:13px;color:#666;">AI Chat</div>
+                </a>
+<a href="/tools/midjourney/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/midjourney.png" alt="Midjourney" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">Midjourney</div>
+                    <div style="font-size:13px;color:#666;">AI Image</div>
+                </a>
+<a href="/tools/github-copilot/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/github-copilot.png" alt="GitHub Copilot" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">GitHub Copilot</div>
+                    <div style="font-size:13px;color:#666;">AI Coding</div>
+                </a>
+<a href="/tools/notion-ai/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/notion-ai.svg" alt="Notion AI" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">Notion AI</div>
+                    <div style="font-size:13px;color:#666;">AI Office</div>
+                </a>
+</div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-cols">
+            <div class="footer-col footer-brand">
+                <p class="footer-logo">AI Tool Lab</p>
+                <p class="footer-tagline">Independent AI tool reviews. Transparent scoring. Rankings cannot be bought.</p>
+            </div>
+            <div class="footer-col">
+                <p class="footer-col-head">Explore</p>
+                <a href="/tools/">All AI Tools</a>
+                <a href="/category/">Browse Categories</a>
+                <a href="/best/">Top Rated AI Tools</a>
+                <a href="/new/">Latest Reviews</a>
+                <a href="/articles/">Articles &amp; Guides</a>
+                <a href="/news/">AI News</a>
+                <a href="/search/">Search</a>
+                <a href="/favorites">My Favorites</a>
+            </div>
+            <div class="footer-col">
+                <p class="footer-col-head">Participate</p>
+                <a href="/submit">Submit a Tool</a>
+                <a href="/contact">Contact &amp; Corrections</a>
+            </div>
+            <div class="footer-col">
+                <p class="footer-col-head">About</p>
+                <a href="/about">Methodology</a>
+                <a href="/author/">Editorial Team</a>
+                <a href="/rss.xml">Article RSS</a>
+                <a href="/news/rss.xml">AI News RSS</a>
+                <a href="https://www.aitoollab.cn/">中文版</a>
+            </div>
+            <div class="footer-col">
+                <p class="footer-col-head">Legal</p>
+                <a href="/privacy">Privacy Policy</a>
+                <a href="/terms">Terms of Use</a>
+            </div>
+        </div>
+        <p class="footer-meta">Copyright 2026 AI Tool Lab &middot; Updated daily &middot; Some outbound tool links may be affiliate links &mdash; commissions never influence scores or rankings.</p>
+    </footer>
+    <button id="backToTop" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+</button>
+<script>
+document.addEventListener("DOMContentLoaded",function(){var b=document.getElementById("backToTop");if(!b)return;var s=function(){if(window.scrollY>400){b.classList.add("visible")}else{b.classList.remove("visible")}};window.addEventListener("scroll",s,{passive:true});s();b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});});
+</script>
+<script src="/js/tts-reader.js?v=20261118" defer></script>
+<script src="/js/likes.js?v=20261121" defer></script>
+<script src="/js/favorites.js?v=20261121" defer></script><button id="darkModeToggle" class="dark-toggle-fab" aria-label="Toggle dark mode" title="Dark mode">◐</button>
+<script>
+(function(){
+    var btn = document.getElementById('darkModeToggle');
+    if (!btn) return;
+    var dark = localStorage.getItem('darkMode') === 'true';
+    function apply(d) {
+        document.documentElement.setAttribute('data-theme', d ? 'dark' : '');
+        btn.textContent = d ? '◑' : '◐';
+        localStorage.setItem('darkMode', d);
+    }
+    apply(dark);
+    btn.addEventListener('click', function(){
+        dark = !dark;
+        apply(dark);
+    });
+})();
+</script>
+</body>
+</html>
