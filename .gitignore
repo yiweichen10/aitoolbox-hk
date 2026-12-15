@@ -18,8 +18,9 @@ data/_pricing_index_snapshot.json
 data/_pricing_index_history.json
 # Backup files — never commit
 *.bak
-# news 合并备份的历史命名（.bak-<date>，曾误入库；现统一为覆盖式 news_en.json.bak）
-data/news_en.json.bak-*
+# news 备份的历史命名（.bak-<date>，曾误入库；合并备份统一为覆盖式 news_en.json.bak）
+# 当天候选文件的提炼备份形如 news_2026-12-16_en.json.bak-<date>，一并兜住
+data/news*.json.bak-*
 
 # Content exports — generated, never commit
 exports/
