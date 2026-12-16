@@ -63,7 +63,7 @@
     <main class="news-page news-category-page">
         <div class="news-header">
             <div class="news-header-top">
-                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">54 briefs &middot; Papers, benchmarks and safety findings.</p></div>
+                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">55 briefs &middot; Papers, benchmarks and safety findings.</p></div>
             <div class="news-share">
                 <span>Share</span>
                 <button class="news-share-btn" onclick="copyNewsLink()">Copy link</button>
@@ -74,6 +74,13 @@
             <div class="news-catnav"><a href="/news/models/" class="news-catnav-link">Models</a> <a href="/news/products/" class="news-catnav-link">Products</a> <a href="/news/industry/" class="news-catnav-link">Industry</a> <a href="/news/research/" class="news-catnav-link active">Research</a> </div>
         </div>
         <div class="news-cards">            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-16T10:12:42+08:00">2026-12-16 10:12</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-16-base-labs-releases-nibbling-a-post-trained-inkling-2-small/">Base Labs releases Nibbling, a post-trained Inkling 2 Small</a></h2>
+                <p class="news-item-summary">Base Labs, Baseten's research arm, released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. On 15 benchmarks it never trained on, Nibbling scores 44.5 against the base model's 45.0 while using 35 percent fewer output tokens. The 594B mixture-of-experts model keeps 17B parameters active per token. Weights are gated under a non-commercial research license, unlike the base model's Apache 2.0 terms.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>Nibbling is an efficiency play dressed as a model release: the headline number is a 35 percent token cut, not an accuracy gain, and on held-out benchmarks the score actually slips by half a point. The useful idea is the training pipeline, three specialist teachers distilled into one student, but that only worked after a strict audit kept 11.4 percent of 13,698 coding tasks because judges were open to prompt injection. With gated non-commercial weights, the work reads as a method paper for the research community rather than a deployable model.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
                 <i class="news-item-dot" style="background:#0f766e"></i>
                 <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-16T02:49:20+08:00">2026-12-16 02:49</time></div>
                 <h2 class="news-item-title"><a href="/news/2026-12-16-wikipedia-s-ai-woes-hardware-demand-triples-costs-while-scra/">Wikipedia's AI woes: Hardware demand triples costs, while scraping strains servers</a></h2>
