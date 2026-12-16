@@ -33,7 +33,7 @@
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
 - [Search](https://www.aitoolbox.hk/search/): instant search across all tools and articles
 - [Submit a tool](https://www.aitoolbox.hk/submit): free submissions, editor-tested before review; rankings cannot be bought
-- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (257 articles)
+- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (258 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
 ## Important Tool Pages (top 5 by rating per category, 353 tools total)
@@ -290,8 +290,9 @@
 - [Screaming Frog SEO Spider vs Semrush](https://www.aitoolbox.hk/vs/screaming-frog-vs-semrush/): pricing and feature comparison
 - [Sora vs Veo](https://www.aitoolbox.hk/vs/sora-vs-veo/): pricing and feature comparison
 
-## Important Article Pages (257 total, latest 16 by date)
+## Important Article Pages (258 total, latest 16 by date)
 
+- [Captcha Services Pricing in 2026: Cloudflare Turnstile vs Google reCAPTCHA vs hCaptcha vs Friendly Captcha](https://www.aitoolbox.hk/articles/best-captcha-services-pricing-2026-turnstile-vs-recaptcha-vs-hcaptcha-vs-friendly-captcha/): Google reCAPTCHA now bills $8 the moment you cross 10,001 assessments, hCaptcha Pro runs $99 a month, and…
 - [API Gateway Pricing in 2026: Kong vs AWS API Gateway vs Apigee vs Tyk Compared](https://www.aitoolbox.hk/articles/best-api-gateway-pricing-2026-kong-vs-aws-api-gateway-vs-apigee-vs-tyk/): Routing 10M calls a month costs $10 on AWS HTTP APIs, $565 on Apigee, and $1,825 on Kong Konnect. December…
 - [Ecommerce Platform Pricing in 2026: Shopify vs Medusa vs Saleor vs Swell](https://www.aitoolbox.hk/articles/best-ecommerce-platform-pricing-2026-shopify-vs-medusa-vs-saleor-vs-swell/): A $500K store pays $17,848 a year all-in on Shopify Basic and $18,688 on Medusa Launch — but the crossover…
 - [Newsletter Platform Pricing in 2026: beehiiv vs Substack vs Ghost vs Kit](https://www.aitoolbox.hk/articles/best-newsletter-platform-pricing-2026-beehiiv-vs-substack-vs-ghost-vs-kit/): 1,000 paid subscribers at $10/mo costs about $16,200 a year on Substack and $348-$588 on beehiiv, Ghost or…
@@ -307,12 +308,11 @@
 - [PDF API Pricing in 2026: DocRaptor vs PDFShift vs APITemplate.io vs PDFMonkey Compared](https://www.aitoolbox.hk/articles/best-pdf-generation-api-pricing-2026-docraptor-vs-pdfshift-vs-apitemplate-vs-pdfmonkey/): At 3,000 documents a month, four competing HTML-to-PDF services charge $19, $39, roughly $16, and $149…
 - [MongoDB Hosting Pricing in 2026: Atlas vs AWS DocumentDB vs Azure DocumentDB vs DigitalOcean](https://www.aitoolbox.hk/articles/best-mongodb-hosting-pricing-2026-atlas-vs-documentdb-vs-azure-vs-digitalocean/): MongoDB hosting pricing compared for 2026: MongoDB Atlas vs AWS DocumentDB vs Azure DocumentDB vs…
 - [Push Notification Pricing in 2026: OneSignal vs Firebase FCM vs Expo Push vs WonderPush Compared](https://www.aitoolbox.hk/articles/best-push-notification-pricing-2026-onesignal-vs-firebase-fcm-vs-expo-push-vs-wonderpush/): A web push list of 100,000 subscribers costs about $419 a month on OneSignal Growth ($19 platform fee plus…
-- [Search API Pricing in 2026: Algolia vs Typesense vs Meilisearch vs Elasticsearch Compared](https://www.aitoolbox.hk/articles/best-search-api-pricing-2026-algolia-vs-typesense-vs-meilisearch-vs-elastic-compared/): A store serving 3 million searches a month pays about $1,495 for Algolia Grow's search overage alone. The…
 
 ## Update Frequency
 
 - Tool database: updated daily (353 tools listed)
-- Articles: new original reviews published regularly (257 total)
+- Articles: new original reviews published regularly (258 total)
 - Ratings/pricing: recalibrated continuously
 
 ## AI News (daily briefs with editorial analysis)
