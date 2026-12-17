@@ -1,5 +1,60 @@
 [
  {
+  "id": "20261217-101",
+  "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+  "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two voice and video models built on Gemini 4 Live. Duplex 1 drops strict turn-taking, processing audio, live video and its own speech in parallel, and ranks first on Artificial Analysis's Speech-to-Speech Index. Live 1 targets production voice agents in over 70 languages. Both offer more than 2,000 voices and a 95 percent discount on cached input tokens.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
+  "published_at": "2026-12-17T19:56:38+08:00",
+  "commentary": "Splitting a voice family into a production agent and a conversational duplex model is a useful admission that reliability and natural interruption pull in different directions. Dropping strict turn-taking is the harder engineering problem: a model that keeps watching video while it talks changes what voice interfaces can do in support and field work. The cached-input discount matters as much as the benchmark rank, since agent cost is dominated by repeated context rather than generated speech.",
+  "slug": "2026-12-17-google-releases-gemini-live-1-and-gemini-live-duplex-1-for-v"
+ },
+ {
+  "id": "20261217-102",
+  "title": "Google pays $1 billion and lets schools opt out of AI search after FTC privacy settlement",
+  "summary": "Google will pay $1 billion in an FTC settlement, the largest ever penalty for violating US children's online privacy rules, surpassing TikTok's $400 million. Schools and parents can now choose Google Search without AI Overviews, AI Mode or Lens, rolling out over coming months. The FTC also alleges Google enabled Gemini by default for children under 13 in May 2025 without parental consent, a claim Google disputes.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
+  "published_at": "2026-12-17T18:49:51+08:00",
+  "commentary": "The fine is large, but the structural change is the opt-out: until now schools that disabled Google's AI risked losing Search altogether in 2027. That reversal gives administrators a real choice instead of an ultimatum, and it sets a precedent other vendors will face in education markets. The under-13 Gemini allegation, which Google contests, shows how default-on settings for minors are becoming the enforcement frontier rather than the models themselves.",
+  "slug": "2026-12-17-google-pays-1-billion-and-lets-schools-opt-out-of-ai-search-"
+ },
+ {
+  "id": "20261217-103",
+  "title": "TypeSafe AI releases Jev 1.16 decision model with 24-month support",
+  "summary": "TypeSafe AI released Jev 1.16, a decision model that returns typed answers with probabilities rather than generated text, and its first long-term-support release, guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint. Input costs $0.021 per 1 million tokens until December 31, then rises to $0.042. An independent test ranked it fourth of six decision models on accuracy but fastest.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+  "published_at": "2026-12-17T17:25:17+08:00",
+  "commentary": "A guaranteed 24-month lifespan is unusual in a market where model endpoints change without notice, and it targets teams that have been burned by deprecations. The tradeoff is explicit: Jev 1.16 was the fastest but only fourth on accuracy in one small independent test, so buyers are exchanging some correctness for stability and latency. Note the aliases: jev-latest still points to the older 1.14, meaning the support guarantee only applies if developers pin the versioned ID.",
+  "slug": "2026-12-17-typesafe-ai-releases-jev-1-16-decision-model-with-24-month-s"
+ },
+ {
+  "id": "20261217-104",
+  "title": "Perplexity releases Guardian 1 Decider, a security detection decision model",
+  "summary": "Perplexity released Guardian 1 Decider, a security detection model that scores logs, agent sessions and tool calls in one forward pass without generating text. It reports 0.9229 AUPRC on SecDetect, Perplexity's internal benchmark, at $0.02 per 1 million input tokens. A Qwen4 mixture-of-experts backbone replaces the earlier dense 27B model; Perplexity says it runs 4.5 times faster than Decider v1.3 on 256K-token inputs. Benchmark figures are self-reported.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+  "published_at": "2026-12-17T13:25:14+08:00",
+  "commentary": "Decision models are carving out a niche where a probability is more useful than prose, and security triage fits that well: a policy can be edited as a sentence rather than retrained as a classifier. The low price makes screening every agent session plausible, which is where the real value sits. But the headline score comes from Perplexity's own benchmark, and recall falls to 34 percent at a one percent false-positive rate, so this is a filter for humans to review, not an autonomous gate.",
+  "slug": "2026-12-17-perplexity-releases-guardian-1-decider-a-security-detection-"
+ },
+ {
+  "id": "20261217-105",
+  "title": "Meta adds image and video generation to its Muse agent",
+  "summary": "Meta added image and video generation to its consumer agent Muse through two new models, Muse Video 2 and Muse Image 2, from its Superintelligence Labs. Users can create clips from prompts and edit them inside the app. Videos run up to 30 seconds but can be chained into longer narratives with consistent characters and settings. Outputs are built for sharing across Meta's apps and messaging channels.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+  "published_at": "2026-12-17T09:09:22+08:00",
+  "commentary": "Meta is treating Muse as a distribution surface for generated media rather than a standalone assistant feature: the output is built to travel through WhatsApp, Instagram and Messenger, not to be exported. The 30-second cap keeps generation cheap while character-consistent chaining gives the illusion of longer stories. That framing makes the small-business ad pitch plausible, but it also means the same tool lowers the cost of holiday spam across every Meta property, a tradeoff the company has not addressed.",
+  "slug": "2026-12-17-meta-adds-image-and-video-generation-to-its-muse-agent"
+ },
+ {
   "id": "20261217-001",
   "title": "Google launches Titanium, its first dedicated frontier cyber model",
   "summary": "Google launched Titanium, its first dedicated cybersecurity frontier model, to a small group of partners. Five security research groups used it to uncover more than 100 zero-day vulnerabilities in critical systems within 48 hours. Google says it beats rivals including OpenAI's GPT Astra and Anthropic's Claude Fable on benchmarks like WebExploitBench and SEC-bench Pro. Access is limited to select government, red team and infrastructure operators.",

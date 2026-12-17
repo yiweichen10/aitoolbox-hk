@@ -1,0 +1,98 @@
+[news_daily_pipeline_en] 计划执行：fetch → gate  (date=2026-12-17)
+
+=== [fetch] $ python scripts/fetch_intl_news_en.py --date 2026-12-17 --slot pm --since 2026-12-17T08:40:00+08:00
+[news-en] 增量模式：只收 published_at >= 2026-12-17T08:40:00+08:00（北京时间）
+[news-en] OpenAI Blog (RSS): 抓到 1473 条
+[news-en] Google DeepMind Blog (RSS): 抓到 100 条
+[news-en] Hugging Face Blog (RSS): 抓到 941 条
+[news-en] MarkTechPost (RSS): 抓到 10 条
+[news-en] The Decoder (RSS): 抓到 10 条
+[news-en] TechCrunch AI (RSS): 抓到 20 条
+[news-en] The Verge AI (RSS): 抓到 10 条
+[news-en] Ars Technica AI (RSS): 抓到 20 条
+[news-en] MIT Tech Review AI (RSS): 抓到 10 条
+
+[news-en] 上游合计 11 条合格 / 2583 条被字段契约拒收
+[news-en] 拒收原因归类：published_at 超窗×2510 | summary 为空×1091 | 早于增量起点 2026-12-17T08:40:00+08:00×61
+  ⛔ [OpenAI Blog (RSS)] 'PerfectTed is making AI everyone’s advantage': 早于增量起点 2026-12-17T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'How Deutsche Telekom turns conversation into conne': 早于增量起点 2026-12-17T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'How Brex is testing Daybreak to speed up security ': 早于增量起点 2026-12-17T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'The judgement bubble': 早于增量起点 2026-12-17T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'Dynamic Weird Machine Programming': 早于增量起点 2026-12-17T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'AI use is accelerating. So is the gap between comp': 早于增量起点 2026-12-17T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'How Meesho lets AI clear low-risk pull requests': 早于增量起点 2026-12-17T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'OpenAI and NORAD bring more holiday magic to “NORA': 早于增量起点 2026-12-17T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'Meet Skydive': 早于增量起点 2026-12-17T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'Preserving human understanding in the age of super': published_at 超窗（3 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Is insurance the answer?': 早于增量起点 2026-12-17T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'At CodeRabbit, a designer turns ideas into softwar': published_at 超窗（3 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How teams across MIXI build software with Codex': published_at 超窗（3 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Ollive AI keeps agents in check with the Decisions': published_at 超窗（3 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Introducing GPT‑6.3 Astra': published_at 超窗（5 天前 > 3 天）
+  ... 另有 2568 条同类拒收未逐条列出（完整清单可用 --audit-fields 配合重定向查看）
+[news-en] 去重剔除 0 条（与历史库重复或批内重复）
+
+[news-en] 候选 7 条 → news_2026-12-17_pm_en.json
+[news-en] NEXT: Agent 逐条英文提炼（title/summary/commentary），再跑流水线门禁与合并
+  - 20261217-101 [products] Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and v
+  - 20261217-102 [products] Google pays $1 billion and finally lets schools opt out of AI search a
+  - 20261217-103 [industry] These 10 charts show what changed in AI in 2026
+  - 20261217-104 [research] TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support
+  - 20261217-105 [research] Perplexity AI Releases Guardian 1 Decider, a Decision Model for Securi
+  - 20261217-106 [industry] How Higgsfield built a fast-growing business around AI video
+  - 20261217-107 [industry] Meta’s Muse can now make images and videos, so brace for holiday AI sl
+  → 本期 7 条（pm 档）：news_2026-12-17_pm_en.json
+
+=== [gate] $ python scripts/check_news_quality_en.py --today --date 2026-12-17 --slot pm --fail
+[gate-en] 检查 news_2026-12-17_pm_en.json (today)：7 条
+  [FAIL] 20261217-101 Google releases Gemini Live 1 and Gemini Live Duplex 1 for v
+      ✗ 摘要词数 87 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261217-102 Google pays $1 billion and finally lets schools opt out of A
+      ✗ 摘要词数 82 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261217-103 These 10 charts show what changed in AI in 2026
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261217-104 TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month S
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261217-105 Perplexity AI Releases Guardian 1 Decider, a Decision Model 
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261217-106 How Higgsfield built a fast-growing business around AI video
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261217-107 Meta’s Muse can now make images and videos, so brace for hol
+      ✗ 缺 commentary(评注，当期必填)
+[gate-en] 汇总：7 条 | 硬伤 9 | 提示 0
+[gate-en] FAIL — 硬伤未清，禁止进入构建/部署。先分析根因，不要兜底或硬跑。
+
+❌ 英文站快讯日更链路中止于 [gate]：步骤 [gate] 失败 rc=1
+--- 输出尾部 ---
+[gate-en] 检查 news_2026-12-17_pm_en.json (today)：7 条
+  [FAIL] 20261217-101 Google releases Gemini Live 1 and Gemini Live Duplex 1 for v
+      ✗ 摘要词数 87 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261217-102 Google pays $1 billion and finally lets schools opt out of A
+      ✗ 摘要词数 82 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261217-103 These 10 charts show what changed in AI in 2026
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261217-104 TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month S
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261217-105 Perplexity AI Releases Guardian 1 Decider, a Decision Model 
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261217-106 How Higgsfield built a fast-growing business around AI video
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261217-107 Meta’s Muse can now make images and videos, so brace for hol
+      ✗ 缺 commentary(评注，当期必填)
+[gate-en] 汇总：7 条 | 硬伤 9 | 提示 0
+[gate-en] FAIL — 硬伤未清，禁止进入构建/部署。先分析根因，不要兜底或硬跑。
+
+
+── 先分析，别硬跑（沿用中文站 2026-09-14 用户拍板）────────────────────
+  1) 取证：读完原始输出，用 repr() 区分 None / '' / 键不存在，别用真值判断猜
+  2) 分侧定位：谁写坏的（生产侧）+ 谁放行的（门禁侧），两侧都查
+  3) 判断根因类型：上游数据？采集策略？契约没覆盖？边界没写？
+  4) 只修根因；存量坏数据由人读过正文后判定写回（逐文件 .bak + 写后读回校验）
+  5) 复现验证后再用 --from <step> 重跑对应段，不要从头盲跑、不要加兜底
+
+  体检命令：C:\Users\27040\.workbuddy\binaries\python\envs\default\Scripts\python.exe scripts/fetch_intl_news_en.py --audit-fields
+           C:\Users\27040\.workbuddy\binaries\python\envs\default\Scripts\python.exe scripts/check_news_quality_en.py --today

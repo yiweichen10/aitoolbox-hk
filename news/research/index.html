@@ -63,7 +63,7 @@
     <main class="news-page news-category-page">
         <div class="news-header">
             <div class="news-header-top">
-                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">56 briefs &middot; Papers, benchmarks and safety findings.</p></div>
+                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">58 briefs &middot; Papers, benchmarks and safety findings.</p></div>
             <div class="news-share">
                 <span>Share</span>
                 <button class="news-share-btn" onclick="copyNewsLink()">Copy link</button>
@@ -74,6 +74,20 @@
             <div class="news-catnav"><a href="/news/models/" class="news-catnav-link">Models</a> <a href="/news/products/" class="news-catnav-link">Products</a> <a href="/news/industry/" class="news-catnav-link">Industry</a> <a href="/news/research/" class="news-catnav-link active">Research</a> </div>
         </div>
         <div class="news-cards">            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-17T17:25:17+08:00">2026-12-17 17:25</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-17-typesafe-ai-releases-jev-1-16-decision-model-with-24-month-s/">TypeSafe AI releases Jev 1.16 decision model with 24-month support</a></h2>
+                <p class="news-item-summary">TypeSafe AI released Jev 1.16, a decision model that returns typed answers with probabilities rather than generated text, and its first long-term-support release, guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint. Input costs $0.021 per 1 million tokens until December 31, then rises to $0.042. An independent test ranked it fourth of six decision models on accuracy but fastest.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>A guaranteed 24-month lifespan is unusual in a market where model endpoints change without notice, and it targets teams that have been burned by deprecations. The tradeoff is explicit: Jev 1.16 was the fastest but only fourth on accuracy in one small independent test, so buyers are exchanging some correctness for stability and latency. Note the aliases: jev-latest still points to the older 1.14, meaning the support guarantee only applies if developers pin the versioned ID.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-17T13:25:14+08:00">2026-12-17 13:25</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-17-perplexity-releases-guardian-1-decider-a-security-detection-/"><a href="/tools/perplexity/" class="news-inlink">Perplexity</a> releases Guardian 1 Decider, a security detection decision model</a></h2>
+                <p class="news-item-summary"><a href="/tools/perplexity/" class="news-inlink">Perplexity</a> released Guardian 1 Decider, a security detection model that scores logs, agent sessions and tool calls in one forward pass without generating text. It reports 0.9229 AUPRC on SecDetect, <a href="/tools/perplexity/" class="news-inlink">Perplexity</a>'s internal benchmark, at $0.02 per 1 million input tokens. A Qwen4 mixture-of-experts backbone replaces the earlier dense 27B model; <a href="/tools/perplexity/" class="news-inlink">Perplexity</a> says it runs 4.5 times faster than Decider v1.3 on 256K-token inputs. Benchmark figures are self-reported.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>Decision models are carving out a niche where a probability is more useful than prose, and security triage fits that well: a policy can be edited as a sentence rather than retrained as a classifier. The low price makes screening every agent session plausible, which is where the real value sits. But the headline score comes from <a href="/tools/perplexity/" class="news-inlink">Perplexity</a>'s own benchmark, and recall falls to 34 percent at a one percent false-positive rate, so this is a filter for humans to review, not an autonomous gate.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
                 <i class="news-item-dot" style="background:#0f766e"></i>
                 <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-17T02:47:34+08:00">2026-12-17 02:47</time></div>
                 <h2 class="news-item-title"><a href="/news/2026-12-17-russian-recruiters-used-anthropic-openai-and-meta-ai-tools-t/">Russian recruiters used Anthropic, OpenAI and Meta AI tools to lure foreigners</a></h2>

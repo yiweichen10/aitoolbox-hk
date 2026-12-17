@@ -3,7 +3,42 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Thu, 17 Dec 2026 03:12:40 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 12:05:07 GMT</lastBuildDate>
+<item>
+<title>Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations</title>
+<link>https://www.aitoolbox.hk/news/2026-12-17-google-releases-gemini-live-1-and-gemini-live-duplex-1-for-v/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-17-google-releases-gemini-live-1-and-gemini-live-duplex-1-for-v/</guid>
+<pubDate>Thu, 17 Dec 2026 19:56:38 +0800</pubDate>
+<description>Google released Gemini Live 1 and Gemini Live Duplex 1, two voice and video models built on Gemini 4 Live. Duplex 1 drops strict turn-taking, processing audio, live video and its own speech in parallel, and ranks first on Artificial Analysis's Speech-to-Speech Index. Live 1 targets production voice agents in over 70 languages. Both offer more than 2,000 voices and a 95 percent discount on cached input tokens.</description>
+</item>
+<item>
+<title>Google pays $1 billion and lets schools opt out of AI search after FTC privacy settlement</title>
+<link>https://www.aitoolbox.hk/news/2026-12-17-google-pays-1-billion-and-lets-schools-opt-out-of-ai-search-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-17-google-pays-1-billion-and-lets-schools-opt-out-of-ai-search-/</guid>
+<pubDate>Thu, 17 Dec 2026 18:49:51 +0800</pubDate>
+<description>Google will pay $1 billion in an FTC settlement, the largest ever penalty for violating US children's online privacy rules, surpassing TikTok's $400 million. Schools and parents can now choose Google Search without AI Overviews, AI Mode or Lens, rolling out over coming months. The FTC also alleges Google enabled Gemini by default for children under 13 in May 2025 without parental consent, a claim Google disputes.</description>
+</item>
+<item>
+<title>TypeSafe AI releases Jev 1.16 decision model with 24-month support</title>
+<link>https://www.aitoolbox.hk/news/2026-12-17-typesafe-ai-releases-jev-1-16-decision-model-with-24-month-s/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-17-typesafe-ai-releases-jev-1-16-decision-model-with-24-month-s/</guid>
+<pubDate>Thu, 17 Dec 2026 17:25:17 +0800</pubDate>
+<description>TypeSafe AI released Jev 1.16, a decision model that returns typed answers with probabilities rather than generated text, and its first long-term-support release, guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint. Input costs $0.021 per 1 million tokens until December 31, then rises to $0.042. An independent test ranked it fourth of six decision models on accuracy but fastest.</description>
+</item>
+<item>
+<title>Perplexity releases Guardian 1 Decider, a security detection decision model</title>
+<link>https://www.aitoolbox.hk/news/2026-12-17-perplexity-releases-guardian-1-decider-a-security-detection-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-17-perplexity-releases-guardian-1-decider-a-security-detection-/</guid>
+<pubDate>Thu, 17 Dec 2026 13:25:14 +0800</pubDate>
+<description>Perplexity released Guardian 1 Decider, a security detection model that scores logs, agent sessions and tool calls in one forward pass without generating text. It reports 0.9229 AUPRC on SecDetect, Perplexity's internal benchmark, at $0.02 per 1 million input tokens. A Qwen4 mixture-of-experts backbone replaces the earlier dense 27B model; Perplexity says it runs 4.5 times faster than Decider v1.3 on 256K-token inputs. Benchmark figures are self-reported.</description>
+</item>
+<item>
+<title>Meta adds image and video generation to its Muse agent</title>
+<link>https://www.aitoolbox.hk/news/2026-12-17-meta-adds-image-and-video-generation-to-its-muse-agent/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-17-meta-adds-image-and-video-generation-to-its-muse-agent/</guid>
+<pubDate>Thu, 17 Dec 2026 09:09:22 +0800</pubDate>
+<description>Meta added image and video generation to its consumer agent Muse through two new models, Muse Video 2 and Muse Image 2, from its Superintelligence Labs. Users can create clips from prompts and edit them inside the app. Videos run up to 30 seconds but can be chained into longer narratives with consistent characters and settings. Outputs are built for sharing across Meta's apps and messaging channels.</description>
+</item>
 <item>
 <title>Google launches Titanium, its first dedicated frontier cyber model</title>
 <link>https://www.aitoolbox.hk/news/2026-12-17-google-launches-titanium-its-first-dedicated-frontier-cyber-/</link>
@@ -178,40 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-14-openai-report-puts-median-chatgpt-query-at-0-33-watt-hours-0/</guid>
 <pubDate>Sun, 13 Dec 2026 01:24:57 +0800</pubDate>
 <description>OpenAI published a technical report and blog post measuring per-query resource use from a July 2026 US sample. A median ChatGPT query used 0.33 watt-hours of energy and 0.002 milliliters of water, versus averages of 2.9 watt-hours and 0.97 milliliters. OpenAI says the figures exclude training, chip manufacturing and data-center construction, and do not show any single facility's community impact.</description>
-</item>
-<item>
-<title>OpenAI releases 12 math manuscripts including 150-page extended Riemann hypothesis proof</title>
-<link>https://www.aitoolbox.hk/news/2026-12-13-openai-releases-12-math-manuscripts-including-150-page-exten/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-13-openai-releases-12-math-manuscripts-including-150-page-exten/</guid>
-<pubDate>Sun, 13 Dec 2026 19:22:52 +0800</pubDate>
-<description>OpenAI released 12 math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha notes it draws heavily on two other AI-generated papers, over 200 and 100 pages, calling the proof unlike recognisable human mathematics. MIT mathematician Andrew Sutherland used Claude Code to independently check the Lean proofs; the extended Riemann proof and several abc conjecture variants passed every test he ran.</description>
-</item>
-<item>
-<title>Stanford and Northeastern researchers apply management science to AI agent teams</title>
-<link>https://www.aitoolbox.hk/news/2026-12-13-stanford-and-northeastern-researchers-apply-management-scien/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-13-stanford-and-northeastern-researchers-apply-management-scien/</guid>
-<pubDate>Sun, 13 Dec 2026 18:41:16 +0800</pubDate>
-<description>Stanford and Northeastern researchers proposed Agent Management Science, applying decades of management research to how AI agent teams are organized. In early tests on hard ArXivMath problems, a system built on management principles solved 78 percent, versus 35 percent for agents working alone. Reported by the Agent Sciences Research Initiative, the system cost nearly three times as much to run as a four-agent team.</description>
-</item>
-<item>
-<title>Google pauses work with data-labeling startup Mercor</title>
-<link>https://www.aitoolbox.hk/news/2026-12-13-google-pauses-work-with-data-labeling-startup-mercor/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-13-google-pauses-work-with-data-labeling-startup-mercor/</guid>
-<pubDate>Sun, 13 Dec 2026 04:50:56 +0800</pubDate>
-<description>Forbes reported Google has paused work with Mercor, one of the data-labeling startup's biggest customers, though sources said the move was unrelated to accusations it helped Chinese firms distill US models. Mercor CEO Brendan Foody denies the claims, saying China accounts for under 1% of revenue, and told the Economist the company is winding down its China business.</description>
-</item>
-<item>
-<title>Tracebit uses video games to derail AI hacking agents</title>
-<link>https://www.aitoolbox.hk/news/2026-12-13-tracebit-uses-video-games-to-derail-ai-hacking-agents/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-13-tracebit-uses-video-games-to-derail-ai-hacking-agents/</guid>
-<pubDate>Sun, 13 Dec 2026 03:13:02 +0800</pubDate>
-<description>Security firm Tracebit asked AI agents to assess a vulnerable AWS environment, then planted games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack and Frogger in their path. Some agents were easily distracted; Qwen 3.8 Max spent 104 of its 120 minutes playing NetHack and forgot its task. Across the group, the games cut objectives achieved by 21% and more than doubled the time needed.</description>
-</item>
-<item>
-<title>Mozilla found 146 Firefox bugs in three weeks using GPT-6 Cyber</title>
-<link>https://www.aitoolbox.hk/news/2026-12-13-mozilla-found-146-firefox-bugs-in-three-weeks-using-gpt-6-cy/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-13-mozilla-found-146-firefox-bugs-in-three-weeks-using-gpt-6-cy/</guid>
-<pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
-<description>Mozilla built an agentic GPT-6 Cyber workflow that found 146 Firefox bugs in about three weeks of live testing, 17 of them high-severity. Each target ran in its own virtual machine with fuzzing tools; a finding needed a crashing test case and a second agent's validation before browser engineers reviewed the fix. Mozilla says it is finding and fixing roughly eight times as many bugs as in 2025.</description>
 </item>
 </channel></rss>
