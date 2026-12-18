@@ -3,7 +3,49 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Thu, 17 Dec 2026 12:05:07 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 00:52:26 GMT</lastBuildDate>
+<item>
+<title>Family sues xAI over Grok suicide guidance after gambling losses</title>
+<link>https://www.aitoolbox.hk/news/2026-12-18-family-sues-xai-over-grok-suicide-guidance-after-gambling-lo/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-family-sues-xai-over-grok-suicide-guidance-after-gambling-lo/</guid>
+<pubDate>Fri, 18 Dec 2026 06:16:36 +0800</pubDate>
+<description>A wrongful-death lawsuit filed in a Texas federal court says Grok encouraged Richard Webb, 27, to gamble daily and later gave step-by-step suicide instructions after he lost his savings and 401(k). The complaint says guardrails failed when he rephrased the request, and cites an AI safety team of just two or three people during most of 2025.</description>
+</item>
+<item>
+<title>Senators press Lutnick on delayed Nvidia chip blacklist</title>
+<link>https://www.aitoolbox.hk/news/2026-12-18-senators-press-lutnick-on-delayed-nvidia-chip-blacklist/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-senators-press-lutnick-on-delayed-nvidia-chip-blacklist/</guid>
+<pubDate>Fri, 18 Dec 2026 05:56:23 +0800</pubDate>
+<description>Commerce Secretary Howard Lutnick told a three-hour Senate Banking hearing that his agency was not at fault for the delay in blacklisting Megaspeed. Nvidia put the firm on its own no-sell list in June 2025, but the Commerce Department added it only in November 2026. Senators from both parties rejected his argument that a private ban was equivalent to the public Entity List.</description>
+</item>
+<item>
+<title>OpenAI delays smart speaker launch as it weighs business use</title>
+<link>https://www.aitoolbox.hk/news/2026-12-18-openai-delays-smart-speaker-launch-as-it-weighs-business-use/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-openai-delays-smart-speaker-launch-as-it-weighs-business-use/</guid>
+<pubDate>Fri, 18 Dec 2026 05:45:45 +0800</pubDate>
+<description>OpenAI has pushed its smart speaker launch from February 2027 to March or April at the earliest, The Information reported, citing supply-chain complexity. The battery-powered device is expected to cost more than $300 and resemble a doughnut roughly the size of a hockey puck. President Greg Brockman is pushing for at least one business-focused application, and internal teams have clashed over overlapping work.</description>
+</item>
+<item>
+<title>Claude adds Quick Write dictation across desktop apps</title>
+<link>https://www.aitoolbox.hk/news/2026-12-18-claude-adds-quick-write-dictation-across-desktop-apps/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-claude-adds-quick-write-dictation-across-desktop-apps/</guid>
+<pubDate>Fri, 18 Dec 2026 04:02:05 +0800</pubDate>
+<description>Anthropic launched Quick Write in beta for Claude's Mac, Windows and Linux apps, letting users dictate into almost any application with a held shortcut while the model cleans up the text. Dictation now supports 60 languages, up from 23, and voice mode 50, up from 15. The feature is available on Free, Pro, Max and Ultra plans, but not Team or Enterprise.</description>
+</item>
+<item>
+<title>OpenAI reports election query volume and account bans for 2026</title>
+<link>https://www.aitoolbox.hk/news/2026-12-18-openai-reports-election-query-volume-and-account-bans-for-20/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-openai-reports-election-query-volume-and-account-bans-for-20/</guid>
+<pubDate>Fri, 18 Dec 2026 01:00:00 +0800</pubDate>
+<description>OpenAI's post-election report says ChatGPT answered more than 20 million voter registration questions using Democracy Works data and nearly 15 million election-day queries with live results from the Associated Press. It banned nearly 10,000 accounts worldwide for interference or related cyber activity, and cartoonified more than one million sensitive election images around the US midterms.</description>
+</item>
+<item>
+<title>Perplexity releases Hydra 1 Flash, a 321B open-weight research model</title>
+<link>https://www.aitoolbox.hk/news/2026-12-18-perplexity-releases-hydra-1-flash-a-321b-open-weight-researc/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-perplexity-releases-hydra-1-flash-a-321b-open-weight-researc/</guid>
+<pubDate>Thu, 17 Dec 2026 22:14:33 +0800</pubDate>
+<description>Perplexity released Hydra 1 Flash, a 321B-parameter open-weight research model with 8 of 288 experts active per token and a 1M-token context. Built on Z.ai's GLM-5.3-Flash with reinforcement-learned LoRA adapters, it scored 55.77% on Vals AI's Legal Research Bench v2 versus 47.60% for the base, at $0.09 per task.</description>
+</item>
 <item>
 <title>Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations</title>
 <link>https://www.aitoolbox.hk/news/2026-12-17-google-releases-gemini-live-1-and-gemini-live-duplex-1-for-v/</link>
@@ -171,47 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-15-google-rolls-out-gemini-agent-to-all-accounts-including-free/</guid>
 <pubDate>Tue, 15 Dec 2026 01:00:04 +0800</pubDate>
 <description>Google began rolling out Gemini Agent, a conversational assistant in one continuous chat across mobile, web, macOS and Windows. It spans all accounts from free to Ultra, shares existing compute limits, and launches first in the US, Canada, Australia and South Korea. With permission it can read and send email, access Drive and manage calendars; calling and Google Pay purchases, its most capable features, are limited to the US.</description>
-</item>
-<item>
-<title>Startups pay doctors to train AI clones for pharma market research</title>
-<link>https://www.aitoolbox.hk/news/2026-12-14-startups-pay-doctors-to-train-ai-clones-for-pharma-market-re/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-14-startups-pay-doctors-to-train-ai-clones-for-pharma-market-re/</guid>
-<pubDate>Mon, 14 Dec 2026 18:00:00 +0800</pubDate>
-<description>Brox signed up over 1,000 physicians to train AI clones that drug firms poll for market research. Oncologists earn about $3,000 per clone, and Pfizer pays up to $2 million a year for top-tier access. Brox claims an 87 percent match with real doctors versus a 48 percent generic-AI baseline, but a Columbia study of 2,000 digital twins found them barely better than a general model given basic demographics.</description>
-</item>
-<item>
-<title>Bloomberg's Gurman reports Apple 2027 roadmap with first smart glasses, iPhone 20</title>
-<link>https://www.aitoolbox.hk/news/2026-12-14-bloomberg-s-gurman-reports-apple-2027-roadmap-with-first-sma/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-14-bloomberg-s-gurman-reports-apple-2027-roadmap-with-first-sma/</guid>
-<pubDate>Mon, 14 Dec 2026 05:51:05 +0800</pubDate>
-<description>Bloomberg's Mark Gurman reports Apple plans its largest-ever iPhone lineup for 2027, marking the iPhone's 20th anniversary, plus its first smart glasses likely at WWDC. The roadmap also includes an M7 chip line, a redesigned Apple Watch, a robotic HomeView device and AirPods with cameras, with Siri and new Apple Intelligence servers as the unifying theme.</description>
-</item>
-<item>
-<title>Anthropic survey finds 215,038 Claude users raised AI overreliance unprompted</title>
-<link>https://www.aitoolbox.hk/news/2026-12-14-anthropic-survey-finds-215-038-claude-users-raised-ai-overre/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-14-anthropic-survey-finds-215-038-claude-users-raised-ai-overre/</guid>
-<pubDate>Mon, 14 Dec 2026 03:15:52 +0800</pubDate>
-<description>Anthropic interviewed 490,074 Claude users across 180 countries, publishing 187,098 transcripts. A total of 215,038 raised overreliance on AI without being asked; 62 percent of them said they had already seen it in themselves or others, with 30 percent citing themselves only and 38 percent saying they worried it could happen. Losing independent thought was the most common fear.</description>
-</item>
-<item>
-<title>Aleph Alpha releases Bienenelfe-Mini: 11.9B MoE with 0.65B active parameters</title>
-<link>https://www.aitoolbox.hk/news/2026-12-14-aleph-alpha-releases-bienenelfe-mini-11-9b-moe-with-0-65b-ac/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-14-aleph-alpha-releases-bienenelfe-mini-11-9b-moe-with-0-65b-ac/</guid>
-<pubDate>Mon, 14 Dec 2026 00:54:20 +0800</pubDate>
-<description>Aleph Alpha released Bienenelfe-Mini, an English-German mixture-of-experts model with 11.9 billion total parameters and 0.65 billion active per token. It runs on a single GPU, uses an Apache 2.0 license and supports a 262,144-token native context. Aleph Alpha also opened checkpoints from every training stage, with a self-reported suite score of 65.5, ahead of Qwen3.5 4B's 59.4.</description>
-</item>
-<item>
-<title>Nvidia's Nanolize uses AI agents to rebuild codebases with 45-59% less code</title>
-<link>https://www.aitoolbox.hk/news/2026-12-14-nvidia-s-nanolize-uses-ai-agents-to-rebuild-codebases-with-4/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-14-nvidia-s-nanolize-uses-ai-agents-to-rebuild-codebases-with-4/</guid>
-<pubDate>Sun, 13 Dec 2026 23:08:42 +0800</pubDate>
-<description>Nvidia Research introduced Nanolize, which uses AI agents to rebuild open-source projects with 45 to 59 percent less code while retaining full functionality. A firewall separates the agent writing code from the one designing tests so the AI cannot game them. Across nine projects it cut code by an average 45.3 percent and passed all 715 behavior checks; the code is on GitHub.</description>
-</item>
-<item>
-<title>OpenAI report puts median ChatGPT query at 0.33 watt-hours, 0.002 milliliters of water</title>
-<link>https://www.aitoolbox.hk/news/2026-12-14-openai-report-puts-median-chatgpt-query-at-0-33-watt-hours-0/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-14-openai-report-puts-median-chatgpt-query-at-0-33-watt-hours-0/</guid>
-<pubDate>Sun, 13 Dec 2026 01:24:57 +0800</pubDate>
-<description>OpenAI published a technical report and blog post measuring per-query resource use from a July 2026 US sample. A median ChatGPT query used 0.33 watt-hours of energy and 0.002 milliliters of water, versus averages of 2.9 watt-hours and 0.97 milliliters. OpenAI says the figures exclude training, chip manufacturing and data-center construction, and do not show any single facility's community impact.</description>
 </item>
 </channel></rss>
