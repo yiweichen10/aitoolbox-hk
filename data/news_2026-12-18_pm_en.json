@@ -1,0 +1,52 @@
+[
+ {
+  "id": "20261218-101",
+  "title": "Meta releases Muse Realtime Voice speech-to-speech model for developers",
+  "summary": "Meta made Muse Realtime Voice available to developers via its Model API, LiveKit and Pipecat. The speech-to-speech model replies in a synthetic voice while handing complex tasks to a text model or the developer's own agent. It scores 87 on the Artificial Analysis Speech-to-Speech Index at $1.41 per hour of input audio, trains on over 70 languages and offers more than 200 voices.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+  "published_at": "2026-12-18T19:05:32+08:00",
+  "commentary": "Splitting speech generation from reasoning is a pragmatic architecture: the voice layer stays responsive while a heavier model handles the thinking, which is how voice agents avoid the silences that break a conversation. Shipping this as an API rather than only inside Meta's own Muse agent gives developers a speech layer they can pair with any backend, including a rival's model. The 87 score still trails Google's Gemini Live Duplex 1 at 91, so this is credible but not leading; per-hour audio pricing will matter more than rank for agents run at scale."
+ },
+ {
+  "id": "20261218-102",
+  "title": "Mistral releases Mistral 5 Flash and Nano open-weight MoE models with 1M-token context",
+  "summary": "Mistral released Mistral 5 Flash (422B total, 24B active) and 5 Nano (95B total, 6.7B active) as open-weight mixture-of-experts previews with 1M-token context, co-pretrained with NVIDIA. Flash scores 40 on the Artificial Analysis Intelligence Index, 14 points above Large 4 and the highest of any open model built outside China, though Kimi K3.1 Pro and DeepSeek V4.1 Flash score higher. Both use a modified MIT license.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+  "published_at": "2026-12-18T16:24:50+08:00",
+  "commentary": "The headline is efficiency rather than frontier capability: Flash matches models many times its active size by routing across 512 experts, and Nano fits on a single H100, which puts capable open weights within reach of teams without a large GPU budget. The modified MIT license is the real catch, since cloud resellers and companies above $1 billion revenue must negotiate separately, so this is not the unrestricted Apache licensing rivals use. Being the best open model outside China also underscores how far Chinese labs have pulled ahead, with Kimi and DeepSeek still scoring higher."
+ },
+ {
+  "id": "20261218-103",
+  "title": "Louisiana regulators approve seven gas plants for Meta data center despite new permitting law",
+  "summary": "Louisiana's Public Service Commission approved utility Entergy's plan to build seven gas-fired power plants to power Meta's planned data center. The Sierra Club says the approval is unlawful under the Bipartisan American Affordability and Jobs Act signed earlier this month, which requires data centers to pay for infrastructure built to serve them. The lone dissenting commissioner said the evidence does not yet show compliance with the new law.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+  "published_at": "2026-12-18T10:01:55+08:00",
+  "commentary": "This is the first test of a law written to stop utilities from shifting data-center costs onto households, and the signal is not encouraging: seven new gas plants for one facility is exactly the build-out Congress tried to put on a stricter footing. The dissenting commissioner's concern about compliance matters more than the approval itself, because it turns an energy-siting decision into a legal question about whether regulators read the new rules correctly. For communities near AI infrastructure, the fight over who pays is likely to be decided in court rather than at the commission."
+ },
+ {
+  "id": "20261218-104",
+  "title": "Thinking Machines launches Inkling Interaction real-time model in limited preview",
+  "summary": "Thinking Machines Lab released Inkling Interaction, a real-time voice, video and screen-sharing model, in a limited preview via a free web demo. It listens and responds at once, runs continuously and hands harder tasks to background agents. On the company's own benchmarks it edges Gemini 4 Live on speech-to-speech, 86.9 to 86.6, but starts slower at about 0.55 seconds versus 0.41. The model has roughly 410 billion parameters.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "published_at": "2026-12-18T09:32:25+08:00",
+  "commentary": "A model that decides whether to jump in or stay quiet is a different product from a voice assistant that always answers, and the more useful shape for a tutor or collaborator that must wait its turn. The self-reported edge over Gemini 4 Live is narrow and comes with a slower time to first speech, so the demo is proof of architecture rather than superiority. The parameter jump from 276 billion in May to about 410 billion shows how fast the company is shipping, but a waitlist-only developer preview limits who can put that architecture to work."
+ },
+ {
+  "id": "20261218-105",
+  "title": "Tracxn report: India first-time deep tech funding fell 53% in 2026",
+  "summary": "A Tracxn report released Thursday found the number of Indian deep tech startups securing first investment fell 53% to 84 in 2026, even as total funding rose 38% to a record $3.1 billion. The number of rounds dropped 42% to 348, with the ten largest taking more than half the capital. Copperhead, a Bengaluru circuit-board AI startup, is incorporating in the US after failing to raise from Indian firms.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+  "published_at": "2026-12-18T09:02:00+08:00",
+  "commentary": "Rounds falling 42% while dollars rise 38% is the clearest sign that capital is concentrating in a few large bets rather than spreading across the ecosystem, which is exactly the environment where a young deep tech startup with no track record struggles. Copperhead's founder says local investors lacked the technical background to assess a printed-circuit-board tool and wanted to wait for Series A, so the company is moving its IP and part of its team to the US. That talent-and-IP outflow is the real cost of a risk-averse local investor base, more than the headline drop in first-time deals."
+ }
+]
