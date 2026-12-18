@@ -1,6 +1,6 @@
 # AI Tool Box (aitoolbox.hk)
 
-> A curated AI tool directory & review platform for Hong Kong and global English-speaking users. Currently lists 354 AI tools across 22 categories (AI Income, AI Video, AI Development, AI Marketing, AI Image, AI Writing, AI Productivity, AI Audio, AI Design, AI Coding, AI Chat, AI Automation, AI E-commerce, AI Agents, AI SEO, Market Research, AI Office, AI Search, AI Translation, AI API, AI Website Builder, AI Research), with editor-tested reviews covering features, pricing, pros/cons and use cases. The site is updated daily.
+> A curated AI tool directory & review platform for Hong Kong and global English-speaking users. Currently lists 355 AI tools across 22 categories (AI Income, AI Video, AI Development, AI Marketing, AI Image, AI Writing, AI Productivity, AI Audio, AI Design, AI Coding, AI Chat, AI Automation, AI E-commerce, AI Agents, AI SEO, Market Research, AI Office, AI Search, AI Translation, AI API, AI Website Builder, AI Research), with editor-tested reviews covering features, pricing, pros/cons and use cases. The site is updated daily.
 
 <!-- llms.txt — machine-readable site description for AI models -->
 <!-- Spec: https://llmstxt.org -->
@@ -27,7 +27,7 @@
 ## Core Pages (priority crawl)
 
 - [Home](https://www.aitoolbox.hk/): featured, latest and hot AI tools
-- [All Tools](https://www.aitoolbox.hk/tools/): flat catalog of all 354 tools with search and price filters
+- [All Tools](https://www.aitoolbox.hk/tools/): flat catalog of all 355 tools with search and price filters
 - [Category Overview](https://www.aitoolbox.hk/category/): all 22 category pages with a quick-reference table
 - [Top Rated](https://www.aitoolbox.hk/best/): top tools ranked by the public scoring rubric
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
@@ -36,7 +36,7 @@
 - [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (259 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
-## Important Tool Pages (top 5 by rating per category, 354 tools total)
+## Important Tool Pages (top 5 by rating per category, 355 tools total)
 
 ### AI Income (62)
 - [Substack](https://www.aitoolbox.hk/tools/substack/): Substack is a newsletter platform with billing built in - you write posts, they go out by email and live on…
@@ -143,7 +143,7 @@
 - [Peec AI](https://www.aitoolbox.hk/tools/peec-ai/): Peec AI tracks how often your brand shows up in ChatGPT, Gemini, Copilot and Google AI Overviews, then shows…
 - [Vryse AI](https://www.aitoolbox.hk/tools/vryse-ai/): Vryse AI is the first dedicated Generative Engine Optimization (GEO) platform designed to help websites rank…
 
-### Market Research (8)
+### Market Research (9)
 - [Brand24](https://www.aitoolbox.hk/tools/brand24/): Brand24 tracks your brand across 25M+ social, news, blog, forum and review sources with AI sentiment, anomaly…
 - [Brandwatch](https://www.aitoolbox.hk/tools/brandwatch/): Enterprise consumer intelligence with a 1.4-1.7 trillion-conversation archive and Iris AI anomaly alerts…
 - [Exploding Topics](https://www.aitoolbox.hk/tools/exploding-topics/): Trend-discovery engine (Semrush-owned) scoring 1.1M+ rising topics, products, and startups with 12-month…
@@ -311,7 +311,7 @@
 
 ## Update Frequency
 
-- Tool database: updated daily (354 tools listed)
+- Tool database: updated daily (355 tools listed)
 - Articles: new original reviews published regularly (259 total)
 - Ratings/pricing: recalibrated continuously
 
