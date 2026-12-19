@@ -1,5 +1,16 @@
 [
  {
+  "id": "20261220-001",
+  "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+  "summary": "FAA air traffic controller Michael Rejent told Congress that the 'hasty integration' of the AI-based SMART system left colleagues 'confused and frustrated' after recommendations contradicted local experts. FAA administrator Bryan Bedford is pushing AI to handle some high-altitude air traffic supervision. The FAA insists humans make final decisions and denies AI played any role in last month's nationwide ground stop.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+  "published_at": "2026-12-20T04:43:28+08:00",
+  "commentary": "The complaint lands at a bad moment for the FAA, which is modernizing an air traffic system that still leans on aging networking while expanding AI into route planning. The real dispute is not whether AI can optimize airspace but how recommendations reach controllers and who owns the final call. When a vendor insists humans stay in charge yet managers reportedly push for approval, the accountability gap becomes the hazard. Regulators need to document rejection paths, not just tout efficiency gains.",
+  "slug": "2026-12-20-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con"
+ },
+ {
   "id": "20261219-101",
   "title": "Neel Nanda resigns from Google DeepMind, warns of losing control of AI",
   "summary": "Neel Nanda, head of interpretability at Google DeepMind, resigned, warning AI safety research cannot keep pace. He estimates only 3-12 months of protection remain from reading models' chains of thought as they reason internally, and says AGI could arrive as early as 2027. He is joining METR to run embedded alignment evaluations and calls on governments to intervene while regulation is still possible.",
@@ -66,6 +77,17 @@
   "slug": "2026-12-19-microsoft-moves-up-its-quantum-safe-encryption-deadline-to-t"
  },
  {
+  "id": "20261220-002",
+  "title": "European buyers take Greyshark AI drones with dolphin-like comms to guard subsea cables",
+  "summary": "Euroatlas and EvoLogics' Greyshark underwater drones use dolphin-inspired acoustic signals to hide swarm communications while hunting submarines and mapping mines. Two unnamed European governments are the first customers, with deliveries due before the end of 2026. The 21-foot (6.5m) AUV reaches 14 knots and can stay at sea up to 16 months on hydrogen fuel cells.",
+  "category": "research",
+  "source": "Ars Technica AI (RSS)",
+  "source_url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+  "published_at": "2026-12-19T01:59:32+08:00",
+  "commentary": "Subsea cable sabotage has moved from hypothetical to routine headline, and this is among the first concrete hardware responses that treat autonomy and stealth as one package. The interesting choice is acoustic: mimicking dolphin signalling keeps a swarm coordinated without broadcasting positions, which matters when the asset is a sensor rather than a weapon. That also sets a procurement precedent, with European states buying unarmed, AI-driven persistent surveillance instead of more submarines. Expect the same low-observability pattern in other undersea systems.",
+  "slug": "2026-12-20-european-buyers-take-greyshark-ai-drones-with-dolphin-like-c"
+ },
+ {
   "id": "20261219-004",
   "title": "Google DeepMind releases EmbeddingGemma for Biomedicine, a 740M medical embedding model",
   "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, a 740M-parameter open model that maps medical images, clinical text and single-cell data into one 768-dimensional space. It beats the 800M MedSigLIP on 26 of 27 imaging and clinical tasks. With MedGemma 2, FHIR record-answer accuracy rose from 10.76 closed-book to 95.00 using retrieved records.",
@@ -108,6 +130,17 @@
   "published_at": "2026-12-18T16:24:50+08:00",
   "commentary": "The headline is efficiency rather than frontier capability: Flash matches models many times its active size by routing across 512 experts, and Nano fits on a single H100, which puts capable open weights within reach of teams without a large GPU budget. The modified MIT license is the real catch, since cloud resellers and companies above $1 billion revenue must negotiate separately, so this is not the unrestricted Apache licensing rivals use. Being the best open model outside China also underscores how far Chinese labs have pulled ahead, with Kimi and DeepSeek still scoring higher.",
   "slug": "2026-12-18-mistral-releases-mistral-5-flash-and-nano-open-weight-moe-mo"
+ },
+ {
+  "id": "20261220-003",
+  "title": "OpenAI ships GPT-Live-1.2 with full-duplex video for ChatGPT and API",
+  "summary": "OpenAI made GPT-Live-1.2 the default ChatGPT voice model for Plus, Pro, Business and Enterprise users, adding native full-duplex video that listens, speaks and sees at once. Live video and screen sharing are on iOS and Android, with the model also in the API. It led or tied four of five video benchmarks and four of five voice benchmarks; 15 new voices bring ChatGPT to 41 across 11 languages.",
+  "category": "models",
+  "source": "OpenAI Blog (RSS)",
+  "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "published_at": "2026-12-18T16:00:00+08:00",
+  "commentary": "Video turns the voice assistant from a conversation partner into a pair of hands. The meaningful boundary here is that the model processes frames continuously and can interject on its own, so accuracy failures become physical: a wrong step on a tyre, a misread label. Shipping it in the API alongside the consumer rollout signals OpenAI wants developers to absorb the edge cases. The retirement of Advanced Voice also means the older audio-only path is being closed, not merely supplemented.",
+  "slug": "2026-12-20-openai-ships-gpt-live-1-2-with-full-duplex-video-for-chatgpt"
  },
  {
   "id": "20261218-103",

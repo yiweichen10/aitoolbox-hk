@@ -3,7 +3,28 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Sat, 19 Dec 2026 12:04:02 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 23:01:11 GMT</lastBuildDate>
+<item>
+<title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
+<link>https://www.aitoolbox.hk/news/2026-12-20-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-20-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con/</guid>
+<pubDate>Sun, 20 Dec 2026 04:43:28 +0800</pubDate>
+<description>FAA air traffic controller Michael Rejent told Congress that the 'hasty integration' of the AI-based SMART system left colleagues 'confused and frustrated' after recommendations contradicted local experts. FAA administrator Bryan Bedford is pushing AI to handle some high-altitude air traffic supervision. The FAA insists humans make final decisions and denies AI played any role in last month's nationwide ground stop.</description>
+</item>
+<item>
+<title>European buyers take Greyshark AI drones with dolphin-like comms to guard subsea cables</title>
+<link>https://www.aitoolbox.hk/news/2026-12-20-european-buyers-take-greyshark-ai-drones-with-dolphin-like-c/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-20-european-buyers-take-greyshark-ai-drones-with-dolphin-like-c/</guid>
+<pubDate>Sat, 19 Dec 2026 01:59:32 +0800</pubDate>
+<description>Euroatlas and EvoLogics' Greyshark underwater drones use dolphin-inspired acoustic signals to hide swarm communications while hunting submarines and mapping mines. Two unnamed European governments are the first customers, with deliveries due before the end of 2026. The 21-foot (6.5m) AUV reaches 14 knots and can stay at sea up to 16 months on hydrogen fuel cells.</description>
+</item>
+<item>
+<title>OpenAI ships GPT-Live-1.2 with full-duplex video for ChatGPT and API</title>
+<link>https://www.aitoolbox.hk/news/2026-12-20-openai-ships-gpt-live-1-2-with-full-duplex-video-for-chatgpt/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-20-openai-ships-gpt-live-1-2-with-full-duplex-video-for-chatgpt/</guid>
+<pubDate>Fri, 18 Dec 2026 16:00:00 +0800</pubDate>
+<description>OpenAI made GPT-Live-1.2 the default ChatGPT voice model for Plus, Pro, Business and Enterprise users, adding native full-duplex video that listens, speaks and sees at once. Live video and screen sharing are on iOS and Android, with the model also in the API. It led or tied four of five video benchmarks and four of five voice benchmarks; 15 new voices bring ChatGPT to 41 across 11 languages.</description>
+</item>
 <item>
 <title>Neel Nanda resigns from Google DeepMind, warns of losing control of AI</title>
 <link>https://www.aitoolbox.hk/news/2026-12-19-neel-nanda-resigns-from-google-deepmind-warns-of-losing-cont/</link>
@@ -192,26 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-17-russian-recruiters-used-anthropic-openai-and-meta-ai-tools-t/</guid>
 <pubDate>Thu, 17 Dec 2026 02:47:34 +0800</pubDate>
 <description>Anthropic, OpenAI and Meta say they disrupted a Russian network that used Claude, ChatGPT and social platforms to lure foreign job seekers into traveling to Russia. The operation, linked to a Moscow-registered firm called SKALA Technologies, claimed about 70,000 leads but signed only around 70 recruits since 2025. Anthropic says at least 15 people traveled and may have been enlisted.</description>
-</item>
-<item>
-<title>You can talk to Muse on Meta's AI smart glasses now</title>
-<link>https://www.aitoolbox.hk/news/2026-12-17-you-can-talk-to-muse-on-meta-s-ai-smart-glasses-now/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-17-you-can-talk-to-muse-on-meta-s-ai-smart-glasses-now/</guid>
-<pubDate>Thu, 17 Dec 2026 02:30:00 +0800</pubDate>
-<description>Meta began rolling out Muse on its AI smart glasses in the US as a beta that lets users wake the glasses by speaking their Muse's name. Compatible devices include Ray-Ban Meta Gen 2 and 3 and Oakley Meta HSTN and Vanguard. Users can set shopping reminders, add flyer events to a calendar and continue tasks across devices, though Live AI, autocapture and navigation are not yet supported.</description>
-</item>
-<item>
-<title>Bots have taken over the internet. The data confirms it</title>
-<link>https://www.aitoolbox.hk/news/2026-12-17-bots-have-taken-over-the-internet-the-data-confirms-it/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-17-bots-have-taken-over-the-internet-the-data-confirms-it/</guid>
-<pubDate>Wed, 16 Dec 2026 22:00:00 +0800</pubDate>
-<description>Bots accounted for roughly three in five web requests, outnumbering humans for the first time, according to Cloudflare's annual review. Google's share of identified crawler traffic fell from 37% in January to 26% in November as OpenAI and Apple bot traffic rose, with AI-training crawlers nearly catching search crawlers. Claude overtook ChatGPT in September and made up about 50% of AI agent requests in the final quarter.</description>
-</item>
-<item>
-<title>MemCtrl benchmark finds ChatGPT and Claude reuse details asked to be forgotten</title>
-<link>https://www.aitoolbox.hk/news/2026-12-16-memctrl-benchmark-finds-chatgpt-and-claude-reuse-details-ask/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-memctrl-benchmark-finds-chatgpt-and-claude-reuse-details-ask/</guid>
-<pubDate>Wed, 16 Dec 2026 19:42:54 +0800</pubDate>
-<description>NUS and ETH Zurich researchers built MemCtrl to test whether AI agents obey memory-control requests. Across six memory systems plus ChatGPT and Claude, no system honored all three settings: Incognito, Forget and Withhold. ChatGPT and Claude disclosed restricted details in 39.4 to 64.7 percent of controlled cases; in one case ChatGPT filled 16 of 24 form fields with facts it had agreed to forget.</description>
 </item>
 </channel></rss>

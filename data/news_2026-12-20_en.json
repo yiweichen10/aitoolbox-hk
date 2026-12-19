@@ -1,0 +1,32 @@
+[
+ {
+  "id": "20261220-001",
+  "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+  "summary": "FAA air traffic controller Michael Rejent told Congress that the 'hasty integration' of the AI-based SMART system left colleagues 'confused and frustrated' after recommendations contradicted local experts. FAA administrator Bryan Bedford is pushing AI to handle some high-altitude air traffic supervision. The FAA insists humans make final decisions and denies AI played any role in last month's nationwide ground stop.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+  "published_at": "2026-12-20T04:43:28+08:00",
+  "commentary": "The complaint lands at a bad moment for the FAA, which is modernizing an air traffic system that still leans on aging networking while expanding AI into route planning. The real dispute is not whether AI can optimize airspace but how recommendations reach controllers and who owns the final call. When a vendor insists humans stay in charge yet managers reportedly push for approval, the accountability gap becomes the hazard. Regulators need to document rejection paths, not just tout efficiency gains."
+ },
+ {
+  "id": "20261220-002",
+  "title": "European buyers take Greyshark AI drones with dolphin-like comms to guard subsea cables",
+  "summary": "Euroatlas and EvoLogics' Greyshark underwater drones use dolphin-inspired acoustic signals to hide swarm communications while hunting submarines and mapping mines. Two unnamed European governments are the first customers, with deliveries due before the end of 2026. The 21-foot (6.5m) AUV reaches 14 knots and can stay at sea up to 16 months on hydrogen fuel cells.",
+  "category": "research",
+  "source": "Ars Technica AI (RSS)",
+  "source_url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+  "published_at": "2026-12-19T01:59:32+08:00",
+  "commentary": "Subsea cable sabotage has moved from hypothetical to routine headline, and this is among the first concrete hardware responses that treat autonomy and stealth as one package. The interesting choice is acoustic: mimicking dolphin signalling keeps a swarm coordinated without broadcasting positions, which matters when the asset is a sensor rather than a weapon. That also sets a procurement precedent, with European states buying unarmed, AI-driven persistent surveillance instead of more submarines. Expect the same low-observability pattern in other undersea systems."
+ },
+ {
+  "id": "20261220-003",
+  "title": "OpenAI ships GPT-Live-1.2 with full-duplex video for ChatGPT and API",
+  "summary": "OpenAI made GPT-Live-1.2 the default ChatGPT voice model for Plus, Pro, Business and Enterprise users, adding native full-duplex video that listens, speaks and sees at once. Live video and screen sharing are on iOS and Android, with the model also in the API. It led or tied four of five video benchmarks and four of five voice benchmarks; 15 new voices bring ChatGPT to 41 across 11 languages.",
+  "category": "models",
+  "source": "OpenAI Blog (RSS)",
+  "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "published_at": "2026-12-18T16:00:00+08:00",
+  "commentary": "Video turns the voice assistant from a conversation partner into a pair of hands. The meaningful boundary here is that the model processes frames continuously and can interject on its own, so accuracy failures become physical: a wrong step on a tyre, a misread label. Shipping it in the API alongside the consumer rollout signals OpenAI wants developers to absorb the edge cases. The retirement of Advanced Voice also means the older audio-only path is being closed, not merely supplemented."
+ }
+]
