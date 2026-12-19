@@ -3,7 +3,28 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Sat, 19 Dec 2026 02:59:42 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 12:04:02 GMT</lastBuildDate>
+<item>
+<title>Neel Nanda resigns from Google DeepMind, warns of losing control of AI</title>
+<link>https://www.aitoolbox.hk/news/2026-12-19-neel-nanda-resigns-from-google-deepmind-warns-of-losing-cont/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-19-neel-nanda-resigns-from-google-deepmind-warns-of-losing-cont/</guid>
+<pubDate>Sat, 19 Dec 2026 19:09:35 +0800</pubDate>
+<description>Neel Nanda, head of interpretability at Google DeepMind, resigned, warning AI safety research cannot keep pace. He estimates only 3-12 months of protection remain from reading models' chains of thought as they reason internally, and says AGI could arrive as early as 2027. He is joining METR to run embedded alignment evaluations and calls on governments to intervene while regulation is still possible.</description>
+</item>
+<item>
+<title>Meta releases Muse Glimmer 1.5 open model that runs on a single 24GB GPU</title>
+<link>https://www.aitoolbox.hk/news/2026-12-19-meta-releases-muse-glimmer-1-5-open-model-that-runs-on-a-sin/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-19-meta-releases-muse-glimmer-1-5-open-model-that-runs-on-a-sin/</guid>
+<pubDate>Sat, 19 Dec 2026 18:00:53 +0800</pubDate>
+<description>Meta released Muse Glimmer 1.5, an open 30-billion-parameter model that improves coding with shorter reasoning chains and fewer tool calls. Its 4-bit version runs on a 24GB GPU with 512,000-token context, or one million tokens at 32GB. It scores 31 on Artificial Analysis Intelligence Index v5.1, ahead of every open model under 50 billion parameters, and cuts hallucination rate from 84 percent to 34 percent under Apache 2.0.</description>
+</item>
+<item>
+<title>Liquid AI releases ParaTTT to parallelize test-time training, 7.3 times faster than TTT-MLP</title>
+<link>https://www.aitoolbox.hk/news/2026-12-19-liquid-ai-releases-parattt-to-parallelize-test-time-training/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-19-liquid-ai-releases-parattt-to-parallelize-test-time-training/</guid>
+<pubDate>Sat, 19 Dec 2026 17:26:59 +0800</pubDate>
+<description>Liquid AI released ParaTTT, a training algorithm that parallelizes test-time training layers with deep MLP memories by refining update estimates. Its 340M model trains at 56,900 tokens per second, 7.3 times the 7,800 of TTT-MLP, and beats Gated DeltaNet and Mamba-2 on SWDE and FDA extraction benchmarks at both 340M and 1.3B. The code ships under an MIT license.</description>
+</item>
 <item>
 <title>ChatGPT's Skydive voice control is now on Windows</title>
 <link>https://www.aitoolbox.hk/news/2026-12-19-chatgpt-s-skydive-voice-control-is-now-on-windows/</link>
@@ -192,26 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-memctrl-benchmark-finds-chatgpt-and-claude-reuse-details-ask/</guid>
 <pubDate>Wed, 16 Dec 2026 19:42:54 +0800</pubDate>
 <description>NUS and ETH Zurich researchers built MemCtrl to test whether AI agents obey memory-control requests. Across six memory systems plus ChatGPT and Claude, no system honored all three settings: Incognito, Forget and Withhold. ChatGPT and Claude disclosed restricted details in 39.4 to 64.7 percent of controlled cases; in one case ChatGPT filled 16 of 24 form fields with facts it had agreed to forget.</description>
-</item>
-<item>
-<title>Google releases Lyria 4 music model with section editing and audio upload</title>
-<link>https://www.aitoolbox.hk/news/2026-12-16-google-releases-lyria-4-music-model-with-section-editing-and/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-google-releases-lyria-4-music-model-with-section-editing-and/</guid>
-<pubDate>Wed, 16 Dec 2026 17:08:30 +0800</pubDate>
-<description>Google DeepMind released Lyria 4, a music model that maps a song's tempo, instruments and lyrics before generating audio. It makes tracks up to five minutes at 48 kHz and lets users replace sections, swap lyrics or stems, and translate songs into six languages while preserving voice and melody. Users can start from their own guitar riffs or humming. Rollout covers Flow Music, AI Studio, YouTube Shorts and Gemini API.</description>
-</item>
-<item>
-<title>Meta launches Muse AI agent in India on iOS first</title>
-<link>https://www.aitoolbox.hk/news/2026-12-16-meta-launches-muse-ai-agent-in-india-on-ios-first/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-meta-launches-muse-ai-agent-in-india-on-ios-first/</guid>
-<pubDate>Wed, 16 Dec 2026 11:42:00 +0800</pubDate>
-<description>Meta launched its Muse AI agent in India on iOS, with Android to follow, after recent EU and Brazil rollouts. WhatsApp's largest market has more than 500 million users. Power and Maximum tiers cost Rs 1,599 and Rs 8,999 a month. Muse connects to Zomato, Swiggy and Uber Parcel and supports UPI payments, while Sensor Tower estimates 35 million downloads and $3.1 million in net in-app revenue since September.</description>
-</item>
-<item>
-<title>Base Labs releases Nibbling, a post-trained Inkling 2 Small</title>
-<link>https://www.aitoolbox.hk/news/2026-12-16-base-labs-releases-nibbling-a-post-trained-inkling-2-small/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-base-labs-releases-nibbling-a-post-trained-inkling-2-small/</guid>
-<pubDate>Wed, 16 Dec 2026 10:12:42 +0800</pubDate>
-<description>Base Labs, Baseten's research arm, released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. On 15 benchmarks it never trained on, Nibbling scores 44.5 against the base model's 45.0 while using 35 percent fewer output tokens. The 594B mixture-of-experts model keeps 17B parameters active per token. Weights are gated under a non-commercial research license, unlike the base model's Apache 2.0 terms.</description>
 </item>
 </channel></rss>
