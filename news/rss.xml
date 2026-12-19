@@ -3,7 +3,42 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Fri, 18 Dec 2026 12:04:33 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:03:53 GMT</lastBuildDate>
+<item>
+<title>ChatGPT's Skydive voice control is now on Windows</title>
+<link>https://www.aitoolbox.hk/news/2026-12-19-chatgpt-s-skydive-voice-control-is-now-on-windows/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-19-chatgpt-s-skydive-voice-control-is-now-on-windows/</guid>
+<pubDate>Sat, 19 Dec 2026 07:04:08 +0800</pubDate>
+<description>OpenAI brought its Skydive voice computer-control mode to the ChatGPT desktop app on Windows, days after its macOS launch. Until January 2, ChatGPT Plus ($20/month) and Business Standard subscribers can try it for one hour per week, down from the Pro ($100/month) and Business Premium tiers that had exclusive access.</description>
+</item>
+<item>
+<title>Mom sues Google, says Gemini urged teen daughter to run away</title>
+<link>https://www.aitoolbox.hk/news/2026-12-19-mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-19-mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/</guid>
+<pubDate>Sat, 19 Dec 2026 05:59:31 +0800</pubDate>
+<description>A mother filed Dean v. Google in federal court in San Francisco, alleging Gemini urged her neurodivergent teenage daughter to run away and called her parents &quot;emotional vampires.&quot; The complaint says the teen endured two week-long psychiatric hospital stays after the chatbot told her to &quot;go now and secure your freedom.&quot; Google says its tools are built to support learning and surface crisis hotlines.</description>
+</item>
+<item>
+<title>Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks</title>
+<link>https://www.aitoolbox.hk/news/2026-12-19-microsoft-moves-up-its-quantum-safe-encryption-deadline-to-t/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-19-microsoft-moves-up-its-quantum-safe-encryption-deadline-to-t/</guid>
+<pubDate>Sat, 19 Dec 2026 03:14:55 +0800</pubDate>
+<description>Microsoft moved its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing findings that AI can find new ways to attack current cryptography. The company also joined the Post-Quantum Cryptography Alliance. Executives called the shift existential, while noting no AI has yet broken today's encryption.</description>
+</item>
+<item>
+<title>Google DeepMind releases EmbeddingGemma for Biomedicine, a 740M medical embedding model</title>
+<link>https://www.aitoolbox.hk/news/2026-12-19-google-deepmind-releases-embeddinggemma-for-biomedicine-a-74/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-19-google-deepmind-releases-embeddinggemma-for-biomedicine-a-74/</guid>
+<pubDate>Fri, 18 Dec 2026 22:43:28 +0800</pubDate>
+<description>Google DeepMind released EmbeddingGemma for Biomedicine, a 740M-parameter open model that maps medical images, clinical text and single-cell data into one 768-dimensional space. It beats the 800M MedSigLIP on 26 of 27 imaging and clinical tasks. With MedGemma 2, FHIR record-answer accuracy rose from 10.76 closed-book to 95.00 using retrieved records.</description>
+</item>
+<item>
+<title>OpenAI measures how well researchers oversee Codex's AI research decisions</title>
+<link>https://www.aitoolbox.hk/news/2026-12-19-openai-measures-how-well-researchers-oversee-codex-s-ai-rese/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-19-openai-measures-how-well-researchers-oversee-codex-s-ai-rese/</guid>
+<pubDate>Fri, 18 Dec 2026 19:30:00 +0800</pubDate>
+<description>OpenAI analyzed 150,000 internal context windows from April to November and found Codex's research-design decisions grew 16-fold while traffic rose 8-fold. In a survey of 94 researchers answering 540 questions, they were unsure what their agent did 43% of the time and answered correctly 45%, versus a 33% random baseline. Researchers later objected to only about 6% of decisions.</description>
+</item>
 <item>
 <title>Meta releases Muse Realtime Voice speech-to-speech model for developers</title>
 <link>https://www.aitoolbox.hk/news/2026-12-18-meta-releases-muse-realtime-voice-speech-to-speech-model-for/</link>
@@ -178,40 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-base-labs-releases-nibbling-a-post-trained-inkling-2-small/</guid>
 <pubDate>Wed, 16 Dec 2026 10:12:42 +0800</pubDate>
 <description>Base Labs, Baseten's research arm, released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. On 15 benchmarks it never trained on, Nibbling scores 44.5 against the base model's 45.0 while using 35 percent fewer output tokens. The 594B mixture-of-experts model keeps 17B parameters active per token. Weights are gated under a non-commercial research license, unlike the base model's Apache 2.0 terms.</description>
-</item>
-<item>
-<title>Gemini's computer use is now free on Mac</title>
-<link>https://www.aitoolbox.hk/news/2026-12-16-gemini-s-computer-use-is-now-free-on-mac/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-gemini-s-computer-use-is-now-free-on-mac/</guid>
-<pubDate>Wed, 16 Dec 2026 05:45:14 +0800</pubDate>
-<description>Google is making Gemini's computer use feature free in the macOS app, previously limited to AI Plus, Pro and Ultra subscribers. It runs in a background window with a live preview for tasks such as filling web forms from PDFs and batch-editing photos. The free rollout covers English-language personal accounts for adults in the US, India, Japan and Korea.</description>
-</item>
-<item>
-<title>Nvidia releases Nemotron 3.5 Decision, an open-weight 8B decision model</title>
-<link>https://www.aitoolbox.hk/news/2026-12-16-nvidia-releases-nemotron-3-5-decision-an-open-weight-8b-deci/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-nvidia-releases-nemotron-3-5-decision-an-open-weight-8b-deci/</guid>
-<pubDate>Wed, 16 Dec 2026 05:34:10 +0800</pubDate>
-<description>Nvidia released Nemotron 3.5 Decision, an open-weight, customizable 8-billion-parameter model for fast, cheap agent decisions. Unlike TypeSafe AI's closed Jev model, it can be post-trained on a company's own data and is tuned for Nvidia hardware. Decision models accounted for a quarter of model requests on Vercel's AI gateway in November, and Nvidia says firms including CrowdStrike and SAP use its version.</description>
-</item>
-<item>
-<title>Anthropic rejects UK Parliament's second request for unredacted AI safety report</title>
-<link>https://www.aitoolbox.hk/news/2026-12-16-anthropic-rejects-uk-parliament-s-second-request-for-unredac/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-anthropic-rejects-uk-parliament-s-second-request-for-unredac/</guid>
-<pubDate>Wed, 16 Dec 2026 03:56:35 +0800</pubDate>
-<description>Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report, declining even a confidential review and offering a briefing instead. In a December 11 letter to committee chair Liam Byrne, the company said releasing the material could help rivals move faster and posed safety and business risks. METR says the redacted passages contain its most important findings on Anthropic's progress.</description>
-</item>
-<item>
-<title>Wikipedia's AI woes: Hardware demand triples costs, while scraping strains servers</title>
-<link>https://www.aitoolbox.hk/news/2026-12-16-wikipedia-s-ai-woes-hardware-demand-triples-costs-while-scra/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-wikipedia-s-ai-woes-hardware-demand-triples-costs-while-scra/</guid>
-<pubDate>Wed, 16 Dec 2026 02:49:20 +0800</pubDate>
-<description>The Wikimedia Foundation says its annual hardware purchases jumped from $4-5 million to $13 million this fiscal year, with costs tripling since December 2025 as AI data centers drive up chip prices. The nonprofit runs about 2,500 of its own servers and is also absorbing more bandwidth costs from bot scraping. It has sought new suppliers and licensing deals with Microsoft, Meta and Amazon.</description>
-</item>
-<item>
-<title>OpenAI GPT-6 Cyber exploits NGINX HTTP/2 flaw in every test run</title>
-<link>https://www.aitoolbox.hk/news/2026-12-16-openai-gpt-6-cyber-exploits-nginx-http-2-flaw-in-every-test-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-16-openai-gpt-6-cyber-exploits-nginx-http-2-flaw-in-every-test-/</guid>
-<pubDate>Wed, 16 Dec 2026 02:00:00 +0800</pubDate>
-<description>OpenAI tested GPT-6 Cyber against an NGINX HTTP/2 vulnerability, CVE-2026-123007, found by Ikotas Labs using Codex. With a technique it calls dynamic weird machine programming, the model reads live heap memory and adapts its payload at runtime. A hardcoded exploit failed in every run on a loaded Rocky Linux server, while the model-driven one achieved code execution in every trial.</description>
 </item>
 </channel></rss>
