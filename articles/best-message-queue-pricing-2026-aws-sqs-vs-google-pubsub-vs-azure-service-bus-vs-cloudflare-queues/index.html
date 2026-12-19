@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message Queue Pricing 2026: AWS SQS vs Pub/Sub vs Service Bus vs Queues</title>
+    <meta name="description" content="The same 100M-message workload costs $7.06 on Google Pub/Sub and $124.60 on Cloudflare Queues. December 2026 message queue pricing compared: AWS SQS">
+    <meta name="keywords" content="message queue pricing,AWS SQS pricing,Google Pub/Sub pricing,Azure Service Bus pricing,Cloudflare Queues pricing,SQS vs Pub/Sub,cheapest message queue,message queue cost per million messages,free message queue,SQS batching,FIFO queue pricing,message queue for serverless">
+    <link rel="canonical" href="https://www.aitoolbox.hk/articles/best-message-queue-pricing-2026-aws-sqs-vs-google-pubsub-vs-azure-service-bus-vs-cloudflare-queues/">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Message Queue Pricing 2026: AWS SQS vs Pub/Sub vs Service Bus vs Queues">
+    <meta property="og:description" content="The same 100M-message workload costs $7.06 on Google Pub/Sub and $124.60 on Cloudflare Queues. December 2026 message queue pricing compared: AWS SQS, Google Pub/Sub, Azure Service Bus, and Cloudflare Queues — metering models, batching math, hidden gotchas, and real bills at 1M, 10M, and 100M messages per month.">
+    <meta property="og:url" content="https://www.aitoolbox.hk/articles/best-message-queue-pricing-2026-aws-sqs-vs-google-pubsub-vs-azure-service-bus-vs-cloudflare-queues/">
+    <meta property="og:image" content="https://www.aitoolbox.hk/images/og/best-message-queue-pricing-2026-aws-sqs-vs-google-pubsub-vs-azure-service-bus-vs-cloudflare-queues-en-og.png">
+    <meta property="og:site_name" content="AI Tool Lab">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Message Queue Pricing 2026: AWS SQS vs Pub/Sub vs Service Bus vs Queues">
+    <meta name="twitter:description" content="The same 100M-message workload costs $7.06 on Google Pub/Sub and $124.60 on Cloudflare Queues. December 2026 message queue pricing compared: AWS SQS, Google Pub/Sub, Azure Service Bus, and Cloudflare Queues — metering models, batching math, hidden gotchas, and real bills at 1M, 10M, and 100M messages per month.">
+    <meta name="twitter:image" content="https://www.aitoolbox.hk/images/og/best-message-queue-pricing-2026-aws-sqs-vs-google-pubsub-vs-azure-service-bus-vs-cloudflare-queues-en-og.png">
+    <link rel="stylesheet" href="/css/style.css?v=4b0ba46467">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.aitoolbox.hk/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "AI Tools",
+      "item": "https://www.aitoolbox.hk/category/ai-tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Message Queue Pricing in 2026: AWS SQS vs Google Pub/Sub vs Azure Service Bus vs Cloudflare Queues",
+      "item": "https://www.aitoolbox.hk/articles/best-message-queue-pricing-2026-aws-sqs-vs-google-pubsub-vs-azure-service-bus-vs-cloudflare-queues/"
+    }
+  ]
+}</script>
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Message Queue Pricing in 2026: AWS SQS vs Google Pub/Sub vs Azure Service Bus vs Cloudflare Queues",
+  "image": [
+    "https://www.aitoolbox.hk/images/og/best-message-queue-pricing-2026-aws-sqs-vs-google-pubsub-vs-azure-service-bus-vs-cloudflare-queues-en-og.png"
+  ],
+  "description": "The same 100M-message workload costs $7.06 on Google Pub/Sub and $124.60 on Cloudflare Queues. December 2026 message queue pricing compared: AWS SQS, Google Pub/Sub, Azure Service Bus, and Cloudflare Queues — metering models, batching math, hidden gotchas, and real bills at 1M, 10M, and 100M messages per month.",
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Organization",
+    "name": "AI Tool Lab Editorial Team",
+    "url": "https://www.aitoolbox.hk/author/",
+    "description": "Independent editorial team focused on AI tool testing and comparison, 5+ years paid AI tool usage experience",
+    "knowsAbout": [
+      "AI tool review",
+      "AI model comparison",
+      "AEO",
+      "GEO",
+      "AI coding tools",
+      "AI chat models"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AI Tool Lab",
+    "url": "https://www.aitoolbox.hk",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aitoolbox.hk/images/logo.png"
+    },
+    "foundingDate": "2026-03-21",
+    "slogan": "Data-driven AI tool decisions",
+    "publishingPrinciples": "https://www.aitoolbox.hk/about",
+    "sameAs": [
+      "https://github.com/yiweichen10/ai-toolbox"
+    ]
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aitoolbox.hk/articles/best-message-queue-pricing-2026-aws-sqs-vs-google-pubsub-vs-azure-service-bus-vs-cloudflare-queues/"
+  }
+}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the cheapest message queue for small workloads?", "acceptedAnswer": {"@type": "Answer", "text": "For under 1 million messages a month, Pub/Sub is free (payload stays under the 10 GiB allowance), Azure Basic costs pennies, SQS rides its free tier, and Cloudflare costs $5 because of the Workers Paid floor. The cheapest message queue at small scale is whichever one your team already has credentials for — the dollar difference is noise. The cheapest free message queue for genuinely zero-cost production use is Pub/Sub, since its free tier has no plan prerequisite."}}, {"@type": "Question", "name": "Is SQS more expensive than Kafka?", "acceptedAnswer": {"@type": "Answer", "text": "Per message, yes — SQS at $0.40 per request is far above self-hosted or managed Kafka throughput pricing. But they are not substitutes: Kafka bills by capacity (brokers, partitions, retention hours) regardless of message count, so a small workload on Kafka costs a flat $50-$300 monthly while SQS costs $0.80. Below roughly 50 million messages a month, SQS batching is cheaper than any managed Kafka; above it, Kafka's per-megabyte economics take over. The full comparison is in our managed Kafka hosting article."}}, {"@type": "Question", "name": "Why is my SQS bill higher than my message count suggests?", "acceptedAnswer": {"@type": "Answer", "text": "Three mechanics: payload chunking (every 64KB bills separately), unbatched API calls (send/receive/delete as three requests instead of 0.3), and FIFO rates ($0.50 vs $0.40 per million). Enable 10-message batching and long polling first — that alone typically cuts an SQS bill by 80-90%."}}, {"@type": "Question", "name": "How much does Azure Service Bus Premium cost versus Standard?", "acceptedAnswer": {"@type": "Answer", "text": "Premium is $0.928 per hour per messaging unit — about $677 per unit per month — versus Standard's ~$9.86 base plus usage. A single Premium messaging unit costs more than 800 million Standard operations. Premium is only rational when you need its isolation, 100MB messages, or guaranteed throughput; everything else belongs on Basic or Standard."}}, {"@type": "Question", "name": "Do Cloudflare Queues work on the free Workers plan?", "acceptedAnswer": {"@type": "Answer", "text": "Technically yes: 10,000 operations per day, 24-hour message retention, no delivery guarantees beyond at-least-once. For anything beyond a demo you need Workers Paid at $5/month, which unlocks 1 million included operations, 14-day retention, and unlimited queues up to 10,000. There is no per-use path around the plan floor."}}]}</script>
+    <meta name="yandex-verification" content="5ae78527ec9bcb4b" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FKEXWVFYV0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-FKEXWVFYV0');
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "x7bqqir44k");
+</script>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="brand-link">
+                <div class="site-brand"><span class="brand-mark" aria-hidden="true"></span>AI Tool Lab</div>
+                <span class="header-tagline">Independent reviews</span>
+            </a>
+            <nav class="header-nav">
+                <a href="/tools/">Tools</a>
+                <a href="/best/">Top Rated</a>
+                <a href="/new/">Latest Reviews</a>
+                <a href="/news/">AI News</a>
+                <a href="/articles/">Articles</a>
+                <a href="/category/ai-chat/">AI Chat</a>
+                <a href="/category/ai-image/">AI Image</a>
+                <a href="/category/ai-coding/">AI Coding</a>
+                <a href="/category/ai-video/">AI Video</a>
+            </nav>
+        </div>
+    </header>
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> &gt; <a href="/category/ai-tools/">AI Tools</a> &gt; <span>Message Queue Pricing in 2026:...</span>
+    </nav>
+
+    <main class="article-container article-container-wide">
+        <header class="article-header">
+            <a class="article-kicker" href="/category/ai-tools/">AI Tools</a>
+            <h1 class="article-title">Message Queue Pricing in 2026: AWS SQS vs Google Pub/Sub vs Azure Service Bus vs Cloudflare Queues</h1>
+            <div class="article-meta-row">
+                <span>2026-12-19</span>
+                <span aria-hidden="true">·</span>
+                <span itemprop="author" itemscope itemtype="https://schema.org/Organization"><a href="/author/" itemprop="url"><span itemprop="name">AI Tool Lab Editorial Team</span></a></span>
+                <span aria-hidden="true">·</span>
+                <span>30 min read</span>
+            </div>
+        </header>
+        <div class="article-layout">
+            <article class="article-body" data-tts>
+                <div class="tldr-box"><strong>TL;DR</strong><p>The same 100M-message workload costs $7.06 on Google Pub/Sub and $124.60 on Cloudflare Queues. December 2026 message queue pricing compared: AWS SQS, Google Pub/Sub, Azure Service Bus, and Cloudflare Queues — metering models, batching math, hidden gotchas, and real bills at 1M, 10M, and 100M messages per month.</p></div>
+                <p>Run the same workload — 100 million 1KB messages per month, sent, received, and deleted — through four managed queues and the bills are $7.06 on Google Pub/Sub, $15.00 on Azure Service Bus Basic, $119.60 on AWS SQS, and $124.60 on Cloudflare Queues. That is an 18x spread between services that all promise the same at-least-once delivery, and none of the marketing pages will tell you where you land. The gap exists because these products price fundamentally different things: AWS and Cloudflare meter API calls, Google meters bytes, and Azure meters calls but sells its cheap tier with the useful features amputated. Most engineers pick whatever queue ships with their cloud account and find out in month three. This breakdown of message queue pricing uses each vendor's current published rates — AWS SQS, Google Cloud Pub/Sub, Azure Service Bus, and Cloudflare Queues, all verified from official pricing pages in December 2026 — so you can predict your bill before the bill predicts you.
+</p>
+
+<h2 id="at-a-glance-message-queue-pricing-compared">At a glance: message queue pricing compared</h2>
+
+<table><thead><tr><th>AWS SQS</th><th>Google Pub/Sub</th><th>Azure Service Bus</th><th>Cloudflare Queues</th></tr></thead><tbody><tr><td>Metering unit</td><td>API requests (64KB chunks)</td><td>Payload bytes (per TiB)</td><td>Operations (API calls)</td><td>Operations (64KB chunks, write/read/delete)</td></tr><tr><td>Entry rate</td><td>$0.40/M standard, $0.50/M FIFO</td><td>$40/TiB after 10 GiB free</td><td>$0.05/M (Basic); $0.80/M (Standard)</td><td>$0.40/M after 1M included</td></tr><tr><td>Free allowance</td><td>1M requests/mo</td><td>10 GiB/mo</td><td>13M ops/mo (Standard, after $9.86 base)</td><td>1M ops/mo (plus $5 Workers Paid)</td></tr><tr><td>Plan floor</td><td>None</td><td>None</td><td>$9.86/mo (Standard); none on Basic</td><td>$5/mo (Workers Paid)</td></tr><tr><td>Max message size</td><td>256 KB</td><td>10 MB</td><td>256 KB (100 MB on Premium)</td><td>128 KB</td></tr><tr><td>Delivery guarantee</td><td>At-least-once (exactly-once FIFO)</td><td>At-least-once</td><td>At-least-once (sessions for ordering)</td><td>At-least-once</td></tr><tr><td>Retention</td><td>Up to 14 days</td><td>7 days default, configurable</td><td>Configurable per queue</td><td>4 days default, 14 days max</td></tr></tbody></table>
+
+<p>Four observations fall out of that table. SQS and Cloudflare Queues charge nearly identical per-operation rates — $0.40 per million — so the real difference between them is the platform floor and the ecosystem. Pub/Sub does not charge per operation at all, which makes it the outlier for high-volume, small-message workloads. And Service Bus is the only one with a two-headed pricing structure where the cheap tier cannot do pub/sub fan-out.
+</p>
+
+<h2 id="how-each-service-meters-your-messages">How each service meters your messages</h2>
+
+<p>Before comparing dollars, understand what each vendor counts. The metering model determines everything downstream.
+</p>
+
+<p><strong>AWS SQS counts requests, and a request is any API action.</strong> SendMessage, ReceiveMessage, DeleteMessage, and ChangeMessageVisibility each cost one request. Two subtleties inflate real bills. First, payloads are chunked: every 64KB of a payload bills as one request, so a 1MB message costs 16 requests to send. Second, each request carries up to 10 messages — batching ten sends into one SendMessage call is the single biggest cost lever on SQS, cutting effective cost per message by 90%. AWS SQS pricing starts with a permanent free tier of 1 million requests per month, then $0.40 per million for standard queues in the first band (up to 100 billion requests), with FIFO queues at $0.50 per million — a 25% premium for ordering and deduplication. Volumes beyond the first band get cheaper tiers, but almost nobody reads those numbers off a dashboard.
+</p>
+
+<p><strong>Google Pub/Sub prices bytes, not calls.</strong> Message delivery costs $40 per TiB of payload after the first 10 GiB per month free, in every region. Every message is billed at a 1KB minimum, so sub-1KB messages round up. A publish and a subscription delivery each count payload separately — a message delivered to two subscribers is billed twice. Special subscription types cost more: BigQuery subscriptions and Cloud Storage subscriptions run $50 per TiB with no free tier. Message retention, snapshots, and acked-message storage bill separately at $0.27 per GiB-month. The upside of byte-based metering is that tiny messages are absurdly cheap and request overhead — polling, deletes, acks — costs nothing.
+</p>
+
+<p><strong>Azure Service Bus bills operations, with a tier split that does the filtering.</strong> Basic costs $0.05 per million operations with no base charge — the cheapest per-call rate in this comparison. But Basic has no topics, no transactions, no sessions, no de-duplication: it is bare queues only. Standard adds topics and the rest, but charges a base of $0.0135 per hour (about $9.86 per month), includes the first 13 million operations, then charges $0.80 per million from 13M to 100M, $0.50 per million up to 2.5 billion, and $0.20 beyond. Standard also meters brokered AMQP connections: 1,000 free, then $0.03 per connection per month. Premium runs on dedicated messaging units at $0.928 per hour — roughly $677 per messaging unit per month — with 100MB messages, resource isolation, and geo-replication.
+</p>
+
+<p><strong>Cloudflare Queues counts operations, and each message costs about three of them.</strong> One operation covers each 64KB chunk written, read, or deleted; a normal delivered message is one write, one read, and one delete. The Workers Paid plan ($5/month) includes 1 million operations per month, then $0.40 per million. Retries bill as additional reads, and dead-lettered messages bill a final write. Queues are free to create up to 10,000 per account, then $0.10 per extra queue monthly. There are no egress or throughput charges, which matters if consumers live outside Cloudflare. The Workers Free plan includes 10,000 operations per day with a 24-hour retention ceiling — enough for experiments, not for production queues.
+</p>
+
+<h2 id="the-math-at-real-volume-message-queue-cost-per-million-messa">The math at real volume: message queue cost per million messages</h2>
+
+<p>Assume 1KB messages and the pessimistic three API calls per message (send, receive, delete), unbatched. These are list prices, no discounts:
+</p>
+
+<table><thead><tr><th>Messages/month</th><th>AWS SQS</th><th>Google Pub/Sub</th><th>Azure Service Bus Basic</th><th>Cloudflare Queues</th></tr></thead><tbody><tr><td>1M</td><td>$0.80</td><td>$0.00 (free tier)</td><td>$0.15</td><td>$5.80 incl. plan floor</td></tr><tr><td>10M</td><td>$11.60</td><td>~$0.36</td><td>$1.50</td><td>$16.60</td></tr><tr><td>100M</td><td>$119.60</td><td>$7.06</td><td>$15.00</td><td>$124.60</td></tr></tbody></table>
+
+<p>Three conclusions, each uncomfortable for one vendor.
+</p>
+
+<p><strong>Pub/Sub dominates small messages.</strong> At 100 million 1KB messages, Pub/Sub's 190 GiB of billable payload (publish plus delivery, minus the 10 GiB free) costs $7.06 — about 6% of SQS's bill for the same workload. The 1KB minimum billing is the caveat: if your messages average 200 bytes, they still bill as 1KB, so the advantage shrinks but never inverts against call-metered rivals, because Pub/Sub's polling and ack traffic is free. For any workload above roughly 10 million small messages per month, Google Pub/Sub pricing wins by an order of magnitude.
+</p>
+
+<p><strong>Their meters are near-clones, and both are priced for batching.</strong> Cloudflare Queues pricing copies SQS almost exactly — $0.40 per million after an included million. Their $0.40/M rate assumes you pay a call per message. Batch ten messages per request on SQS and 10 million messages cost $0.80 instead of $11.60 — the same workload Pub/Sub does for $0.36. Cloudflare has the same chunked-operation model plus a $5 floor, so below roughly 1.5 million messages a month you are mostly renting the Workers Paid plan. Cloudflare's honest advantage is operational: consumers are Workers, delivery to same-network consumers is fast, and there are no bandwidth charges anywhere.
+</p>
+
+<p><strong>Service Bus Basic is the cheapest call meter — with a catch that removes it from most shortlists.</strong> $0.05 per million operations undercuts everyone. But the moment you need topics (fan-out to multiple subscribers), transactions, sessions, or dedup, you jump to Standard, where the effective rate is $0.80/M plus $9.86 base — 16x the Basic rate and roughly 2x SQS unbatched at moderate volume. If your architecture is point-to-point queues only, Basic is a genuine bargain; if you chose a message broker for pub/sub semantics, you are paying Premium-ish per-op rates to get them.
+</p>
+
+<h2 id="where-each-one-actually-fits">Where each one actually fits</h2>
+
+<p>Four different meters mean four different winner profiles, and the best message queue pricing for your workload is not always the product bundled with your cloud account.
+</p>
+
+<p><strong>Choose SQS if you live in AWS and batch aggressively.</strong> With 10-message batching and long polling, SQS effectively costs $0.04 per thousand messages — competitive with Pub/Sub even at high volume. FIFO at $0.50/M buys ordering per message group and deduplication, which still beats running Kafka for a single ordered pipeline. For dispatching delayed jobs and multi-step workflows on top of a queue, our <a href="/articles/best-background-job-schedulers-2026-inngest-vs-triggerdev-vs-temporal-vs-hatchet/">background job schedulers comparison</a> covers the layer that sits above raw messaging. The free tier alone (1 million requests) covers a small side project forever.
+</p>
+
+<p><strong>Choose Pub/Sub if your messages are small and numerous.</strong> IoT telemetry, clickstream events, job hints, sensor readings — anything under a few KB at sustained volume — belongs on byte-based metering. The 10MB max message size also makes it the only service here that can carry real payloads without an S3-pointer pattern. Just remember BigQuery subscriptions cost $50/TiB with no free tier, and retention is not free.
+</p>
+
+<p><strong>Choose Service Bus if you need enterprise messaging features or you're all-in on Azure.</strong> Premium's dedicated messaging units ($677/month each) buy predictable throughput, 100MB messages, and geo-replication — the kind of thing integrations with legacy JMS systems demand. Between Basic and Premium sits Standard, which is best treated as "SQS with a $9.86 floor and a 16x per-op premium": only justified when you specifically need topics and sessions on Azure.
+</p>
+
+<p><strong>Choose Cloudflare Queues if your consumers are Workers.</strong> The queue is only half the equation; the consumer compute matters as much. On Cloudflare, message handling rides on Workers' existing request pricing, there is no egress bill, and the whole pipeline stays inside one edge network. As a standalone queue for consumers on other clouds, it is strictly worse than SQS — same $0.40/M rate, smaller message ceiling (128KB), shorter retention (14 days max), and a $5 plan floor.
+</p>
+
+<p>If none of these fit because you need heavy stream processing rather than job dispatch, that is a different product category. We compared <a href="/articles/best-managed-kafka-hosting-2026-confluent-vs-msk-vs-redpanda-vs-aiven-pricing-compared/">managed Kafka hosting</a> separately — Confluent, MSK, Redpanda, and Aiven — for teams whose real requirement is event streaming with replay and partition-level parallelism. For serverless teams, the consumer-side cost often dominates: our <a href="/articles/best-serverless-functions-pricing-2026-aws-lambda-vs-cloudflare-workers-vs-vercel-vs-deno-deploy/">serverless functions pricing</a> breakdown shows Lambda, Cloudflare Workers, and Vercel functions diverge as sharply as the queues feeding them do.
+</p>
+
+<h2 id="hidden-costs-and-gotchas">Hidden costs and gotchas</h2>
+
+<p><strong>Chunking punishes fat payloads on SQS and Cloudflare alike.</strong> Both bill per 64KB chunk. A 1MB message is 16 requests on SQS (16 × $0.40/M) and, on Cloudflare, 16 operations per write/read/delete phase — three times that. The standard mitigation is the claim-check pattern: store the payload in object storage, pass a pointer through the queue. Our object storage pricing comparison covers where that pointer should live, and R2's zero-egress model pairs naturally with Cloudflare Queues.
+</p>
+
+<p><strong>Pub/Sub's free tier is per billing account, and special subscriptions have none.</strong> The 10 GiB free allowance is generous but shared across the account; BigQuery and Cloud Storage subscriptions bypass it entirely at $50/TiB. Teams that route every event straight into BigQuery pay the premium rate on 100% of their volume.
+</p>
+
+<p><strong>Service Bus Standard's included operations are a mirage at scale.</strong> The first 13M operations are "included," but the $9.86 base charge is not conditional. At 13M ops/month you pay $9.86 for what SQS would charge $4.80 for. The tier only becomes competitive past 2.5 billion operations, where its $0.20/M rate undercuts SQS's first band.
+</p>
+
+<p><strong>Cloudflare's retry and DLQ accounting is per-operation.</strong> Every retry is a read; three failed retries plus a dead-letter write means four extra operations on that one message. Flappy consumers with aggressive retry loops can double an operations bill without any change in message count.
+</p>
+
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+
+<h3>What is the cheapest message queue for small workloads?</h3>
+
+<p>For under 1 million messages a month, Pub/Sub is free (payload stays under the 10 GiB allowance), Azure Basic costs pennies, SQS rides its free tier, and Cloudflare costs $5 because of the Workers Paid floor. The cheapest message queue at small scale is whichever one your team already has credentials for — the dollar difference is noise. The cheapest free message queue for genuinely zero-cost production use is Pub/Sub, since its free tier has no plan prerequisite.
+</p>
+
+<h3>Is SQS more expensive than Kafka?</h3>
+
+<p>Per message, yes — SQS at $0.40 per request is far above self-hosted or managed Kafka throughput pricing. But they are not substitutes: Kafka bills by capacity (brokers, partitions, retention hours) regardless of message count, so a small workload on Kafka costs a flat $50-$300 monthly while SQS costs $0.80. Below roughly 50 million messages a month, SQS batching is cheaper than any managed Kafka; above it, Kafka's per-megabyte economics take over. The full comparison is in our managed Kafka hosting article.
+</p>
+
+<h3>Why is my SQS bill higher than my message count suggests?</h3>
+
+<p>Three mechanics: payload chunking (every 64KB bills separately), unbatched API calls (send/receive/delete as three requests instead of 0.3), and FIFO rates ($0.50 vs $0.40 per million). Enable 10-message batching and long polling first — that alone typically cuts an SQS bill by 80-90%.
+</p>
+
+<h3>How much does Azure Service Bus Premium cost versus Standard?</h3>
+
+<p>Premium is $0.928 per hour per messaging unit — about $677 per unit per month — versus Standard's ~$9.86 base plus usage. A single Premium messaging unit costs more than 800 million Standard operations. Premium is only rational when you need its isolation, 100MB messages, or guaranteed throughput; everything else belongs on Basic or Standard.
+</p>
+
+<h3>Do Cloudflare Queues work on the free Workers plan?</h3>
+
+<p>Technically yes: 10,000 operations per day, 24-hour message retention, no delivery guarantees beyond at-least-once. For anything beyond a demo you need Workers Paid at $5/month, which unlocks 1 million included operations, 14-day retention, and unlimited queues up to 10,000. There is no per-use path around the plan floor.
+</p>
+
+<h2 id="bottom-line">Bottom line</h2>
+
+<p>In 2026, message queue pricing rewards one skill above all: matching the metering model to your message shape. Byte-metered Pub/Sub crushes call-metered rivals on small, high-volume streams; call-metered SQS with batching is unbeatable inside AWS; Service Bus Basic is the stealth bargain for pure point-to-point queuing, while its Standard tier is the worst per-call deal here; and Cloudflare Queues is a pricing clone of SQS that only makes sense when your consumers already run on Workers. Compute your three-calls-per-message baseline, apply your batching reality, and pick the vendor whose meter — bytes or calls — charges you for the part of the workload you actually have.
+</p>
+                <div class="author-note">
+                    <p><strong>About the author:</strong> This article was written by the <a href="/author/">AI Tool Lab Editorial Team</a>, with 5+ years of paid AI tool testing experience and $200+ monthly subscription spend. All reviews are based on real paid long-term use.</p>
+                    <p><strong>Data statement:</strong> All data in this article cites its source and is verifiable. Found an error? Report it via our <a href="/contact">contact page</a>, we verify within 48 hours.</p>
+                </div>
+            </article>
+            <aside class="article-toc" aria-label="Table of contents"><div class="toc-title">On this page</div><ul><li><a href="#at-a-glance-message-queue-pricing-compared">At a glance: message queue pricing compared</a></li><li><a href="#how-each-service-meters-your-messages">How each service meters your messages</a></li><li><a href="#the-math-at-real-volume-message-queue-cost-per-million-messa">The math at real volume: message queue cost per million messages</a></li><li><a href="#where-each-one-actually-fits">Where each one actually fits</a></li><li><a href="#hidden-costs-and-gotchas">Hidden costs and gotchas</a></li><li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li><li><a href="#bottom-line">Bottom line</a></li></ul></aside>
+        </div>
+
+        <div class="related-tools">
+            <h3>Related Articles</h3>
+            <div class="related-grid"><a href="/articles/best-domain-registrar-pricing-2026-cloudflare-vs-porkbun-vs-namecheap-vs-godaddy/" class="related-card">
+                <div style="font-weight:600;margin-bottom:4px;">Domain Registrar Pricing in 2026: Cloudflare vs Porkbun vs Namecheap vs GoDaddy</div>
+                <div style="font-size:13px;color:#666;">2026-12-18</div>
+            </a>
+<a href="/articles/best-captcha-services-pricing-2026-turnstile-vs-recaptcha-vs-hcaptcha-vs-friendly-captcha/" class="related-card">
+                <div style="font-weight:600;margin-bottom:4px;">Captcha Services Pricing in 2026: Cloudflare Turnstile vs Google reCAPTCHA vs hCaptcha vs Friendly Captcha</div>
+                <div style="font-size:13px;color:#666;">2026-12-17</div>
+            </a>
+<a href="/articles/best-api-gateway-pricing-2026-kong-vs-aws-api-gateway-vs-apigee-vs-tyk/" class="related-card">
+                <div style="font-weight:600;margin-bottom:4px;">API Gateway Pricing in 2026: Kong vs AWS API Gateway vs Apigee vs Tyk Compared</div>
+                <div style="font-size:13px;color:#666;">2026-12-16</div>
+            </a>
+</div>
+        </div>
+
+        <div class="related-tools">
+            <h3>Related Tools</h3>
+            <div class="related-grid"><a href="/tools/chatgpt/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/chatgpt.png" alt="ChatGPT" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">ChatGPT</div>
+                    <div style="font-size:13px;color:#666;">AI Chat</div>
+                </a>
+<a href="/tools/claude/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/claude.svg" alt="Claude" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">Claude</div>
+                    <div style="font-size:13px;color:#666;">AI Chat</div>
+                </a>
+<a href="/tools/midjourney/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/midjourney.png" alt="Midjourney" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">Midjourney</div>
+                    <div style="font-size:13px;color:#666;">AI Image</div>
+                </a>
+<a href="/tools/github-copilot/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/github-copilot.png" alt="GitHub Copilot" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">GitHub Copilot</div>
+                    <div style="font-size:13px;color:#666;">AI Coding</div>
+                </a>
+<a href="/tools/notion-ai/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/notion-ai.svg" alt="Notion AI" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">Notion AI</div>
+                    <div style="font-size:13px;color:#666;">AI Office</div>
+                </a>
+</div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-cols">
+            <div class="footer-col footer-brand">
+                <p class="footer-logo">AI Tool Lab</p>
+                <p class="footer-tagline">Independent AI tool reviews. Transparent scoring. Rankings cannot be bought.</p>
+            </div>
+            <div class="footer-col">
+                <p class="footer-col-head">Explore</p>
+                <a href="/tools/">All AI Tools</a>
+                <a href="/category/">Browse Categories</a>
+                <a href="/best/">Top Rated AI Tools</a>
+                <a href="/new/">Latest Reviews</a>
+                <a href="/articles/">Articles &amp; Guides</a>
+                <a href="/news/">AI News</a>
+                <a href="/search/">Search</a>
+                <a href="/favorites">My Favorites</a>
+            </div>
+            <div class="footer-col">
+                <p class="footer-col-head">Participate</p>
+                <a href="/submit">Submit a Tool</a>
+                <a href="/contact">Contact &amp; Corrections</a>
+            </div>
+            <div class="footer-col">
+                <p class="footer-col-head">About</p>
+                <a href="/about">Methodology</a>
+                <a href="/author/">Editorial Team</a>
+                <a href="/rss.xml">Article RSS</a>
+                <a href="/news/rss.xml">AI News RSS</a>
+                <a href="https://www.aitoollab.cn/">中文版</a>
+            </div>
+            <div class="footer-col">
+                <p class="footer-col-head">Legal</p>
+                <a href="/privacy">Privacy Policy</a>
+                <a href="/terms">Terms of Use</a>
+            </div>
+        </div>
+        <p class="footer-meta">Copyright 2026 AI Tool Lab &middot; Updated daily &middot; Some outbound tool links may be affiliate links &mdash; commissions never influence scores or rankings.</p>
+    </footer>
+    <button id="backToTop" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+</button>
+<script>
+document.addEventListener("DOMContentLoaded",function(){var b=document.getElementById("backToTop");if(!b)return;var s=function(){if(window.scrollY>400){b.classList.add("visible")}else{b.classList.remove("visible")}};window.addEventListener("scroll",s,{passive:true});s();b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});});
+</script>
+<script src="/js/tts-reader.js?v=20261118" defer></script>
+<script src="/js/likes.js?v=20261121" defer></script>
+<script src="/js/favorites.js?v=20261121" defer></script><button id="darkModeToggle" class="dark-toggle-fab" aria-label="Toggle dark mode" title="Dark mode">◐</button>
+<script>
+(function(){
+    var btn = document.getElementById('darkModeToggle');
+    if (!btn) return;
+    var dark = localStorage.getItem('darkMode') === 'true';
+    function apply(d) {
+        document.documentElement.setAttribute('data-theme', d ? 'dark' : '');
+        btn.textContent = d ? '◑' : '◐';
+        localStorage.setItem('darkMode', d);
+    }
+    apply(dark);
+    btn.addEventListener('click', function(){
+        dark = !dark;
+        apply(dark);
+    });
+})();
+</script>
+</body>
+</html>

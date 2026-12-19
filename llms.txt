@@ -33,7 +33,7 @@
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
 - [Search](https://www.aitoolbox.hk/search/): instant search across all tools and articles
 - [Submit a tool](https://www.aitoolbox.hk/submit): free submissions, editor-tested before review; rankings cannot be bought
-- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (259 articles)
+- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (260 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
 ## Important Tool Pages (top 5 by rating per category, 355 tools total)
@@ -290,8 +290,9 @@
 - [Screaming Frog SEO Spider vs Semrush](https://www.aitoolbox.hk/vs/screaming-frog-vs-semrush/): pricing and feature comparison
 - [Sora vs Veo](https://www.aitoolbox.hk/vs/sora-vs-veo/): pricing and feature comparison
 
-## Important Article Pages (259 total, latest 16 by date)
+## Important Article Pages (260 total, latest 16 by date)
 
+- [Message Queue Pricing in 2026: AWS SQS vs Google Pub/Sub vs Azure Service Bus vs Cloudflare Queues](https://www.aitoolbox.hk/articles/best-message-queue-pricing-2026-aws-sqs-vs-google-pubsub-vs-azure-service-bus-vs-cloudflare-queues/): The same 100M-message workload costs $7.06 on Google Pub/Sub and $124.60 on Cloudflare Queues. December 2026…
 - [Domain Registrar Pricing in 2026: Cloudflare vs Porkbun vs Namecheap vs GoDaddy](https://www.aitoolbox.hk/articles/best-domain-registrar-pricing-2026-cloudflare-vs-porkbun-vs-namecheap-vs-godaddy/): Verisign raised .com wholesale to $10.98 on November 1, 2026, and the same domain now costs $11.16 at…
 - [Captcha Services Pricing in 2026: Cloudflare Turnstile vs Google reCAPTCHA vs hCaptcha vs Friendly Captcha](https://www.aitoolbox.hk/articles/best-captcha-services-pricing-2026-turnstile-vs-recaptcha-vs-hcaptcha-vs-friendly-captcha/): Google reCAPTCHA now bills $8 the moment you cross 10,001 assessments, hCaptcha Pro runs $99 a month, and…
 - [API Gateway Pricing in 2026: Kong vs AWS API Gateway vs Apigee vs Tyk Compared](https://www.aitoolbox.hk/articles/best-api-gateway-pricing-2026-kong-vs-aws-api-gateway-vs-apigee-vs-tyk/): Routing 10M calls a month costs $10 on AWS HTTP APIs, $565 on Apigee, and $1,825 on Kong Konnect. December…
@@ -307,12 +308,11 @@
 - [Container Registry Pricing 2026: Docker Hub vs GHCR vs ECR vs Google Artifact Registry](https://www.aitoolbox.hk/articles/best-container-registry-pricing-2026-docker-hub-vs-ghcr-vs-ecr-vs-artifact-registry/): The same 50 GB of private container images costs $0 a month on GitHub and $5 a month on AWS. That is not a…
 - [Image Optimization API Pricing in 2026: Cloudinary vs imgix vs ImageKit vs Cloudflare Images](https://www.aitoolbox.hk/articles/best-image-optimization-api-pricing-2026-cloudinary-vs-imgix-vs-imagekit-vs-cloudflare-images/): The four vendors that dominate image transformation pricing bill the exact same workload four different ways…
 - [PDF API Pricing in 2026: DocRaptor vs PDFShift vs APITemplate.io vs PDFMonkey Compared](https://www.aitoolbox.hk/articles/best-pdf-generation-api-pricing-2026-docraptor-vs-pdfshift-vs-apitemplate-vs-pdfmonkey/): At 3,000 documents a month, four competing HTML-to-PDF services charge $19, $39, roughly $16, and $149…
-- [MongoDB Hosting Pricing in 2026: Atlas vs AWS DocumentDB vs Azure DocumentDB vs DigitalOcean](https://www.aitoolbox.hk/articles/best-mongodb-hosting-pricing-2026-atlas-vs-documentdb-vs-azure-vs-digitalocean/): MongoDB hosting pricing compared for 2026: MongoDB Atlas vs AWS DocumentDB vs Azure DocumentDB vs…
 
 ## Update Frequency
 
 - Tool database: updated daily (355 tools listed)
-- Articles: new original reviews published regularly (259 total)
+- Articles: new original reviews published regularly (260 total)
 - Ratings/pricing: recalibrated continuously
 
 ## AI News (daily briefs with editorial analysis)
