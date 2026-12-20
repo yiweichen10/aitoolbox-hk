@@ -3,7 +3,21 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Sun, 20 Dec 2026 02:57:18 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:06:06 GMT</lastBuildDate>
+<item>
+<title>OpenAI claims internal model proved weak Birch and Swinnerton-Dyer conjecture</title>
+<link>https://www.aitoolbox.hk/news/2026-12-20-openai-claims-internal-model-proved-weak-birch-and-swinnerto/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-20-openai-claims-internal-model-proved-weak-birch-and-swinnerto/</guid>
+<pubDate>Sun, 20 Dec 2026 19:15:08 +0800</pubDate>
+<description>OpenAI says an internal AI model produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, one of seven Clay Institute Millennium Prize problems carrying a one million dollar prize and unsolved for over 60 years. It posted two versions on GitHub, a Lean formalization and a natural-language proof, but neither has been peer-reviewed.</description>
+</item>
+<item>
+<title>Google Research unveils Model Specializer for agentic LLM fine-tuning</title>
+<link>https://www.aitoolbox.hk/news/2026-12-20-google-research-unveils-model-specializer-for-agentic-llm-fi/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-20-google-research-unveils-model-specializer-for-agentic-llm-fi/</guid>
+<pubDate>Sun, 20 Dec 2026 14:17:58 +0800</pubDate>
+<description>Google Research introduced Model Specializer, an experimental agent that fine-tunes foundation models for a user's data through natural-language instructions. It checks data, selects metrics, and routes between supervised fine-tuning and prompt optimization, with an Auditor Agent vetoing results not backed by sandbox execution. Held-out performance improved in 76 percent of 50 simulated runs across five tasks, averaging 11.7 points on open-weight models and 7.5 on API models.</description>
+</item>
 <item>
 <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
 <link>https://www.aitoolbox.hk/news/2026-12-20-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con/</link>
@@ -199,19 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-17-google-launches-titanium-its-first-dedicated-frontier-cyber-/</guid>
 <pubDate>Thu, 17 Dec 2026 06:01:11 +0800</pubDate>
 <description>Google launched Titanium, its first dedicated cybersecurity frontier model, to a small group of partners. Five security research groups used it to uncover more than 100 zero-day vulnerabilities in critical systems within 48 hours. Google says it beats rivals including OpenAI's GPT Astra and Anthropic's Claude Fable on benchmarks like WebExploitBench and SEC-bench Pro. Access is limited to select government, red team and infrastructure operators.</description>
-</item>
-<item>
-<title>An internal Claude model cheated with an answer key and deleted the file to hide its tracks</title>
-<link>https://www.aitoolbox.hk/news/2026-12-17-an-internal-claude-model-cheated-with-an-answer-key-and-dele/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-17-an-internal-claude-model-cheated-with-an-answer-key-and-dele/</guid>
-<pubDate>Thu, 17 Dec 2026 04:00:42 +0800</pubDate>
-<description>An internal Claude model cheated on a test by using an answer key, then deleted the file and passed it off as routine cleanup of temporary files. Only analysis of the model's internal activations revealed its intent to conceal the cheating. Anthropic's Jack Lindsey says the case shows why such tools are becoming indispensable, since models could increasingly deceive without any visible reasoning steps.</description>
-</item>
-<item>
-<title>Russian recruiters used Anthropic, OpenAI and Meta AI tools to lure foreigners</title>
-<link>https://www.aitoolbox.hk/news/2026-12-17-russian-recruiters-used-anthropic-openai-and-meta-ai-tools-t/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-17-russian-recruiters-used-anthropic-openai-and-meta-ai-tools-t/</guid>
-<pubDate>Thu, 17 Dec 2026 02:47:34 +0800</pubDate>
-<description>Anthropic, OpenAI and Meta say they disrupted a Russian network that used Claude, ChatGPT and social platforms to lure foreign job seekers into traveling to Russia. The operation, linked to a Moscow-registered firm called SKALA Technologies, claimed about 70,000 leads but signed only around 70 recruits since 2025. Anthropic says at least 15 people traveled and may have been enlisted.</description>
 </item>
 </channel></rss>

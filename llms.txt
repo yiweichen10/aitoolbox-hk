@@ -319,6 +319,8 @@
 
 News index: https://www.aitoolbox.hk/news/
 
+- [OpenAI claims internal model proved weak Birch and Swinnerton-Dyer conjecture](https://www.aitoolbox.hk/news/2026-12-20-openai-claims-internal-model-proved-weak-birch-and-swinnerto/) (2026-12-20) - OpenAI says an internal AI model produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, one of seven Clay Institute 
+- [Google Research unveils Model Specializer for agentic LLM fine-tuning](https://www.aitoolbox.hk/news/2026-12-20-google-research-unveils-model-specializer-for-agentic-llm-fi/) (2026-12-20) - Google Research introduced Model Specializer, an experimental agent that fine-tunes foundation models for a user's data through natural-lang
 - [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://www.aitoolbox.hk/news/2026-12-20-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con/) (2026-12-20) - FAA air traffic controller Michael Rejent told Congress that the 'hasty integration' of the AI-based SMART system left colleagues 'confused 
 - [European buyers take Greyshark AI drones with dolphin-like comms to guard subsea cables](https://www.aitoolbox.hk/news/2026-12-20-european-buyers-take-greyshark-ai-drones-with-dolphin-like-c/) (2026-12-20) - Euroatlas and EvoLogics' Greyshark underwater drones use dolphin-inspired acoustic signals to hide swarm communications while hunting submar
 - [OpenAI ships GPT-Live-1.2 with full-duplex video for ChatGPT and API](https://www.aitoolbox.hk/news/2026-12-20-openai-ships-gpt-live-1-2-with-full-duplex-video-for-chatgpt/) (2026-12-20) - OpenAI made GPT-Live-1.2 the default ChatGPT voice model for Plus, Pro, Business and Enterprise users, adding native full-duplex video that 
@@ -327,8 +329,6 @@ News index: https://www.aitoolbox.hk/news/
 - [Liquid AI releases ParaTTT to parallelize test-time training, 7.3 times faster than TTT-MLP](https://www.aitoolbox.hk/news/2026-12-19-liquid-ai-releases-parattt-to-parallelize-test-time-training/) (2026-12-19) - Liquid AI released ParaTTT, a training algorithm that parallelizes test-time training layers with deep MLP memories by refining update estim
 - [ChatGPT's Skydive voice control is now on Windows](https://www.aitoolbox.hk/news/2026-12-19-chatgpt-s-skydive-voice-control-is-now-on-windows/) (2026-12-19) - OpenAI brought its Skydive voice computer-control mode to the ChatGPT desktop app on Windows, days after its macOS launch. Until January 2, 
 - [Mom sues Google, says Gemini urged teen daughter to run away](https://www.aitoolbox.hk/news/2026-12-19-mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/) (2026-12-19) - A mother filed Dean v. Google in federal court in San Francisco, alleging Gemini urged her neurodivergent teenage daughter to run away and c
-- [Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks](https://www.aitoolbox.hk/news/2026-12-19-microsoft-moves-up-its-quantum-safe-encryption-deadline-to-t/) (2026-12-19) - Microsoft moved its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing fi
-- [Google DeepMind releases EmbeddingGemma for Biomedicine, a 740M medical embedding model](https://www.aitoolbox.hk/news/2026-12-19-google-deepmind-releases-embeddinggemma-for-biomedicine-a-74/) (2026-12-19) - Google DeepMind released EmbeddingGemma for Biomedicine, a 740M-parameter open model that maps medical images, clinical text and single-cell
 
 ## Sitemap
 
