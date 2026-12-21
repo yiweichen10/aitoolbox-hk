@@ -1,0 +1,109 @@
+[news_daily_pipeline_en] 计划执行：fetch → gate  (date=2026-12-21)
+
+=== [fetch] $ python scripts/fetch_intl_news_en.py --date 2026-12-21 --slot am
+[news-en] OpenAI Blog (RSS): 抓到 1481 条
+[news-en][RETRY] Google DeepMind Blog (RSS) XML 解析失败（第 1 次）：not well-formed (invalid token): line 1, column 0
+[news-en] Google DeepMind Blog (RSS): 抓到 100 条
+[news-en] Hugging Face Blog (RSS): 抓到 100 条
+[news-en] MarkTechPost (RSS): 抓到 10 条
+[news-en] The Decoder (RSS): 抓到 10 条
+[news-en] TechCrunch AI (RSS): 抓到 20 条
+[news-en] The Verge AI (RSS): 抓到 10 条
+[news-en] Ars Technica AI (RSS): 抓到 20 条
+[news-en] MIT Tech Review AI (RSS): 抓到 10 条
+
+[news-en] 上游合计 46 条合格 / 1715 条被字段契约拒收
+[news-en] 拒收原因归类：published_at 超窗×1714 | summary 为空×250
+  ⛔ [OpenAI Blog (RSS)] 'How a small wealth firm puts ChatGPT, Codex, and d': published_at 超窗（3 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Qodo reviews code 1.5x as fast with 50% fewer toke': published_at 超窗（3 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Market beyond your means': published_at 超窗（3 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'From better models to faster inference with Etched': published_at 超窗（3 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Global post-election report': published_at 超窗（3 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'PerfectTed is making AI everyone’s advantage': published_at 超窗（4 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How Deutsche Telekom turns conversation into conne': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How Brex is testing Daybreak to speed up security ': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Dynamic Weird Machine Programming': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'The judgement bubble': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'AI use is accelerating. So is the gap between comp': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How Meesho lets AI clear low-risk pull requests': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'OpenAI and NORAD bring more holiday magic to “NORA': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Meet Skydive': published_at 超窗（6 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Preserving human understanding in the age of super': published_at 超窗（6 天前 > 3 天）
+  ... 另有 1700 条同类拒收未逐条列出（完整清单可用 --audit-fields 配合重定向查看）
+[news-en] 去重剔除 13 条（与历史库重复或批内重复）
+
+[news-en] 候选 8 条 → news_2026-12-21_en.json
+[news-en] NEXT: Agent 逐条英文提炼（title/summary/commentary），再跑流水线门禁与合并
+  - 20261221-001 [industry] ‘Dune’ director says ‘there’s no AI in the film’
+  - 20261221-002 [products] Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges l
+  - 20261221-003 [products] Nervous lenders are reportedly closing the door on five-year loans for
+  - 20261221-004 [research] Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydant
+  - 20261221-005 [products] OpenAI claims to have solved another prestigious Millennium Prize prob
+  - 20261221-006 [research] Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameter
+  - 20261221-007 [research] Anthropic wants to solve biology. It needs scientists’ help.
+  - 20261221-008 [models] How we built Intelligent UI in ChatGPT
+  → 本期 8 条（am 档）：news_2026-12-21_en.json
+
+=== [gate] $ python scripts/check_news_quality_en.py --today --date 2026-12-21 --slot am --fail
+[gate-en] 检查 news_2026-12-21_en.json (today)：8 条
+  [FAIL] 20261221-001 ‘Dune’ director says ‘there’s no AI in the film’
+      ✗ 缺 commentary(评注，当期必填)
+      ! 摘要过短(9 词，疑似无信息)
+  [FAIL] 20261221-002 Microsoft CEO Satya Nadella warns AI favors cyberattackers a
+      ✗ 摘要词数 83 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261221-003 Nervous lenders are reportedly closing the door on five-year
+      ✗ 摘要词数 87 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261221-004 Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents S
+      ✗ 摘要词数 76 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261221-005 OpenAI claims to have solved another prestigious Millennium 
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261221-006 Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261221-007 Anthropic wants to solve biology. It needs scientists’ help.
+      ✗ 缺 commentary(评注，当期必填)
+      ! 标题尾部标点「.」
+  [FAIL] 20261221-008 How we built Intelligent UI in ChatGPT
+      ✗ 缺 commentary(评注，当期必填)
+[gate-en] 汇总：8 条 | 硬伤 11 | 提示 2
+[gate-en] FAIL — 硬伤未清，禁止进入构建/部署。先分析根因，不要兜底或硬跑。
+
+❌ 英文站快讯日更链路中止于 [gate]：步骤 [gate] 失败 rc=1
+--- 输出尾部 ---
+[gate-en] 检查 news_2026-12-21_en.json (today)：8 条
+  [FAIL] 20261221-001 ‘Dune’ director says ‘there’s no AI in the film’
+      ✗ 缺 commentary(评注，当期必填)
+      ! 摘要过短(9 词，疑似无信息)
+  [FAIL] 20261221-002 Microsoft CEO Satya Nadella warns AI favors cyberattackers a
+      ✗ 摘要词数 83 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261221-003 Nervous lenders are reportedly closing the door on five-year
+      ✗ 摘要词数 87 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261221-004 Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents S
+      ✗ 摘要词数 76 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261221-005 OpenAI claims to have solved another prestigious Millennium 
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261221-006 Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261221-007 Anthropic wants to solve biology. It needs scientists’ help.
+      ✗ 缺 commentary(评注，当期必填)
+      ! 标题尾部标点「.」
+  [FAIL] 20261221-008 How we built Intelligent UI in ChatGPT
+      ✗ 缺 commentary(评注，当期必填)
+[gate-en] 汇总：8 条 | 硬伤 11 | 提示 2
+[gate-en] FAIL — 硬伤未清，禁止进入构建/部署。先分析根因，不要兜底或硬跑。
+
+
+── 先分析，别硬跑（沿用中文站 2026-09-14 用户拍板）────────────────────
+  1) 取证：读完原始输出，用 repr() 区分 None / '' / 键不存在，别用真值判断猜
+  2) 分侧定位：谁写坏的（生产侧）+ 谁放行的（门禁侧），两侧都查
+  3) 判断根因类型：上游数据？采集策略？契约没覆盖？边界没写？
+  4) 只修根因；存量坏数据由人读过正文后判定写回（逐文件 .bak + 写后读回校验）
+  5) 复现验证后再用 --from <step> 重跑对应段，不要从头盲跑、不要加兜底
+
+  体检命令：C:\Users\27040\.workbuddy\binaries\python\envs\default\Scripts\python.exe scripts/fetch_intl_news_en.py --audit-fields
+           C:\Users\27040\.workbuddy\binaries\python\envs\default\Scripts\python.exe scripts/check_news_quality_en.py --today
