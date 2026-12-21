@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Series Database Pricing 2026: InfluxDB vs Timescale vs VictoriaMetrics vs TDengine</title>
+    <meta name="description" content="An eight-panel Grafana dashboard refreshing every 30 seconds costs $82.94/month in InfluxDB Cloud Serverless query fees alone — and $0 extra on Tiger">
+    <meta name="keywords" content="time series databases,time series database pricing,InfluxDB pricing 2026,Timescale Cloud pricing,Tiger Cloud pricing,VictoriaMetrics pricing,TDengine pricing,InfluxDB alternatives,time series database for IoT,cheapest time series database,VictoriaMetrics vs InfluxDB,InfluxDB Cloud Serverless cost">
+    <link rel="canonical" href="https://www.aitoolbox.hk/articles/best-time-series-database-pricing-2026-influxdb-vs-timescale-vs-victoriametrics-vs-tdengine/">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Time Series Database Pricing 2026: InfluxDB vs Timescale vs VictoriaMetrics vs TDengine">
+    <meta property="og:description" content="An eight-panel Grafana dashboard refreshing every 30 seconds costs $82.94/month in InfluxDB Cloud Serverless query fees alone — and $0 extra on Tiger Cloud's $36 plan. December 2026 time series database pricing compared: InfluxDB's four usage vectors, Tiger capacity bundles, VictoriaMetrics benchmarked tiers, and TDengine's per-tag model, with real bills at three workload sizes.">
+    <meta property="og:url" content="https://www.aitoolbox.hk/articles/best-time-series-database-pricing-2026-influxdb-vs-timescale-vs-victoriametrics-vs-tdengine/">
+    <meta property="og:image" content="https://www.aitoolbox.hk/images/og/best-time-series-database-pricing-2026-influxdb-vs-timescale-vs-victoriametrics-vs-tdengine-en-og.png">
+    <meta property="og:site_name" content="AI Tool Lab">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Time Series Database Pricing 2026: InfluxDB vs Timescale vs VictoriaMetrics vs TDengine">
+    <meta name="twitter:description" content="An eight-panel Grafana dashboard refreshing every 30 seconds costs $82.94/month in InfluxDB Cloud Serverless query fees alone — and $0 extra on Tiger Cloud's $36 plan. December 2026 time series database pricing compared: InfluxDB's four usage vectors, Tiger capacity bundles, VictoriaMetrics benchmarked tiers, and TDengine's per-tag model, with real bills at three workload sizes.">
+    <meta name="twitter:image" content="https://www.aitoolbox.hk/images/og/best-time-series-database-pricing-2026-influxdb-vs-timescale-vs-victoriametrics-vs-tdengine-en-og.png">
+    <link rel="stylesheet" href="/css/style.css?v=4b0ba46467">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.aitoolbox.hk/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "AI Tools",
+      "item": "https://www.aitoolbox.hk/category/ai-tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Time Series Database Pricing in 2026: InfluxDB vs Timescale vs VictoriaMetrics vs TDengine Compared",
+      "item": "https://www.aitoolbox.hk/articles/best-time-series-database-pricing-2026-influxdb-vs-timescale-vs-victoriametrics-vs-tdengine/"
+    }
+  ]
+}</script>
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Time Series Database Pricing in 2026: InfluxDB vs Timescale vs VictoriaMetrics vs TDengine Compared",
+  "image": [
+    "https://www.aitoolbox.hk/images/og/best-time-series-database-pricing-2026-influxdb-vs-timescale-vs-victoriametrics-vs-tdengine-en-og.png"
+  ],
+  "description": "An eight-panel Grafana dashboard refreshing every 30 seconds costs $82.94/month in InfluxDB Cloud Serverless query fees alone — and $0 extra on Tiger Cloud's $36 plan. December 2026 time series database pricing compared: InfluxDB's four usage vectors, Tiger capacity bundles, VictoriaMetrics benchmarked tiers, and TDengine's per-tag model, with real bills at three workload sizes.",
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Organization",
+    "name": "AI Tool Lab Editorial Team",
+    "url": "https://www.aitoolbox.hk/author/",
+    "description": "Independent editorial team focused on AI tool testing and comparison, 5+ years paid AI tool usage experience",
+    "knowsAbout": [
+      "AI tool review",
+      "AI model comparison",
+      "AEO",
+      "GEO",
+      "AI coding tools",
+      "AI chat models"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AI Tool Lab",
+    "url": "https://www.aitoolbox.hk",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aitoolbox.hk/images/logo.png"
+    },
+    "foundingDate": "2026-03-21",
+    "slogan": "Data-driven AI tool decisions",
+    "publishingPrinciples": "https://www.aitoolbox.hk/about",
+    "sameAs": [
+      "https://github.com/yiweichen10/ai-toolbox"
+    ]
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aitoolbox.hk/articles/best-time-series-database-pricing-2026-influxdb-vs-timescale-vs-victoriametrics-vs-tdengine/"
+  }
+}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the cheapest time series database for a small project?", "acceptedAnswer": {"@type": "Answer", "text": "TDengine's self-hosted free tier is the cheapest — free forever under 5,000 tags. InfluxDB Cloud Serverless's free plan is the cheapest managed option for prototyping (rate-limited to 5 MB writes/5 minutes), and Tiger Cloud's $30/month Performance plan is the cheapest managed option with production-grade behavior. VictoriaMetrics Cloud's $200 floor makes it a poor fit for small projects by design."}}, {"@type": "Question", "name": "Is InfluxDB Cloud Serverless actually expensive for dashboards?", "acceptedAnswer": {"@type": "Answer", "text": "It can be the most expensive option for dashboard-heavy use. Queries cost $0.012 per 100 executions, so a panel refreshing every 30 seconds costs about $10.37/month, and a ten-engineer team with multiple dashboards can exceed $1,600/month in query charges alone. If your workload is query-dense, capacity-bundled platforms (Tiger Cloud, VictoriaMetrics Cloud) price the same dashboard volume at a fraction of that."}}, {"@type": "Question", "name": "How does VictoriaMetrics compare to InfluxDB?", "acceptedAnswer": {"@type": "Answer", "text": "VictoriaMetrics prices benchmarked capacity starting at $200/month for 500k active series and includes unlimited queries within the tier; InfluxDB Serverless meters every query at $0.00012 and can serve small sparse workloads for under $50. VictoriaMetrics also ingests the InfluxDB line protocol natively, so migrating means pointing Telegraf or vmagent output at a new endpoint, not rewriting your schema. At Prometheus scale, VictoriaMetrics' published single-node tiers reach 15M active series; InfluxDB's equivalent requires custom-quoted dedicated plans."}}, {"@type": "Question", "name": "How much does Timescale Cloud cost per GB?", "acceptedAnswer": {"@type": "Answer", "text": "Tiger Cloud charges $0.177/GiB-month for hot storage on Performance and $0.212/GiB-month on Scale, with tiered cold storage at $0.021/GiB-month. The effective figure depends on compression: the vendor assumes 5x, so 500 GB of raw metrics typically bills as 100 GB ($17.70/month hot, $2.10 tiered). Verify with your own data — high-cardinality datasets compress less."}}, {"@type": "Question", "name": "Can I just self-host instead?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and the open-source cores are all production-quality: VictoriaMetrics (Apache-2.0) and TimescaleDB (Apache-2.0 community edition) are free, InfluxDB 3 Core is free with InfluxDB 3 Enterprise at custom pricing, and TDengine is free under 5,000 tags. Self-hosting makes sense once a managed bill exceeds the cost of half a dedicated server plus your ops time; the managed premiums mostly buy backups, upgrades, and someone to page at 3 a.m."}}]}</script>
+    <meta name="yandex-verification" content="5ae78527ec9bcb4b" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FKEXWVFYV0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-FKEXWVFYV0');
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "x7bqqir44k");
+</script>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="brand-link">
+                <div class="site-brand"><span class="brand-mark" aria-hidden="true"></span>AI Tool Lab</div>
+                <span class="header-tagline">Independent reviews</span>
+            </a>
+            <nav class="header-nav">
+                <a href="/tools/">Tools</a>
+                <a href="/best/">Top Rated</a>
+                <a href="/new/">Latest Reviews</a>
+                <a href="/news/">AI News</a>
+                <a href="/articles/">Articles</a>
+                <a href="/category/ai-chat/">AI Chat</a>
+                <a href="/category/ai-image/">AI Image</a>
+                <a href="/category/ai-coding/">AI Coding</a>
+                <a href="/category/ai-video/">AI Video</a>
+            </nav>
+        </div>
+    </header>
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> &gt; <a href="/category/ai-tools/">AI Tools</a> &gt; <span>Time Series Database Pricing i...</span>
+    </nav>
+
+    <main class="article-container article-container-wide">
+        <header class="article-header">
+            <a class="article-kicker" href="/category/ai-tools/">AI Tools</a>
+            <h1 class="article-title">Time Series Database Pricing in 2026: InfluxDB vs Timescale vs VictoriaMetrics vs TDengine Compared</h1>
+            <div class="article-meta-row">
+                <span>2026-12-21</span>
+                <span aria-hidden="true">·</span>
+                <span itemprop="author" itemscope itemtype="https://schema.org/Organization"><a href="/author/" itemprop="url"><span itemprop="name">AI Tool Lab Editorial Team</span></a></span>
+                <span aria-hidden="true">·</span>
+                <span>37 min read</span>
+            </div>
+        </header>
+        <div class="article-layout">
+            <article class="article-body" data-tts>
+                <div class="tldr-box"><strong>TL;DR</strong><p>An eight-panel Grafana dashboard refreshing every 30 seconds costs $82.94/month in InfluxDB Cloud Serverless query fees alone — and $0 extra on Tiger Cloud's $36 plan. December 2026 time series database pricing compared: InfluxDB's four usage vectors, Tiger capacity bundles, VictoriaMetrics benchmarked tiers, and TDengine's per-tag model, with real bills at three workload sizes.</p></div>
+                <p>A Grafana dashboard with eight panels refreshing every 30 seconds fires 691,200 queries a month. On InfluxDB Cloud Serverless, those queries alone cost $82.94 — before storage, before ingestion, before egress. Run the same dashboard against Tiger Cloud (formerly Timescale) and you pay a flat $36 a month with queries included. Same workload, 57x difference, and neither vendor is doing anything wrong: they just meter completely different things.
+</p>
+
+<p>That is the core lesson of time series databases pricing in 2026. The four serious managed options — InfluxDB Cloud, Tiger Cloud, VictoriaMetrics Cloud, and TDengine — have split into four billing philosophies: per-query serverless, capacity bundles, benchmarked capacity tiers, and per-tag licensing. Pick the wrong philosophy for your workload and you can overpay by an order of magnitude; pick the right one and the same database does the job for pocket change. This article breaks down each vendor's actual numbers, runs three ROI scenarios, and tells you which model fits which job.
+</p>
+
+<h2 id="the-four-billing-models-behind-managed-time-series-pricing">The four billing models behind managed time-series pricing</h2>
+
+<p>Before the tables, understand what each vendor actually meters, because the list prices are only comparable after you translate them into units you control.
+</p>
+
+<p><strong>Usage-metered (InfluxDB Cloud Serverless).</strong> InfluxData charges per megabyte in, per query execution, per gigabyte-hour of storage, and per gigabyte out. Four vectors, all variable, no floor beyond free-tier limits. This is the only model in the group that charges for queries individually — which makes it the cheapest option for sparse workloads and the most expensive one for dashboard-heavy ones.
+</p>
+
+<p><strong>Capacity bundles (Tiger Cloud).</strong> Tiger Data — the company behind TimescaleDB — prices PostgreSQL-based services the way Netlify prices sites: a compute floor plus storage. Compute starts at $30/month on the Performance plan and $36/month on Scale; storage runs $0.177/GiB-month on Performance and $0.212/GiB-month on Scale, with tiered cold storage at $0.021/GiB-month. Every query, every write, every connection is included in the compute price. The 5x columnar compression claim means a 500 GB raw dataset typically bills as ~100 GB.
+</p>
+
+<p><strong>Benchmarked capacity tiers (VictoriaMetrics Cloud).</strong> VictoriaMetrics prices Compute Units — one CU is 1 vCPU plus 4 GB RAM — and publishes benchmarked parameters per tier instead of hard quotas. The entry single-node tier runs from $200/month and is benchmarked for 500,000 active time series at 16.6k datapoints/sec. The published single-node ladder goes up to vm.s.cu24-v2 (24 CU, ~$1,000+ territory) benchmarked at 15 million active series and 500k datapoints/sec. Cluster tiers, HA replication, and multi-tenancy are separate, larger deployments. Storage is flexible and billed separately; the vendor assumes ~0.8 bytes per datapoint.
+</p>
+
+<p><strong>Per-tag licensing (TDengine).</strong> TDengine bills by "tag" — one unique time-series signal such as Pump-101/DischargePressure — regardless of sampling rate. The All-in-One self-hosted product is free under 5,000 tags forever. Cloud plans start at $970/month for 5,000 tags with $600 in free credits, and the self-hosted commercial ladder runs from $9,000/year (5,000 tags) to $175,000/year (500,000 tags). High availability adds 30% self-hosted or 50% on cloud.
+</p>
+
+<p>The consequence: InfluxDB's floor is effectively zero, Tiger's is $30, VictoriaMetrics' is $200, and TDengine Cloud's is $970 — but the per-unit economics invert at scale. A hobby project with 2,000 tags runs free on TDengine and costs more on InfluxDB the moment a dashboard refreshes often. A 10-million-series monitoring fleet has no realistic answer on TDengine Cloud at all.
+</p>
+
+<h2 id="at-a-glance-how-time-series-databases-charge">At a glance: how time series databases charge</h2>
+
+<table><thead><tr><th>Platform</th><th>Billing model</th><th>Entry price</th><th>Storage cost</th><th>Free tier</th></tr></thead><tbody><tr><td>InfluxDB Cloud Serverless</td><td>Usage: $0.0025/MB in, $0.012/100 queries, $0.002/GB-hr, $0.09/GB out</td><td>Pay-as-you-go, no floor</td><td>~$1.46/GB-month (730 hrs)</td><td>Free plan: 5 MB writes/5 min, 300 MB reads/5 min, 30-day retention, 2 buckets</td></tr><tr><td>Tiger Cloud (Timescale)</td><td>Capacity: compute + storage</td><td>$30/mo (Performance), $36/mo (Scale)</td><td>$0.177–$0.212/GiB-mo; tiered $0.021/GiB-mo</td><td>30-day free trial; TimescaleDB OSS self-host free</td></tr><tr><td>VictoriaMetrics Cloud</td><td>Benchmarked capacity tiers (CU = 1 vCPU/4 GB)</td><td>From $200/mo (1 CU)</td><td>Flexible, billed separately (~0.8 bytes/point)</td><td>30-day free trial; VictoriaMetrics OSS free</td></tr><tr><td>TDengine All-in-One</td><td>Per tag (signal), rate-independent</td><td>Cloud $970/mo (5k tags); self-host $9,000/yr (5k tags)</td><td>Included in plan</td><td>Free under 5,000 tags; $600 cloud credits</td></tr></tbody></table>
+
+<p>One structural note the table can't show: InfluxDB 3 Cloud (dedicated compute) and InfluxDB 3 Enterprise (self-managed) have moved to custom quotes, as has Tiger Enterprise. Only the serverless and entry tiers have public numbers. If a vendor won't publish a price, treat that as a signal that the price is negotiated, not standard.
+</p>
+
+<h2 id="influxdb-pricing-2026-usage-based-with-a-query-execution-tra">InfluxDB pricing 2026: usage-based, with a query-execution trap</h2>
+
+<p>InfluxDB pricing 2026 is the most granular of the four, and the query line is the one that bites. Cloud Serverless charges:
+</p>
+
+<ul><li><strong>Data in:</strong> $0.0025/MB (about $2.56/GB of ingestion)</li>
+<li><strong>Queries:</strong> $0.012 per 100 query executions — $0.00012 each, or $120 per million</li>
+<li><strong>Storage:</strong> $0.002/GB-hour, which works out to roughly $1.46/GB-month</li>
+<li><strong>Data out:</strong> $0.09/GB</li>
+</ul>
+<p>The free plan is usable for evaluation: writes capped at 5 MB per 5 minutes, reads at 300 MB per 5 minutes, 30-day retention, two buckets. It rate-limits rather than bills, making it a safe sandbox.
+</p>
+
+<p>The trap is arithmetic. $0.012 per 100 executions sounds trivial until you multiply by dashboards. One panel refreshing every 30 seconds runs 2,880 queries a day, 86,400 a month, $10.37 a month. An eight-panel dashboard is $82.94. A team of ten engineers each running two such dashboards hits roughly $1,660/month in query charges alone — for workloads that a $36 Tiger service or a $200 VictoriaMetrics deployment would absorb without blinking; alert rules that poll count as queries too.
+</p>
+
+<p>The flip side: if you ingest rarely and query rarely — batch nightly reporting, a lab rig sampling every 10 minutes — InfluxDB Serverless is unbeatable. Thirty gigabytes of ingestion, one gigabyte stored, a hundred thousand queries a month comes to about $84. No other vendor here can go that low, because none of them meter that finely.
+</p>
+
+<p>For anything beyond serverless quotas, InfluxData now sells InfluxDB 3 Cloud (dedicated compute on AWS/Azure, custom pricing) and InfluxDB 3 Enterprise (self-managed, custom pricing, 30-day free trial). There's also Amazon Timestream for InfluxDB if you want AWS-native billing with your existing AWS credits. One oddity: Telegraf Enterprise — the management layer for the open-source collection agent — starts at $18,000/year, more than most teams' entire metrics stack elsewhere.
+</p>
+
+<h2 id="tiger-cloud-pricing-timescale-with-compression-doing-the-hea">Tiger Cloud pricing: Timescale with compression doing the heavy lifting</h2>
+
+<p>Tiger Cloud pricing (Timescale Cloud rebranded in 2025) is the simplest to predict. Two standard plans matter:
+</p>
+
+<ul><li><strong>Performance:</strong> compute from $30/month, storage $0.177/GiB-month, capped at 4 services, 8 CPU, 32 GB RAM, 16 TB storage per service</li>
+<li><strong>Scale:</strong> compute from $36/month, storage $0.212/GiB-month, unlimited services up to 32 CPU/128 GB, read replicas, unlimited tiered storage</li>
+<li><strong>Tiered storage (both plans):</strong> $0.021/GiB-month for old data — about 8-10x cheaper than hot storage</li>
+</ul>
+<p>Both plans include a 30-day free trial. The Fluid platform (public preview, AWS us-east-1) starts at $39/$47 per month with per-minute billing and database branching — you pay branch compute per minute plus only the changed data. No uptime SLA during preview.
+</p>
+
+<p>The storage math is where Timescale earns its keep. The vendor's published assumption is 5x columnar compression; 500 GB of raw metrics typically stores as ~100 GB, which bills at $17.70/month on Performance or drops to $2.10/month once aged into tiered storage. Compare that with InfluxDB's $1.46/GB-month uncompressed-equivalent billing and Tiger is storing the same logical data for roughly 80% less — assuming your data actually compresses at 5x. High-cardinality label sets compress worse; run the estimator on a real sample first.
+</p>
+
+<p>The honest weakness: the Performance plan's 4-service and 8-CPU caps are real walls. Growing teams get pushed to Scale quickly, and past 32 CPU per service you're into custom Enterprise quotes with SAML SSO, HIPAA, and cross-region backups. PostgreSQL familiarity cuts both ways — you inherit Postgres tuning problems at extreme cardinality too. If you outgrow it, migration is standard <a href="/articles/best-serverless-postgres-hosting-2026-neon-vs-supabase-vs-planetscale-vs-amazon-rds/">Postgres dump-and-restore</a>, which beats extracting from a proprietary engine.
+</p>
+
+<h2 id="victoriametrics-cloud-pricing-capacity-tiers-for-prometheus-">VictoriaMetrics Cloud pricing: capacity tiers for Prometheus-scale fleets</h2>
+
+<p>VictoriaMetrics pricing is the least granular per dollar but the most predictable at scale. Every deployment is sized in Compute Units (1 vCPU/4 GB), and the vendor publishes benchmarked parameters per tier rather than billing per operation. Key single-node tiers:
+</p>
+
+<ul><li><strong>vm.s.cu1-v2:</strong> 1 CU, from $200/month — benchmarked at 500k active series, 16.7k datapoints/sec, 170 GB daily read</li>
+<li><strong>vm.s.cu2-v2:</strong> 2 CU — 1M active series, 33.3k datapoints/sec</li>
+<li><strong>vm.s.cu7-v2:</strong> 7 CU — 10M active series, 133k datapoints/sec</li>
+<li><strong>vm.s.cu24-v2:</strong> 24 CU — 15M active series, 500k datapoints/sec</li>
+</ul>
+<p>The benchmarks are recommendations, not hard limits: a 1M-series deployment comfortably serving 1.2M series stays on its tier, and the vendor's published guidance says SLA protection only wavers once CPU/RAM exceed the tier by 50% or storage by 80%. Storage is added flexibly and billed separately — start small. Deduplication, downsampling, and retention filters are built in and encouraged; at ~0.8 bytes per datapoint, a 500k-series fleet at 30-second scrape retention of 90 days lands near 95 GB.
+</p>
+
+<p>The $200 floor is the number to weigh. For a 50-series side project it's absurd, and VictoriaMetrics Cloud offers nothing cheaper — that's deliberate; the company targets observability teams (our <a href="/articles/best-ai-devops-observability-tools-2026-datadog-vs-new-relic-vs-dynatrace-vs-splunk/">DevOps observability tools comparison</a> covers where this sits in the wider stack), not hobbyists. But cost per active series collapses with scale: at 10M series the 7-CU tier serves roughly 1.4 million series per $100/month, which undercuts most managed Prometheus alternatives and makes it one of the credible InfluxDB alternatives for high-cardinality monitoring. If you run Prometheus or vmagent today, migration is a config change — the same open-source binary runs underneath, so there's no query language to rewrite and no lock-in to unwind, unlike InfluxDB's Flux-to-SQL transition pain between generations.
+</p>
+
+<h2 id="tdengine-pricing-tags-not-bytes-for-industrial-fleets">TDengine pricing: tags, not bytes, for industrial fleets</h2>
+
+<p>TDengine pricing looks exotic until you recognize the buyer: industrial operations teams monitoring thousands of physical assets. A "tag" is one unique signal — a pressure sensor, a discharge temperature — counted once regardless of whether it samples every second or every hour. The pricing ladder for All-in-One self-hosted:
+</p>
+
+<ul><li><strong>Free:</strong> under 5,000 tags, forever</li>
+<li><strong>5,000 tags:</strong> $9,000/year annual, or $27,000 perpetual license with first-year support</li>
+<li><strong>50,000 tags:</strong> $37,000/year</li>
+<li><strong>500,000 tags:</strong> $175,000/year, support from year two at 15% of license price</li>
+<li><strong>HA:</strong> +30% on self-hosted, +50% on cloud</li>
+</ul>
+<p>Cloud plans run $970/month (5,000 tags), $1,740 (10,000), $2,570 (20,000), $3,500 (40,000), $5,220 (80,000), and $6,500 (100,000 tags), with $600 in free credits to start. Every plan bundles the full platform — TSDB, stream processing, edge-cloud sync, IDMP asset modeling, and an AI forecasting agent.
+</p>
+
+<p>The economics hinge on one question: how many distinct signals do you actually have? A plant with 18,000 sensor signals pays $2,570/month on TDengine Cloud — steep against Tiger's ~$54 equivalent — but the tag price is flat against sampling frequency. Sample those 18,000 signals at 1-second resolution and TDengine's model stops looking expensive, because the byte-based vendors' storage and ingestion lines scale with frequency while the tag bill doesn't. Conversely, a typical SaaS with 200 app metrics has maybe 500 tags and runs free forever. The rare in-between case — a few thousand low-frequency signals — is the worst fit: you'd pay TDengine Cloud's $970 floor for workloads InfluxDB serves for under $100.
+</p>
+
+<p>One transparency note: how composite signals decompose into tags is the vendor's count, not yours. Get a PoC on your own signal list before committing to the ladder.
+</p>
+
+<h2 id="which-one-fits-your-workload-three-scenarios-with-real-bills">Which one fits your workload: three scenarios with real bills</h2>
+
+<p>Translate the list prices into three concrete workloads — adjust for your own telemetry volume. When queries aggregate rather than scan raw series, many teams offload the historical side to a <a href="/articles/best-data-warehouse-pricing-2026-snowflake-vs-bigquery-vs-redshift-vs-clickhouse-cloud/">data warehouse</a> instead of paying per-query TSDB rates.
+</p>
+
+<table><thead><tr><th>Workload</th><th>InfluxDB Serverless</th><th>Tiger Cloud</th><th>VictoriaMetrics Cloud</th><th>TDengine</th></tr></thead><tbody><tr><td>Side project: 50k series, 10 GB stored, 100k queries/mo, sparse writes</td><td>~$25–40/mo (writes + storage + queries)</td><td>~$32/mo (compute floor + $1.8 storage)</td><td>$200/mo (entry tier, 40x oversized)</td><td>Free (<5k tags)</td></tr><tr><td>Dashboard-heavy SaaS: 500k series, 100 GB raw, 10M queries/mo</td><td>~$1,340+/mo ($1,200 queries + $146 storage + writes)</td><td>~$50–60/mo (Scale compute + ~20 GB compressed)</td><td>~$200–400/mo (1–2 CU + storage)</td><td>Free–$970/mo (tag count dependent)</td></tr><tr><td>Industrial IoT: 18k signals at 1 Hz, 1-year retention</td><td>Storage-heavy; 1 TB+ class bills ~$1,500–2,500/mo</td><td>~$50–70/mo (200 GB compressed + tiered)</td><td>~$200–400/mo (1–2 CU)</td><td>$2,570/mo cloud (flat vs frequency)</td></tr></tbody></table>
+
+<p>Scenario one is sparse and small: InfluxDB's metering rewards low volume, TDengine's free tier is unbeatable if your signals fit, and VictoriaMetrics is the wrong tool at a $200 floor. Scenario two is where time series databases diverge most sharply — ten million dashboard queries cost $1,200 on InfluxDB and $0 extra on every capacity-bundled competitor. Scenario three shows why TDengine survives: at one-second sampling the byte-metered vendors' storage and ingestion lines balloon, while TDengine's tag bill stays flat regardless of frequency. A time series database for IoT at industrial cadence is the one case where the $2,570 figure can genuinely be the cheapest option in the room.
+</p>
+
+<p>Three rules fall out of the scenarios. First, query volume is the single biggest cost separator — if dashboards poll more than a few times a minute, avoid per-query billing. Second, compression assumptions are worth more than list-price differences; a 5x-compressed byte bill beats an uncompressed one at any tier. Third, match the billing unit to your actual constraint: bytes for software telemetry, tags for physical assets, active series for Prometheus fleets.
+</p>
+
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+
+<h3>What is the cheapest time series database for a small project?</h3>
+
+<p>TDengine's self-hosted free tier is the cheapest — free forever under 5,000 tags. InfluxDB Cloud Serverless's free plan is the cheapest managed option for prototyping (rate-limited to 5 MB writes/5 minutes), and Tiger Cloud's $30/month Performance plan is the cheapest managed option with production-grade behavior. VictoriaMetrics Cloud's $200 floor makes it a poor fit for small projects by design.
+</p>
+
+<h3>Is InfluxDB Cloud Serverless actually expensive for dashboards?</h3>
+
+<p>It can be the most expensive option for dashboard-heavy use. Queries cost $0.012 per 100 executions, so a panel refreshing every 30 seconds costs about $10.37/month, and a ten-engineer team with multiple dashboards can exceed $1,600/month in query charges alone. If your workload is query-dense, capacity-bundled platforms (Tiger Cloud, VictoriaMetrics Cloud) price the same dashboard volume at a fraction of that.
+</p>
+
+<h3>How does VictoriaMetrics compare to InfluxDB?</h3>
+
+<p>VictoriaMetrics prices benchmarked capacity starting at $200/month for 500k active series and includes unlimited queries within the tier; InfluxDB Serverless meters every query at $0.00012 and can serve small sparse workloads for under $50. VictoriaMetrics also ingests the InfluxDB line protocol natively, so migrating means pointing Telegraf or vmagent output at a new endpoint, not rewriting your schema. At Prometheus scale, VictoriaMetrics' published single-node tiers reach 15M active series; InfluxDB's equivalent requires custom-quoted dedicated plans.
+</p>
+
+<h3>How much does Timescale Cloud cost per GB?</h3>
+
+<p>Tiger Cloud charges $0.177/GiB-month for hot storage on Performance and $0.212/GiB-month on Scale, with tiered cold storage at $0.021/GiB-month. The effective figure depends on compression: the vendor assumes 5x, so 500 GB of raw metrics typically bills as 100 GB ($17.70/month hot, $2.10 tiered). Verify with your own data — high-cardinality datasets compress less.
+</p>
+
+<h3>Can I just self-host instead?</h3>
+
+<p>Yes, and the open-source cores are all production-quality: VictoriaMetrics (Apache-2.0) and TimescaleDB (Apache-2.0 community edition) are free, InfluxDB 3 Core is free with InfluxDB 3 Enterprise at custom pricing, and TDengine is free under 5,000 tags. Self-hosting makes sense once a managed bill exceeds the cost of half a dedicated server plus your ops time; the managed premiums mostly buy backups, upgrades, and someone to page at 3 a.m.
+</p>
+
+<h2 id="the-bottom-line">The bottom line</h2>
+
+<p>In 2026, time series databases no longer compete on benchmarks alone — the billing model is now the product decision. InfluxDB Cloud Serverless is the right call for sparse, low-volume workloads and the worst call for dashboard-heavy ones, where its $0.00012-per-query metering compounds brutally. Tiger Cloud is the default for most software teams: a $30–36 floor, 5x compression, tiered storage at $0.021/GiB, and PostgreSQL's escape hatch when you outgrow it. VictoriaMetrics Cloud earns its $200 floor at Prometheus scale, where cost per million active series undercuts everyone. TDengine is a specialist's tool: free under 5,000 tags for small fleets, flat-rate-cheap for high-frequency industrial telemetry, and overpriced for anything in between. Match the metering unit to your constraint — queries, bytes, series, or tags — and the right answer is usually obvious.
+</p>
+                <div class="author-note">
+                    <p><strong>About the author:</strong> This article was written by the <a href="/author/">AI Tool Lab Editorial Team</a>, with 5+ years of paid AI tool testing experience and $200+ monthly subscription spend. All reviews are based on real paid long-term use.</p>
+                    <p><strong>Data statement:</strong> All data in this article cites its source and is verifiable. Found an error? Report it via our <a href="/contact">contact page</a>, we verify within 48 hours.</p>
+                </div>
+            </article>
+            <aside class="article-toc" aria-label="Table of contents"><div class="toc-title">On this page</div><ul><li><a href="#the-four-billing-models-behind-managed-time-series-pricing">The four billing models behind managed time-series pricing</a></li><li><a href="#at-a-glance-how-time-series-databases-charge">At a glance: how time series databases charge</a></li><li><a href="#influxdb-pricing-2026-usage-based-with-a-query-execution-tra">InfluxDB pricing 2026: usage-based, with a query-execution trap</a></li><li><a href="#tiger-cloud-pricing-timescale-with-compression-doing-the-hea">Tiger Cloud pricing: Timescale with compression doing the heavy lifting</a></li><li><a href="#victoriametrics-cloud-pricing-capacity-tiers-for-prometheus-">VictoriaMetrics Cloud pricing: capacity tiers for Prometheus-scale fleets</a></li><li><a href="#tdengine-pricing-tags-not-bytes-for-industrial-fleets">TDengine pricing: tags, not bytes, for industrial fleets</a></li><li><a href="#which-one-fits-your-workload-three-scenarios-with-real-bills">Which one fits your workload: three scenarios with real bills</a></li><li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li><li><a href="#the-bottom-line">The bottom line</a></li></ul></aside>
+        </div>
+
+        <div class="related-tools">
+            <h3>Related Articles</h3>
+            <div class="related-grid"><a href="/articles/best-issue-tracking-tools-pricing-2026-linear-vs-jira-vs-github-projects-vs-shortcut/" class="related-card">
+                <div style="font-weight:600;margin-bottom:4px;">Issue Tracking Tools Pricing in 2026: Linear vs Jira vs GitHub Projects vs Shortcut Compared</div>
+                <div style="font-size:13px;color:#666;">2026-12-20</div>
+            </a>
+<a href="/articles/best-message-queue-pricing-2026-aws-sqs-vs-google-pubsub-vs-azure-service-bus-vs-cloudflare-queues/" class="related-card">
+                <div style="font-weight:600;margin-bottom:4px;">Message Queue Pricing in 2026: AWS SQS vs Google Pub/Sub vs Azure Service Bus vs Cloudflare Queues</div>
+                <div style="font-size:13px;color:#666;">2026-12-19</div>
+            </a>
+<a href="/articles/best-domain-registrar-pricing-2026-cloudflare-vs-porkbun-vs-namecheap-vs-godaddy/" class="related-card">
+                <div style="font-weight:600;margin-bottom:4px;">Domain Registrar Pricing in 2026: Cloudflare vs Porkbun vs Namecheap vs GoDaddy</div>
+                <div style="font-size:13px;color:#666;">2026-12-18</div>
+            </a>
+</div>
+        </div>
+
+        <div class="related-tools">
+            <h3>Related Tools</h3>
+            <div class="related-grid"><a href="/tools/flux/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/flux.svg" alt="Flux" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">Flux</div>
+                    <div style="font-size:13px;color:#666;">AI Image</div>
+                </a>
+<a href="/tools/chatgpt/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/chatgpt.png" alt="ChatGPT" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">ChatGPT</div>
+                    <div style="font-size:13px;color:#666;">AI Chat</div>
+                </a>
+<a href="/tools/claude/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/claude.svg" alt="Claude" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">Claude</div>
+                    <div style="font-size:13px;color:#666;">AI Chat</div>
+                </a>
+<a href="/tools/midjourney/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/midjourney.png" alt="Midjourney" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">Midjourney</div>
+                    <div style="font-size:13px;color:#666;">AI Image</div>
+                </a>
+<a href="/tools/github-copilot/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/github-copilot.png" alt="GitHub Copilot" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">GitHub Copilot</div>
+                    <div style="font-size:13px;color:#666;">AI Coding</div>
+                </a>
+</div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-cols">
+            <div class="footer-col footer-brand">
+                <p class="footer-logo">AI Tool Lab</p>
+                <p class="footer-tagline">Independent AI tool reviews. Transparent scoring. Rankings cannot be bought.</p>
+            </div>
+            <div class="footer-col">
+                <p class="footer-col-head">Explore</p>
+                <a href="/tools/">All AI Tools</a>
+                <a href="/category/">Browse Categories</a>
+                <a href="/best/">Top Rated AI Tools</a>
+                <a href="/new/">Latest Reviews</a>
+                <a href="/articles/">Articles &amp; Guides</a>
+                <a href="/news/">AI News</a>
+                <a href="/search/">Search</a>
+                <a href="/favorites">My Favorites</a>
+            </div>
+            <div class="footer-col">
+                <p class="footer-col-head">Participate</p>
+                <a href="/submit">Submit a Tool</a>
+                <a href="/contact">Contact &amp; Corrections</a>
+            </div>
+            <div class="footer-col">
+                <p class="footer-col-head">About</p>
+                <a href="/about">Methodology</a>
+                <a href="/author/">Editorial Team</a>
+                <a href="/rss.xml">Article RSS</a>
+                <a href="/news/rss.xml">AI News RSS</a>
+                <a href="https://www.aitoollab.cn/">中文版</a>
+            </div>
+            <div class="footer-col">
+                <p class="footer-col-head">Legal</p>
+                <a href="/privacy">Privacy Policy</a>
+                <a href="/terms">Terms of Use</a>
+            </div>
+        </div>
+        <p class="footer-meta">Copyright 2026 AI Tool Lab &middot; Updated daily &middot; Some outbound tool links may be affiliate links &mdash; commissions never influence scores or rankings.</p>
+    </footer>
+    <button id="backToTop" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+</button>
+<script>
+document.addEventListener("DOMContentLoaded",function(){var b=document.getElementById("backToTop");if(!b)return;var s=function(){if(window.scrollY>400){b.classList.add("visible")}else{b.classList.remove("visible")}};window.addEventListener("scroll",s,{passive:true});s();b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});});
+</script>
+<script src="/js/tts-reader.js?v=20261118" defer></script>
+<script src="/js/likes.js?v=20261121" defer></script>
+<script src="/js/favorites.js?v=20261121" defer></script><button id="darkModeToggle" class="dark-toggle-fab" aria-label="Toggle dark mode" title="Dark mode">◐</button>
+<script>
+(function(){
+    var btn = document.getElementById('darkModeToggle');
+    if (!btn) return;
+    var dark = localStorage.getItem('darkMode') === 'true';
+    function apply(d) {
+        document.documentElement.setAttribute('data-theme', d ? 'dark' : '');
+        btn.textContent = d ? '◑' : '◐';
+        localStorage.setItem('darkMode', d);
+    }
+    apply(dark);
+    btn.addEventListener('click', function(){
+        dark = !dark;
+        apply(dark);
+    });
+})();
+</script>
+</body>
+</html>

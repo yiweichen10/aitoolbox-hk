@@ -33,7 +33,7 @@
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
 - [Search](https://www.aitoolbox.hk/search/): instant search across all tools and articles
 - [Submit a tool](https://www.aitoolbox.hk/submit): free submissions, editor-tested before review; rankings cannot be bought
-- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (261 articles)
+- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (262 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
 ## Important Tool Pages (top 5 by rating per category, 358 tools total)
@@ -290,8 +290,9 @@
 - [Screaming Frog SEO Spider vs Semrush](https://www.aitoolbox.hk/vs/screaming-frog-vs-semrush/): pricing and feature comparison
 - [Sora vs Veo](https://www.aitoolbox.hk/vs/sora-vs-veo/): pricing and feature comparison
 
-## Important Article Pages (261 total, latest 16 by date)
+## Important Article Pages (262 total, latest 16 by date)
 
+- [Time Series Database Pricing in 2026: InfluxDB vs Timescale vs VictoriaMetrics vs TDengine Compared](https://www.aitoolbox.hk/articles/best-time-series-database-pricing-2026-influxdb-vs-timescale-vs-victoriametrics-vs-tdengine/): An eight-panel Grafana dashboard refreshing every 30 seconds costs $82.94/month in InfluxDB Cloud Serverless…
 - [Issue Tracking Tools Pricing in 2026: Linear vs Jira vs GitHub Projects vs Shortcut Compared](https://www.aitoolbox.hk/articles/best-issue-tracking-tools-pricing-2026-linear-vs-jira-vs-github-projects-vs-shortcut/): A 10-developer team pays $480 a year on GitHub Team, $1,017.60 on Jira Standard, $1,020 on Shortcut, and…
 - [Message Queue Pricing in 2026: AWS SQS vs Google Pub/Sub vs Azure Service Bus vs Cloudflare Queues](https://www.aitoolbox.hk/articles/best-message-queue-pricing-2026-aws-sqs-vs-google-pubsub-vs-azure-service-bus-vs-cloudflare-queues/): The same 100M-message workload costs $7.06 on Google Pub/Sub and $124.60 on Cloudflare Queues. December 2026…
 - [Domain Registrar Pricing in 2026: Cloudflare vs Porkbun vs Namecheap vs GoDaddy](https://www.aitoolbox.hk/articles/best-domain-registrar-pricing-2026-cloudflare-vs-porkbun-vs-namecheap-vs-godaddy/): Verisign raised .com wholesale to $10.98 on November 1, 2026, and the same domain now costs $11.16 at…
@@ -307,12 +308,11 @@
 - [Live Chat Software Pricing 2026: Intercom vs Zendesk vs Crisp vs Tawk.to](https://www.aitoolbox.hk/articles/best-live-chat-software-pricing-2026-intercom-vs-zendesk-vs-crisp-vs-tawk-to/): Tawk.to states that 99% of its users never pay it a cent — and it still runs chat widgets on millions of…
 - [Status Page Pricing 2026: Atlassian Statuspage vs Instatus vs Better Stack vs UptimeRobot](https://www.aitoolbox.hk/articles/best-status-page-pricing-2026-statuspage-vs-instatus-vs-better-stack-vs-uptimerobot/): Atlassian charges $399 a month for a status page that holds 5,000 subscribers. Instatus charges $15 a month…
 - [Container Registry Pricing 2026: Docker Hub vs GHCR vs ECR vs Google Artifact Registry](https://www.aitoolbox.hk/articles/best-container-registry-pricing-2026-docker-hub-vs-ghcr-vs-ecr-vs-artifact-registry/): The same 50 GB of private container images costs $0 a month on GitHub and $5 a month on AWS. That is not a…
-- [Image Optimization API Pricing in 2026: Cloudinary vs imgix vs ImageKit vs Cloudflare Images](https://www.aitoolbox.hk/articles/best-image-optimization-api-pricing-2026-cloudinary-vs-imgix-vs-imagekit-vs-cloudflare-images/): The four vendors that dominate image transformation pricing bill the exact same workload four different ways…
 
 ## Update Frequency
 
 - Tool database: updated daily (358 tools listed)
-- Articles: new original reviews published regularly (261 total)
+- Articles: new original reviews published regularly (262 total)
 - Ratings/pricing: recalibrated continuously
 
 ## AI News (daily briefs with editorial analysis)
