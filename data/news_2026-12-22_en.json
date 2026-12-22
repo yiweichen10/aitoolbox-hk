@@ -1,0 +1,52 @@
+[
+ {
+  "id": "20261222-001",
+  "title": "Congress sends three chip export control bills to Trump after Nvidia scandal",
+  "summary": "Congress sent three chip export control bills to President Trump after an Nvidia security scandal, with the House voting 331-0 and the Senate passing by unanimous consent. The package includes the AI OVERWATCH Act, the MATCH Act and the Chip Security Act, requiring advanced chips to verify their location before export and tighter controls on chipmaking equipment.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "published_at": "2026-12-22T07:05:26+08:00",
+  "commentary": "Three bills clearing both chambers unanimously is a sharp break from Washington's usual gridlock on tech export policy, and it shifts the burden from voluntary compliance to statutory location checks. For chipmakers, that means audit trails become a condition of sale rather than a customer promise; for cloud startups, it raises the cost of serving overseas AI builders. The unresolved question is executive: Trump has not committed to signing, and Congress claims the votes to override a veto."
+ },
+ {
+  "id": "20261222-002",
+  "title": "Developers build free Strava recap tools to bypass $80 Year in Sport paywall",
+  "summary": "Developers built browser tools that turn free Strava data exports into shareable year-in-review cards, bypassing the service's $80 Year in Sport paywall. One tool, Yearbib, was coded with Claude Code in late November and reads a downloaded ZIP file. Strava, which reports 250 million registered users and 60 million monthly active users, did not respond to Ars Technica.",
+  "category": "research",
+  "source": "Ars Technica AI (RSS)",
+  "source_url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+  "published_at": "2026-12-22T05:44:38+08:00",
+  "commentary": "Yearbib is a small project, but it shows how quickly AI coding assistants can erase a subscription feature's exclusivity: the paid recap was a marketing perk, and Claude Code was enough to reproduce its core. The more durable signal is data portability. As long as users can download their own history, any polished annual recap becomes a commodity, pushing Strava to compete on analysis that needs proprietary data rather than presentation."
+ },
+ {
+  "id": "20261222-003",
+  "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at unchanged prices",
+  "summary": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at unchanged per-token prices, with Sonnet 5.6 becoming the free plan's default. Artificial Analysis ranked Opus 5.6 first at 65 points on its Intelligence Index, ten points above its predecessor, while matching Fable 5.2 at about a tenth of the cost per task. Sonnet detected 94 percent of planted errors in a 540-page document test, up from 65 percent.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+  "published_at": "2026-12-22T05:06:47+08:00",
+  "commentary": "Keeping token prices flat while lowering cost per task is the more meaningful move here: Anthropic can claim a frontier lead without asking heavy users to pay more, which pressures rivals whose edge rests on short-lived benchmark leads. The 94 percent error-detection result matters more to enterprise buyers than the index score, because long-document review is a measurable workflow. Strict safety filters covering biology and cybersecurity are the tradeoff, routing sensitive requests to an older model."
+ },
+ {
+  "id": "20261222-004",
+  "title": "OpenAI launches Voyager program giving firms early access to frontier models",
+  "summary": "OpenAI opened Voyager, a program giving selected companies and research groups early access to frontier models, with GPT-Ada as its first model. Partners include AMD, Shopify and Epic Games. OpenAI reported that 90 percent of GPT-Ada-designed 64-bit RISC-V cores met all targets and ran at five times the reference core's estimated throughput, while an agent team cut a projected $100 million hardware bill to as low as $28 million.",
+  "category": "models",
+  "source": "OpenAI Blog (RSS)",
+  "source_url": "https://openai.com/index/voyager",
+  "published_at": "2026-12-21T22:00:00+08:00",
+  "commentary": "Voyager looks less like a product launch than a managed-access channel for capabilities OpenAI considers too risky or too raw for general release. That is a different posture from shipping a model to everyone: partners get models that can design chips and write GPU kernels, while OpenAI keeps a feedback loop on high-risk domains such as robotics and cybersecurity. The disclosed safety thresholds tell enterprise buyers more about the model's edge than any benchmark."
+ },
+ {
+  "id": "20261222-005",
+  "title": "GPT-Ada helps physicists model an accelerating universe and Standard Model",
+  "summary": "Two preprints describe physicists using GPT-Ada on long-standing problems. G. Bruno De Luca, Eva Silverstein and Gonzalo Torroba built what they call the simplest stable model of accelerating expansion in M-theory, with quantum-fluctuation forces calculated at unusual precision. Nathaniel Craig used GPT-Ada to construct a lattice formulation with continuous time, a step toward simulating the full Standard Model in real time.",
+  "category": "models",
+  "source": "OpenAI Blog (RSS)",
+  "source_url": "https://openai.com/index/gpt-ada-physics",
+  "published_at": "2026-12-21T14:00:00+08:00",
+  "commentary": "These preprints show a narrower role for AI in fundamental physics than the hype suggests: not deriving new laws, but searching a vast, already-mapped theory space for workable structures. Choosing which quantum forces stabilize extra dimensions, or how to place chiral particles on a lattice without unwanted partners, requires navigating decades of literature, exactly the kind of combinatorial work models can compress. The papers remain preprints, so the claims are not yet peer-reviewed."
+ }
+]

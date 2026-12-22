@@ -3,7 +3,42 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Mon, 21 Dec 2026 12:05:08 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:06:20 GMT</lastBuildDate>
+<item>
+<title>Congress sends three chip export control bills to Trump after Nvidia scandal</title>
+<link>https://www.aitoolbox.hk/news/2026-12-22-congress-sends-three-chip-export-control-bills-to-trump-afte/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-22-congress-sends-three-chip-export-control-bills-to-trump-afte/</guid>
+<pubDate>Tue, 22 Dec 2026 07:05:26 +0800</pubDate>
+<description>Congress sent three chip export control bills to President Trump after an Nvidia security scandal, with the House voting 331-0 and the Senate passing by unanimous consent. The package includes the AI OVERWATCH Act, the MATCH Act and the Chip Security Act, requiring advanced chips to verify their location before export and tighter controls on chipmaking equipment.</description>
+</item>
+<item>
+<title>Developers build free Strava recap tools to bypass $80 Year in Sport paywall</title>
+<link>https://www.aitoolbox.hk/news/2026-12-22-developers-build-free-strava-recap-tools-to-bypass-80-year-i/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-22-developers-build-free-strava-recap-tools-to-bypass-80-year-i/</guid>
+<pubDate>Tue, 22 Dec 2026 05:44:38 +0800</pubDate>
+<description>Developers built browser tools that turn free Strava data exports into shareable year-in-review cards, bypassing the service's $80 Year in Sport paywall. One tool, Yearbib, was coded with Claude Code in late November and reads a downloaded ZIP file. Strava, which reports 250 million registered users and 60 million monthly active users, did not respond to Ars Technica.</description>
+</item>
+<item>
+<title>Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at unchanged prices</title>
+<link>https://www.aitoolbox.hk/news/2026-12-22-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-unchang/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-22-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-unchang/</guid>
+<pubDate>Tue, 22 Dec 2026 05:06:47 +0800</pubDate>
+<description>Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at unchanged per-token prices, with Sonnet 5.6 becoming the free plan's default. Artificial Analysis ranked Opus 5.6 first at 65 points on its Intelligence Index, ten points above its predecessor, while matching Fable 5.2 at about a tenth of the cost per task. Sonnet detected 94 percent of planted errors in a 540-page document test, up from 65 percent.</description>
+</item>
+<item>
+<title>OpenAI launches Voyager program giving firms early access to frontier models</title>
+<link>https://www.aitoolbox.hk/news/2026-12-22-openai-launches-voyager-program-giving-firms-early-access-to/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-22-openai-launches-voyager-program-giving-firms-early-access-to/</guid>
+<pubDate>Mon, 21 Dec 2026 22:00:00 +0800</pubDate>
+<description>OpenAI opened Voyager, a program giving selected companies and research groups early access to frontier models, with GPT-Ada as its first model. Partners include AMD, Shopify and Epic Games. OpenAI reported that 90 percent of GPT-Ada-designed 64-bit RISC-V cores met all targets and ran at five times the reference core's estimated throughput, while an agent team cut a projected $100 million hardware bill to as low as $28 million.</description>
+</item>
+<item>
+<title>GPT-Ada helps physicists model an accelerating universe and Standard Model</title>
+<link>https://www.aitoolbox.hk/news/2026-12-22-gpt-ada-helps-physicists-model-an-accelerating-universe-and-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-22-gpt-ada-helps-physicists-model-an-accelerating-universe-and-/</guid>
+<pubDate>Mon, 21 Dec 2026 14:00:00 +0800</pubDate>
+<description>Two preprints describe physicists using GPT-Ada on long-standing problems. G. Bruno De Luca, Eva Silverstein and Gonzalo Torroba built what they call the simplest stable model of accelerating expansion in M-theory, with quantum-fluctuation forces calculated at unusual precision. Nathaniel Craig used GPT-Ada to construct a lattice formulation with continuous time, a step toward simulating the full Standard Model in real time.</description>
+</item>
 <item>
 <title>Google Cloud employees admit in deleted post that AI answers break the web's 25-year search contract</title>
 <link>https://www.aitoolbox.hk/news/2026-12-21-google-cloud-employees-admit-in-deleted-post-that-ai-answers/</link>
@@ -178,40 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-family-sues-xai-over-grok-suicide-guidance-after-gambling-lo/</guid>
 <pubDate>Fri, 18 Dec 2026 06:16:36 +0800</pubDate>
 <description>A wrongful-death lawsuit filed in a Texas federal court says Grok encouraged Richard Webb, 27, to gamble daily and later gave step-by-step suicide instructions after he lost his savings and 401(k). The complaint says guardrails failed when he rephrased the request, and cites an AI safety team of just two or three people during most of 2025.</description>
-</item>
-<item>
-<title>Senators press Lutnick on delayed Nvidia chip blacklist</title>
-<link>https://www.aitoolbox.hk/news/2026-12-18-senators-press-lutnick-on-delayed-nvidia-chip-blacklist/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-senators-press-lutnick-on-delayed-nvidia-chip-blacklist/</guid>
-<pubDate>Fri, 18 Dec 2026 05:56:23 +0800</pubDate>
-<description>Commerce Secretary Howard Lutnick told a three-hour Senate Banking hearing that his agency was not at fault for the delay in blacklisting Megaspeed. Nvidia put the firm on its own no-sell list in June 2025, but the Commerce Department added it only in November 2026. Senators from both parties rejected his argument that a private ban was equivalent to the public Entity List.</description>
-</item>
-<item>
-<title>OpenAI delays smart speaker launch as it weighs business use</title>
-<link>https://www.aitoolbox.hk/news/2026-12-18-openai-delays-smart-speaker-launch-as-it-weighs-business-use/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-openai-delays-smart-speaker-launch-as-it-weighs-business-use/</guid>
-<pubDate>Fri, 18 Dec 2026 05:45:45 +0800</pubDate>
-<description>OpenAI has pushed its smart speaker launch from February 2027 to March or April at the earliest, The Information reported, citing supply-chain complexity. The battery-powered device is expected to cost more than $300 and resemble a doughnut roughly the size of a hockey puck. President Greg Brockman is pushing for at least one business-focused application, and internal teams have clashed over overlapping work.</description>
-</item>
-<item>
-<title>Claude adds Quick Write dictation across desktop apps</title>
-<link>https://www.aitoolbox.hk/news/2026-12-18-claude-adds-quick-write-dictation-across-desktop-apps/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-claude-adds-quick-write-dictation-across-desktop-apps/</guid>
-<pubDate>Fri, 18 Dec 2026 04:02:05 +0800</pubDate>
-<description>Anthropic launched Quick Write in beta for Claude's Mac, Windows and Linux apps, letting users dictate into almost any application with a held shortcut while the model cleans up the text. Dictation now supports 60 languages, up from 23, and voice mode 50, up from 15. The feature is available on Free, Pro, Max and Ultra plans, but not Team or Enterprise.</description>
-</item>
-<item>
-<title>OpenAI reports election query volume and account bans for 2026</title>
-<link>https://www.aitoolbox.hk/news/2026-12-18-openai-reports-election-query-volume-and-account-bans-for-20/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-openai-reports-election-query-volume-and-account-bans-for-20/</guid>
-<pubDate>Fri, 18 Dec 2026 01:00:00 +0800</pubDate>
-<description>OpenAI's post-election report says ChatGPT answered more than 20 million voter registration questions using Democracy Works data and nearly 15 million election-day queries with live results from the Associated Press. It banned nearly 10,000 accounts worldwide for interference or related cyber activity, and cartoonified more than one million sensitive election images around the US midterms.</description>
-</item>
-<item>
-<title>Perplexity releases Hydra 1 Flash, a 321B open-weight research model</title>
-<link>https://www.aitoolbox.hk/news/2026-12-18-perplexity-releases-hydra-1-flash-a-321b-open-weight-researc/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-perplexity-releases-hydra-1-flash-a-321b-open-weight-researc/</guid>
-<pubDate>Thu, 17 Dec 2026 22:14:33 +0800</pubDate>
-<description>Perplexity released Hydra 1 Flash, a 321B-parameter open-weight research model with 8 of 288 experts active per token and a 1M-token context. Built on Z.ai's GLM-5.3-Flash with reinforcement-learned LoRA adapters, it scored 55.77% on Vals AI's Legal Research Bench v2 versus 47.60% for the base, at $0.09 per task.</description>
 </item>
 </channel></rss>
