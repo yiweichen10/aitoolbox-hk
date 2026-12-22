@@ -3,7 +3,42 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Tue, 22 Dec 2026 12:04:36 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 23:25:39 GMT</lastBuildDate>
+<item>
+<title>Friend adds web browsing and purchases to AI pendant at $999 a month</title>
+<link>https://www.aitoolbox.hk/news/2026-12-23-friend-adds-web-browsing-and-purchases-to-ai-pendant-at-999-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-friend-adds-web-browsing-and-purchases-to-ai-pendant-at-999-/</guid>
+<pubDate>Wed, 23 Dec 2026 05:13:30 +0800</pubDate>
+<description>Friend's necklace-mounted AI companion can now browse the web and make purchases on users' behalf, shifting from a chatbot to an agent. The pendant plus software costs $999 a month, while the standalone web service offers 50 free messages then $199 a month. Founder Avi Schiffmann cites $500 to $900 a month in inference costs per active user and says Friend has 5,000 users.</description>
+</item>
+<item>
+<title>Mathematicians press OpenAI to present and explain its math claims</title>
+<link>https://www.aitoolbox.hk/news/2026-12-23-mathematicians-press-openai-to-present-and-explain-its-math-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-mathematicians-press-openai-to-present-and-explain-its-math-/</guid>
+<pubDate>Wed, 23 Dec 2026 03:43:10 +0800</pubDate>
+<description>Mathematicians say OpenAI and Anthropic announced major results without presenting or explaining the work, breaking the field's norm of showing proofs. University of Illinois professor Deniz Genlik offered to cover Sam Altman's airfare to present OpenAI's Birch and Swinnerton-Dyer result at a seminar, an invitation that caught the CEO's attention. Some researchers doubt anyone at the labs understands what the models produce.</description>
+</item>
+<item>
+<title>European bank cyber incidents doubled to 90 in 2026, ECB says</title>
+<link>https://www.aitoolbox.hk/news/2026-12-23-european-bank-cyber-incidents-doubled-to-90-in-2026-ecb-says/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-european-bank-cyber-incidents-doubled-to-90-in-2026-ecb-says/</guid>
+<pubDate>Wed, 23 Dec 2026 03:33:21 +0800</pubDate>
+<description>Banks reported 90 cyber incidents to the European Central Bank in 2026, double the 45 a year earlier, with the sharpest rise since April. ECB supervisor Anneli Tuominen urged a dedicated EU agency to counter systemic attacks but said the idea has drawn little support, pointing to Anthropic's Claude Mythos and open-weight models as enabling faster, larger-scale attacks.</description>
+</item>
+<item>
+<title>OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra</title>
+<link>https://www.aitoolbox.hk/news/2026-12-23-openai-updates-chatgpt-for-financial-services-with-gpt-6-3-a/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-openai-updates-chatgpt-for-financial-services-with-gpt-6-3-a/</guid>
+<pubDate>Wed, 23 Dec 2026 03:00:00 +0800</pubDate>
+<description>OpenAI upgraded ChatGPT for Financial Services with GPT-6.3 Astra, Company Screeners, and new LSEG I/B/E/S consensus and Grata Intelligence private-company data. On 56 internal investment banking tasks, GPT-6.3 Astra averaged 50.9% versus 46.8% for Claude Fable 5.2 at roughly 70% lower cost per task. A new financial search index also scored higher on FrontierFinance and Finance Agent v2.1.</description>
+</item>
+<item>
+<title>DeepMind details real-time security oversight for autonomous AI agents</title>
+<link>https://www.aitoolbox.hk/news/2026-12-23-deepmind-details-real-time-security-oversight-for-autonomous/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-deepmind-details-real-time-security-oversight-for-autonomous/</guid>
+<pubDate>Tue, 22 Dec 2026 22:02:46 +0800</pubDate>
+<description>Google DeepMind published an early assessment of a built-in security oversight agent that inspects actions before autonomous agents execute them, combining code-based rules with selective AI reasoning. It reports 4x fewer successful attacks than a purely AI monitor, nearly 3x fewer in Gray Swan AI prompt-injection tests, and about 99% of internal actions passing uninterrupted.</description>
+</item>
 <item>
 <title>Anthropic publishes prompting guide for Claude Opus 5.6</title>
 <link>https://www.aitoolbox.hk/news/2026-12-22-anthropic-publishes-prompting-guide-for-claude-opus-5-6/</link>
@@ -178,40 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-19-microsoft-moves-up-its-quantum-safe-encryption-deadline-to-t/</guid>
 <pubDate>Sat, 19 Dec 2026 03:14:55 +0800</pubDate>
 <description>Microsoft moved its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing findings that AI can find new ways to attack current cryptography. The company also joined the Post-Quantum Cryptography Alliance. Executives called the shift existential, while noting no AI has yet broken today's encryption.</description>
-</item>
-<item>
-<title>Google DeepMind releases EmbeddingGemma for Biomedicine, a 740M medical embedding model</title>
-<link>https://www.aitoolbox.hk/news/2026-12-19-google-deepmind-releases-embeddinggemma-for-biomedicine-a-74/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-19-google-deepmind-releases-embeddinggemma-for-biomedicine-a-74/</guid>
-<pubDate>Fri, 18 Dec 2026 22:43:28 +0800</pubDate>
-<description>Google DeepMind released EmbeddingGemma for Biomedicine, a 740M-parameter open model that maps medical images, clinical text and single-cell data into one 768-dimensional space. It beats the 800M MedSigLIP on 26 of 27 imaging and clinical tasks. With MedGemma 2, FHIR record-answer accuracy rose from 10.76 closed-book to 95.00 using retrieved records.</description>
-</item>
-<item>
-<title>OpenAI measures how well researchers oversee Codex's AI research decisions</title>
-<link>https://www.aitoolbox.hk/news/2026-12-19-openai-measures-how-well-researchers-oversee-codex-s-ai-rese/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-19-openai-measures-how-well-researchers-oversee-codex-s-ai-rese/</guid>
-<pubDate>Fri, 18 Dec 2026 19:30:00 +0800</pubDate>
-<description>OpenAI analyzed 150,000 internal context windows from April to November and found Codex's research-design decisions grew 16-fold while traffic rose 8-fold. In a survey of 94 researchers answering 540 questions, they were unsure what their agent did 43% of the time and answered correctly 45%, versus a 33% random baseline. Researchers later objected to only about 6% of decisions.</description>
-</item>
-<item>
-<title>Meta releases Muse Realtime Voice speech-to-speech model for developers</title>
-<link>https://www.aitoolbox.hk/news/2026-12-18-meta-releases-muse-realtime-voice-speech-to-speech-model-for/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-meta-releases-muse-realtime-voice-speech-to-speech-model-for/</guid>
-<pubDate>Fri, 18 Dec 2026 19:05:32 +0800</pubDate>
-<description>Meta made Muse Realtime Voice available to developers via its Model API, LiveKit and Pipecat. The speech-to-speech model replies in a synthetic voice while handing complex tasks to a text model or the developer's own agent. It scores 87 on the Artificial Analysis Speech-to-Speech Index at $1.41 per hour of input audio, trains on over 70 languages and offers more than 200 voices.</description>
-</item>
-<item>
-<title>Mistral releases Mistral 5 Flash and Nano open-weight MoE models with 1M-token context</title>
-<link>https://www.aitoolbox.hk/news/2026-12-18-mistral-releases-mistral-5-flash-and-nano-open-weight-moe-mo/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-mistral-releases-mistral-5-flash-and-nano-open-weight-moe-mo/</guid>
-<pubDate>Fri, 18 Dec 2026 16:24:50 +0800</pubDate>
-<description>Mistral released Mistral 5 Flash (422B total, 24B active) and 5 Nano (95B total, 6.7B active) as open-weight mixture-of-experts previews with 1M-token context, co-pretrained with NVIDIA. Flash scores 40 on the Artificial Analysis Intelligence Index, 14 points above Large 4 and the highest of any open model built outside China, though Kimi K3.1 Pro and DeepSeek V4.1 Flash score higher. Both use a modified MIT license.</description>
-</item>
-<item>
-<title>Louisiana regulators approve seven gas plants for Meta data center despite new permitting law</title>
-<link>https://www.aitoolbox.hk/news/2026-12-18-louisiana-regulators-approve-seven-gas-plants-for-meta-data-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-louisiana-regulators-approve-seven-gas-plants-for-meta-data-/</guid>
-<pubDate>Fri, 18 Dec 2026 10:01:55 +0800</pubDate>
-<description>Louisiana's Public Service Commission approved utility Entergy's plan to build seven gas-fired power plants to power Meta's planned data center. The Sierra Club says the approval is unlawful under the Bipartisan American Affordability and Jobs Act signed earlier this month, which requires data centers to pay for infrastructure built to serve them. The lone dissenting commissioner said the evidence does not yet show compliance with the new law.</description>
 </item>
 </channel></rss>

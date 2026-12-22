@@ -1,0 +1,52 @@
+[
+ {
+  "id": "20261223-001",
+  "title": "Friend adds web browsing and purchases to AI pendant at $999 a month",
+  "summary": "Friend's necklace-mounted AI companion can now browse the web and make purchases on users' behalf, shifting from a chatbot to an agent. The pendant plus software costs $999 a month, while the standalone web service offers 50 free messages then $199 a month. Founder Avi Schiffmann cites $500 to $900 a month in inference costs per active user and says Friend has 5,000 users.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+  "published_at": "2026-12-23T05:13:30+08:00",
+  "commentary": "The $999 price is less a consumer product bet than a wager on expensive always-on inference: Schiffmann's own $500-$900 monthly compute estimate leaves thin room for profit at the standalone $199 tier. Turning a companion into a purchasing agent also moves Friend into direct competition with general-purpose agents, where trust and transaction reliability matter far more than emotional banter, and where a few hundred paying hardware owners cannot easily subsidize the rest."
+ },
+ {
+  "id": "20261223-002",
+  "title": "Mathematicians press OpenAI to present and explain its math claims",
+  "summary": "Mathematicians say OpenAI and Anthropic announced major results without presenting or explaining the work, breaking the field's norm of showing proofs. University of Illinois professor Deniz Genlik offered to cover Sam Altman's airfare to present OpenAI's Birch and Swinnerton-Dyer result at a seminar, an invitation that caught the CEO's attention. Some researchers doubt anyone at the labs understands what the models produce.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+  "published_at": "2026-12-23T03:43:10+08:00",
+  "commentary": "The standoff is about verification costs, not just etiquette. When labs drop proofs via website updates, the burden of checking correctness and significance falls on individual academics, who must reconstruct arguments the models themselves may not explain. That asymmetry slows acceptance of genuinely valid results and makes it harder to separate a real breakthrough from an unverified claim, regardless of which lab posted it."
+ },
+ {
+  "id": "20261223-003",
+  "title": "European bank cyber incidents doubled to 90 in 2026, ECB says",
+  "summary": "Banks reported 90 cyber incidents to the European Central Bank in 2026, double the 45 a year earlier, with the sharpest rise since April. ECB supervisor Anneli Tuominen urged a dedicated EU agency to counter systemic attacks but said the idea has drawn little support, pointing to Anthropic's Claude Mythos and open-weight models as enabling faster, larger-scale attacks.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+  "published_at": "2026-12-23T03:33:21+08:00",
+  "commentary": "The doubling of reported incidents reflects both real pressure and mandatory disclosure, so the raw count alone cannot show how much AI actually contributed; Tuominen herself notes Mythos was tightly restricted. The more useful signal is the defensive split she describes: some EU banks already use Mythos to harden defenses, while open-weight models lower the barrier for attackers, widening the gap between institutions that can afford frontier-model security and those that cannot."
+ },
+ {
+  "id": "20261223-004",
+  "title": "OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra",
+  "summary": "OpenAI upgraded ChatGPT for Financial Services with GPT-6.3 Astra, Company Screeners, and new LSEG I/B/E/S consensus and Grata Intelligence private-company data. On 56 internal investment banking tasks, GPT-6.3 Astra averaged 50.9% versus 46.8% for Claude Fable 5.2 at roughly 70% lower cost per task. A new financial search index also scored higher on FrontierFinance and Finance Agent v2.1.",
+  "category": "models",
+  "source": "OpenAI Blog (RSS)",
+  "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "published_at": "2026-12-23T03:00:00+08:00",
+  "commentary": "The pitch to financial firms is about data access as much as model quality: consensus estimates and private-company profiles turn a generic chat assistant into a workspace tied to proprietary sources, which is what makes enterprise budgets defensible. The roughly 70% lower cost claim comes from OpenAI's own 56-task internal eval, so buyers will still need to validate accuracy on their own filings and workflows before trusting the screeners with investment decisions."
+ },
+ {
+  "id": "20261223-005",
+  "title": "DeepMind details real-time security oversight for autonomous AI agents",
+  "summary": "Google DeepMind published an early assessment of a built-in security oversight agent that inspects actions before autonomous agents execute them, combining code-based rules with selective AI reasoning. It reports 4x fewer successful attacks than a purely AI monitor, nearly 3x fewer in Gray Swan AI prompt-injection tests, and about 99% of internal actions passing uninterrupted.",
+  "category": "research",
+  "source": "Google DeepMind Blog (RSS)",
+  "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "published_at": "2026-12-22T22:02:46+08:00",
+  "commentary": "The design choice that matters is where autonomy is not granted: making most decisions in deterministic code and reserving AI reasoning for targeted checks tackles the failure mode that plagues standalone LLM monitors, which can be talked around or lose track on long workflows. Keeping nearly 99% of actions frictionless addresses the enterprise objection that security layers cripple agent productivity, though the numbers come from Google's own deployments and adversarial tests rather than independent production audits."
+ }
+]
