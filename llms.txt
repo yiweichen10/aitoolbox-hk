@@ -33,7 +33,7 @@
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
 - [Search](https://www.aitoolbox.hk/search/): instant search across all tools and articles
 - [Submit a tool](https://www.aitoolbox.hk/submit): free submissions, editor-tested before review; rankings cannot be bought
-- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (263 articles)
+- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (264 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
 ## Important Tool Pages (top 5 by rating per category, 359 tools total)
@@ -290,8 +290,9 @@
 - [Screaming Frog SEO Spider vs Semrush](https://www.aitoolbox.hk/vs/screaming-frog-vs-semrush/): pricing and feature comparison
 - [Sora vs Veo](https://www.aitoolbox.hk/vs/sora-vs-veo/): pricing and feature comparison
 
-## Important Article Pages (263 total, latest 16 by date)
+## Important Article Pages (264 total, latest 16 by date)
 
+- [Scheduling Software Pricing in 2026: Calendly vs Cal.com vs SavvyCal vs YouCanBook.me Compared](https://www.aitoolbox.hk/articles/best-scheduling-software-pricing-2026-calendly-vs-cal-com-vs-savvycal-vs-youcanbookme/): A five-seat team pays $120/mo on Calendly Teams Plus, $60 on Cal.com Teams, $50 on SavvyCal Basic, and $81 on…
 - [Form Builder Pricing 2026: Tally vs Typeform vs Jotform vs Google Forms](https://www.aitoolbox.hk/articles/best-form-builder-pricing-2026-tally-vs-typeform-vs-jotform-vs-google-forms/): The same 1,000 form responses per month cost $0 on Tally, $0 on Google Forms, $34 on Jotform Bronze, and $39…
 - [Time Series Database Pricing in 2026: InfluxDB vs Timescale vs VictoriaMetrics vs TDengine Compared](https://www.aitoolbox.hk/articles/best-time-series-database-pricing-2026-influxdb-vs-timescale-vs-victoriametrics-vs-tdengine/): An eight-panel Grafana dashboard refreshing every 30 seconds costs $82.94/month in InfluxDB Cloud Serverless…
 - [Issue Tracking Tools Pricing in 2026: Linear vs Jira vs GitHub Projects vs Shortcut Compared](https://www.aitoolbox.hk/articles/best-issue-tracking-tools-pricing-2026-linear-vs-jira-vs-github-projects-vs-shortcut/): A 10-developer team pays $480 a year on GitHub Team, $1,017.60 on Jira Standard, $1,020 on Shortcut, and…
@@ -307,12 +308,11 @@
 - [Realtime Infrastructure Pricing 2026: Pusher vs Ably vs PubNub vs Supabase Realtime](https://www.aitoolbox.hk/articles/best-realtime-infrastructure-pricing-2026-pusher-vs-ably-vs-pubnub-vs-supabase-realtime/): The same 1,000-user chat app costs $25 at Supabase, $29 at Ably, $98 at PubNub and $99 at Pusher. December…
 - [Screenshot API Pricing 2026: ScreenshotOne vs Urlbox vs ApiFlash vs ScreenshotAPI.net](https://www.aitoolbox.hk/articles/best-screenshot-api-pricing-2026-screenshotone-vs-urlbox-vs-apiflash-vs-screenshotapi-net/): The same job — 10,000 website screenshots a month — costs $35 at ApiFlash and $99 at Urlbox. That is a 2.8x…
 - [Live Chat Software Pricing 2026: Intercom vs Zendesk vs Crisp vs Tawk.to](https://www.aitoolbox.hk/articles/best-live-chat-software-pricing-2026-intercom-vs-zendesk-vs-crisp-vs-tawk-to/): Tawk.to states that 99% of its users never pay it a cent — and it still runs chat widgets on millions of…
-- [Status Page Pricing 2026: Atlassian Statuspage vs Instatus vs Better Stack vs UptimeRobot](https://www.aitoolbox.hk/articles/best-status-page-pricing-2026-statuspage-vs-instatus-vs-better-stack-vs-uptimerobot/): Atlassian charges $399 a month for a status page that holds 5,000 subscribers. Instatus charges $15 a month…
 
 ## Update Frequency
 
 - Tool database: updated daily (359 tools listed)
-- Articles: new original reviews published regularly (263 total)
+- Articles: new original reviews published regularly (264 total)
 - Ratings/pricing: recalibrated continuously
 
 ## AI News (daily briefs with editorial analysis)
