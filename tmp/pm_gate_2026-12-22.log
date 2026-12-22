@@ -1,0 +1,84 @@
+[news_daily_pipeline_en] 计划执行：fetch → gate  (date=2026-12-22)
+
+=== [fetch] $ python scripts/fetch_intl_news_en.py --date 2026-12-22 --slot pm --since 2026-12-22T08:40:00+08:00
+[news-en] 增量模式：只收 published_at >= 2026-12-22T08:40:00+08:00（北京时间）
+[news-en] OpenAI Blog (RSS): 抓到 1487 条
+[news-en][RETRY] Google DeepMind Blog (RSS) XML 解析失败（第 1 次）：not well-formed (invalid token): line 1, column 0
+[news-en] Google DeepMind Blog (RSS): 抓到 100 条
+[news-en][SOURCE-FAIL] Hugging Face Blog (RSS): URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>
+[news-en] MarkTechPost (RSS): 抓到 10 条
+[news-en] The Decoder (RSS): 抓到 10 条
+[news-en] TechCrunch AI (RSS): 抓到 20 条
+[news-en] The Verge AI (RSS): 抓到 10 条
+[news-en] Ars Technica AI (RSS): 抓到 20 条
+[news-en] MIT Tech Review AI (RSS): 抓到 10 条
+
+[news-en] 上游合计 6 条合格 / 1661 条被字段契约拒收
+[news-en] 拒收原因归类：published_at 超窗×1613 | summary 为空×150 | 早于增量起点 2026-12-22T08:40:00+08:00×48
+  ⛔ [OpenAI Blog (RSS)] 'Introducing OpenAI Voyager': 早于增量起点 2026-12-22T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'GPT-Ada helps physicists make progress on decades-': 早于增量起点 2026-12-22T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'The next generation of game development': 早于增量起点 2026-12-22T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'Hebbia gets the right answer in 40% fewer steps wi': 早于增量起点 2026-12-22T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'Introducing GPT‑6.2 Cyber and cyber-critical model': 早于增量起点 2026-12-22T08:40:00+08:00
+  ⛔ [OpenAI Blog (RSS)] 'Staying in the loop: Measuring human oversight of ': published_at 超窗（4 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How we built Intelligent UI in ChatGPT': published_at 超窗（4 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Introducing GPT-Live-1.2 with full-duplex video': published_at 超窗（4 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'From better models to faster inference with Etched': published_at 超窗（4 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Qodo reviews code 1.5x as fast with 50% fewer toke': published_at 超窗（4 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How a small wealth firm puts ChatGPT, Codex, and d': published_at 超窗（4 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Market beyond your means': published_at 超窗（4 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Global post-election report': published_at 超窗（4 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'PerfectTed is making AI everyone’s advantage': published_at 超窗（5 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How Deutsche Telekom turns conversation into conne': published_at 超窗（6 天前 > 3 天）
+  ... 另有 1646 条同类拒收未逐条列出（完整清单可用 --audit-fields 配合重定向查看）
+[news-en] 去重剔除 0 条（与历史库重复或批内重复）
+
+[news-en] 候选 4 条 → news_2026-12-22_pm_en.json
+[news-en] NEXT: Agent 逐条英文提炼（title/summary/commentary），再跑流水线门禁与合并
+  - 20261222-101 [products] How to prompt Claude Opus 5.6 according to Anthropic's new guide
+  - 20261222-102 [products] Meta Muses can now talk to each other
+  - 20261222-103 [industry] AI in science: 5 existential questions, answered
+  - 20261222-104 [products] Claude Code creator Boris Cherny says the "software singularity" has a
+  → 本期 4 条（pm 档）：news_2026-12-22_pm_en.json
+
+=== [gate] $ python scripts/check_news_quality_en.py --today --date 2026-12-22 --slot pm --fail
+[gate-en] 检查 news_2026-12-22_pm_en.json (today)：4 条
+  [FAIL] 20261222-101 How to prompt Claude Opus 5.6 according to Anthropic's new g
+      ✗ 摘要词数 73 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261222-102 Meta Muses can now talk to each other
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261222-103 AI in science: 5 existential questions, answered
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261222-104 Claude Code creator Boris Cherny says the "software singular
+      ✗ 摘要词数 80 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+[gate-en] 汇总：4 条 | 硬伤 6 | 提示 0
+[gate-en] FAIL — 硬伤未清，禁止进入构建/部署。先分析根因，不要兜底或硬跑。
+
+❌ 英文站快讯日更链路中止于 [gate]：步骤 [gate] 失败 rc=1
+--- 输出尾部 ---
+[gate-en] 检查 news_2026-12-22_pm_en.json (today)：4 条
+  [FAIL] 20261222-101 How to prompt Claude Opus 5.6 according to Anthropic's new g
+      ✗ 摘要词数 73 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261222-102 Meta Muses can now talk to each other
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261222-103 AI in science: 5 existential questions, answered
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261222-104 Claude Code creator Boris Cherny says the "software singular
+      ✗ 摘要词数 80 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+[gate-en] 汇总：4 条 | 硬伤 6 | 提示 0
+[gate-en] FAIL — 硬伤未清，禁止进入构建/部署。先分析根因，不要兜底或硬跑。
+
+
+── 先分析，别硬跑（沿用中文站 2026-09-14 用户拍板）────────────────────
+  1) 取证：读完原始输出，用 repr() 区分 None / '' / 键不存在，别用真值判断猜
+  2) 分侧定位：谁写坏的（生产侧）+ 谁放行的（门禁侧），两侧都查
+  3) 判断根因类型：上游数据？采集策略？契约没覆盖？边界没写？
+  4) 只修根因；存量坏数据由人读过正文后判定写回（逐文件 .bak + 写后读回校验）
+  5) 复现验证后再用 --from <step> 重跑对应段，不要从头盲跑、不要加兜底
+
+  体检命令：C:\Users\27040\.workbuddy\binaries\python\envs\default\Scripts\python.exe scripts/fetch_intl_news_en.py --audit-fields
+           C:\Users\27040\.workbuddy\binaries\python\envs\default\Scripts\python.exe scripts/check_news_quality_en.py --today

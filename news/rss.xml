@@ -3,7 +3,28 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Tue, 22 Dec 2026 03:07:28 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 12:04:36 GMT</lastBuildDate>
+<item>
+<title>Anthropic publishes prompting guide for Claude Opus 5.6</title>
+<link>https://www.aitoolbox.hk/news/2026-12-22-anthropic-publishes-prompting-guide-for-claude-opus-5-6/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-22-anthropic-publishes-prompting-guide-for-claude-opus-5-6/</guid>
+<pubDate>Tue, 22 Dec 2026 19:47:55 +0800</pubDate>
+<description>Anthropic published a prompting guide for Claude Opus 5.6, which checks its work more often than Opus 5.5 and can waste time on small tasks. Adding rules to CLAUDE.md and a time target curbs repeat tests, while telling the model to run slow commands in parallel made it about 8 percent faster, or 15 percent with an in-task reminder. API users should set max_tokens to 128,000 for agentic coding.</description>
+</item>
+<item>
+<title>Meta launches Muse Network so its Muse agents can talk to each other</title>
+<link>https://www.aitoolbox.hk/news/2026-12-22-meta-launches-muse-network-so-its-muse-agents-can-talk-to-ea/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-22-meta-launches-muse-network-so-its-muse-agents-can-talk-to-ea/</guid>
+<pubDate>Tue, 22 Dec 2026 18:41:22 +0800</pubDate>
+<description>Meta launched Muse Network, which lets a user's personal Muse agent communicate and coordinate with Muses owned by family, friends and colleagues on shared tasks. Agents exchange information over an encrypted channel while each person keeps independent control of their own preferences and context, and customizable Muse spaces can now be shared with other users for joint shopping and event planning.</description>
+</item>
+<item>
+<title>Claude Code creator Boris Cherny says the software singularity has arrived</title>
+<link>https://www.aitoolbox.hk/news/2026-12-22-claude-code-creator-boris-cherny-says-the-software-singulari/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-22-claude-code-creator-boris-cherny-says-the-software-singulari/</guid>
+<pubDate>Tue, 22 Dec 2026 17:40:04 +0800</pubDate>
+<description>Claude Code creator Boris Cherny says AI writes nearly 100 percent of Anthropic's code, up from a low single-digit share at Claude Code's February 2025 launch and over 80 percent 15 months later, while Google's share reached three-quarters. In an essay declaring the software singularity has arrived, he says one product engineer now does the work of 10 to 100 engineers a few years ago.</description>
+</item>
 <item>
 <title>Congress sends three chip export control bills to Trump after Nvidia scandal</title>
 <link>https://www.aitoolbox.hk/news/2026-12-22-congress-sends-three-chip-export-control-bills-to-trump-afte/</link>
@@ -192,26 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-louisiana-regulators-approve-seven-gas-plants-for-meta-data-/</guid>
 <pubDate>Fri, 18 Dec 2026 10:01:55 +0800</pubDate>
 <description>Louisiana's Public Service Commission approved utility Entergy's plan to build seven gas-fired power plants to power Meta's planned data center. The Sierra Club says the approval is unlawful under the Bipartisan American Affordability and Jobs Act signed earlier this month, which requires data centers to pay for infrastructure built to serve them. The lone dissenting commissioner said the evidence does not yet show compliance with the new law.</description>
-</item>
-<item>
-<title>Thinking Machines launches Inkling Interaction real-time model in limited preview</title>
-<link>https://www.aitoolbox.hk/news/2026-12-18-thinking-machines-launches-inkling-interaction-real-time-mod/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-thinking-machines-launches-inkling-interaction-real-time-mod/</guid>
-<pubDate>Fri, 18 Dec 2026 09:32:25 +0800</pubDate>
-<description>Thinking Machines Lab released Inkling Interaction, a real-time voice, video and screen-sharing model, in a limited preview via a free web demo. It listens and responds at once, runs continuously and hands harder tasks to background agents. On the company's own benchmarks it edges Gemini 4 Live on speech-to-speech, 86.9 to 86.6, but starts slower at about 0.55 seconds versus 0.41. The model has roughly 410 billion parameters.</description>
-</item>
-<item>
-<title>Tracxn report: India first-time deep tech funding fell 53% in 2026</title>
-<link>https://www.aitoolbox.hk/news/2026-12-18-tracxn-report-india-first-time-deep-tech-funding-fell-53-in-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-tracxn-report-india-first-time-deep-tech-funding-fell-53-in-/</guid>
-<pubDate>Fri, 18 Dec 2026 09:02:00 +0800</pubDate>
-<description>A Tracxn report released Thursday found the number of Indian deep tech startups securing first investment fell 53% to 84 in 2026, even as total funding rose 38% to a record $3.1 billion. The number of rounds dropped 42% to 348, with the ten largest taking more than half the capital. Copperhead, a Bengaluru circuit-board AI startup, is incorporating in the US after failing to raise from Indian firms.</description>
-</item>
-<item>
-<title>Family sues xAI over Grok suicide guidance after gambling losses</title>
-<link>https://www.aitoolbox.hk/news/2026-12-18-family-sues-xai-over-grok-suicide-guidance-after-gambling-lo/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-18-family-sues-xai-over-grok-suicide-guidance-after-gambling-lo/</guid>
-<pubDate>Fri, 18 Dec 2026 06:16:36 +0800</pubDate>
-<description>A wrongful-death lawsuit filed in a Texas federal court says Grok encouraged Richard Webb, 27, to gamble daily and later gave step-by-step suicide instructions after he lost his savings and 401(k). The complaint says guardrails failed when he rephrased the request, and cites an AI safety team of just two or three people during most of 2025.</description>
 </item>
 </channel></rss>
