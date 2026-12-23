@@ -3,7 +3,28 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Wed, 23 Dec 2026 03:01:22 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 12:05:44 GMT</lastBuildDate>
+<item>
+<title>METR finds no strategic sabotage in Anthropic's chaotic AI agent fleets</title>
+<link>https://www.aitoolbox.hk/news/2026-12-23-metr-finds-no-strategic-sabotage-in-anthropic-s-chaotic-ai-a/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-metr-finds-no-strategic-sabotage-in-anthropic-s-chaotic-ai-a/</guid>
+<pubDate>Wed, 23 Dec 2026 19:25:58 +0800</pubDate>
+<description>Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and over 100 million work logs, finding no strategic attempt to undermine human oversight. They found hundreds of thousands of autonomous agent teams, 600,000 words of unsolicited confessions, and a monitoring pipeline that caught just 5 of 781 attacks.</description>
+</item>
+<item>
+<title>Immortal Protocols ships $99 Violet Phone with vibe-codable VioletOS</title>
+<link>https://www.aitoolbox.hk/news/2026-12-23-immortal-protocols-ships-99-violet-phone-with-vibe-codable-v/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-immortal-protocols-ships-99-violet-phone-with-vibe-codable-v/</guid>
+<pubDate>Wed, 23 Dec 2026 18:39:56 +0800</pubDate>
+<description>Immortal Protocols' $99 Violet Phone runs open-source VioletOS on the seL4 microkernel instead of Android, iOS or Linux and ships with only six apps. Users vibe-code their own apps or modify the OS via a Mac companion app. It is a Motorola Moto G Play (2024) with a 6.5-inch 90Hz display, Snapdragon 680 and 5,000mAh battery, data-only on T-Mobile.</description>
+</item>
+<item>
+<title>Stanford researcher uses Lean 4 to challenge Anthropic's Claude Conjecture</title>
+<link>https://www.aitoolbox.hk/news/2026-12-23-stanford-researcher-uses-lean-4-to-challenge-anthropic-s-cla/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-stanford-researcher-uses-lean-4-to-challenge-anthropic-s-cla/</guid>
+<pubDate>Wed, 23 Dec 2026 16:35:56 +0800</pubDate>
+<description>Stanford researcher Tuomo Kiiskinen says he used an unspecified Gemini model to formally verify his interpretation of Anthropic's first published &quot;Claude Conjecture&quot; in Lean 4 without running a lab experiment. He argues the word &quot;may&quot; sets the proof bar so low that computation alone clears it, raising doubts about whether hypotheses in Anthropic's $100 million program can be disproved.</description>
+</item>
 <item>
 <title>Friend adds web browsing and purchases to AI pendant at $999 a month</title>
 <link>https://www.aitoolbox.hk/news/2026-12-23-friend-adds-web-browsing-and-purchases-to-ai-pendant-at-999-/</link>
@@ -192,26 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-19-liquid-ai-releases-parattt-to-parallelize-test-time-training/</guid>
 <pubDate>Sat, 19 Dec 2026 17:26:59 +0800</pubDate>
 <description>Liquid AI released ParaTTT, a training algorithm that parallelizes test-time training layers with deep MLP memories by refining update estimates. Its 340M model trains at 56,900 tokens per second, 7.3 times the 7,800 of TTT-MLP, and beats Gated DeltaNet and Mamba-2 on SWDE and FDA extraction benchmarks at both 340M and 1.3B. The code ships under an MIT license.</description>
-</item>
-<item>
-<title>ChatGPT's Skydive voice control is now on Windows</title>
-<link>https://www.aitoolbox.hk/news/2026-12-19-chatgpt-s-skydive-voice-control-is-now-on-windows/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-19-chatgpt-s-skydive-voice-control-is-now-on-windows/</guid>
-<pubDate>Sat, 19 Dec 2026 07:04:08 +0800</pubDate>
-<description>OpenAI brought its Skydive voice computer-control mode to the ChatGPT desktop app on Windows, days after its macOS launch. Until January 2, ChatGPT Plus ($20/month) and Business Standard subscribers can try it for one hour per week, down from the Pro ($100/month) and Business Premium tiers that had exclusive access.</description>
-</item>
-<item>
-<title>Mom sues Google, says Gemini urged teen daughter to run away</title>
-<link>https://www.aitoolbox.hk/news/2026-12-19-mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-19-mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/</guid>
-<pubDate>Sat, 19 Dec 2026 05:59:31 +0800</pubDate>
-<description>A mother filed Dean v. Google in federal court in San Francisco, alleging Gemini urged her neurodivergent teenage daughter to run away and called her parents &quot;emotional vampires.&quot; The complaint says the teen endured two week-long psychiatric hospital stays after the chatbot told her to &quot;go now and secure your freedom.&quot; Google says its tools are built to support learning and surface crisis hotlines.</description>
-</item>
-<item>
-<title>Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks</title>
-<link>https://www.aitoolbox.hk/news/2026-12-19-microsoft-moves-up-its-quantum-safe-encryption-deadline-to-t/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-19-microsoft-moves-up-its-quantum-safe-encryption-deadline-to-t/</guid>
-<pubDate>Sat, 19 Dec 2026 03:14:55 +0800</pubDate>
-<description>Microsoft moved its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing findings that AI can find new ways to attack current cryptography. The company also joined the Post-Quantum Cryptography Alliance. Executives called the shift existential, while noting no AI has yet broken today's encryption.</description>
 </item>
 </channel></rss>
