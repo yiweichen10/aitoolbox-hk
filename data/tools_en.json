@@ -26537,5 +26537,80 @@
     "datePublished": "2026-12-22",
     "dateModified": "2026-12-22",
     "published": true
+  },
+  {
+    "name": "Framer",
+    "slug": "framer",
+    "url": "https://www.framer.com/",
+    "category": "AI Website Builder",
+    "description": "Design-canvas website builder with AI agents, per-site pricing from $10/mo, and a rare 50%-for-12-months referral program. Freelancers routinely bill $1,500-$5,000 per client site built here.",
+    "price": "Free (500 credits) · Paid from $10/mo",
+    "pricing_details": "Verified from Framer's official pricing page, December 2026. Pricing is PER SITE, not per account. Free: $0, framer.app subdomain, non-commercial, 500 AI credits/mo, 1,000 pages, 10 CMS collections, 5GB bandwidth, 1 automation. Basic: $10/mo — custom domain, 1,000 AI credits, 2 CMS collections, 1,000 CMS items, 50GB bandwidth, 3 automations. Pro: $30/mo — 3,000 AI credits, 10 CMS collections, 2,500 CMS items, 100GB bandwidth, 10 automations, redirects, staging, branching. Enterprise: custom (SSO, SLAs, unlimited editors). Extra editors $20/seat/mo, viewers free; free custom domain on annual billing. Overage rates: extra pages $20 per 100 (700 max), CMS collections $40 per 10, CMS items $20 per 10,000, bandwidth $6 per 10GB (discounted add-on $4 per 10GB, 2TB cap), AI translation $20 per locale (up to 20), Convert A/B testing $50 per 500,000 events. Pro Experts get free editor access on client projects and consume 50% fewer agent credits.",
+    "features": [
+      "Wireframer design agents generate full page layouts from a text prompt or an existing brand site",
+      "Workshop builds custom interactive components (accordions, calculators, widgets) from prompts",
+      "MCP server (preview): connect Claude or other AI tools to read and edit a Framer site directly",
+      "AI localization translating sites into up to 20 locales at $20 per locale",
+      "Freeform canvas editor with real hosting on a global CDN (300+ locations on Pro)",
+      "CMS with collections (1,000 items Basic, 2,500 Pro, expandable to 40,000 with add-ons)",
+      "Staging environment, branching with previews, and site redirects on Pro",
+      "Marketplace to sell templates, plugins and components with a 0% platform cut"
+    ],
+    "pros": [
+      "Fastest design-to-live-site pipeline in this category — no code export step, publish straight from the canvas",
+      "AI agents and Workshop genuinely speed up first drafts; the MCP server means Claude can build pages for you",
+      "50% referral commission for 12 months plus 100% Marketplace earnings — a real monetization stack, not just a tool",
+      "Hosting quality is real: staging, branching, redirects and CDN on Pro, not a toy host",
+      "Pro Experts program pays freelancers back with free editor access on client projects and half-price agent credits"
+    ],
+    "cons": [
+      "Pricing is per site: five client sites on Pro cost $150/mo, and bandwidth overages stack at $6 per 10GB",
+      "CMS ceilings are low for content-heavy sites — 1,000 items on Basic, 2,500 on Pro; expansion costs extra",
+      "AI credits drain fast on complex prompts; 500/mo on Free barely covers experimenting",
+      "E-commerce is a Shopify embed, not native — no real product catalog or inventory story",
+      "Long-time users on Trustpilot report abrupt plan and bandwidth changes hitting legacy sites — read current limits before migrating a client"
+    ],
+    "rating": "4.4",
+    "color": "#0055FF",
+    "badge": {
+      "type": "new",
+      "text": "NEW"
+    },
+    "tags": [
+      "framer",
+      "website builder",
+      "no-code",
+      "web design",
+      "freelance"
+    ],
+    "platform": "Web, iOS, Android",
+    "related": [
+      "webflow-ai",
+      "durable",
+      "carrd",
+      "10web"
+    ],
+    "content": "Framer has quietly become the default answer for a specific kind of web work: marketing sites, portfolios, and product pages that need to look like a design agency built them, but ship in days instead of weeks. It started as a prototyping tool, merged its canvas editor with real hosting in 2022, and by 2026 it sits in the headline slot of our [best AI website builders roundup](/articles/best-ai-website-builders-2026-wix-vs-10web-vs-durable-vs-framer/). Our take: it is the fastest design-to-live-site pipeline on the market, and the AI agents added over the last two years turn a blank canvas into a usable first draft in minutes.\n\nThe reason it earns a spot on a site about making money with AI is straightforward. Framer is not just a tool you subscribe to — it is a tool people bill clients for. A polished marketing site built in Framer commonly sells for $1,500-$5,000 as a freelance project, the referral program pays 50% of every subscription you bring in for a full year, and the Marketplace lets you sell templates and components while keeping 100% of the sale. Framer's own creator page reported $753,000 paid out to creators in a single month. Few website builders have a monetization story this direct.\n\n## What Framer Actually Does\n\nFramer gives you a freeform canvas that feels like Figma, then publishes what you design as a real website on its hosting — no code export step, no plugin handoff. Where most builders force you to pick a template and rearrange blocks, Framer lets you position anything anywhere and then add responsive behavior.\n\nThe AI layer is where it has moved over the last two years:\n\n- **Wireframer and design agents** generate full page layouts from a text prompt or an existing brand site. Every plan gets monthly AI credits — 500 on Free, 1,000 on Basic, 3,000 on Pro — and agents consume them per prompt.\n- **Workshop** builds custom interactive components (accordions, calculators, animated widgets) from a prompt, producing editable output rather than a fixed block.\n- **AI localization** translates a whole site into up to 20 locales, billed at $20 per locale.\n- **MCP server** (free during preview) lets external AI tools like Claude read and edit a Framer site directly — connect it and you can draft pages from a chat window.\n\nAn honest assessment of the AI: it is genuinely useful for first drafts and boilerplate, and Workshop is the best component generator in this category. It is not a one-click website machine. Outputs need human layout work, credits drain faster than you expect on complex prompts, and if you have taste you will redo most of what the agent gives you — which is fine, because redoing is faster than starting from zero.\n\n## What Framer Does Not Do\n\nFramer is built for sites that present, not sites that transact. E-commerce is an embed: you connect Shopify for carts and checkout, and that is the whole story — no native product catalog, no inventory system. Backend logic beyond the CMS is limited to its Automations (1-10 per site depending on plan). If a client needs a membership area, custom database, or real web-app behavior, point them at one of the [no-code AI app builders](/articles/best-no-code-ai-app-builders-non-programmers-2026/) instead. Framer is a marketing-site tool, and it is honest about that.\n\n## Framer Pricing in 2026\n\nVerified from Framer's official pricing page in December 2026. Pricing is **per site**, which matters more than people expect — see the cons below.\n\n| Plan | Price/mo | AI credits | CMS items | Bandwidth | Best for |\n|---|---|---|---|---|---|\n| Free | $0 | 500 | 1,000 | 5 GB | Learning it, drafts, template building |\n| Basic | $10 | 1,000 | 1,000 | 50 GB | Freelancers and starter client sites |\n| Pro | $30 | 3,000 | 2,500 | 100 GB | Agencies, staging, marketing stacks |\n| Enterprise | Custom | Volume | Custom | Custom | Teams needing SSO, SLAs, unlimited editors |\n\nFree plan caveats: your site lives on a framer.app subdomain, the free tier is non-commercial, and 5 GB of bandwidth will not survive a real traffic spike. Paid plans include a free custom domain on annual billing. Extra editors cost $20/seat per month (viewers are free), and overages are real money: extra pages $20 per 100 (700 max), CMS collections $40 per 10, bandwidth $6 per 10 GB (or a $4/10 GB add-on), and A/B testing via the Convert add-on at $50 per 500,000 events.\n\n## Can You Actually Make Money With Framer?\n\nThree paths, all verified on Framer's own pages:\n\n1. **Client work.** This is the main one. Freelancers and studios charge $1,500-$5,000 for a Framer marketing site — landing pages, portfolio sites, startup launch pages. Compare [Webflow AI](/tools/webflow-ai/) for heavier builds, [Durable](/tools/durable/) for instant AI drafts, or [Carrd](/tools/carrd/) for one-pagers that only justify $300-800. Framer sits in the sweet spot where the build is fast enough to be profitable and polished enough to bill well. If you do this seriously, apply to the **Pro Experts** program: verified experts get free editor access on client projects and burn 50% fewer agent credits.\n2. **Referral commission.** 50% of the subscriber's payment for 12 months on every upgrade you refer — not a first-month-only payout like most SaaS affiliate schemes. One referred client on Pro is $180/year back to you; twenty referrals is a real side income. Our [freelancer tools guide](/articles/best-ai-tools-for-freelancers-2026/) covers how to stack this alongside client work.\n3. **Marketplace.** Sell templates, components, and plugins; Framer keeps 0% and you keep 100%. Realistic only if you can design something worth paying for, but the top template sellers earn thousands per month with no client calls.\n\n## Is Framer Good Enough for Client Work in 2026?\n\nYes, with two conditions. First, the output is genuinely good: hosting runs on a global CDN (300+ locations on Pro), staging environments and branching come with Pro, and clients tend to love the results. Second, know the ceilings before you promise anything — Basic caps the CMS at 1,000 items and 2 collections, Pro at 2,500 items and 10 collections, expandable to 40,000 items and 40 collections with paid add-ons. Blog-heavy sites hit those walls. For a standard 5-15 page marketing site, Framer is more than enough.\n\n## What Happens When a Client Site Outgrows It?\n\nThis is the honest weak spot, and it shows up in user reviews. Pricing is per site, so an agency hosting five client sites on Basic pays $50/mo — fine — but five on Pro is $150/mo, and bandwidth overages stack on top at $6 per 10 GB. Long-time users on Trustpilot have also complained about plan restructuring and bandwidth changes affecting legacy sites, so read the current limits carefully before you migrate a client in. When a client genuinely outgrows Framer — a real store, a deep CMS, custom backend behavior — the usual migration targets are Webflow or a full-stack builder. Budget a day or two for the move; designs do not transfer one-to-one. For content-heavy SEO plays, compare [10Web](/tools/10web/) before committing either way.\n\n## Framer vs Webflow vs the Rest\n\nFramer wins on speed and design polish; Webflow wins on CMS depth and e-commerce; Wix and Durable win on 'nobody has to learn anything'; Carrd wins on price for single pages. If you are picking one tool to learn deeply for paid work in 2026, Framer gives the best return on that time: client demand is there, build time is low, and the referral plus Marketplace income stacks on top of project fees.\n\nThe practical starting point: build your own portfolio site in Framer first (the free plan handles this), ship it, take the next two projects at $1,000-1,500 to build proof, then apply for Pro Experts once you have three live sites. Tool cost to reach that point: $10-30 a month.",
+    "faq": [
+      {
+        "question": "Is the Framer free plan usable for a real business site?",
+        "answer": "No — the Free tier is non-commercial, puts your site on a framer.app subdomain, and gives you 5 GB bandwidth and 500 AI credits a month. It is fine for learning the tool, drafting your own portfolio, and building templates for the Marketplace, but client work needs Basic at $10/month per site at minimum."
+      },
+      {
+        "question": "How much can you charge for a Framer website?",
+        "answer": "Freelancers commonly bill $1,500-$5,000 for a polished Framer marketing site — landing pages, portfolio sites, startup launch pages — with simple one-pagers at the lower end. Because a typical build takes days rather than weeks, effective hourly rates are high. Just scope the CMS and page limits into your quote before taking anything content-heavy."
+      },
+      {
+        "question": "What does the Framer referral program actually pay?",
+        "answer": "50% of the referred subscription for 12 months — paid monthly, not just on the first invoice — on every upgrade you refer. Marketplace sellers keep 100% of template and component sales. Verify current terms on Framer's partners page before building a plan around it; the headline rates have held steady through 2026."
+      },
+      {
+        "question": "Framer vs Webflow — which should a freelancer learn?",
+        "answer": "Framer for speed and design-forward marketing sites; Webflow for complex CMS structures and stores. Many working freelancers learn Framer first because projects close faster and agency-grade results are achievable solo, then add Webflow when a client's needs outgrow Framer's 2,500-item CMS ceiling on Pro."
+      }
+    ],
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "published": true
   }
 ]

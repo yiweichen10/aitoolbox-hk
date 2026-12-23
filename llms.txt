@@ -1,6 +1,6 @@
 # AI Tool Box (aitoolbox.hk)
 
-> A curated AI tool directory & review platform for Hong Kong and global English-speaking users. Currently lists 359 AI tools across 22 categories (AI Income, AI Video, AI Development, AI Marketing, AI Image, AI Writing, AI Productivity, AI Audio, AI Design, AI Coding, AI Chat, AI Automation, AI E-commerce, AI Agents, AI SEO, Market Research, AI Office, AI Search, AI Translation, AI API, AI Website Builder, AI Research), with editor-tested reviews covering features, pricing, pros/cons and use cases. The site is updated daily.
+> A curated AI tool directory & review platform for Hong Kong and global English-speaking users. Currently lists 360 AI tools across 22 categories (AI Income, AI Video, AI Development, AI Marketing, AI Image, AI Writing, AI Productivity, AI Audio, AI Design, AI Coding, AI Chat, AI Automation, AI E-commerce, AI Agents, AI SEO, Market Research, AI Website Builder, AI Office, AI Search, AI Translation, AI API, AI Research), with editor-tested reviews covering features, pricing, pros/cons and use cases. The site is updated daily.
 
 <!-- llms.txt — machine-readable site description for AI models -->
 <!-- Spec: https://llmstxt.org -->
@@ -27,7 +27,7 @@
 ## Core Pages (priority crawl)
 
 - [Home](https://www.aitoolbox.hk/): featured, latest and hot AI tools
-- [All Tools](https://www.aitoolbox.hk/tools/): flat catalog of all 359 tools with search and price filters
+- [All Tools](https://www.aitoolbox.hk/tools/): flat catalog of all 360 tools with search and price filters
 - [Category Overview](https://www.aitoolbox.hk/category/): all 22 category pages with a quick-reference table
 - [Top Rated](https://www.aitoolbox.hk/best/): top tools ranked by the public scoring rubric
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
@@ -36,7 +36,7 @@
 - [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (264 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
-## Important Tool Pages (top 5 by rating per category, 359 tools total)
+## Important Tool Pages (top 5 by rating per category, 360 tools total)
 
 ### AI Income (62)
 - [Substack](https://www.aitoolbox.hk/tools/substack/): Substack is a newsletter platform with billing built in - you write posts, they go out by email and live on…
@@ -150,6 +150,13 @@
 - [SparkToro](https://www.aitoolbox.hk/tools/sparktoro/): Audience research from Rand Fishkin (Moz's co-founder): describe your audience in a sentence and get the…
 - [Glimpse](https://www.aitoolbox.hk/tools/glimpse/): A layer on top of Google Trends that turns the 0-100 index into absolute search volumes, growth rates and…
 
+### AI Website Builder (8)
+- [Webflow AI](https://www.aitoolbox.hk/tools/webflow-ai/): Webflow is a visual website builder that lets you design and launch sites without writing code. Their AI…
+- [Durable](https://www.aitoolbox.hk/tools/durable/): Durable is an AI business builder that generates a full website in about 30 seconds from one prompt, then…
+- [10Web](https://www.aitoolbox.hk/tools/10web/): 10Web is an agentic AI website builder that generates a full WordPress site from a prompt, an existing URL or…
+- [Elementor](https://www.aitoolbox.hk/tools/elementor/): The WordPress page builder behind millions of sites, now bundling AI copy, images and CSS into every tier…
+- [Carrd](https://www.aitoolbox.hk/tools/carrd/): A one-page site builder at $19 per year - the cheapest legitimate way to put a funnel, link-in-bio or product…
+
 ### AI Office (7)
 - [Intercom](https://www.aitoolbox.hk/tools/intercom/): Intercom is the AI-first customer service platform behind Fin, the support agent that answers tickets instead…
 - [Notion AI](https://www.aitoolbox.hk/tools/notion-ai/): AI assistant built directly into Notion. Summarize notes, write drafts, translate content, and generate…
@@ -178,13 +185,6 @@
 - [Fireworks AI](https://www.aitoolbox.hk/tools/fireworks-ai/): Fireworks AI serves open models like Kimi K3, GLM 5.3 and DeepSeek V4.1 at production speed, with Batch at…
 - [Cerebras Inference](https://www.aitoolbox.hk/tools/cerebras/): Inference on wafer-scale chips - the fastest measured tokens per second on the market, with a deliberately…
 
-### AI Website Builder (7)
-- [Webflow AI](https://www.aitoolbox.hk/tools/webflow-ai/): Webflow is a visual website builder that lets you design and launch sites without writing code. Their AI…
-- [Durable](https://www.aitoolbox.hk/tools/durable/): Durable is an AI business builder that generates a full website in about 30 seconds from one prompt, then…
-- [10Web](https://www.aitoolbox.hk/tools/10web/): 10Web is an agentic AI website builder that generates a full WordPress site from a prompt, an existing URL or…
-- [Elementor](https://www.aitoolbox.hk/tools/elementor/): The WordPress page builder behind millions of sites, now bundling AI copy, images and CSS into every tier…
-- [Carrd](https://www.aitoolbox.hk/tools/carrd/): A one-page site builder at $19 per year - the cheapest legitimate way to put a funnel, link-in-bio or product…
-
 ### AI Research (6)
 - [Elicit](https://www.aitoolbox.hk/tools/elicit/): Elicit is an AI research assistant for academic literature - it searches 138 million papers and 545,000…
 - [Scite](https://www.aitoolbox.hk/tools/scite/): Scite analyzes 1.6B+ citation statements to label every citation as supporting, contrasting or mentioning -…
@@ -209,8 +209,6 @@
 
 ### Head-to-head comparisons (80 total)
 
-- [10Web vs Durable](https://www.aitoolbox.hk/vs/10web-vs-durable/): pricing and feature comparison
-- [10Web vs Webflow AI](https://www.aitoolbox.hk/vs/10web-vs-webflow-ai/): pricing and feature comparison
 - [Activepieces vs Flowise](https://www.aitoolbox.hk/vs/activepieces-vs-flowise/): pricing and feature comparison
 - [Activepieces vs Relevance AI](https://www.aitoolbox.hk/vs/activepieces-vs-relevance-ai/): pricing and feature comparison
 - [Aider vs Cline](https://www.aitoolbox.hk/vs/aider-vs-cline/): pricing and feature comparison
@@ -244,6 +242,7 @@
 - [DeepSeek V4 vs Grok 4.20](https://www.aitoolbox.hk/vs/deepseek-v4-vs-grok/): pricing and feature comparison
 - [DeepSeek V4 vs Mistral AI](https://www.aitoolbox.hk/vs/deepseek-v4-vs-mistral-ai/): pricing and feature comparison
 - [Descript vs ElevenLabs](https://www.aitoolbox.hk/vs/descript-vs-elevenlabs/): pricing and feature comparison
+- [Durable vs Framer](https://www.aitoolbox.hk/vs/durable-vs-framer/): pricing and feature comparison
 - [Durable vs Webflow AI](https://www.aitoolbox.hk/vs/durable-vs-webflow-ai/): pricing and feature comparison
 - [Elicit vs Scite](https://www.aitoolbox.hk/vs/elicit-vs-scite/): pricing and feature comparison
 - [Elicit vs Undermind](https://www.aitoolbox.hk/vs/elicit-vs-undermind/): pricing and feature comparison
@@ -253,6 +252,7 @@
 - [Fireflies AI vs monday.com](https://www.aitoolbox.hk/vs/fireflies-ai-vs-monday/): pricing and feature comparison
 - [Flowise vs Relevance AI](https://www.aitoolbox.hk/vs/flowise-vs-relevance-ai/): pricing and feature comparison
 - [Flux.1 vs Midjourney](https://www.aitoolbox.hk/vs/flux-1-vs-midjourney/): pricing and feature comparison
+- [Framer vs Webflow AI](https://www.aitoolbox.hk/vs/framer-vs-webflow-ai/): pricing and feature comparison
 - [Genspark vs Glean](https://www.aitoolbox.hk/vs/genspark-vs-glean/): pricing and feature comparison
 - [GitLab vs LM Studio](https://www.aitoolbox.hk/vs/gitlab-vs-lm-studio/): pricing and feature comparison
 - [GitLab vs Statsig](https://www.aitoolbox.hk/vs/gitlab-vs-statsig/): pricing and feature comparison
@@ -311,7 +311,7 @@
 
 ## Update Frequency
 
-- Tool database: updated daily (359 tools listed)
+- Tool database: updated daily (360 tools listed)
 - Articles: new original reviews published regularly (264 total)
 - Ratings/pricing: recalibrated continuously
 
