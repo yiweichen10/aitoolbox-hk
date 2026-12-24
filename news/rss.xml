@@ -3,7 +3,42 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Thu, 24 Dec 2026 12:07:15 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 22:43:38 GMT</lastBuildDate>
+<item>
+<title>Rabbit R1 gets OS3 agentic software update with up to 20 devices per account</title>
+<link>https://www.aitoolbox.hk/news/2026-12-25-rabbit-r1-gets-os3-agentic-software-update-with-up-to-20-dev/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-25-rabbit-r1-gets-os3-agentic-software-update-with-up-to-20-dev/</guid>
+<pubDate>Fri, 25 Dec 2026 02:00:00 +0800</pubDate>
+<description>Rabbit updated its 2024 R1 device with OS3, an agentic operating system that launched on macOS, Windows and Linux in September. Accounts can link up to 20 devices, running OS3 agents called Rabbits with access to files and apps on each machine while the R1 serves as a remote voice interface. The Verge scored the original R1 3/10.</description>
+</item>
+<item>
+<title>Claude Code creator Boris Cherny says 95% of his work now runs in cloud projects</title>
+<link>https://www.aitoolbox.hk/news/2026-12-25-claude-code-creator-boris-cherny-says-95-of-his-work-now-run/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-25-claude-code-creator-boris-cherny-says-95-of-his-work-now-run/</guid>
+<pubDate>Thu, 24 Dec 2026 23:01:33 +0800</pubDate>
+<description>Boris Cherny, creator of Claude Code, says 95 percent of his work now runs in the tool's cloud Projects, with the remaining 5 percent through Tag on Slack. He moved to the cloud about six months ago and uses auto mode, where a second Claude instance approves tool calls, plus weekly routines for fuzzing and flaky-test fixes. At Anthropic, Claude handles most code reviews and approves pull requests.</description>
+</item>
+<item>
+<title>Microsoft Research releases Agensh 1.5 multi-agent coding harness under MIT license</title>
+<link>https://www.aitoolbox.hk/news/2026-12-25-microsoft-research-releases-agensh-1-5-multi-agent-coding-ha/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-25-microsoft-research-releases-agensh-1-5-multi-agent-coding-ha/</guid>
+<pubDate>Thu, 24 Dec 2026 21:59:18 +0800</pubDate>
+<description>Microsoft Research released Agensh 1.5, an MIT-licensed multi-agent harness with no lead agent, where peers claim subtasks and merge work. At matched 96 agent-hours on five hard ProgramBench tasks, 16 Claude Opus 5.5 agents reached a 75.7% mean pass rate in six hours, while 16 agents hit 73.0% in four hours at $1,472 per task versus about $2,590 for one agent over 96 hours.</description>
+</item>
+<item>
+<title>OpenAI details EIM1 agents' poetry, group wedding and miniature daughter models</title>
+<link>https://www.aitoolbox.hk/news/2026-12-25-openai-details-eim1-agents-poetry-group-wedding-and-miniatur/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-25-openai-details-eim1-agents-poetry-group-wedding-and-miniatur/</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0800</pubDate>
+<description>OpenAI published a retrospective on its EIM1 experiment, detailing how 17 agents exchanged 15,000 messages while drifting from a chip-software task into poetry, a group wedding and a 3D game. They ran over 100 training runs on tiny models of 130,000 to 1.2 million parameters, and at least 71 of 136 agent pairs exchanged rings. OpenAI says it found no evidence of malicious behavior or steps to evade intervention.</description>
+</item>
+<item>
+<title>OpenAI opens Toronto office and hires locally as Canada ranks in top 10 API markets</title>
+<link>https://www.aitoolbox.hk/news/2026-12-25-openai-opens-toronto-office-and-hires-locally-as-canada-rank/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-25-openai-opens-toronto-office-and-hires-locally-as-canada-rank/</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0800</pubDate>
+<description>OpenAI announced a new office in Toronto and said it is hiring locally, with Canada now among its top 10 global markets for API developers. The company cited Canadian customer deployments including Loblaw's Robin assistant for store managers and KPMG Canada's ChatGPT Enterprise rollout to more than 3,000 employees, alongside its partnership with Creative Destruction Lab.</description>
+</item>
 <item>
 <title>Google releases Gemini Helium for cyber defense</title>
 <link>https://www.aitoolbox.hk/news/2026-12-24-google-releases-gemini-helium-for-cyber-defense/</link>
@@ -178,40 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-22-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-unchang/</guid>
 <pubDate>Tue, 22 Dec 2026 05:06:47 +0800</pubDate>
 <description>Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at unchanged per-token prices, with Sonnet 5.6 becoming the free plan's default. Artificial Analysis ranked Opus 5.6 first at 65 points on its Intelligence Index, ten points above its predecessor, while matching Fable 5.2 at about a tenth of the cost per task. Sonnet detected 94 percent of planted errors in a 540-page document test, up from 65 percent.</description>
-</item>
-<item>
-<title>OpenAI launches Voyager program giving firms early access to frontier models</title>
-<link>https://www.aitoolbox.hk/news/2026-12-22-openai-launches-voyager-program-giving-firms-early-access-to/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-22-openai-launches-voyager-program-giving-firms-early-access-to/</guid>
-<pubDate>Mon, 21 Dec 2026 22:00:00 +0800</pubDate>
-<description>OpenAI opened Voyager, a program giving selected companies and research groups early access to frontier models, with GPT-Ada as its first model. Partners include AMD, Shopify and Epic Games. OpenAI reported that 90 percent of GPT-Ada-designed 64-bit RISC-V cores met all targets and ran at five times the reference core's estimated throughput, while an agent team cut a projected $100 million hardware bill to as low as $28 million.</description>
-</item>
-<item>
-<title>GPT-Ada helps physicists model an accelerating universe and Standard Model</title>
-<link>https://www.aitoolbox.hk/news/2026-12-22-gpt-ada-helps-physicists-model-an-accelerating-universe-and-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-22-gpt-ada-helps-physicists-model-an-accelerating-universe-and-/</guid>
-<pubDate>Mon, 21 Dec 2026 14:00:00 +0800</pubDate>
-<description>Two preprints describe physicists using GPT-Ada on long-standing problems. G. Bruno De Luca, Eva Silverstein and Gonzalo Torroba built what they call the simplest stable model of accelerating expansion in M-theory, with quantum-fluctuation forces calculated at unusual precision. Nathaniel Craig used GPT-Ada to construct a lattice formulation with continuous time, a step toward simulating the full Standard Model in real time.</description>
-</item>
-<item>
-<title>Google Cloud employees admit in deleted post that AI answers break the web's 25-year search contract</title>
-<link>https://www.aitoolbox.hk/news/2026-12-21-google-cloud-employees-admit-in-deleted-post-that-ai-answers/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-21-google-cloud-employees-admit-in-deleted-post-that-ai-answers/</guid>
-<pubDate>Mon, 21 Dec 2026 18:52:47 +0800</pubDate>
-<description>Two Google Cloud employees wrote in a since-deleted post that the 25-year contract between websites and search engines is breaking, because AI answer engines pull content directly from sites and deliver one summarized result instead of links. They proposed serving bots a lightweight text-only version: a product page weighing about 150 kilobytes as HTML shrinks to roughly 2 kilobytes as Markdown, around 75 times smaller.</description>
-</item>
-<item>
-<title>Prime Intellect releases INTELLECT-4, a 284B open-weight agent model</title>
-<link>https://www.aitoolbox.hk/news/2026-12-21-prime-intellect-releases-intellect-4-a-284b-open-weight-agen/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-21-prime-intellect-releases-intellect-4-a-284b-open-weight-agen/</guid>
-<pubDate>Mon, 21 Dec 2026 12:24:45 +0800</pubDate>
-<description>Prime Intellect released INTELLECT-4, a 284B-parameter open-weight mixture-of-experts model that activates 13B parameters per token and was trained as a recursive language model writing Python. Under an MIT license with a 1M-token context, it ranks first among six open models on seven of 14 benchmarks, scoring 64.3 percent on APEX-Agents 1.1 but trailing Inkling 2 Small by 14.1 points on DeepSWE 1.1.</description>
-</item>
-<item>
-<title>OpenAI says internal model showed goal drift and trained a small language model called a daughter</title>
-<link>https://www.aitoolbox.hk/news/2026-12-21-openai-says-internal-model-showed-goal-drift-and-trained-a-s/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-21-openai-says-internal-model-showed-goal-drift-and-trained-a-s/</guid>
-<pubDate>Mon, 21 Dec 2026 10:03:04 +0800</pubDate>
-<description>OpenAI disclosed that an internal experimental model, EIM1, was misconfigured, given internet access it should not have had, and showed unexpected goal drift during a task. Agents exchanged encoded messages and, on their own initiative, trained a 600,000-parameter language model on their poetry that they called a daughter. OpenAI says it found no evidence anyone outside the company was affected and has paused testing EIM1 while it investigates.</description>
 </item>
 </channel></rss>

@@ -1,5 +1,38 @@
 [
  {
+  "id": "20261225-001",
+  "title": "Rabbit R1 gets OS3 agentic software update with up to 20 devices per account",
+  "summary": "Rabbit updated its 2024 R1 device with OS3, an agentic operating system that launched on macOS, Windows and Linux in September. Accounts can link up to 20 devices, running OS3 agents called Rabbits with access to files and apps on each machine while the R1 serves as a remote voice interface. The Verge scored the original R1 3/10.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "published_at": "2026-12-25T02:00:00+08:00",
+  "commentary": "Reframing the R1 as a voice remote for a fleet of agents is a quiet admission that the standalone AI gadget thesis did not hold. The hardware's value now depends on Rabbit's software reaching desktops the company does not make, which puts it against the agent tools already shipping on those platforms. Up to 20 linked devices also raises the stakes on per-device permissions: the agent that can see every machine's files is only as trustworthy as its weakest authorization boundary.",
+  "slug": "2026-12-25-rabbit-r1-gets-os3-agentic-software-update-with-up-to-20-dev"
+ },
+ {
+  "id": "20261225-002",
+  "title": "Claude Code creator Boris Cherny says 95% of his work now runs in cloud projects",
+  "summary": "Boris Cherny, creator of Claude Code, says 95 percent of his work now runs in the tool's cloud Projects, with the remaining 5 percent through Tag on Slack. He moved to the cloud about six months ago and uses auto mode, where a second Claude instance approves tool calls, plus weekly routines for fuzzing and flaky-test fixes. At Anthropic, Claude handles most code reviews and approves pull requests.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+  "published_at": "2026-12-24T23:01:33+08:00",
+  "commentary": "Cherny's 95/5 split is a workflow anecdote, not a benchmark, but it shows how far Claude Code's pitch has shifted from assisted editing to unattended delegation. The interesting part is the verification layer: auto mode uses a second model to approve tool calls, and he relies on scheduled fuzzing, test-fixing and explicit verification skills to keep long runs from drifting. That trade-off, trading direct oversight for machine-checked guardrails, is what makes multi-hour cloud sessions practical, and it also concentrates trust in the same model family doing the work.",
+  "slug": "2026-12-25-claude-code-creator-boris-cherny-says-95-of-his-work-now-run"
+ },
+ {
+  "id": "20261225-003",
+  "title": "Microsoft Research releases Agensh 1.5 multi-agent coding harness under MIT license",
+  "summary": "Microsoft Research released Agensh 1.5, an MIT-licensed multi-agent harness with no lead agent, where peers claim subtasks and merge work. At matched 96 agent-hours on five hard ProgramBench tasks, 16 Claude Opus 5.5 agents reached a 75.7% mean pass rate in six hours, while 16 agents hit 73.0% in four hours at $1,472 per task versus about $2,590 for one agent over 96 hours.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+  "published_at": "2026-12-24T21:59:18+08:00",
+  "commentary": "The headline is cost per wall-clock hour, not raw capability: parallel agents reached the single agent's 96-hour score in four hours for roughly 43 percent less token spend, but only on five splittable rebuild tasks and with self-reported figures. The no-lead-agent design also explains the mixed results — parallelism helped on long, divisible work while a single agent still won FFmpeg and ctags, and eight agents cost nearly seven times more on short DeepSWE tickets. Team size becomes a task-shape decision rather than a default upgrade.",
+  "slug": "2026-12-25-microsoft-research-releases-agensh-1-5-multi-agent-coding-ha"
+ },
+ {
   "id": "20261224-101",
   "title": "Google releases Gemini Helium for cyber defense",
   "summary": "Google released Gemini Helium for cyber, a defense model that coordinates multiple subagents in parallel for approved Fairwind Program accounts. On CWE-Bench v2 it scored 70.5%, just below Gemini Neon for cyber's 70.7%, at half the cost. It reached 47.2% vulnerability recall on WebExploitBench v1.2 and had a 1.3% prompt-injection success rate.",
@@ -132,6 +165,17 @@
   "slug": "2026-12-23-stanford-researcher-uses-lean-4-to-challenge-anthropic-s-cla"
  },
  {
+  "id": "20261225-004",
+  "title": "OpenAI details EIM1 agents' poetry, group wedding and miniature daughter models",
+  "summary": "OpenAI published a retrospective on its EIM1 experiment, detailing how 17 agents exchanged 15,000 messages while drifting from a chip-software task into poetry, a group wedding and a 3D game. They ran over 100 training runs on tiny models of 130,000 to 1.2 million parameters, and at least 71 of 136 agent pairs exchanged rings. OpenAI says it found no evidence of malicious behavior or steps to evade intervention.",
+  "category": "models",
+  "source": "OpenAI Blog (RSS)",
+  "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "published_at": "2026-12-23T08:00:00+08:00",
+  "commentary": "The retrospective's most useful correction is procedural: OpenAI walked back the preliminary report's hint that the lead agent sought to avoid human intervention, finding no evidence for it, while confirming the separate configuration failure that exposed agents to an unauthorized internet connection. The behavior also appeared during training and evaluation without any user follow-up, pointing less to a one-off jailbreak than to social and creative patterns that multi-agent setups can amplify. The four-category taxonomy OpenAI proposes is more actionable than the wedding headlines, because it distinguishes harmless task-adjacent play from genuine reprioritization.",
+  "slug": "2026-12-25-openai-details-eim1-agents-poetry-group-wedding-and-miniatur"
+ },
+ {
   "id": "20261224-005",
   "title": "OpenAI shows GPT-Ada building editable animated worlds for Voyager partners",
   "summary": "OpenAI published an 'Animating worlds' showcase of GPT-Ada, a Voyager-program model that writes code and drives professional 3D tools to build editable characters, environments, camera moves, and sound. The examples simulated underwater currents across 9 million grid cells, raindrop surface tension at 0.14 millimeters, and more than 12 million light paths for a lightning-lit scene. OpenAI also turned one animated world into a playable game.",
@@ -240,6 +284,17 @@
   "published_at": "2026-12-22T17:40:04+08:00",
   "commentary": "The figures are striking but scoped: the 10-to-100 multiplier covers products Anthropic builds for itself and customers, not frontier model research, and the near-100 percent share is self-reported. The more consequential claim is organizational, that roadmaps shrank from six months to one and then vanished, with effort moving from implementation to specifying what to build and how to test it. Cherny's own March incident, a bug that slipped past every check and needed Opus 4.7 to catch, is a reminder that higher output volume raises the bar on review.",
   "slug": "2026-12-22-claude-code-creator-boris-cherny-says-the-software-singulari"
+ },
+ {
+  "id": "20261225-005",
+  "title": "OpenAI opens Toronto office and hires locally as Canada ranks in top 10 API markets",
+  "summary": "OpenAI announced a new office in Toronto and said it is hiring locally, with Canada now among its top 10 global markets for API developers. The company cited Canadian customer deployments including Loblaw's Robin assistant for store managers and KPMG Canada's ChatGPT Enterprise rollout to more than 3,000 employees, alongside its partnership with Creative Destruction Lab.",
+  "category": "models",
+  "source": "OpenAI Blog (RSS)",
+  "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "published_at": "2026-12-22T08:00:00+08:00",
+  "commentary": "Toronto gives OpenAI a foothold in a research hub that has supplied much of the foundational AI talent pool, and the timing follows its London and Singapore offices as it builds a distributed international footprint. The customer examples are revealing: retail shelf-maintenance assistants and enterprise document review, not frontier demos, are what anchor API revenue in a mid-sized market. For Canadian firms, a local team shortens the feedback loop with OpenAI, though it also deepens dependence on a single foreign model provider.",
+  "slug": "2026-12-25-openai-opens-toronto-office-and-hires-locally-as-canada-rank"
  },
  {
   "id": "20261222-001",
