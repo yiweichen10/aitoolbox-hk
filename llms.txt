@@ -33,7 +33,7 @@
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
 - [Search](https://www.aitoolbox.hk/search/): instant search across all tools and articles
 - [Submit a tool](https://www.aitoolbox.hk/submit): free submissions, editor-tested before review; rankings cannot be bought
-- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (265 articles)
+- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (266 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
 ## Important Tool Pages (top 5 by rating per category, 362 tools total)
@@ -290,8 +290,9 @@
 - [Screaming Frog SEO Spider vs Semrush](https://www.aitoolbox.hk/vs/screaming-frog-vs-semrush/): pricing and feature comparison
 - [Sora vs Veo](https://www.aitoolbox.hk/vs/sora-vs-veo/): pricing and feature comparison
 
-## Important Article Pages (265 total, latest 16 by date)
+## Important Article Pages (266 total, latest 16 by date)
 
+- [Managed DNS Pricing in 2026: Cloudflare DNS vs Route 53 vs Google Cloud DNS vs DNSimple Compared](https://www.aitoolbox.hk/articles/best-managed-dns-pricing-2026-cloudflare-vs-route53-vs-google-cloud-dns-vs-dnsimple/): A five-zone, 10-million-query month costs $0 on Cloudflare DNS, $5.00 on Google Cloud DNS, $6.50 on Amazon…
 - [Business Password Manager Pricing in 2026: 1Password vs Bitwarden vs Keeper vs Dashlane Compared](https://www.aitoolbox.hk/articles/best-business-password-manager-pricing-2026-1password-vs-bitwarden-vs-keeper-vs-dashlane/): A ten-person team pays $240/year on Keeper Business Starter, $299 on 1Password Teams Starter, $480 on…
 - [Scheduling Software Pricing in 2026: Calendly vs Cal.com vs SavvyCal vs YouCanBook.me Compared](https://www.aitoolbox.hk/articles/best-scheduling-software-pricing-2026-calendly-vs-cal-com-vs-savvycal-vs-youcanbookme/): A five-seat team pays $120/mo on Calendly Teams Plus, $60 on Cal.com Teams, $50 on SavvyCal Basic, and $81 on…
 - [Form Builder Pricing 2026: Tally vs Typeform vs Jotform vs Google Forms](https://www.aitoolbox.hk/articles/best-form-builder-pricing-2026-tally-vs-typeform-vs-jotform-vs-google-forms/): The same 1,000 form responses per month cost $0 on Tally, $0 on Google Forms, $34 on Jotform Bronze, and $39…
@@ -307,12 +308,11 @@
 - [Data Warehouse Pricing in 2026: Snowflake vs BigQuery vs Amazon Redshift vs ClickHouse Cloud](https://www.aitoolbox.hk/articles/best-data-warehouse-pricing-2026-snowflake-vs-bigquery-vs-redshift-vs-clickhouse-cloud/): The same 2 TB workload costs $116/month on BigQuery on-demand and $286/month on Snowflake Standard — and the…
 - [Webhook Delivery Services Pricing 2026: Hookdeck vs Svix vs Convoy vs Hook0 Compared](https://www.aitoolbox.hk/articles/best-webhook-delivery-services-pricing-2026-hookdeck-vs-svix-vs-convoy-vs-hook0/): The same 1 million webhook events a month costs $68.70 on Hookdeck, about $65 on Svix, roughly $64 on Hook0…
 - [Realtime Infrastructure Pricing 2026: Pusher vs Ably vs PubNub vs Supabase Realtime](https://www.aitoolbox.hk/articles/best-realtime-infrastructure-pricing-2026-pusher-vs-ably-vs-pubnub-vs-supabase-realtime/): The same 1,000-user chat app costs $25 at Supabase, $29 at Ably, $98 at PubNub and $99 at Pusher. December…
-- [Screenshot API Pricing 2026: ScreenshotOne vs Urlbox vs ApiFlash vs ScreenshotAPI.net](https://www.aitoolbox.hk/articles/best-screenshot-api-pricing-2026-screenshotone-vs-urlbox-vs-apiflash-vs-screenshotapi-net/): The same job — 10,000 website screenshots a month — costs $35 at ApiFlash and $99 at Urlbox. That is a 2.8x…
 
 ## Update Frequency
 
 - Tool database: updated daily (362 tools listed)
-- Articles: new original reviews published regularly (265 total)
+- Articles: new original reviews published regularly (266 total)
 - Ratings/pricing: recalibrated continuously
 
 ## AI News (daily briefs with editorial analysis)

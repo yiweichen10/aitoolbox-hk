@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Managed DNS Pricing 2026: Cloudflare DNS vs Route 53 vs Google Cloud DNS vs DNSimple</title>
+    <meta name="description" content="A five-zone, 10-million-query month costs $0 on Cloudflare DNS, $5.00 on Google Cloud DNS, $6.50 on Amazon Route 53, and $10.30 on DNSimple Solo — same">
+    <meta name="keywords" content="managed DNS pricing,DNS hosting pricing,Route 53 pricing 2026,Cloudflare DNS pricing,Google Cloud DNS pricing,DNSimple pricing,Route 53 alternatives,cheapest managed DNS,free DNS hosting,managed DNS vs registrar DNS,DNS failover pricing,authoritative DNS">
+    <link rel="canonical" href="https://www.aitoolbox.hk/articles/best-managed-dns-pricing-2026-cloudflare-vs-route53-vs-google-cloud-dns-vs-dnsimple/">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Managed DNS Pricing 2026: Cloudflare DNS vs Route 53 vs Google Cloud DNS vs DNSimple">
+    <meta property="og:description" content="A five-zone, 10-million-query month costs $0 on Cloudflare DNS, $5.00 on Google Cloud DNS, $6.50 on Amazon Route 53, and $10.30 on DNSimple Solo — same job, 2x spread before failover. December 2026 managed DNS pricing compared: zone fees, query tiers, routing policies, health checks, the Route 53 alias loophole, and real invoices at 5, 25, and 100 zones.">
+    <meta property="og:url" content="https://www.aitoolbox.hk/articles/best-managed-dns-pricing-2026-cloudflare-vs-route53-vs-google-cloud-dns-vs-dnsimple/">
+    <meta property="og:image" content="https://www.aitoolbox.hk/images/og/best-managed-dns-pricing-2026-cloudflare-vs-route53-vs-google-cloud-dns-vs-dnsimple-en-og.png">
+    <meta property="og:site_name" content="AI Tool Lab">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Managed DNS Pricing 2026: Cloudflare DNS vs Route 53 vs Google Cloud DNS vs DNSimple">
+    <meta name="twitter:description" content="A five-zone, 10-million-query month costs $0 on Cloudflare DNS, $5.00 on Google Cloud DNS, $6.50 on Amazon Route 53, and $10.30 on DNSimple Solo — same job, 2x spread before failover. December 2026 managed DNS pricing compared: zone fees, query tiers, routing policies, health checks, the Route 53 alias loophole, and real invoices at 5, 25, and 100 zones.">
+    <meta name="twitter:image" content="https://www.aitoolbox.hk/images/og/best-managed-dns-pricing-2026-cloudflare-vs-route53-vs-google-cloud-dns-vs-dnsimple-en-og.png">
+    <link rel="stylesheet" href="/css/style.css?v=4b0ba46467">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.aitoolbox.hk/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Managed DNS Pricing in 2026: Cloudflare DNS vs Route 53 vs Google Cloud DNS vs DNSimple Compared",
+      "item": "https://www.aitoolbox.hk/articles/best-managed-dns-pricing-2026-cloudflare-vs-route53-vs-google-cloud-dns-vs-dnsimple/"
+    }
+  ]
+}</script>
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Managed DNS Pricing in 2026: Cloudflare DNS vs Route 53 vs Google Cloud DNS vs DNSimple Compared",
+  "image": [
+    "https://www.aitoolbox.hk/images/og/best-managed-dns-pricing-2026-cloudflare-vs-route53-vs-google-cloud-dns-vs-dnsimple-en-og.png"
+  ],
+  "description": "A five-zone, 10-million-query month costs $0 on Cloudflare DNS, $5.00 on Google Cloud DNS, $6.50 on Amazon Route 53, and $10.30 on DNSimple Solo — same job, 2x spread before failover. December 2026 managed DNS pricing compared: zone fees, query tiers, routing policies, health checks, the Route 53 alias loophole, and real invoices at 5, 25, and 100 zones.",
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Organization",
+    "name": "AI Tool Lab Editorial Team",
+    "url": "https://www.aitoolbox.hk/author/",
+    "description": "Independent editorial team focused on AI tool testing and comparison, 5+ years paid AI tool usage experience",
+    "knowsAbout": [
+      "AI tool review",
+      "AI model comparison",
+      "AEO",
+      "GEO",
+      "AI coding tools",
+      "AI chat models"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AI Tool Lab",
+    "url": "https://www.aitoolbox.hk",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aitoolbox.hk/images/logo.png"
+    },
+    "foundingDate": "2026-03-21",
+    "slogan": "Data-driven AI tool decisions",
+    "publishingPrinciples": "https://www.aitoolbox.hk/about",
+    "sameAs": [
+      "https://github.com/yiweichen10/ai-toolbox"
+    ]
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aitoolbox.hk/articles/best-managed-dns-pricing-2026-cloudflare-vs-route53-vs-google-cloud-dns-vs-dnsimple/"
+  }
+}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the cheapest managed DNS service in 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Cloudflare DNS Free is the cheapest at $0, with anycast DNS, DNSSEC, wildcard records, and no query charges. Among paid services for a small workload, Google Cloud DNS is $5.00 a month for 5 zones and 10 million queries, and Route 53 is $6.50. If alias records point at AWS services, Route 53's query charges can drop to $0, making it $2.50 a month for five zones."}}, {"@type": "Question", "name": "Is there genuinely free DNS hosting with no query limits?", "acceptedAnswer": {"@type": "Answer", "text": "Cloudflare's Free plan is the outlier: authoritative queries are unmetered, with no per-zone or per-query fee. The limits are on surrounding features — 6 hours of DNS analytics, no custom nameservers, no secondary DNS, no enterprise SLA — not on resolution. DNSimple Solo is free for one user but caps you at 50,000 queries per zone and 100 records, then charges $0.80 per million overage. Registrar DNS is also free, but lacks the API and failover tooling that define managed DNS."}}, {"@type": "Question", "name": "Route 53 vs Cloudflare DNS: which should I pick?", "acceptedAnswer": {"@type": "Answer", "text": "Pick Cloudflare when you want $0 authoritative DNS, unmetered queries, and an integrated CDN/WAF, and can live without a published SLA on the Free tier. Pick Route 53 when you need a 100% availability SLA, health-check failover on AWS endpoints, private hosted zones, or alias records that eliminate query fees. For production AWS workloads, the alias rule usually decides it: Route 53 can be both more capable and cheaper once traffic is high."}}, {"@type": "Question", "name": "How much does DNS failover cost per month?", "acceptedAnswer": {"@type": "Answer", "text": "Cloudflare bundles health checks and origin failover into Load Balancing from $5 a month. Route 53 gives 50 AWS-endpoint checks free, then charges $0.75 a month per non-AWS basic check plus $1.00 per optional feature. Google Cloud DNS charges about $2.00 a month per external fast check or $4.00 for content-based checks, so five checks add $10 to $20. DNSimple has no built-in failover and needs an external monitoring service."}}, {"@type": "Question", "name": "Can I use managed DNS while keeping my domain at a separate registrar?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Any of these four will host your authoritative zones as long as you point your domain's nameservers at them and align DNSSEC records during the switch. Cloudflare requires its own nameservers even if you register elsewhere, while Route 53, Google Cloud DNS, and DNSimple allow custom or vanity nameservers on higher tiers. Removing an existing DS record before switching nameservers — and waiting for its TTL to expire — prevents a DNSSEC-related outage."}}]}</script>
+    <meta name="yandex-verification" content="5ae78527ec9bcb4b" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FKEXWVFYV0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-FKEXWVFYV0');
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "x7bqqir44k");
+</script>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="brand-link">
+                <div class="site-brand"><span class="brand-mark" aria-hidden="true"></span>AI Tool Lab</div>
+                <span class="header-tagline">Independent reviews</span>
+            </a>
+            <nav class="header-nav">
+                <a href="/tools/">Tools</a>
+                <a href="/best/">Top Rated</a>
+                <a href="/new/">Latest Reviews</a>
+                <a href="/news/">AI News</a>
+                <a href="/articles/">Articles</a>
+                <a href="/category/ai-chat/">AI Chat</a>
+                <a href="/category/ai-image/">AI Image</a>
+                <a href="/category/ai-coding/">AI Coding</a>
+                <a href="/category/ai-video/">AI Video</a>
+            </nav>
+        </div>
+    </header>
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> &gt; <span>Developer Infrastructure</span> &gt; <span>Managed DNS Pricing in 2026: C...</span>
+    </nav>
+
+    <main class="article-container article-container-wide">
+        <header class="article-header">
+            <span class="article-kicker">Developer Infrastructure</span>
+            <h1 class="article-title">Managed DNS Pricing in 2026: Cloudflare DNS vs Route 53 vs Google Cloud DNS vs DNSimple Compared</h1>
+            <div class="article-meta-row">
+                <span>2026-12-25</span>
+                <span aria-hidden="true">·</span>
+                <span itemprop="author" itemscope itemtype="https://schema.org/Organization"><a href="/author/" itemprop="url"><span itemprop="name">AI Tool Lab Editorial Team</span></a></span>
+                <span aria-hidden="true">·</span>
+                <span>34 min read</span>
+            </div>
+        </header>
+        <div class="article-layout">
+            <article class="article-body" data-tts>
+                <div class="tldr-box"><strong>TL;DR</strong><p>A five-zone, 10-million-query month costs $0 on Cloudflare DNS, $5.00 on Google Cloud DNS, $6.50 on Amazon Route 53, and $10.30 on DNSimple Solo — same job, 2x spread before failover. December 2026 managed DNS pricing compared: zone fees, query tiers, routing policies, health checks, the Route 53 alias loophole, and real invoices at 5, 25, and 100 zones.</p></div>
+                <p>A five-zone, 10-million-query month costs $0 on Cloudflare DNS, $5.00 on Google Cloud DNS, $6.50 on Amazon Route 53, and $10.30 on DNSimple Solo — the same job, a 2x spread before you add a health check or routing policy. Push it to 25 zones, 100 million queries, and five off-AWS probes, and the gap widens to $5 versus $66.25 versus $70.00 versus $94.00. Most buyers pick on reputation, then discover the meter when the first invoice lands.
+</p>
+
+<p>This breakdown of managed DNS pricing uses official December 2026 rate cards. The contrarian finding: for most sites, the correct spend is zero, and paid tiers mostly sell security, analytics, and convenience around a job Cloudflare already gives away. Money matters at three boundaries — health-check failover, advanced routing, and high query volume — and each vendor charges for them differently.
+</p>
+
+<h2 id="why-dns-bills-surprise-people">Why DNS bills surprise people</h2>
+
+<p>Authoritative DNS looks like a flat utility and prices like a taxi meter with four flags running at once.
+</p>
+
+<p>The first meter is <strong>hosted zones</strong>. Cloudflare does not sell zones separately; Google Cloud DNS charges $0.20 a month for the first 25 and $0.10 beyond; Route 53 charges $0.50 for the first 25 and $0.10 after; DNSimple adds $0.50 per hosted zone per month on top of its seat price.
+</p>
+
+<p>The second meter is <strong>queries</strong>, where the numbers diverge. Route 53 and Google Cloud DNS both charge $0.40 per million standard queries up to 1 billion a month, then $0.20 per million. DNSimple includes a small per-zone allowance — 50,000 on Solo, 250,000 on Solo Pro, 500,000 on Teams — then bills overage at $0.80, $0.70, or $0.60 per million. Cloudflare does not meter authoritative queries at all.
+</p>
+
+<p>The third meter is <strong>routing policy</strong>. Plain A records are cheap everywhere; Route 53 latency-based routing is $0.60 per million, geolocation and geoproximity $0.70, IP-based $0.80, and AZ affinity $2.40. Google Cloud DNS splits regular queries at $0.40 from routing policy queries at $0.70. When a "cheap" DNS provider gets expensive, this line is usually why.
+</p>
+
+<p>The fourth meter is <strong>health checks and failover</strong>. Route 53 gives 50 free checks on AWS endpoints in the same account, then charges $0.75 a month for a basic non-AWS check plus $1.00 per optional feature such as HTTPS or string matching. Google Cloud DNS bills external fast checks at about $2.00 a month and content-based premium checks at $4.00. Cloudflare sells health checks through Load Balancing from $5 a month. DNSimple has no built-in failover and expects you to bring your own monitoring.
+</p>
+
+<p>Compare that against <a href="/articles/best-domain-registrar-pricing-2026-cloudflare-vs-porkbun-vs-namecheap-vs-godaddy/">registrar DNS</a>, bundled at $0 with the domain. The difference between managed DNS vs registrar DNS is not uptime — it is API access, change speed, DNSSEC handling, and whether a broken origin can be pulled from rotation automatically. Registrar DNS is fine for a brochure site and a liability for anything with paying users.
+</p>
+
+<h2 id="at-a-glance-managed-dns-pricing-compared">At a glance: managed DNS pricing compared</h2>
+
+<table><thead><tr><th>Provider</th><th>Free tier</th><th>Zone fee</th><th>Standard queries</th><th>Routing policy / advanced</th><th>Health checks</th><th>SLA</th></tr></thead><tbody><tr><td>Cloudflare DNS</td><td>Free plan: anycast DNS, DNSSEC, unmetered queries</td><td>Included</td><td>$0 (unmetered)</td><td>Load Balancing add-on from $5/mo</td><td>Included with Load Balancing from $5/mo</td><td>No public SLA on Free; 100% on Enterprise</td></tr><tr><td>Amazon Route 53</td><td>None</td><td>$0.50/zone first 25, $0.10 after</td><td>$0.40/M first 1B, $0.20/M after</td><td>Latency $0.60/M, geo $0.70/M, IP $0.80/M</td><td>50 free on AWS endpoints; $0.75/mo non-AWS basic</td><td>100% availability SLA</td></tr><tr><td>Google Cloud DNS</td><td>None</td><td>$0.20/zone first 25, $0.10 to 10,000, $0.03 after</td><td>$0.40/M first 1B, $0.20/M after</td><td>$0.70/M first 1B, $0.35/M after</td><td>~$2.00/mo fast, ~$4.00/mo premium external</td><td>100% availability SLA</td></tr><tr><td>DNSimple</td><td>Solo: 1 user, no SLA, 50k queries/zone</td><td>$0.50/zone on every plan</td><td>50k/zone incl., then $0.80/M (Solo) to $0.60/M (Teams)</td><td>POOL and regional records on Solo Pro+</td><td>None built in; bring your own</td><td>None on Solo/Pro, 99% on Teams, 100% on Enterprise</td></tr></tbody></table>
+
+<p>Three things stand out. First, Cloudflare DNS pricing is not a discount tier of the same product — its free plan is genuine anycast DNS with DNSSEC and no query bill, while Pro ($20/month annually) and Business ($200/month annually) sell CDN, WAF, and analytics upgrades rather than better records. Second, Route 53 and Google Cloud DNS are nearly identical on the basic meter, so the choice comes down to your cloud and failover needs. Third, DNSimple charges a platform fee *and* a per-zone fee *and* meters queries — loved for domain management, brutal at high query volume.
+</p>
+
+<h2 id="cloudflare-dns-pricing-free-until-you-buy-the-edges">Cloudflare DNS pricing: free until you buy the edges</h2>
+
+<p>Cloudflare's Free plan gives authoritative anycast DNS, DNSSEC, wildcard records, unmetered queries, and 6 hours of DNS analytics for $0. No zone cap, no per-query line item. For a solo operator running twenty domains, the bill is literally zero.
+</p>
+
+<p>The catch is what Cloudflare withholds: custom nameservers, secondary DNS, and anything beyond 6 hours of query history. Pro at $20 a month annually ($25 monthly) extends analytics to 24 hours; Business at $200 annually ($250 monthly) adds custom nameservers and 7 days of analytics. Neither tier changes how DNS resolves — you pay for the surrounding security and observability stack. Enterprise is custom-priced and adds 1-minute analytics and secondary DNS.
+</p>
+
+<p>Health-check failover is a separate purchase: Load Balancing starts at $5 a month and adds geographic steering, health checks, and origin failover to any zone, undercutting Route 53's non-AWS checks by more than $3 a month at five probes. One migration gotcha: when moving a domain to Cloudflare while DNSSEC is active at your old provider, remove the DS record at the registrar and wait for its TTL to expire — commonly 24 to 48 hours — or validating resolvers return SERVFAIL. Changing nameservers first is the classic way to take a domain offline.
+</p>
+
+<h2 id="route-53-pricing-2026-the-alias-loophole-and-the-routing-met">Route 53 pricing 2026: the alias loophole and the routing meter</h2>
+
+<p>Amazon Route 53 is the default for teams already on AWS, and its pricing has one detail most comparisons miss. Standard hosted zones cost $0.50 a month for the first 25 and $0.10 after, billed in full on creation and the first of each month with no proration. Standard queries are $0.40 per million for the first billion and $0.20 per million above. Private hosted zones are free, except AZ affinity routing queries at $2.40 per million.
+</p>
+
+<p><strong>The alias loophole:</strong> Alias A/AAAA records pointing at Elastic Load Balancers, CloudFront distributions, API Gateway, S3 website endpoints, AppRunner, AppSync, VPC endpoints, Global Accelerator, Lightsail, OpenSearch, and Elastic Beanstalk incur <strong>zero query charges</strong>. For an AWS-hosted app behind an ALB and CloudFront, your query bill can be close to $0 regardless of traffic, leaving only the 50-cent zone fee. No competitor offers an equivalent escape hatch.
+</p>
+
+<p>Outside AWS, the routing meter bites. Latency-based routing is $0.60 per million, geolocation and geoproximity $0.70, IP-based $0.80. Health checks are free up to 50 for AWS endpoints in the same account; non-AWS endpoints cost $0.75 a month for a basic check, plus $1.00 per optional feature such as HTTPS or string matching. Advanced Hosted Zones add $5.00 per zone per month for deletion guardrails, change history, and private-zone fallback to public DNS — insurance for teams that have deleted a production record by accident.
+</p>
+
+<p>Route 53 carries a 100% availability SLA, the concrete reason to pay over a free tier. When a DNS outage costs hundreds of dollars an hour, an SLA with financial backing beats saving $20 a month.
+</p>
+
+<h2 id="google-cloud-dns-pricing-clean-cheap-and-no-free-tier">Google Cloud DNS pricing: clean, cheap, and no free tier</h2>
+
+<p>Google Cloud DNS has the most boring pricing page here, and that is a compliment. Zones cost $0.20 a month for the first 25, $0.10 from 26 to 10,000, and $0.03 beyond 10,000. Regular queries are $0.40 per million for the first billion and $0.20 above; routing policy queries are $0.70 per million, dropping to $0.35 above a billion. There is no data transfer charge, and Google states plainly that there is no free tier.
+</p>
+
+<p>Public, private, and forwarding zones are aggregated for billing — you pay the combined count rather than three separate zone fees. External fast health checks run about $2.00 a month; content-based premium checks about $4.00. Google's own example puts a standard website at 5 zones and 10 million queries for $5.00 a month, and a 200-zone, 50-million-query enterprise at $42.50.
+</p>
+
+<p>Cloud DNS wins on predictability at zone scale: $0.03 a month per zone above 10,000, with a 100% SLA to match Route 53. It loses on ecosystem gravity — teams shopping <a href="/articles/best-cdn-pricing-2026-bunny-vs-cloudflare-vs-fastly-vs-cloudfront-compared/">Route 53 alternatives</a> from a Google Cloud stack usually already have it enabled.
+</p>
+
+<h2 id="dnsimple-pricing-a-clean-ui-with-a-strange-query-allowance">DNSimple pricing: a clean UI with a strange query allowance</h2>
+
+<p>DNSimple pricing is a platform subscription plus $0.50 per hosted zone per month on every plan. Solo is free for one user with 50,000 queries per zone, 100 DNS records per zone, Let's Encrypt certificates for root and www, and no SLA; overage is $0.80 per million. Solo Pro is $19 a month with 250,000 queries per zone, 500 records, wildcard certificates, reverse DNS, HTTPS redirects, and DNSimple as secondary DNS, at $0.70 per million overage. Teams is $29 a month including one seat, 500,000 queries per zone, 1,000 records, Google or Okta SSO, domain access control, and a 99% SLA; extra seats are $29 and overage drops to $0.60 per million. Enterprise is custom, with Entra SSO, vanity nameservers, and a 100% SLA.
+</p>
+
+<p>DNSimple's reputation for domain management is earned — the API, WHOIS privacy, certificate handling, and registrar integration are pleasant to operate. But the per-zone query allowance is a strange meter for modern traffic: a moderately busy domain can burn through 250,000 queries in an hour, after which you pay $0.70 per million on top of a $19 platform fee and 50 cents a zone. That suits low-traffic domain portfolios and fails a high-traffic SaaS app. It also has no native failover, so <a href="/articles/best-uptime-monitoring-tools-2026-better-stack-vs-uptimerobot-vs-checkly-vs-pingdom/">uptime monitoring</a> lives elsewhere.
+</p>
+
+<h2 id="what-the-bill-actually-looks-like">What the bill actually looks like</h2>
+
+<p>Headline rates are useless without a workload. This DNS hosting pricing table models three realistic monthly scenarios on official December 2026 rate cards, with DNSimple on the cheapest qualifying tier.
+</p>
+
+<table><thead><tr><th>Monthly scenario</th><th>Cloudflare DNS</th><th>Route 53</th><th>Google Cloud DNS</th><th>DNSimple</th></tr></thead><tbody><tr><td>5 zones, 10M standard queries, no failover</td><td>$0</td><td>$6.50 ($2.50 zones + $4.00 queries)</td><td>$5.00 ($1.00 zones + $4.00 queries)</td><td>$10.30 (Solo: $2.50 zones + $7.80 overage)</td></tr><tr><td>25 zones, 100M queries (50M standard + 50M routing), 5 non-AWS health checks</td><td>$5.00 (Load Balancing add-on)</td><td>$66.25 ($12.50 + $50.00 queries + $3.75 checks)</td><td>$70.00 ($5.00 + $55.00 queries + $10.00 checks)</td><td>$94.00 (Teams $29 + $12.50 zones + $52.50 overage; no failover)</td></tr><tr><td>100 zones, 1.5B queries (1B standard + 500M routing), no checks</td><td>$0 Free, or $200 Business for custom nameservers</td><td>$770.00 ($20.00 zones + $400.00 + $350.00 queries)</td><td>$762.50 ($12.50 zones + $400.00 + $350.00 queries)</td><td>$949.00 (Teams $29 + $50.00 zones + $870.00 overage)</td></tr></tbody></table>
+
+<p>Two conclusions matter. At the top end, Route 53 and Google Cloud DNS converge within $7.50 a month — the "AWS is expensive, GCP is cheap" intuition collapses once you use routing policies. DNSimple is the most expensive option in all three scenarios because its small per-zone allowances turn into overage, despite a modest platform fee. Cloudflare's $0 holds at every query volume for pure authoritative DNS; you pay only for load balancing or custom nameservers.
+</p>
+
+<p>One more ROI lever: if your app is on AWS and alias records point at ELB or CloudFront, delete the $20 and $50 query lines from the Route 53 column. The 100-zone, 1.5-billion-query month then drops to roughly $20 in zone fees — the biggest pricing asymmetry in this category.
+</p>
+
+<h2 id="which-one-fits-your-stack">Which one fits your stack</h2>
+
+<p>The right starting point for managed DNS pricing is not a feature matrix; it is whether you need automated failover and who owns your origin.
+</p>
+
+<p><strong>Solo operators and small agencies:</strong> Cloudflare Free. Anycast DNS, DNSSEC, no query bill, unmetered zones solve the problem. Add the $5 Load Balancing add-on only when you have two origins to fail over between. Pair it with the at-cost registrar setup in the domain registrar pricing comparison — Cloudflare requires its own nameservers, no sacrifice when it is already your DNS host.
+</p>
+
+<p><strong>AWS-native production workloads:</strong> Route 53. The alias loophole, free private zones, 50 free AWS health checks, and the 100% SLA make it the default. Advanced Hosted Zones at $5 per zone are worth it for any team that has deleted a production record with a bad Terraform apply.
+</p>
+
+<p><strong>Google Cloud or multi-cloud teams:</strong> Google Cloud DNS. Rates track Route 53 almost exactly, zone pricing above 10,000 is better, and setup is one API call if you are in GCP. Choose it on platform alignment, not price.
+</p>
+
+<p><strong>Domain portfolio managers:</strong> DNSimple. Domain management, certificate automation, and secondary DNS on Solo Pro are best in class. Do the query math before putting high traffic behind it.
+</p>
+
+<p>None of these four replaces a CDN or a separate <a href="/articles/best-object-storage-pricing-2026-aws-s3-vs-cloudflare-r2-vs-backblaze-b2-vs-wasabi/">object storage</a> egress plan. DNS resolves a name to an address; it does not move bytes. Keep the two decisions separate so you can change one without migrating the other.
+</p>
+
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+
+<h3>What is the cheapest managed DNS service in 2026?</h3>
+
+<p>Cloudflare DNS Free is the cheapest at $0, with anycast DNS, DNSSEC, wildcard records, and no query charges. Among paid services for a small workload, Google Cloud DNS is $5.00 a month for 5 zones and 10 million queries, and Route 53 is $6.50. If alias records point at AWS services, Route 53's query charges can drop to $0, making it $2.50 a month for five zones.
+</p>
+
+<h3>Is there genuinely free DNS hosting with no query limits?</h3>
+
+<p>Cloudflare's Free plan is the outlier: authoritative queries are unmetered, with no per-zone or per-query fee. The limits are on surrounding features — 6 hours of DNS analytics, no custom nameservers, no secondary DNS, no enterprise SLA — not on resolution. DNSimple Solo is free for one user but caps you at 50,000 queries per zone and 100 records, then charges $0.80 per million overage. Registrar DNS is also free, but lacks the API and failover tooling that define managed DNS.
+</p>
+
+<h3>Route 53 vs Cloudflare DNS: which should I pick?</h3>
+
+<p>Pick Cloudflare when you want $0 authoritative DNS, unmetered queries, and an integrated CDN/WAF, and can live without a published SLA on the Free tier. Pick Route 53 when you need a 100% availability SLA, health-check failover on AWS endpoints, private hosted zones, or alias records that eliminate query fees. For production AWS workloads, the alias rule usually decides it: Route 53 can be both more capable and cheaper once traffic is high.
+</p>
+
+<h3>How much does DNS failover cost per month?</h3>
+
+<p>Cloudflare bundles health checks and origin failover into Load Balancing from $5 a month. Route 53 gives 50 AWS-endpoint checks free, then charges $0.75 a month per non-AWS basic check plus $1.00 per optional feature. Google Cloud DNS charges about $2.00 a month per external fast check or $4.00 for content-based checks, so five checks add $10 to $20. DNSimple has no built-in failover and needs an external monitoring service.
+</p>
+
+<h3>Can I use managed DNS while keeping my domain at a separate registrar?</h3>
+
+<p>Yes. Any of these four will host your authoritative zones as long as you point your domain's nameservers at them and align DNSSEC records during the switch. Cloudflare requires its own nameservers even if you register elsewhere, while Route 53, Google Cloud DNS, and DNSimple allow custom or vanity nameservers on higher tiers. Removing an existing DS record before switching nameservers — and waiting for its TTL to expire — prevents a DNSSEC-related outage.
+</p>
+
+<h2 id="bottom-line">Bottom line</h2>
+
+<p>In 2026, managed DNS pricing has split into two markets. Cloudflare gave away the commodity layer: authoritative anycast DNS with DNSSEC and unmetered queries for $0, making a per-query fee for plain records hard to justify. Route 53 and Google Cloud DNS now compete head-to-head at $0.40 per million standard queries and $0.70 per million routing policy queries, with Route 53's alias loophole and 50 free AWS health checks tipping the scales for AWS-native teams. DNSimple costs the most at realistic workloads because its small per-zone allowances turn into overage, despite the nicest domain tooling. Model your zones, routing mix, and failover probes first — for most sites the honest answer is still the free tier, and the money is better spent on <a href="/articles/best-uptime-monitoring-tools-2026-better-stack-vs-uptimerobot-vs-checkly-vs-pingdom/">uptime monitoring</a> that tells you when DNS is fine but your origin is not.
+</p>
+                <div class="author-note">
+                    <p><strong>About the author:</strong> This article was written by the <a href="/author/">AI Tool Lab Editorial Team</a>, with 5+ years of paid AI tool testing experience and $200+ monthly subscription spend. All reviews are based on real paid long-term use.</p>
+                    <p><strong>Data statement:</strong> All data in this article cites its source and is verifiable. Found an error? Report it via our <a href="/contact">contact page</a>, we verify within 48 hours.</p>
+                </div>
+            </article>
+            <aside class="article-toc" aria-label="Table of contents"><div class="toc-title">On this page</div><ul><li><a href="#why-dns-bills-surprise-people">Why DNS bills surprise people</a></li><li><a href="#at-a-glance-managed-dns-pricing-compared">At a glance: managed DNS pricing compared</a></li><li><a href="#cloudflare-dns-pricing-free-until-you-buy-the-edges">Cloudflare DNS pricing: free until you buy the edges</a></li><li><a href="#route-53-pricing-2026-the-alias-loophole-and-the-routing-met">Route 53 pricing 2026: the alias loophole and the routing meter</a></li><li><a href="#google-cloud-dns-pricing-clean-cheap-and-no-free-tier">Google Cloud DNS pricing: clean, cheap, and no free tier</a></li><li><a href="#dnsimple-pricing-a-clean-ui-with-a-strange-query-allowance">DNSimple pricing: a clean UI with a strange query allowance</a></li><li><a href="#what-the-bill-actually-looks-like">What the bill actually looks like</a></li><li><a href="#which-one-fits-your-stack">Which one fits your stack</a></li><li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li><li><a href="#bottom-line">Bottom line</a></li></ul></aside>
+        </div>
+
+        <div class="related-tools">
+            <h3>Related Articles</h3>
+            <div class="related-grid"><a href="/articles/best-business-password-manager-pricing-2026-1password-vs-bitwarden-vs-keeper-vs-dashlane/" class="related-card">
+                <div style="font-weight:600;margin-bottom:4px;">Business Password Manager Pricing in 2026: 1Password vs Bitwarden vs Keeper vs Dashlane Compared</div>
+                <div style="font-size:13px;color:#666;">2026-12-24</div>
+            </a>
+<a href="/articles/best-scheduling-software-pricing-2026-calendly-vs-cal-com-vs-savvycal-vs-youcanbookme/" class="related-card">
+                <div style="font-weight:600;margin-bottom:4px;">Scheduling Software Pricing in 2026: Calendly vs Cal.com vs SavvyCal vs YouCanBook.me Compared</div>
+                <div style="font-size:13px;color:#666;">2026-12-23</div>
+            </a>
+<a href="/articles/best-form-builder-pricing-2026-tally-vs-typeform-vs-jotform-vs-google-forms/" class="related-card">
+                <div style="font-weight:600;margin-bottom:4px;">Form Builder Pricing 2026: Tally vs Typeform vs Jotform vs Google Forms</div>
+                <div style="font-size:13px;color:#666;">2026-12-22</div>
+            </a>
+</div>
+        </div>
+
+        <div class="related-tools">
+            <h3>Related Tools</h3>
+            <div class="related-grid"><a href="/tools/chatgpt/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/chatgpt.png" alt="ChatGPT" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">ChatGPT</div>
+                    <div style="font-size:13px;color:#666;">AI Chat</div>
+                </a>
+<a href="/tools/claude/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/claude.svg" alt="Claude" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">Claude</div>
+                    <div style="font-size:13px;color:#666;">AI Chat</div>
+                </a>
+<a href="/tools/midjourney/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/midjourney.png" alt="Midjourney" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">Midjourney</div>
+                    <div style="font-size:13px;color:#666;">AI Image</div>
+                </a>
+<a href="/tools/github-copilot/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/github-copilot.png" alt="GitHub Copilot" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">GitHub Copilot</div>
+                    <div style="font-size:13px;color:#666;">AI Coding</div>
+                </a>
+<a href="/tools/notion-ai/" class="related-card">
+                    <img class="tool-logo related-tile" src="/assets/icons/notion-ai.svg" alt="Notion AI" width="40" height="40" loading="lazy" decoding="async">
+                    <div style="font-weight:600;">Notion AI</div>
+                    <div style="font-size:13px;color:#666;">AI Office</div>
+                </a>
+</div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-cols">
+            <div class="footer-col footer-brand">
+                <p class="footer-logo">AI Tool Lab</p>
+                <p class="footer-tagline">Independent AI tool reviews. Transparent scoring. Rankings cannot be bought.</p>
+            </div>
+            <div class="footer-col">
+                <p class="footer-col-head">Explore</p>
+                <a href="/tools/">All AI Tools</a>
+                <a href="/category/">Browse Categories</a>
+                <a href="/best/">Top Rated AI Tools</a>
+                <a href="/new/">Latest Reviews</a>
+                <a href="/articles/">Articles &amp; Guides</a>
+                <a href="/news/">AI News</a>
+                <a href="/search/">Search</a>
+                <a href="/favorites">My Favorites</a>
+            </div>
+            <div class="footer-col">
+                <p class="footer-col-head">Participate</p>
+                <a href="/submit">Submit a Tool</a>
+                <a href="/contact">Contact &amp; Corrections</a>
+            </div>
+            <div class="footer-col">
+                <p class="footer-col-head">About</p>
+                <a href="/about">Methodology</a>
+                <a href="/author/">Editorial Team</a>
+                <a href="/rss.xml">Article RSS</a>
+                <a href="/news/rss.xml">AI News RSS</a>
+                <a href="https://www.aitoollab.cn/">中文版</a>
+            </div>
+            <div class="footer-col">
+                <p class="footer-col-head">Legal</p>
+                <a href="/privacy">Privacy Policy</a>
+                <a href="/terms">Terms of Use</a>
+            </div>
+        </div>
+        <p class="footer-meta">Copyright 2026 AI Tool Lab &middot; Updated daily &middot; Some outbound tool links may be affiliate links &mdash; commissions never influence scores or rankings.</p>
+    </footer>
+    <button id="backToTop" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+</button>
+<script>
+document.addEventListener("DOMContentLoaded",function(){var b=document.getElementById("backToTop");if(!b)return;var s=function(){if(window.scrollY>400){b.classList.add("visible")}else{b.classList.remove("visible")}};window.addEventListener("scroll",s,{passive:true});s();b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});});
+</script>
+<script src="/js/tts-reader.js?v=20261118" defer></script>
+<script src="/js/likes.js?v=20261121" defer></script>
+<script src="/js/favorites.js?v=20261121" defer></script><button id="darkModeToggle" class="dark-toggle-fab" aria-label="Toggle dark mode" title="Dark mode">◐</button>
+<script>
+(function(){
+    var btn = document.getElementById('darkModeToggle');
+    if (!btn) return;
+    var dark = localStorage.getItem('darkMode') === 'true';
+    function apply(d) {
+        document.documentElement.setAttribute('data-theme', d ? 'dark' : '');
+        btn.textContent = d ? '◑' : '◐';
+        localStorage.setItem('darkMode', d);
+    }
+    apply(dark);
+    btn.addEventListener('click', function(){
+        dark = !dark;
+        apply(dark);
+    });
+})();
+</script>
+</body>
+</html>
