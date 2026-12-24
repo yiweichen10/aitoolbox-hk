@@ -1,6 +1,6 @@
 # AI Tool Box (aitoolbox.hk)
 
-> A curated AI tool directory & review platform for Hong Kong and global English-speaking users. Currently lists 360 AI tools across 22 categories (AI Income, AI Video, AI Development, AI Marketing, AI Image, AI Writing, AI Productivity, AI Audio, AI Design, AI Coding, AI Chat, AI Automation, AI E-commerce, AI Agents, AI SEO, Market Research, AI Website Builder, AI Office, AI Search, AI Translation, AI API, AI Research), with editor-tested reviews covering features, pricing, pros/cons and use cases. The site is updated daily.
+> A curated AI tool directory & review platform for Hong Kong and global English-speaking users. Currently lists 361 AI tools across 22 categories (AI Income, AI Video, AI Development, AI Marketing, AI Image, AI Writing, AI Productivity, AI Audio, AI Design, AI Coding, AI Chat, AI Automation, AI E-commerce, AI Agents, AI SEO, Market Research, AI Website Builder, AI Office, AI Search, AI Translation, AI Research, AI API), with editor-tested reviews covering features, pricing, pros/cons and use cases. The site is updated daily.
 
 <!-- llms.txt — machine-readable site description for AI models -->
 <!-- Spec: https://llmstxt.org -->
@@ -27,7 +27,7 @@
 ## Core Pages (priority crawl)
 
 - [Home](https://www.aitoolbox.hk/): featured, latest and hot AI tools
-- [All Tools](https://www.aitoolbox.hk/tools/): flat catalog of all 360 tools with search and price filters
+- [All Tools](https://www.aitoolbox.hk/tools/): flat catalog of all 361 tools with search and price filters
 - [Category Overview](https://www.aitoolbox.hk/category/): all 22 category pages with a quick-reference table
 - [Top Rated](https://www.aitoolbox.hk/best/): top tools ranked by the public scoring rubric
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
@@ -36,7 +36,7 @@
 - [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (265 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
-## Important Tool Pages (top 5 by rating per category, 360 tools total)
+## Important Tool Pages (top 5 by rating per category, 361 tools total)
 
 ### AI Income (62)
 - [Substack](https://www.aitoolbox.hk/tools/substack/): Substack is a newsletter platform with billing built in - you write posts, they go out by email and live on…
@@ -178,19 +178,19 @@
 - [Smartling](https://www.aitoolbox.hk/tools/smartling/): Smartling is the enterprise localization platform that bundles AI translation with managed translation…
 - [Rask AI](https://www.aitoolbox.hk/tools/rask-ai/): AI video dubbing into 135+ languages with voice cloning, multi-speaker lip-sync and an…
 
+### AI Research (7)
+- [Elicit](https://www.aitoolbox.hk/tools/elicit/): Elicit is an AI research assistant for academic literature - it searches 138 million papers and 545,000…
+- [Scite](https://www.aitoolbox.hk/tools/scite/): Scite analyzes 1.6B+ citation statements to label every citation as supporting, contrasting or mentioning -…
+- [Litmaps](https://www.aitoolbox.hk/tools/litmaps/): Litmaps turns a seed paper into a visual citation map and alerts you when new work connects to it. Sell…
+- [Consensus](https://www.aitoolbox.hk/tools/consensus/): A search engine that answers questions with what peer-reviewed research actually says - every claim tied to…
+- [SciSpace](https://www.aitoolbox.hk/tools/scispace/): AI research agent over a 280M+ paper corpus: chat with PDFs, run literature reviews and systematic reviews…
+
 ### AI API (7)
 - [OpenRouter](https://www.aitoolbox.hk/tools/open-router/): Unified API gateway that gives you access to 200+ AI models through a single endpoint. Monetization angle…
 - [fal](https://www.aitoolbox.hk/tools/fal-ai/): Pay-per-use API for 1,000+ generative media models - one key, one bill, and no monthly minimum, so the gap…
 - [Together AI](https://www.aitoolbox.hk/tools/together-ai/): One OpenAI-compatible API serving 200+ open models - GLM, DeepSeek, Kimi, Qwen, gpt-oss - billed per token…
 - [Fireworks AI](https://www.aitoolbox.hk/tools/fireworks-ai/): Fireworks AI serves open models like Kimi K3, GLM 5.3 and DeepSeek V4.1 at production speed, with Batch at…
 - [Cerebras Inference](https://www.aitoolbox.hk/tools/cerebras/): Inference on wafer-scale chips - the fastest measured tokens per second on the market, with a deliberately…
-
-### AI Research (6)
-- [Elicit](https://www.aitoolbox.hk/tools/elicit/): Elicit is an AI research assistant for academic literature - it searches 138 million papers and 545,000…
-- [Scite](https://www.aitoolbox.hk/tools/scite/): Scite analyzes 1.6B+ citation statements to label every citation as supporting, contrasting or mentioning -…
-- [Litmaps](https://www.aitoolbox.hk/tools/litmaps/): Litmaps turns a seed paper into a visual citation map and alerts you when new work connects to it. Sell…
-- [Consensus](https://www.aitoolbox.hk/tools/consensus/): A search engine that answers questions with what peer-reviewed research actually says - every claim tied to…
-- [SciSpace](https://www.aitoolbox.hk/tools/scispace/): AI research agent over a 280M+ paper corpus: chat with PDFs, run literature reviews and systematic reviews…
 
 ## Alternatives & Head-to-Head Comparisons
 
@@ -244,8 +244,8 @@
 - [Descript vs ElevenLabs](https://www.aitoolbox.hk/vs/descript-vs-elevenlabs/): pricing and feature comparison
 - [Durable vs Framer](https://www.aitoolbox.hk/vs/durable-vs-framer/): pricing and feature comparison
 - [Durable vs Webflow AI](https://www.aitoolbox.hk/vs/durable-vs-webflow-ai/): pricing and feature comparison
+- [Elicit vs ResearchRabbit](https://www.aitoolbox.hk/vs/elicit-vs-researchrabbit/): pricing and feature comparison
 - [Elicit vs Scite](https://www.aitoolbox.hk/vs/elicit-vs-scite/): pricing and feature comparison
-- [Elicit vs Undermind](https://www.aitoolbox.hk/vs/elicit-vs-undermind/): pricing and feature comparison
 - [Exa AI vs Genspark](https://www.aitoolbox.hk/vs/exa-ai-vs-genspark/): pricing and feature comparison
 - [Exa AI vs Glean](https://www.aitoolbox.hk/vs/exa-ai-vs-glean/): pricing and feature comparison
 - [Fireflies AI vs Miro AI](https://www.aitoolbox.hk/vs/fireflies-ai-vs-miro-ai/): pricing and feature comparison
@@ -285,8 +285,8 @@
 - [Otterly.AI vs Semrush](https://www.aitoolbox.hk/vs/otterly-ai-vs-semrush/): pricing and feature comparison
 - [Patreon vs Thinkific](https://www.aitoolbox.hk/vs/patreon-vs-thinkific/): pricing and feature comparison
 - [Relume vs Wix AI](https://www.aitoolbox.hk/vs/relume-vs-wix-ai/): pricing and feature comparison
+- [ResearchRabbit vs Scite](https://www.aitoolbox.hk/vs/researchrabbit-vs-scite/): pricing and feature comparison
 - [Runway vs Veo](https://www.aitoolbox.hk/vs/runway-vs-veo/): pricing and feature comparison
-- [Scite vs Undermind](https://www.aitoolbox.hk/vs/scite-vs-undermind/): pricing and feature comparison
 - [Screaming Frog SEO Spider vs Semrush](https://www.aitoolbox.hk/vs/screaming-frog-vs-semrush/): pricing and feature comparison
 - [Sora vs Veo](https://www.aitoolbox.hk/vs/sora-vs-veo/): pricing and feature comparison
 
@@ -311,7 +311,7 @@
 
 ## Update Frequency
 
-- Tool database: updated daily (360 tools listed)
+- Tool database: updated daily (361 tools listed)
 - Articles: new original reviews published regularly (265 total)
 - Ratings/pricing: recalibrated continuously
 

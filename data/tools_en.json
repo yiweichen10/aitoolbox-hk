@@ -26612,5 +26612,102 @@
     "datePublished": "2026-12-23",
     "dateModified": "2026-12-23",
     "published": true
+  },
+  {
+    "name": "ResearchRabbit",
+    "slug": "researchrabbit",
+    "url": "https://www.researchrabbit.ai",
+    "category": "AI Research",
+    "color": "#5B5BD6",
+    "rating": "4.5",
+    "description": "ResearchRabbit turns seed papers into visual citation maps across 320M+ articles, so a literature review grows as a connected graph instead of a search-results list. The free plan covers the whole discovery phase (50 seeds, unlimited collections, Zotero import, BibTeX export), and the real money angle is selling the output: scoping reviews, evidence packs and research digests built on a $0-10/mo tool.",
+    "tags": [
+      {
+        "text": "Literature Review"
+      },
+      {
+        "text": "Citation Mapping"
+      },
+      {
+        "text": "Research Discovery"
+      },
+      {
+        "text": "Zotero"
+      },
+      {
+        "text": "Free Tool",
+        "type": "free"
+      },
+      {
+        "text": "PhD Students"
+      },
+      {
+        "text": "Alerts"
+      }
+    ],
+    "badge": {
+      "type": "recommend",
+      "text": "RECOMMENDED"
+    },
+    "price": "Free forever + RR+ $10/mo",
+    "pricing_details": "Free Forever is $0 with unlimited searches, collections and storage, up to 50 seed papers per project, one project, a 7-day search history, shared collections, Zotero import (not sync) and BibTeX/CSV/RIS export. ResearchRabbit+ (RR+) is $10/mo billed annually ($120/yr) or $12.50 month-to-month in USD default pricing for the US, UK, Canada and similar markets, with parity discounts in 100+ countries: up to 300 seeds, multiple projects, Analyze filters (publication date, journal quartile, open access, retraction status), two-way Zotero sync, Alerts, full search history and Article Risk Indicators. Institution pricing is custom with volume discounts and LibKey library integration. Cancel anytime in account settings; access runs to the end of the paid period and partially used periods are not refunded. Prices verified December 2026 from researchrabbit.ai/pricing.",
+    "platform": "Web app at app.researchrabbit.ai; Zotero import free, two-way Zotero sync on ResearchRabbit+; BibTeX/CSV/RIS export",
+    "visits": "1M+ researchers registered; used by students and faculty at Stanford, Harvard, Cornell, Deakin and Seoul National University; 320M+ papers indexed from PubMed, OpenAlex and Crossref; strong adoption among PhD students, librarians and research groups running shared literature maps",
+    "published": true,
+    "related": [
+      "litmaps",
+      "elicit",
+      "scite",
+      "consensus",
+      "jenni-ai"
+    ],
+    "created_date": "2026-12-24",
+    "datePublished": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "pros": [
+      "The free tier is genuinely complete for the discovery phase of a literature review - unlimited searches and collections, 50 seeds per project, and one-click BibTeX/CSV/RIS export with no upgrade nag, which is exactly where rivals like Connected Papers cap your monthly maps",
+      "Multi-seed collections map a whole cluster of papers at once - real literature reviews start from several papers, not one anchor, and this handles that better than any single-seed graph tool I have used",
+      "The author view is the quiet killer feature - one click traces a researcher's output across decades, which would take a database search a dozen manual steps to replicate",
+      "Zotero handoff is the smoothest in the class - import is free, and RR+ two-way sync keeps discovered papers flowing into the library you already write from",
+      "Article Risk Indicators on RR+ flag retraction and integrity concerns before you cite a paper in client work - cheap insurance at $10/mo",
+      "The 2025 revamp made the iterative rabbit-hole flow cleaner and the citation graph configurable, so it feels actively maintained rather than abandoned"
+    ],
+    "cons": [
+      "It maps literature; it does not read it - no summaries, no extraction, no synthesis. If you want a tool that reads papers for you, look at [Elicit](/tools/elicit/) or Consensus instead",
+      "Plain keyword search is weak - it matches letters over meaning, so broad terms return millions of hits with off-topic papers near the top; treat search as a way to find seeds, nothing more",
+      "Output quality is hostage to seed quality - start from a weak or off-topic paper and the suggestions wander badly, which punishes beginners who do not yet know the field",
+      "The 2025 shift to freemium ended the free-forever era - one project, 7-day search history and locked filters on the free plan, and I expect more features to drift toward RR+ over time",
+      "No affiliate or referral program as far as I can find - unlike Elicit, there is no recurring commission, so the monetization case rests entirely on selling services built on top of it"
+    ],
+    "features": [
+      "Visual citation graphs from up to 50 seed papers on the free plan (300 on RR+)",
+      "Search across 320M+ articles indexed from PubMed, OpenAlex and Crossref",
+      "Shared collections with public view links and collaborator editing, free",
+      "Author maps tracing a researcher's full output across decades",
+      "Timeline view ordering papers by publication year and citation count",
+      "Iterative recommendations that sharpen as your collection grows",
+      "RR+: two-way Zotero sync, Alerts for new matching papers, Analyze filters by date, journal quartile, open access and retraction status",
+      "RR+: Article Risk Indicators flagging research-integrity concerns",
+      "Export to BibTeX, CSV and RIS; institution plan adds LibKey integration"
+    ],
+    "faq": [
+      {
+        "question": "Is ResearchRabbit really free forever?",
+        "answer": "The core discovery engine, yes - and that is not marketing filler. The free plan gives you unlimited searches, unlimited collections and storage, up to 50 seed papers per project, shared collections, Zotero import and BibTeX/CSV/RIS export with no time limit. The honest caveat is that 'forever' already narrowed once: the tool ran fully free on grant money for years, then joined the same group as Litmaps in 2025 and introduced the paid ResearchRabbit+ tier. What stayed free is the part you need to finish a review's discovery phase - what moved to paid is scale and automation (300 seeds, multiple projects, alerts, filters, two-way Zotero sync). If your workflow leans on a specific free feature, screenshot it and have a backup plan, because this is now a business, not a grant project."
+      },
+      {
+        "question": "How is ResearchRabbit different from Connected Papers or Litmaps?",
+        "answer": "The short version: single seed versus collection. Connected Papers builds a graph from one anchor paper per map and caps your free monthly maps. ResearchRabbit maps an entire collection of up to 50 seeds at once (300 on RR+), which matches how a real literature review actually starts - from a handful of papers you already trust. Litmaps, which now sits in the same corporate group as ResearchRabbit after the 2025 deal, overlaps most with the RR+ alerting side: it watches a field over time. My practical split is ResearchRabbit for the mapping and discovery phase, Litmaps-style alerts to keep a collection current, and Elicit for the reading and extraction that ResearchRabbit deliberately does not do."
+      },
+      {
+        "question": "Do I need to pay for Zotero integration?",
+        "answer": "Not for the part most people need. Importing from Zotero and other reference managers is free, and one-click export to BibTeX, CSV or RIS is free too - rivals paywall exactly this step. What costs money is two-way Zotero sync on ResearchRabbit+ ($10/mo annual or $12.50 monthly): new papers you save in ResearchRabbit flow back into Zotero automatically, and vice versa. If you run one review project and are happy dragging references across once, stay on free. If ResearchRabbit becomes your daily discovery engine feeding a single Zotero library, sync is the one RR+ feature worth the subscription on its own."
+      },
+      {
+        "question": "Can I actually make money with ResearchRabbit?",
+        "answer": "Yes, but not from the tool itself - there is no affiliate program I could find, so nobody pays you commissions here. The money is in the output, and the tool costs $0-10/mo, so margins are nearly all labor value. Scoping literature reviews sell for $150-500 each to clinicians, founders and consultancies who need cited evidence but refuse to read 200 abstracts. RR+ alerts at $10/mo let you run a research-digest subscription for a niche field at $200-500/mo per client. The workflow that pays best pairs ResearchRabbit for discovery with [Elicit](/tools/elicit/) for extraction, because clients pay for verified answers, not just maps. You need reading discipline and a niche - you do not need a PhD."
+      }
+    ],
+    "content": "## What ResearchRabbit Actually Is (And What It Isn't)\n\nI make part of my living from literature reviews - scoping reviews for busy clinicians, evidence sections for founders raising in health tech, cited reading lists for consultants who would rather pay someone than read 200 abstracts. Discovery used to be the slowest part of that work. ResearchRabbit is the tool that cut it from days to hours, and unlike almost everything else I use, it does that on the free plan.\n\nHere is what it is: a citation-mapping tool for academic literature. You feed it papers you already trust - ResearchRabbit calls them seeds - and it builds a visual map of the papers that cite them, the papers they cite, and the authors connecting them. The database holds 320 million-plus articles pulled from PubMed, OpenAlex and Crossref, and the company claims more than a million researchers on board, from PhD students at Stanford to librarians at Sam Houston State who run it as a teaching tool.\n\nHere is what it is not: a reader, a summarizer, or an answer machine. It will never tell you what a paper concluded. It shows you where the paper sits in the network - who built on it, what it built on, who published alongside its authors. That distinction is why some people swear by it and others bounce off it in ten minutes. If you want an AI that reads papers and writes synthesis, this is the wrong tool; that job belongs to [Elicit](/tools/elicit/) or [Consensus](/tools/consensus/). If you want to find the papers you did not know existed, nothing in this category beats it.\n\n## Pricing, Plainly\n\nResearchRabbit's pricing has a history worth knowing. For years it was completely free, funded by grants, which is rare in academic software and a big part of why researchers trusted it. In 2025 it joined the same group as Litmaps, and the freemium model arrived: the paid ResearchRabbit+ tier exists now, but the core engine stayed free.\n\n| Plan | Price | What you get |\n|---|---|---|\n| Free Forever | $0 | 320M+ article search, unlimited searches and collections, up to 50 seeds per project, shared collections, Zotero import, BibTeX/CSV/RIS export |\n| ResearchRabbit+ | $10/mo annual ($120/yr) or $12.50 monthly | Up to 300 seeds, multiple projects, Analyze filters (date, journal quartile, open access, retraction status), two-way Zotero sync, Alerts, full search history, Article Risk Indicators |\n| Institution | Custom | Volume discounts, LibKey library integration, thousands of seats |\n\nThree details that matter at checkout. First, RR+ uses country parity pricing in over 100 countries, so the price you see may differ from the US default - sometimes favorably. Second, you can cancel anytime and keep access to the end of the paid period, but partially used periods are not refunded. Third, the free plan caps you at one project and a 7-day search history, which catches more people than the 50-seed limit does.\n\n## Is ResearchRabbit Actually Free?\n\nMore genuinely free than almost anything else I review on this site. The free tier is not a demo - it completes the entire discovery phase of a real literature review. Unlimited searches, unlimited collections, 50 seeds per project (a focused review rarely needs more), shared collections for collaboration, and clean BibTeX export with no upgrade nag. I have run paid client projects entirely on the free plan without hitting a wall.\n\nThe limits that actually bite: one project means a thesis, a teaching module and a side project cannot live side by side; the 7-day search history means losing track of what you already searched; alerts and filters are RR+ only. If those constraints describe your situation, $10/mo is a fair fix - but start free and only pay when a named limit stops you, not before.\n\n## Why It Pays (The Real Income Angle)\n\nLet me be blunt about the affiliate situation first: I found no affiliate or referral program for ResearchRabbit, so unlike [Elicit](/tools/elicit/) there is no recurring commission here. If a page somewhere claims otherwise, check the date. The money case rests entirely on selling the output - which is fine, because the tool costs $0-10/mo and the services built on it price by the job.\n\nThree offers that work in practice. One: scoping literature reviews. Clients pay $150-500 for a cited map of a field with the key papers ranked and gaps flagged, and ResearchRabbit does the discovery phase in hours on the free plan. Two: research digests as a subscription. RR+ alerts watch a moving field for $10/mo; package a monthly 'what changed in your literature' digest for niche clients at $200-500/mo and ten clients is a real income line. Three: evidence packs for content teams - health writers and B2B SaaS editors increasingly want claims backed by real citations, and a mapped, verified reading list is something they cannot produce themselves. The honest dependency: ResearchRabbit finds and connects the papers, it does not summarize them, so pair it with [Elicit](/tools/elicit/) for extraction or [Consensus](/tools/consensus/) for quick evidence questions, and price the combination as the service.\n\n## How I Actually Use It (A Real Workflow)\n\nThe whole tool lives or dies on seed selection, so I start there. Pick a recent review paper in the target field, ideally with hundreds of citations - a good seed points the whole map in the right direction, a bad one makes the suggestions wander. The scrutool walkthrough that tested it on a single fasting paper found exactly this: one relevant seed produced ten papers worth reading, while the keyword search that found the seed was nearly useless.\n\nThen the loop. Open the citation map - papers spread left to right by publication year, upward by citation count - and add the 10-15 that matter to the collection. Every addition re-tunes the recommendations, which is why collections beat single searches: the map learns the direction you are actually going. When one author keeps appearing, open the author view and trace their output across decades in one screen. Export the shortlist as BibTeX into Zotero, and hand the reading and extraction over to Elicit. On RR+ I set alerts on the collection and let the filters (journal quartile, retraction status) keep junk out of client work. Total tool cost for a $400 review: $0.\n\n## ResearchRabbit vs Elicit vs Litmaps\n\nThe sibling relationship is the interesting part: after the 2025 deal, ResearchRabbit and [Litmaps](/tools/litmaps/) share ownership, so treat the comparison as portfolio, not rivalry. My working split: ResearchRabbit for multi-seed mapping and the discovery phase, Litmaps-style watching for keeping a field current, [Scite](/tools/scite/) for checking whether a specific paper's claims are supported or contradicted, and Elicit for screening and extraction at scale. Connected Papers, the other name people bring up, builds handsome single-seed graphs but caps monthly maps on free - ResearchRabbit's unlimited collections win on anything bigger than a quick exploration.\n\nI broke the full head-to-head down in [best-ai-literature-review-tools-2026-elicit-vs-scite-vs-researchrabbit-vs-litmaps](/articles/best-ai-literature-review-tools-2026-elicit-vs-scite-vs-researchrabbit-vs-litmaps/), and that article is the best starting point if you are choosing one tool for a thesis.\n\n## Can You Make Money With ResearchRabbit Without a PhD?\n\nYes, with one honest condition. Clients pay for verified, cited answers - not for your credentials on a business card. I know people running scoping-review services off tools like this with a master's degree and strong reading discipline, and the clients care that every claim traces to a real paper, not where you studied. What you cannot skip is the reading: ResearchRabbit hands you a map, and if you sell conclusions without verifying them, the service collapses the first time a client checks a citation and finds a retracted paper - which is exactly what RR+'s Article Risk Indicators help you avoid. The realistic on-ramp is a narrow niche where you already read the literature anyway, then [Consensus](/tools/consensus/) and Elicit for the extraction work you should not fake. The broader service playbook for this niche lives in my [best-ai-market-research-tools-2026-gummysearch-vs-perplexity-vs-consensus-vs-chatgpt](/articles/best-ai-market-research-tools-2026-gummysearch-vs-perplexity-vs-consensus-vs-chatgpt/) comparison.\n\n## What It's Bad At (Honest)\n\nKeyword search is the weak link and I will not soften it: it matches letters over meaning, so a broad term returns millions of hits with off-topic papers near the top. Treat search as a seed-finder only, never as the answer.\n\nIt does not read anything. No summaries, no extraction, no synthesis - none, by design. People who arrive expecting an AI research assistant leave disappointed; the ones who understand it as a map tool stay for years.\n\nGarbage in, garbage out. Every review of this tool says it and every experienced user knows it: the map inherits the quality of your seeds, and beginners who start from a random paper get a random map.\n\nThe freemium drift is real. The 2025 Litmaps deal ended the grant-funded era, and the pattern since has been scale features moving to RR+ - filters, alerts, projects, sync. The core stayed free, but if your workflow depends on a specific free feature, expect that to be a business decision someone else controls now.\n\nCorpus boundaries: it is academic literature only. Nothing outside peer-reviewed sources - no news, no web content, no grey literature beyond what OpenAlex indexes.\n\n## Who Should Use It (And Who Should Skip It)\n\nUse it if you are a PhD student or researcher mapping a field, a student building a first reading list for a thesis, a research group running shared collections, or a freelancer selling review services where discovery speed is the bottleneck. The free plan is not a trial - it is the product, and it is enough.\n\nSkip it if you want papers read and summarized for you (get [Elicit](/tools/elicit/)), if your questions live outside peer-reviewed literature, or if you need polished output formatting for clients - the export stops at BibTeX/CSV/RIS, and building the deliverable is your job. Students comparing options for coursework should also check [best-ai-tools-for-students-2026](/articles/best-ai-tools-for-students-2026/) for the wider toolkit, and writers who need drafting support after the research phase will want [Jenni AI](/tools/jenni-ai/).\n\n## Getting Started (5 Tips)\n\nOne: steal your first seed from a highly cited recent review paper in your field - it encodes the field's structure and points every recommendation the right way. Two: build the collection before you judge the tool; the recommendations sharpen with every paper you add, so ten additions in, the map looks nothing like the first search. Three: use the author view obsessively - it is the fastest way to find a scholar's full arc and their collaborators. Four: export early and often to BibTeX, because the free plan's 7-day history means nothing in ResearchRabbit is your archive; Zotero is. Five: stay on free until a named limit actually stops you, and if that limit is alerts, sync or filters, $10/mo annual is the cheapest research infrastructure you will ever buy."
   }
 ]
