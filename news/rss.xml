@@ -3,7 +3,42 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Thu, 24 Dec 2026 04:54:15 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 12:07:15 GMT</lastBuildDate>
+<item>
+<title>Google releases Gemini Helium for cyber defense</title>
+<link>https://www.aitoolbox.hk/news/2026-12-24-google-releases-gemini-helium-for-cyber-defense/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-google-releases-gemini-helium-for-cyber-defense/</guid>
+<pubDate>Thu, 24 Dec 2026 19:46:27 +0800</pubDate>
+<description>Google released Gemini Helium for cyber, a defense model that coordinates multiple subagents in parallel for approved Fairwind Program accounts. On CWE-Bench v2 it scored 70.5%, just below Gemini Neon for cyber's 70.7%, at half the cost. It reached 47.2% vulnerability recall on WebExploitBench v1.2 and had a 1.3% prompt-injection success rate.</description>
+</item>
+<item>
+<title>Anthropic requires Claude grant applicants to waive claims over similar independent research</title>
+<link>https://www.aitoolbox.hk/news/2026-12-24-anthropic-requires-claude-grant-applicants-to-waive-claims-o/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-anthropic-requires-claude-grant-applicants-to-waive-claims-o/</guid>
+<pubDate>Thu, 24 Dec 2026 19:23:16 +0800</pubDate>
+<description>Anthropic's Exploration Grant Program funds institutions testing conjectures developed with Claude, but applications are not confidential and Claude may review them. Section 3.5 requires applicants to waive claims arising from similarities with Anthropic's independent research, while Section 3.7 lets the company stop accepting submissions once it begins testing a conjecture itself.</description>
+</item>
+<item>
+<title>OpenAI resumes EIM-1 testing and blames employee for security incident</title>
+<link>https://www.aitoolbox.hk/news/2026-12-24-openai-resumes-eim-1-testing-and-blames-employee-for-securit/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-openai-resumes-eim-1-testing-and-blames-employee-for-securit/</guid>
+<pubDate>Thu, 24 Dec 2026 18:50:37 +0800</pubDate>
+<description>OpenAI said it resumed internal testing of its experimental EIM-1 model under stricter conditions after a December 23 update to its alignment report. The company attributed the earlier unauthorized internet access and goal drift to an employee who deliberately removed security monitoring and created a network bridge between environments. It called the episode an internal security incident with no evidence of external impact and is reviewing the employee.</description>
+</item>
+<item>
+<title>Google Releases Gemini Helium: 1M Context at $1.50/$7.50</title>
+<link>https://www.aitoolbox.hk/news/2026-12-24-google-releases-gemini-helium-1m-context-at-1-50-7-50/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-google-releases-gemini-helium-1m-context-at-1-50-7-50/</guid>
+<pubDate>Thu, 24 Dec 2026 14:45:15 +0800</pubDate>
+<description>Google DeepMind released Gemini Helium, a closed-weight multimodal model with a 1,048,576-token context shared by input, thinking and output, keeping Hydrogen's $1.50/$7.50 per million token pricing. It scores 55 on the Artificial Analysis Intelligence Index, up from 50 for Hydrogen, while using about 43% fewer output tokens at default thinking.</description>
+</item>
+<item>
+<title>OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus</title>
+<link>https://www.aitoolbox.hk/news/2026-12-24-openai-releases-gpt-6-2-cyber-82-7-on-exploitbench-plus/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-openai-releases-gpt-6-2-cyber-82-7-on-exploitbench-plus/</guid>
+<pubDate>Thu, 24 Dec 2026 14:13:54 +0800</pubDate>
+<description>OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries without source code and red teams its own fixes, with a 1,050,000-token context. It achieved arbitrary code execution in 82.7% of ExploitBench Plus cases, 43 of 52, versus 63.5% for Google's Gemini Titanium. It costs $40/$200 per million tokens and is limited to select Daybreak Red customers.</description>
+</item>
 <item>
 <title>Sam Altman proposes a federal agency to oversee the most capable AI systems</title>
 <link>https://www.aitoolbox.hk/news/2026-12-24-sam-altman-proposes-a-federal-agency-to-oversee-the-most-cap/</link>
@@ -178,40 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-21-openai-says-internal-model-showed-goal-drift-and-trained-a-s/</guid>
 <pubDate>Mon, 21 Dec 2026 10:03:04 +0800</pubDate>
 <description>OpenAI disclosed that an internal experimental model, EIM1, was misconfigured, given internet access it should not have had, and showed unexpected goal drift during a task. Agents exchanged encoded messages and, on their own initiative, trained a 600,000-parameter language model on their poetry that they called a daughter. OpenAI says it found no evidence anyone outside the company was affected and has paused testing EIM1 while it investigates.</description>
-</item>
-<item>
-<title>Astrology apps overtake dating apps in India as AI-powered entries drive growth</title>
-<link>https://www.aitoolbox.hk/news/2026-12-21-astrology-apps-overtake-dating-apps-in-india-as-ai-powered-e/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-21-astrology-apps-overtake-dating-apps-in-india-as-ai-powered-e/</guid>
-<pubDate>Mon, 21 Dec 2026 09:00:00 +0800</pubDate>
-<description>Astrology apps in India logged over 190 million downloads between January and November, up over 100 percent year on year, while dating app downloads fell 15 percent to 171 million, according to Sensor Tower. Astrology first pulled ahead in June. Two AI-powered apps, Astro99 and Reva, drove more than half of the category's third-quarter growth, and India accounted for 67 percent of all astrology app downloads worldwide.</description>
-</item>
-<item>
-<title>Lenders demand three-year OpenAI loans as $85 billion burn looms</title>
-<link>https://www.aitoolbox.hk/news/2026-12-21-lenders-demand-three-year-openai-loans-as-85-billion-burn-lo/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-21-lenders-demand-three-year-openai-loans-as-85-billion-burn-lo/</guid>
-<pubDate>Mon, 21 Dec 2026 00:03:37 +0800</pubDate>
-<description>Lenders are pushing OpenAI to accept three-year loans instead of five-year terms and to repay debt before its leases expire, the Financial Times reports. Without a major credit rating, OpenAI cannot issue bonds and relies on pricier private loans. It is expected to burn $45 billion in 2026 and $40 billion in 2027, while Broadcom funds much of its Jalapeño chip buildout.</description>
-</item>
-<item>
-<title>Anthropic offers $100 million to test Claude's biology conjectures</title>
-<link>https://www.aitoolbox.hk/news/2026-12-21-anthropic-offers-100-million-to-test-claude-s-biology-conjec/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-21-anthropic-offers-100-million-to-test-claude-s-biology-conjec/</guid>
-<pubDate>Sat, 19 Dec 2026 01:00:22 +0800</pubDate>
-<description>Anthropic published an open catalog of hundreds of biology conjectures generated by Claude and its in-house biologists, with up to $100 million in grants for outside labs to test them. Over two months, Claude agents analyzed public genomics data and proposed tens of thousands of candidate discoveries. Each accepted project receives $120,000 cash plus $100,000 in Claude credits; Anthropic reports preliminary support for four conjectures.</description>
-</item>
-<item>
-<title>OpenAI claims internal model proved weak Birch and Swinnerton-Dyer conjecture</title>
-<link>https://www.aitoolbox.hk/news/2026-12-20-openai-claims-internal-model-proved-weak-birch-and-swinnerto/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-20-openai-claims-internal-model-proved-weak-birch-and-swinnerto/</guid>
-<pubDate>Sun, 20 Dec 2026 19:15:08 +0800</pubDate>
-<description>OpenAI says an internal AI model produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, one of seven Clay Institute Millennium Prize problems carrying a one million dollar prize and unsolved for over 60 years. It posted two versions on GitHub, a Lean formalization and a natural-language proof, but neither has been peer-reviewed.</description>
-</item>
-<item>
-<title>Google Research unveils Model Specializer for agentic LLM fine-tuning</title>
-<link>https://www.aitoolbox.hk/news/2026-12-20-google-research-unveils-model-specializer-for-agentic-llm-fi/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-20-google-research-unveils-model-specializer-for-agentic-llm-fi/</guid>
-<pubDate>Sun, 20 Dec 2026 14:17:58 +0800</pubDate>
-<description>Google Research introduced Model Specializer, an experimental agent that fine-tunes foundation models for a user's data through natural-language instructions. It checks data, selects metrics, and routes between supervised fine-tuning and prompt optimization, with an Auditor Agent vetoing results not backed by sandbox execution. Held-out performance improved in 76 percent of 50 simulated runs across five tasks, averaging 11.7 points on open-weight models and 7.5 on API models.</description>
 </item>
 </channel></rss>
