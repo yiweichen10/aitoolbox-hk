@@ -1,0 +1,22 @@
+[
+ {
+  "id": "20261225-101",
+  "title": "Alibaba researchers build Omni-CoWork benchmark for meeting-to-file editing agents",
+  "summary": "Researchers at Alibaba and several universities built Omni-CoWork, a benchmark that asks AI agents to watch a meeting video and carry out the participants' decisions directly as edits to files such as presentations, without written instructions. Even the best models rarely completed all the changes correctly, while humans finished most tasks.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+  "published_at": "2026-12-25T18:15:53+08:00",
+  "commentary": "The benchmark isolates a gap that ordinary coding and document tasks hide: turning ambiguous, overlapping human talk into a precise edit requires resolving who overruled whom, not just transcribing speech. For teams eyeing automated meeting follow-through, the gap between near-perfect step accuracy and full-task success is what breaks trust, since one wrong chart forces a human to review everything. That makes explicit confirmation of decisions a practical prerequisite rather than a nicety."
+ },
+ {
+  "id": "20261225-102",
+  "title": "Slashy Labs and EcoGPT release models to rewrite AI text and evade detectors",
+  "summary": "Slashy Labs launched Prose at $1 per million input and $2.50 per million output tokens, while EcoGPT released rewriter EcoHuman-1 and detector EcoSlop-9B on Hugging Face. In company tests, Prose passed Pangram on 27 of 30 drafts and GPTZero on 28 of 30, while EcoSlop-9B caught 61.4% of rewritten text; no independent testing confirms the claims.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+  "published_at": "2026-12-25T17:20:41+08:00",
+  "commentary": "Both firms are selling the same bet from opposite sides: detection odds improve only as fast as rewriting models degrade them. EcoGPT's own numbers make the ceiling obvious, since its purpose-built detector still misses nearly 40% of rewritten text when false positives are minimized. For educators and publishers relying on percentage scores, the practical takeaway is that detector output cannot prove authorship; StealthGPT's retest of five public Prose samples, where only one passed both Pangram and GPTZero, underlines how fragile in-house benchmarks are."
+ }
+]
