@@ -1,5 +1,27 @@
 [
  {
+  "id": "20261226-001",
+  "title": "Carnegie Mellon open-sources FlashCUA for real-time computer use",
+  "summary": "Carnegie Mellon researchers released FlashCUA, an Apache 2.0 toolkit that lets off-the-shelf vision-language models control computers without specialized training. Running Qwen4-35B-A3B on one Nvidia B300 GPU, it responds in about 100 milliseconds per step, roughly twice as fast as OpenAI's Skydive, and completes 75.8 percent of OSWorld-50 tasks versus Skydive's 87.6 percent.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+  "published_at": "2026-12-26T03:35:47+08:00",
+  "commentary": "The trade-off is explicit: FlashCUA buys sub-100-millisecond interaction through compact command formats, screenshot diffs and overlapped capture, not through a stronger model. Its 75.8 percent OSWorld-50 score still trails Skydive's 87.6 percent, and the researchers warn that unmodified models misread OS latency as errors at that speed. For teams building computer-use agents, the Apache 2.0 release separates systems engineering from model quality, making latency optimizations reusable even if the underlying open weights lag closed models.",
+  "slug": "2026-12-26-carnegie-mellon-open-sources-flashcua-for-real-time-computer"
+ },
+ {
+  "id": "20261226-002",
+  "title": "Nvidia open-sources nano-code2video for editable Blender 3D scenes",
+  "summary": "Nvidia's Nanolize team released nano-code2video, an open-source agent harness that writes code to build editable 3D scenes in Blender, paired with the publicly available GPT-6.3 Astra model. A rally demo required 515 agents running 33 hours, consuming 6.28 billion tokens and costing $4,518.60. An always-on nano-skill that keeps generated code lean from the start cuts token costs by 69 percent and spending by 53 percent.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+  "published_at": "2026-12-26T02:45:28+08:00",
+  "commentary": "Generating through Blender code rather than pixels gives studios editable geometry and physics, but the bill shows why procedural video agents remain expensive: one rally sequence burned 6.28 billion tokens across 515 agents. Moving token discipline to the start of generation, instead of Nanolize's after-the-fact refactoring, targets the compounding context cost that dominates multi-agent runs. The 53 percent spending cut is meaningful, yet the demo still cost over $4,500, leaving unit economics as the main obstacle to production use.",
+  "slug": "2026-12-26-nvidia-open-sources-nano-code2video-for-editable-blender-3d-"
+ },
+ {
   "id": "20261225-101",
   "title": "Alibaba researchers build Omni-CoWork benchmark for meeting-to-file editing agents",
   "summary": "Researchers at Alibaba and several universities built Omni-CoWork, a benchmark that asks AI agents to watch a meeting video and carry out the participants' decisions directly as edits to files such as presentations, without written instructions. Even the best models rarely completed all the changes correctly, while humans finished most tasks.",
@@ -53,6 +75,17 @@
   "published_at": "2026-12-24T21:59:18+08:00",
   "commentary": "The headline is cost per wall-clock hour, not raw capability: parallel agents reached the single agent's 96-hour score in four hours for roughly 43 percent less token spend, but only on five splittable rebuild tasks and with self-reported figures. The no-lead-agent design also explains the mixed results — parallelism helped on long, divisible work while a single agent still won FFmpeg and ctags, and eight agents cost nearly seven times more on short DeepSWE tickets. Team size becomes a task-shape decision rather than a default upgrade.",
   "slug": "2026-12-25-microsoft-research-releases-agensh-1-5-multi-agent-coding-ha"
+ },
+ {
+  "id": "20261226-003",
+  "title": "Unredacted filing quotes Meta employees on publisher traffic risk",
+  "summary": "An unredacted filing in Entrepreneur's copyright suit against Meta quotes staff saying AI answers 'drive traffic away from publishers' links' and that Meta benefits from content without sharing revenue. The suit alleges Meta trained Llama 4 on 715,000 of its pages, cites a test where only 0.24 percent of Meta AI responses had a citation, and reports a 60 percent sales drop for books matching Llama 3 answers.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "published_at": "2026-12-24T21:08:03+08:00",
+  "commentary": "Internal filings are changing the evidentiary balance in publisher litigation: proving that a lab foresaw referral losses is easier than proving copying, and the 0.24 percent citation figure gives plaintiffs a concrete measure of substitution. The 60 percent book-sales decline is an allegation rather than a court finding, but it frames the dispute as economic harm from answer engines, not just training data. That shifts leverage toward licensing deals with publishers who control distinctive corpora.",
+  "slug": "2026-12-26-unredacted-filing-quotes-meta-employees-on-publisher-traffic"
  },
  {
   "id": "20261224-101",

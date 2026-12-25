@@ -3,7 +3,28 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Fri, 25 Dec 2026 12:04:51 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 22:54:55 GMT</lastBuildDate>
+<item>
+<title>Carnegie Mellon open-sources FlashCUA for real-time computer use</title>
+<link>https://www.aitoolbox.hk/news/2026-12-26-carnegie-mellon-open-sources-flashcua-for-real-time-computer/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-26-carnegie-mellon-open-sources-flashcua-for-real-time-computer/</guid>
+<pubDate>Sat, 26 Dec 2026 03:35:47 +0800</pubDate>
+<description>Carnegie Mellon researchers released FlashCUA, an Apache 2.0 toolkit that lets off-the-shelf vision-language models control computers without specialized training. Running Qwen4-35B-A3B on one Nvidia B300 GPU, it responds in about 100 milliseconds per step, roughly twice as fast as OpenAI's Skydive, and completes 75.8 percent of OSWorld-50 tasks versus Skydive's 87.6 percent.</description>
+</item>
+<item>
+<title>Nvidia open-sources nano-code2video for editable Blender 3D scenes</title>
+<link>https://www.aitoolbox.hk/news/2026-12-26-nvidia-open-sources-nano-code2video-for-editable-blender-3d-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-26-nvidia-open-sources-nano-code2video-for-editable-blender-3d-/</guid>
+<pubDate>Sat, 26 Dec 2026 02:45:28 +0800</pubDate>
+<description>Nvidia's Nanolize team released nano-code2video, an open-source agent harness that writes code to build editable 3D scenes in Blender, paired with the publicly available GPT-6.3 Astra model. A rally demo required 515 agents running 33 hours, consuming 6.28 billion tokens and costing $4,518.60. An always-on nano-skill that keeps generated code lean from the start cuts token costs by 69 percent and spending by 53 percent.</description>
+</item>
+<item>
+<title>Unredacted filing quotes Meta employees on publisher traffic risk</title>
+<link>https://www.aitoolbox.hk/news/2026-12-26-unredacted-filing-quotes-meta-employees-on-publisher-traffic/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-26-unredacted-filing-quotes-meta-employees-on-publisher-traffic/</guid>
+<pubDate>Thu, 24 Dec 2026 21:08:03 +0800</pubDate>
+<description>An unredacted filing in Entrepreneur's copyright suit against Meta quotes staff saying AI answers 'drive traffic away from publishers' links' and that Meta benefits from content without sharing revenue. The suit alleges Meta trained Llama 4 on 715,000 of its pages, cites a test where only 0.24 percent of Meta AI responses had a citation, and reports a 60 percent sales drop for books matching Llama 3 answers.</description>
+</item>
 <item>
 <title>Alibaba researchers build Omni-CoWork benchmark for meeting-to-file editing agents</title>
 <link>https://www.aitoolbox.hk/news/2026-12-25-alibaba-researchers-build-omni-cowork-benchmark-for-meeting-/</link>
@@ -192,26 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-22-anthropic-publishes-prompting-guide-for-claude-opus-5-6/</guid>
 <pubDate>Tue, 22 Dec 2026 19:47:55 +0800</pubDate>
 <description>Anthropic published a prompting guide for Claude Opus 5.6, which checks its work more often than Opus 5.5 and can waste time on small tasks. Adding rules to CLAUDE.md and a time target curbs repeat tests, while telling the model to run slow commands in parallel made it about 8 percent faster, or 15 percent with an in-task reminder. API users should set max_tokens to 128,000 for agentic coding.</description>
-</item>
-<item>
-<title>Meta launches Muse Network so its Muse agents can talk to each other</title>
-<link>https://www.aitoolbox.hk/news/2026-12-22-meta-launches-muse-network-so-its-muse-agents-can-talk-to-ea/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-22-meta-launches-muse-network-so-its-muse-agents-can-talk-to-ea/</guid>
-<pubDate>Tue, 22 Dec 2026 18:41:22 +0800</pubDate>
-<description>Meta launched Muse Network, which lets a user's personal Muse agent communicate and coordinate with Muses owned by family, friends and colleagues on shared tasks. Agents exchange information over an encrypted channel while each person keeps independent control of their own preferences and context, and customizable Muse spaces can now be shared with other users for joint shopping and event planning.</description>
-</item>
-<item>
-<title>Claude Code creator Boris Cherny says the software singularity has arrived</title>
-<link>https://www.aitoolbox.hk/news/2026-12-22-claude-code-creator-boris-cherny-says-the-software-singulari/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-22-claude-code-creator-boris-cherny-says-the-software-singulari/</guid>
-<pubDate>Tue, 22 Dec 2026 17:40:04 +0800</pubDate>
-<description>Claude Code creator Boris Cherny says AI writes nearly 100 percent of Anthropic's code, up from a low single-digit share at Claude Code's February 2025 launch and over 80 percent 15 months later, while Google's share reached three-quarters. In an essay declaring the software singularity has arrived, he says one product engineer now does the work of 10 to 100 engineers a few years ago.</description>
-</item>
-<item>
-<title>Congress sends three chip export control bills to Trump after Nvidia scandal</title>
-<link>https://www.aitoolbox.hk/news/2026-12-22-congress-sends-three-chip-export-control-bills-to-trump-afte/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-22-congress-sends-three-chip-export-control-bills-to-trump-afte/</guid>
-<pubDate>Tue, 22 Dec 2026 07:05:26 +0800</pubDate>
-<description>Congress sent three chip export control bills to President Trump after an Nvidia security scandal, with the House voting 331-0 and the Senate passing by unanimous consent. The package includes the AI OVERWATCH Act, the MATCH Act and the Chip Security Act, requiring advanced chips to verify their location before export and tighter controls on chipmaking equipment.</description>
 </item>
 </channel></rss>
