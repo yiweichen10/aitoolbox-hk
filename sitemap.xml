@@ -99,6 +99,7 @@
     <url><loc>https://www.aitoolbox.hk/alternatives/goldfish/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/kapwing-vs-vidu-ai/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/brand24-vs-clarity/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+    <url><loc>https://www.aitoolbox.hk/vs/clickup-vs-tally/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/fireflies-ai-vs-monday/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/gitlab-vs-lm-studio/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/gitlab-vs-statsig/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -119,6 +120,7 @@
     <url><loc>https://www.aitoolbox.hk/vs/assemblyai-vs-serper/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/clickup-vs-intercom/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/framer-vs-webflow-ai/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+    <url><loc>https://www.aitoolbox.hk/vs/intercom-vs-tally/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/brand24-vs-mouseflow/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/elicit-vs-researchrabbit/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/memberful-vs-patreon/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -148,7 +150,6 @@
     <url><loc>https://www.aitoolbox.hk/vs/crowdin-vs-lokalise/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/deepseek-v4-vs-mistral-ai/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/aider-vs-cline/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-    <url><loc>https://www.aitoolbox.hk/vs/airtable-vs-clickup/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/manus-vs-voiceflow/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/exa-ai-vs-glean/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/flowise-vs-relevance-ai/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -156,7 +157,6 @@
     <url><loc>https://www.aitoolbox.hk/vs/lokalise-vs-phrase/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/open-router-vs-serper/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/screaming-frog-vs-semrush/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-    <url><loc>https://www.aitoolbox.hk/vs/airtable-vs-intercom/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/otterly-ai-vs-screaming-frog/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/activepieces-vs-flowise/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/vs/activepieces-vs-relevance-ai/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -562,6 +562,7 @@
     <url><loc>https://www.aitoolbox.hk/tools/researchrabbit/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/tools/modelflare/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/tools/launchdarkly/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+    <url><loc>https://www.aitoolbox.hk/tools/tally/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/articles/best-business-email-hosting-pricing-2026-google-workspace-vs-microsoft-365-vs-fastmail-vs-zoho-mail/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/articles/best-managed-dns-pricing-2026-cloudflare-vs-route53-vs-google-cloud-dns-vs-dnsimple/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.aitoolbox.hk/articles/best-business-password-manager-pricing-2026-1password-vs-bitwarden-vs-keeper-vs-dashlane/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>

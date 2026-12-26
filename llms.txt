@@ -1,6 +1,6 @@
 # AI Tool Box (aitoolbox.hk)
 
-> A curated AI tool directory & review platform for Hong Kong and global English-speaking users. Currently lists 363 AI tools across 22 categories (AI Income, AI Video, AI Development, AI Marketing, AI Image, AI Writing, AI Productivity, AI Audio, AI Design, AI Coding, AI Chat, AI Automation, AI E-commerce, AI Agents, AI SEO, Market Research, AI API, AI Website Builder, AI Office, AI Search, AI Translation, AI Research), with editor-tested reviews covering features, pricing, pros/cons and use cases. The site is updated daily.
+> A curated AI tool directory & review platform for Hong Kong and global English-speaking users. Currently lists 364 AI tools across 22 categories (AI Income, AI Video, AI Development, AI Marketing, AI Image, AI Writing, AI Productivity, AI Audio, AI Design, AI Coding, AI Chat, AI Automation, AI E-commerce, AI Agents, AI SEO, Market Research, AI Office, AI API, AI Website Builder, AI Search, AI Translation, AI Research), with editor-tested reviews covering features, pricing, pros/cons and use cases. The site is updated daily.
 
 <!-- llms.txt — machine-readable site description for AI models -->
 <!-- Spec: https://llmstxt.org -->
@@ -27,7 +27,7 @@
 ## Core Pages (priority crawl)
 
 - [Home](https://www.aitoolbox.hk/): featured, latest and hot AI tools
-- [All Tools](https://www.aitoolbox.hk/tools/): flat catalog of all 363 tools with search and price filters
+- [All Tools](https://www.aitoolbox.hk/tools/): flat catalog of all 364 tools with search and price filters
 - [Category Overview](https://www.aitoolbox.hk/category/): all 22 category pages with a quick-reference table
 - [Top Rated](https://www.aitoolbox.hk/best/): top tools ranked by the public scoring rubric
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
@@ -36,7 +36,7 @@
 - [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (267 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
-## Important Tool Pages (top 5 by rating per category, 363 tools total)
+## Important Tool Pages (top 5 by rating per category, 364 tools total)
 
 ### AI Income (62)
 - [Substack](https://www.aitoolbox.hk/tools/substack/): Substack is a newsletter platform with billing built in - you write posts, they go out by email and live on…
@@ -150,6 +150,13 @@
 - [SparkToro](https://www.aitoolbox.hk/tools/sparktoro/): Audience research from Rand Fishkin (Moz's co-founder): describe your audience in a sentence and get the…
 - [Glimpse](https://www.aitoolbox.hk/tools/glimpse/): A layer on top of Google Trends that turns the 0-100 index into absolute search volumes, growth rates and…
 
+### AI Office (8)
+- [Intercom](https://www.aitoolbox.hk/tools/intercom/): Intercom is the AI-first customer service platform behind Fin, the support agent that answers tickets instead…
+- [Notion AI](https://www.aitoolbox.hk/tools/notion-ai/): AI assistant built directly into Notion. Summarize notes, write drafts, translate content, and generate…
+- [Comet](https://www.aitoolbox.hk/tools/comet/): Comet is an AI-powered task manager that uses natural language processing to organize your day. It…
+- [Gamma](https://www.aitoolbox.hk/tools/gamma/): Gamma is an AI-powered presentation tool that creates professional slides automatically. Perfect for quick…
+- [Zendesk](https://www.aitoolbox.hk/tools/zendesk/): Zendesk is the support desk more than 170,000 companies already run. The money is in the setup, the…
+
 ### AI API (8)
 - [OpenRouter](https://www.aitoolbox.hk/tools/open-router/): Unified API gateway that gives you access to 200+ AI models through a single endpoint. Monetization angle…
 - [fal](https://www.aitoolbox.hk/tools/fal-ai/): Pay-per-use API for 1,000+ generative media models - one key, one bill, and no monthly minimum, so the gap…
@@ -163,13 +170,6 @@
 - [10Web](https://www.aitoolbox.hk/tools/10web/): 10Web is an agentic AI website builder that generates a full WordPress site from a prompt, an existing URL or…
 - [Elementor](https://www.aitoolbox.hk/tools/elementor/): The WordPress page builder behind millions of sites, now bundling AI copy, images and CSS into every tier…
 - [Carrd](https://www.aitoolbox.hk/tools/carrd/): A one-page site builder at $19 per year - the cheapest legitimate way to put a funnel, link-in-bio or product…
-
-### AI Office (7)
-- [Intercom](https://www.aitoolbox.hk/tools/intercom/): Intercom is the AI-first customer service platform behind Fin, the support agent that answers tickets instead…
-- [Notion AI](https://www.aitoolbox.hk/tools/notion-ai/): AI assistant built directly into Notion. Summarize notes, write drafts, translate content, and generate…
-- [Comet](https://www.aitoolbox.hk/tools/comet/): Comet is an AI-powered task manager that uses natural language processing to organize your day. It…
-- [Gamma](https://www.aitoolbox.hk/tools/gamma/): Gamma is an AI-powered presentation tool that creates professional slides automatically. Perfect for quick…
-- [Zendesk](https://www.aitoolbox.hk/tools/zendesk/): Zendesk is the support desk more than 170,000 companies already run. The money is in the setup, the…
 
 ### AI Search (7)
 - [Genspark](https://www.aitoolbox.hk/tools/genspark/): Genspark is an AI agent workspace that started as an ad-free search engine that built a custom Sparkpage for…
@@ -213,8 +213,6 @@
 - [Activepieces vs Relevance AI](https://www.aitoolbox.hk/vs/activepieces-vs-relevance-ai/): pricing and feature comparison
 - [Aider vs Cline](https://www.aitoolbox.hk/vs/aider-vs-cline/): pricing and feature comparison
 - [Aider vs Warp](https://www.aitoolbox.hk/vs/aider-vs-warp/): pricing and feature comparison
-- [Airtable vs ClickUp](https://www.aitoolbox.hk/vs/airtable-vs-clickup/): pricing and feature comparison
-- [Airtable vs Intercom](https://www.aitoolbox.hk/vs/airtable-vs-intercom/): pricing and feature comparison
 - [Alitu vs Deepgram](https://www.aitoolbox.hk/vs/alitu-vs-deepgram/): pricing and feature comparison
 - [Alitu vs Soundraw](https://www.aitoolbox.hk/vs/alitu-vs-soundraw/): pricing and feature comparison
 - [Anyword vs Gorgias](https://www.aitoolbox.hk/vs/anyword-vs-gorgias/): pricing and feature comparison
@@ -231,6 +229,7 @@
 - [Microsoft Clarity vs Mouseflow](https://www.aitoolbox.hk/vs/clarity-vs-mouseflow/): pricing and feature comparison
 - [Claude vs Gemini](https://www.aitoolbox.hk/vs/claude-vs-gemini/): pricing and feature comparison
 - [ClickUp vs Intercom](https://www.aitoolbox.hk/vs/clickup-vs-intercom/): pricing and feature comparison
+- [ClickUp vs Tally](https://www.aitoolbox.hk/vs/clickup-vs-tally/): pricing and feature comparison
 - [Cline vs Warp](https://www.aitoolbox.hk/vs/cline-vs-warp/): pricing and feature comparison
 - [Clipdrop vs Krea 2](https://www.aitoolbox.hk/vs/clipdrop-vs-krea-2/): pricing and feature comparison
 - [Clipdrop vs Topaz Photo AI](https://www.aitoolbox.hk/vs/clipdrop-vs-topaz-photo-ai/): pricing and feature comparison
@@ -263,6 +262,7 @@
 - [Grok 4.20 vs Mistral AI](https://www.aitoolbox.hk/vs/grok-vs-mistral-ai/): pricing and feature comparison
 - [Helium 10 vs Klaviyo](https://www.aitoolbox.hk/vs/helium-10-vs-klaviyo/): pricing and feature comparison
 - [Helium 10 vs Shopify](https://www.aitoolbox.hk/vs/helium-10-vs-shopify/): pricing and feature comparison
+- [Intercom vs Tally](https://www.aitoolbox.hk/vs/intercom-vs-tally/): pricing and feature comparison
 - [Kaiber vs Kapwing](https://www.aitoolbox.hk/vs/kaiber-vs-kapwing/): pricing and feature comparison
 - [Kaiber vs Vidu AI](https://www.aitoolbox.hk/vs/kaiber-vs-vidu-ai/): pricing and feature comparison
 - [Kapwing vs Vidu AI](https://www.aitoolbox.hk/vs/kapwing-vs-vidu-ai/): pricing and feature comparison
@@ -311,7 +311,7 @@
 
 ## Update Frequency
 
-- Tool database: updated daily (363 tools listed)
+- Tool database: updated daily (364 tools listed)
 - Articles: new original reviews published regularly (267 total)
 - Ratings/pricing: recalibrated continuously
 
