@@ -3,7 +3,21 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Sat, 26 Dec 2026 03:05:56 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 12:04:17 GMT</lastBuildDate>
+<item>
+<title>Nature study finds over 100,000 AI-generated fake citations in 2025</title>
+<link>https://www.aitoolbox.hk/news/2026-12-26-nature-study-finds-over-100-000-ai-generated-fake-citations-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-26-nature-study-finds-over-100-000-ai-generated-fake-citations-/</guid>
+<pubDate>Sat, 26 Dec 2026 19:32:50 +0800</pubDate>
+<description>A Nature study co-authored by Cornell and UC Berkeley researchers estimates 128,193 hallucinated citations appeared across arXiv, bioRxiv, SSRN and PubMed Central in 2025, based on millions of papers. About 46 percent of 134 confirmed fake references in bioRxiv preprints persisted into published journal articles, and 78 percent of arXiv fakes passed the site's pre-posting screen.</description>
+</item>
+<item>
+<title>Alibaba releases HappyShrimp 2.0 music model with singing voice cloning</title>
+<link>https://www.aitoolbox.hk/news/2026-12-26-alibaba-releases-happyshrimp-2-0-music-model-with-singing-vo/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-26-alibaba-releases-happyshrimp-2-0-music-model-with-singing-vo/</guid>
+<pubDate>Sat, 26 Dec 2026 18:19:36 +0800</pubDate>
+<description>Alibaba released HappyShrimp 2.0, a music model that clones singing voices from up to three reference recordings and generates tracks from 10 seconds to 10 minutes at 44.1 kHz. It supports text-to-music, editing and lyrics in Chinese, English and Korean. Alibaba Cloud charges 0.2 yuan per track without reference audio and 0.4 yuan with it, and requires permission before using others' voices.</description>
+</item>
 <item>
 <title>Carnegie Mellon open-sources FlashCUA for real-time computer use</title>
 <link>https://www.aitoolbox.hk/news/2026-12-26-carnegie-mellon-open-sources-flashcua-for-real-time-computer/</link>
@@ -199,19 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-openai-updates-chatgpt-for-financial-services-with-gpt-6-3-a/</guid>
 <pubDate>Wed, 23 Dec 2026 03:00:00 +0800</pubDate>
 <description>OpenAI upgraded ChatGPT for Financial Services with GPT-6.3 Astra, Company Screeners, and new LSEG I/B/E/S consensus and Grata Intelligence private-company data. On 56 internal investment banking tasks, GPT-6.3 Astra averaged 50.9% versus 46.8% for Claude Fable 5.2 at roughly 70% lower cost per task. A new financial search index also scored higher on FrontierFinance and Finance Agent v2.1.</description>
-</item>
-<item>
-<title>DeepMind details real-time security oversight for autonomous AI agents</title>
-<link>https://www.aitoolbox.hk/news/2026-12-23-deepmind-details-real-time-security-oversight-for-autonomous/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-deepmind-details-real-time-security-oversight-for-autonomous/</guid>
-<pubDate>Tue, 22 Dec 2026 22:02:46 +0800</pubDate>
-<description>Google DeepMind published an early assessment of a built-in security oversight agent that inspects actions before autonomous agents execute them, combining code-based rules with selective AI reasoning. It reports 4x fewer successful attacks than a purely AI monitor, nearly 3x fewer in Gray Swan AI prompt-injection tests, and about 99% of internal actions passing uninterrupted.</description>
-</item>
-<item>
-<title>Anthropic publishes prompting guide for Claude Opus 5.6</title>
-<link>https://www.aitoolbox.hk/news/2026-12-22-anthropic-publishes-prompting-guide-for-claude-opus-5-6/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-22-anthropic-publishes-prompting-guide-for-claude-opus-5-6/</guid>
-<pubDate>Tue, 22 Dec 2026 19:47:55 +0800</pubDate>
-<description>Anthropic published a prompting guide for Claude Opus 5.6, which checks its work more often than Opus 5.5 and can waste time on small tasks. Adding rules to CLAUDE.md and a time target curbs repeat tests, while telling the model to run slow commands in parallel made it about 8 percent faster, or 15 percent with an in-task reminder. API users should set max_tokens to 128,000 for agentic coding.</description>
 </item>
 </channel></rss>
