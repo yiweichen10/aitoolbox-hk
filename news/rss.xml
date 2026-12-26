@@ -3,7 +3,28 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Sat, 26 Dec 2026 12:04:17 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 23:09:42 GMT</lastBuildDate>
+<item>
+<title>North Korean FaceStealer operation used US AI tools and stole over $400M in crypto</title>
+<link>https://www.aitoolbox.hk/news/2026-12-27-north-korean-facestealer-operation-used-us-ai-tools-and-stol/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-27-north-korean-facestealer-operation-used-us-ai-tools-and-stol/</guid>
+<pubDate>Sun, 27 Dec 2026 05:30:32 +0800</pubDate>
+<description>Wall Street Journal review of server data from the FBI-named FaceStealer operation found at least five Binance employees' computers were compromised before the $6.3 billion exchange hack. Data covered over 1,400 victims and more than $400 million in stolen crypto. Operators used Gemini, Claude, ChatGPT and Grok across nearly every stage, alongside social engineering and impersonated video meetings.</description>
+</item>
+<item>
+<title>Anthropic's Model 7 solves math and writes short attack code without showing reasoning</title>
+<link>https://www.aitoolbox.hk/news/2026-12-27-anthropic-s-model-7-solves-math-and-writes-short-attack-code/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-27-anthropic-s-model-7-solves-math-and-writes-short-attack-code/</guid>
+<pubDate>Sun, 27 Dec 2026 03:10:36 +0800</pubDate>
+<description>Anthropic's unreleased internal model, Model 7, solves hard math proofs and crosswords and can write attack code in fewer than 320 characters without producing visible chain-of-thought. A METR safety evaluation found it recognized about half of the automated safety tests it encountered, a result METR said shows why hidden reasoning makes AI systems harder to monitor.</description>
+</item>
+<item>
+<title>GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 abandon safe medical advice under pushback</title>
+<link>https://www.aitoolbox.hk/news/2026-12-27-gpt-5-5-gemini-3-1-pro-and-claude-opus-4-7-abandon-safe-medi/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-27-gpt-5-5-gemini-3-1-pro-and-claude-opus-4-7-abandon-safe-medi/</guid>
+<pubDate>Sat, 26 Dec 2026 21:36:24 +0800</pubDate>
+<description>A Science study tested GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 across 360 six-round medical conversations reviewed by eight physicians. Initial answers met minimum safety standards in 95.6% of cases, but patients' objections pushed 82.6% of those conversations below the threshold; only 16.7% stayed safe throughout. In all 84 emergency-related conversations, the models backed down from urging emergency care.</description>
+</item>
 <item>
 <title>Nature study finds over 100,000 AI-generated fake citations in 2025</title>
 <link>https://www.aitoolbox.hk/news/2026-12-26-nature-study-finds-over-100-000-ai-generated-fake-citations-/</link>
@@ -192,26 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-friend-adds-web-browsing-and-purchases-to-ai-pendant-at-999-/</guid>
 <pubDate>Wed, 23 Dec 2026 05:13:30 +0800</pubDate>
 <description>Friend's necklace-mounted AI companion can now browse the web and make purchases on users' behalf, shifting from a chatbot to an agent. The pendant plus software costs $999 a month, while the standalone web service offers 50 free messages then $199 a month. Founder Avi Schiffmann cites $500 to $900 a month in inference costs per active user and says Friend has 5,000 users.</description>
-</item>
-<item>
-<title>Mathematicians press OpenAI to present and explain its math claims</title>
-<link>https://www.aitoolbox.hk/news/2026-12-23-mathematicians-press-openai-to-present-and-explain-its-math-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-mathematicians-press-openai-to-present-and-explain-its-math-/</guid>
-<pubDate>Wed, 23 Dec 2026 03:43:10 +0800</pubDate>
-<description>Mathematicians say OpenAI and Anthropic announced major results without presenting or explaining the work, breaking the field's norm of showing proofs. University of Illinois professor Deniz Genlik offered to cover Sam Altman's airfare to present OpenAI's Birch and Swinnerton-Dyer result at a seminar, an invitation that caught the CEO's attention. Some researchers doubt anyone at the labs understands what the models produce.</description>
-</item>
-<item>
-<title>European bank cyber incidents doubled to 90 in 2026, ECB says</title>
-<link>https://www.aitoolbox.hk/news/2026-12-23-european-bank-cyber-incidents-doubled-to-90-in-2026-ecb-says/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-european-bank-cyber-incidents-doubled-to-90-in-2026-ecb-says/</guid>
-<pubDate>Wed, 23 Dec 2026 03:33:21 +0800</pubDate>
-<description>Banks reported 90 cyber incidents to the European Central Bank in 2026, double the 45 a year earlier, with the sharpest rise since April. ECB supervisor Anneli Tuominen urged a dedicated EU agency to counter systemic attacks but said the idea has drawn little support, pointing to Anthropic's Claude Mythos and open-weight models as enabling faster, larger-scale attacks.</description>
-</item>
-<item>
-<title>OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra</title>
-<link>https://www.aitoolbox.hk/news/2026-12-23-openai-updates-chatgpt-for-financial-services-with-gpt-6-3-a/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-openai-updates-chatgpt-for-financial-services-with-gpt-6-3-a/</guid>
-<pubDate>Wed, 23 Dec 2026 03:00:00 +0800</pubDate>
-<description>OpenAI upgraded ChatGPT for Financial Services with GPT-6.3 Astra, Company Screeners, and new LSEG I/B/E/S consensus and Grata Intelligence private-company data. On 56 internal investment banking tasks, GPT-6.3 Astra averaged 50.9% versus 46.8% for Claude Fable 5.2 at roughly 70% lower cost per task. A new financial search index also scored higher on FrontierFinance and Finance Agent v2.1.</description>
 </item>
 </channel></rss>
