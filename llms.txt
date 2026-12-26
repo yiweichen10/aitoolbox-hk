@@ -33,7 +33,7 @@
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
 - [Search](https://www.aitoolbox.hk/search/): instant search across all tools and articles
 - [Submit a tool](https://www.aitoolbox.hk/submit): free submissions, editor-tested before review; rankings cannot be bought
-- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (267 articles)
+- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (268 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
 ## Important Tool Pages (top 5 by rating per category, 364 tools total)
@@ -290,8 +290,9 @@
 - [Screaming Frog SEO Spider vs Semrush](https://www.aitoolbox.hk/vs/screaming-frog-vs-semrush/): pricing and feature comparison
 - [Sora vs Veo](https://www.aitoolbox.hk/vs/sora-vs-veo/): pricing and feature comparison
 
-## Important Article Pages (267 total, latest 16 by date)
+## Important Article Pages (268 total, latest 16 by date)
 
+- [Payment Gateway Pricing in 2026: Stripe vs PayPal vs Braintree vs Square vs Adyen Compared](https://www.aitoolbox.hk/articles/best-payment-gateway-pricing-2026-stripe-vs-paypal-vs-braintree-vs-square-vs-adyen/): A $49 US card order costs $1.72 on Stripe, $2.20 on PayPal Checkout, and $1.71 on PayPal Braintree — a 29%…
 - [Business Email Hosting Pricing in 2026: Google Workspace vs Microsoft 365 vs Fastmail vs Zoho Mail Compared](https://www.aitoolbox.hk/articles/best-business-email-hosting-pricing-2026-google-workspace-vs-microsoft-365-vs-fastmail-vs-zoho-mail/): A ten-person team can run custom-domain email for $120 a year on Zoho Mail Lite, $360 on Fastmail Basic, or…
 - [Managed DNS Pricing in 2026: Cloudflare DNS vs Route 53 vs Google Cloud DNS vs DNSimple Compared](https://www.aitoolbox.hk/articles/best-managed-dns-pricing-2026-cloudflare-vs-route53-vs-google-cloud-dns-vs-dnsimple/): A five-zone, 10-million-query month costs $0 on Cloudflare DNS, $5.00 on Google Cloud DNS, $6.50 on Amazon…
 - [Business Password Manager Pricing in 2026: 1Password vs Bitwarden vs Keeper vs Dashlane Compared](https://www.aitoolbox.hk/articles/best-business-password-manager-pricing-2026-1password-vs-bitwarden-vs-keeper-vs-dashlane/): A ten-person team pays $240/year on Keeper Business Starter, $299 on 1Password Teams Starter, $480 on…
@@ -307,12 +308,11 @@
 - [Newsletter Platform Pricing in 2026: beehiiv vs Substack vs Ghost vs Kit](https://www.aitoolbox.hk/articles/best-newsletter-platform-pricing-2026-beehiiv-vs-substack-vs-ghost-vs-kit/): 1,000 paid subscribers at $10/mo costs about $16,200 a year on Substack and $348-$588 on beehiiv, Ghost or…
 - [E-Signature API Pricing in 2026: DocuSign vs Dropbox Sign vs SignNow vs DocuSeal](https://www.aitoolbox.hk/articles/best-e-signature-api-pricing-2026-docusign-vs-dropbox-sign-vs-signnow-vs-docuseal/): The same 1,000-document signing workflow costs $200 in DocuSeal completions and about $3,600 in DocuSign…
 - [Data Warehouse Pricing in 2026: Snowflake vs BigQuery vs Amazon Redshift vs ClickHouse Cloud](https://www.aitoolbox.hk/articles/best-data-warehouse-pricing-2026-snowflake-vs-bigquery-vs-redshift-vs-clickhouse-cloud/): The same 2 TB workload costs $116/month on BigQuery on-demand and $286/month on Snowflake Standard — and the…
-- [Webhook Delivery Services Pricing 2026: Hookdeck vs Svix vs Convoy vs Hook0 Compared](https://www.aitoolbox.hk/articles/best-webhook-delivery-services-pricing-2026-hookdeck-vs-svix-vs-convoy-vs-hook0/): The same 1 million webhook events a month costs $68.70 on Hookdeck, about $65 on Svix, roughly $64 on Hook0…
 
 ## Update Frequency
 
 - Tool database: updated daily (364 tools listed)
-- Articles: new original reviews published regularly (267 total)
+- Articles: new original reviews published regularly (268 total)
 - Ratings/pricing: recalibrated continuously
 
 ## AI News (daily briefs with editorial analysis)
