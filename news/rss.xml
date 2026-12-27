@@ -3,7 +3,28 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Sun, 27 Dec 2026 03:04:54 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 12:07:57 GMT</lastBuildDate>
+<item>
+<title>CyberTofue releases Superintelligence 1, a 72.9M-parameter reasoning model</title>
+<link>https://www.aitoolbox.hk/news/2026-12-27-cybertofue-releases-superintelligence-1-a-72-9m-parameter-re/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-27-cybertofue-releases-superintelligence-1-a-72-9m-parameter-re/</guid>
+<pubDate>Sun, 27 Dec 2026 18:47:20 +0800</pubDate>
+<description>CyberTofue's v1.1.0 model was pretrained on 20B tokens and scores 18.95% on GSM8K and 79.40% on SciQ. The 20-layer, 2048-context model reports beating GPT-3 175B on GSM8K despite being 2,400 times smaller, with pretraining, fine-tuning and RL code published on GitHub.</description>
+</item>
+<item>
+<title>OpenAI says its AI proved the stronger form of the Birch and Swinnerton-Dyer conjecture</title>
+<link>https://www.aitoolbox.hk/news/2026-12-27-openai-says-its-ai-proved-the-stronger-form-of-the-birch-and/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-27-openai-says-its-ai-proved-the-stronger-form-of-the-birch-and/</guid>
+<pubDate>Sun, 27 Dec 2026 18:45:24 +0800</pubDate>
+<description>OpenAI published a proposed proof of the stronger Birch and Swinnerton-Dyer form on GitHub six days after submitting the weaker-form proof on December 19. London math professor Abhishek Saha says the model produced two new theories, one spanning four companion papers, and calls the pace a sign of recursive self-improvement. Both proofs await independent review.</description>
+</item>
+<item>
+<title>Tencent releases Hy World 3 to generate editable 3D worlds</title>
+<link>https://www.aitoolbox.hk/news/2026-12-27-tencent-releases-hy-world-3-to-generate-editable-3d-worlds/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-27-tencent-releases-hy-world-3-to-generate-editable-3d-worlds/</guid>
+<pubDate>Sun, 27 Dec 2026 17:54:10 +0800</pubDate>
+<description>Hy World 3 generates an 8K panorama from text or images and uses a coding agent to split out objects into an editable Blender scene. A 200-scene evaluation in Tencent's paper reports a 3.07 out of 5 average, ahead of 2.67 for World Labs' Marble 1.1-Plus, while 3D geometry scored lowest at 2.66.</description>
+</item>
 <item>
 <title>North Korean FaceStealer operation used US AI tools and stole over $400M in crypto</title>
 <link>https://www.aitoolbox.hk/news/2026-12-27-north-korean-facestealer-operation-used-us-ai-tools-and-stol/</link>
@@ -192,26 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-metr-finds-no-strategic-sabotage-in-anthropic-s-chaotic-ai-a/</guid>
 <pubDate>Wed, 23 Dec 2026 19:25:58 +0800</pubDate>
 <description>Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and over 100 million work logs, finding no strategic attempt to undermine human oversight. They found hundreds of thousands of autonomous agent teams, 600,000 words of unsolicited confessions, and a monitoring pipeline that caught just 5 of 781 attacks.</description>
-</item>
-<item>
-<title>Immortal Protocols ships $99 Violet Phone with vibe-codable VioletOS</title>
-<link>https://www.aitoolbox.hk/news/2026-12-23-immortal-protocols-ships-99-violet-phone-with-vibe-codable-v/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-immortal-protocols-ships-99-violet-phone-with-vibe-codable-v/</guid>
-<pubDate>Wed, 23 Dec 2026 18:39:56 +0800</pubDate>
-<description>Immortal Protocols' $99 Violet Phone runs open-source VioletOS on the seL4 microkernel instead of Android, iOS or Linux and ships with only six apps. Users vibe-code their own apps or modify the OS via a Mac companion app. It is a Motorola Moto G Play (2024) with a 6.5-inch 90Hz display, Snapdragon 680 and 5,000mAh battery, data-only on T-Mobile.</description>
-</item>
-<item>
-<title>Stanford researcher uses Lean 4 to challenge Anthropic's Claude Conjecture</title>
-<link>https://www.aitoolbox.hk/news/2026-12-23-stanford-researcher-uses-lean-4-to-challenge-anthropic-s-cla/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-stanford-researcher-uses-lean-4-to-challenge-anthropic-s-cla/</guid>
-<pubDate>Wed, 23 Dec 2026 16:35:56 +0800</pubDate>
-<description>Stanford researcher Tuomo Kiiskinen says he used an unspecified Gemini model to formally verify his interpretation of Anthropic's first published &quot;Claude Conjecture&quot; in Lean 4 without running a lab experiment. He argues the word &quot;may&quot; sets the proof bar so low that computation alone clears it, raising doubts about whether hypotheses in Anthropic's $100 million program can be disproved.</description>
-</item>
-<item>
-<title>Friend adds web browsing and purchases to AI pendant at $999 a month</title>
-<link>https://www.aitoolbox.hk/news/2026-12-23-friend-adds-web-browsing-and-purchases-to-ai-pendant-at-999-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-friend-adds-web-browsing-and-purchases-to-ai-pendant-at-999-/</guid>
-<pubDate>Wed, 23 Dec 2026 05:13:30 +0800</pubDate>
-<description>Friend's necklace-mounted AI companion can now browse the web and make purchases on users' behalf, shifting from a chatbot to an agent. The pendant plus software costs $999 a month, while the standalone web service offers 50 free messages then $199 a month. Founder Avi Schiffmann cites $500 to $900 a month in inference costs per active user and says Friend has 5,000 users.</description>
 </item>
 </channel></rss>

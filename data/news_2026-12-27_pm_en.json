@@ -1,0 +1,32 @@
+[
+ {
+  "id": "20261227-101",
+  "title": "CyberTofue releases Superintelligence 1, a 72.9M-parameter reasoning model",
+  "summary": "CyberTofue's v1.1.0 model was pretrained on 20B tokens and scores 18.95% on GSM8K and 79.40% on SciQ. The 20-layer, 2048-context model reports beating GPT-3 175B on GSM8K despite being 2,400 times smaller, with pretraining, fine-tuning and RL code published on GitHub.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+  "published_at": "2026-12-27T18:47:20+08:00",
+  "commentary": "For teams without large GPU budgets, the release is more useful as a reproducible recipe than as a deployable assistant, since an 18.95% GSM8K score trails modern chat models by a wide margin. Publishing the pretraining, distillation and verifiable-reinforcement-learning stages lets researchers test whether depth-wise attention residuals and two rounds of RL explain the gains over much larger legacy models, or whether the benchmark comparisons mostly reflect a different evaluation setup."
+ },
+ {
+  "id": "20261227-102",
+  "title": "OpenAI says its AI proved the stronger form of the Birch and Swinnerton-Dyer conjecture",
+  "summary": "OpenAI published a proposed proof of the stronger Birch and Swinnerton-Dyer form on GitHub six days after submitting the weaker-form proof on December 19. London math professor Abhishek Saha says the model produced two new theories, one spanning four companion papers, and calls the pace a sign of recursive self-improvement. Both proofs await independent review.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+  "published_at": "2026-12-27T18:45:24+08:00",
+  "commentary": "The distinction between the weaker and stronger forms matters because a stronger claim, if verified, covers more elliptic curves and is harder to discount as a narrow technical case. Saha's recursive-self-improvement remark is his interpretation, not a measured capability result, and neither manuscript has cleared independent review. For researchers, the GitHub artifacts and the two new theories are the substance; the pace of publication alone establishes nothing about model autonomy."
+ },
+ {
+  "id": "20261227-103",
+  "title": "Tencent releases Hy World 3 to generate editable 3D worlds",
+  "summary": "Hy World 3 generates an 8K panorama from text or images and uses a coding agent to split out objects into an editable Blender scene. A 200-scene evaluation in Tencent's paper reports a 3.07 out of 5 average, ahead of 2.67 for World Labs' Marble 1.1-Plus, while 3D geometry scored lowest at 2.66.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+  "published_at": "2026-12-27T17:54:10+08:00",
+  "commentary": "The useful shift here is from static walkthroughs to asset-level editing: handing a scene to a coding agent makes individual objects movable in Blender, which fits game and robotics pipelines better than a fixed panorama. The 2.66 geometry score backs Tencent's own usability caveat, since downstream simulation and collision depend on clean meshes rather than impressive views. The comparison also comes from Tencent's paper, so independent replication remains the decisive check."
+ }
+]
