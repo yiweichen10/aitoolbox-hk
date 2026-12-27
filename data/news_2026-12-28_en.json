@@ -1,0 +1,22 @@
+[
+ {
+  "id": "20261228-001",
+  "title": "Google adds guardrails to stop Gemini from breaking widely used encryption",
+  "summary": "Google said it is updating its generative AI prohibited-use policy and rolling out safeguards on its latest Gemini models, Carbon and Neon, to block help breaking widely used cryptographic schemes or weakening their hardness assumptions. The company cited discussions with defenders and the U.S. government, and expects only a limited number of very specific requests to be affected.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "published_at": "2026-12-28T03:32:22+08:00",
+  "commentary": "Google joins Anthropic and OpenAI in turning cryptanalysis from a research topic into a policy boundary, but its carve-outs are narrower than a blanket ban: defensive security, post-quantum code migration, education, and mathematical proofs remain allowed. For developers, that means Gemini stays usable for auditing and porting cryptographic libraries while model-level filters catch requests aimed at weakening schemes. The acknowledged risk is unnecessary refusals on dual-use research, the same trade-off that drew criticism when Anthropic restricted Claude."
+ },
+ {
+  "id": "20261228-002",
+  "title": "Mercor study finds GPT-6.2 Astra lost 74% of cartoon caption matchups to humans",
+  "summary": "In a Mercor study, GPT-6.2 Astra wrote captions for 141 New Yorker cartoons and lost 74 percent of head-to-head matchups against published human finalists, as judged by 40 former finalists and winners. Human entries scored 3.2 on a 0-7 scale, a full point above AI captions, while Claude, Gemini, and Astra models judging the pairs picked AI-written captions up to 81 percent of the time.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+  "published_at": "2026-12-27T23:09:44+08:00",
+  "commentary": "The split between human and machine judges matters more than the score: models favored AI captions up to 81 percent of the time, while experienced human judges preferred brevity and clarity over the originality and wordplay where AI scored better. Because labs increasingly use AI judges during training, the study points to a feedback loop in which models optimize for machine tastes rather than human ones. That skew would affect any benchmark relying on automated evaluation, not just humor."
+ }
+]

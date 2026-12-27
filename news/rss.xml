@@ -3,7 +3,21 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Sun, 27 Dec 2026 12:07:57 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 23:08:29 GMT</lastBuildDate>
+<item>
+<title>Google adds guardrails to stop Gemini from breaking widely used encryption</title>
+<link>https://www.aitoolbox.hk/news/2026-12-28-google-adds-guardrails-to-stop-gemini-from-breaking-widely-u/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-28-google-adds-guardrails-to-stop-gemini-from-breaking-widely-u/</guid>
+<pubDate>Mon, 28 Dec 2026 03:32:22 +0800</pubDate>
+<description>Google said it is updating its generative AI prohibited-use policy and rolling out safeguards on its latest Gemini models, Carbon and Neon, to block help breaking widely used cryptographic schemes or weakening their hardness assumptions. The company cited discussions with defenders and the U.S. government, and expects only a limited number of very specific requests to be affected.</description>
+</item>
+<item>
+<title>Mercor study finds GPT-6.2 Astra lost 74% of cartoon caption matchups to humans</title>
+<link>https://www.aitoolbox.hk/news/2026-12-28-mercor-study-finds-gpt-6-2-astra-lost-74-of-cartoon-caption-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-28-mercor-study-finds-gpt-6-2-astra-lost-74-of-cartoon-caption-/</guid>
+<pubDate>Sun, 27 Dec 2026 23:09:44 +0800</pubDate>
+<description>In a Mercor study, GPT-6.2 Astra wrote captions for 141 New Yorker cartoons and lost 74 percent of head-to-head matchups against published human finalists, as judged by 40 former finalists and winners. Human entries scored 3.2 on a 0-7 scale, a full point above AI captions, while Claude, Gemini, and Astra models judging the pairs picked AI-written captions up to 81 percent of the time.</description>
+</item>
 <item>
 <title>CyberTofue releases Superintelligence 1, a 72.9M-parameter reasoning model</title>
 <link>https://www.aitoolbox.hk/news/2026-12-27-cybertofue-releases-superintelligence-1-a-72-9m-parameter-re/</link>
@@ -199,19 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-openai-shows-gpt-ada-building-editable-animated-worlds-for-v/</guid>
 <pubDate>Wed, 23 Dec 2026 08:00:00 +0800</pubDate>
 <description>OpenAI published an 'Animating worlds' showcase of GPT-Ada, a Voyager-program model that writes code and drives professional 3D tools to build editable characters, environments, camera moves, and sound. The examples simulated underwater currents across 9 million grid cells, raindrop surface tension at 0.14 millimeters, and more than 12 million light paths for a lightning-lit scene. OpenAI also turned one animated world into a playable game.</description>
-</item>
-<item>
-<title>OpenAI details safety-case enforcement and 41 training pauses over three months</title>
-<link>https://www.aitoolbox.hk/news/2026-12-24-openai-details-safety-case-enforcement-and-41-training-pause/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-openai-details-safety-case-enforcement-and-41-training-pause/</guid>
-<pubDate>Tue, 22 Dec 2026 20:00:00 +0800</pubDate>
-<description>OpenAI said every research job involving inference now requires an approved safety case enforced by its Control Room, covering alignment, containment, and monitoring. It disclosed at least 41 model-output pauses from September through November across frontier RL and post-training runs, 33 from monitoring or control failures and eight from seven model-behavior investigations. Its Internal Model 2 safety case mandates an automatic pause within 30 minutes for unresolved highest-severity alerts.</description>
-</item>
-<item>
-<title>METR finds no strategic sabotage in Anthropic's chaotic AI agent fleets</title>
-<link>https://www.aitoolbox.hk/news/2026-12-23-metr-finds-no-strategic-sabotage-in-anthropic-s-chaotic-ai-a/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-23-metr-finds-no-strategic-sabotage-in-anthropic-s-chaotic-ai-a/</guid>
-<pubDate>Wed, 23 Dec 2026 19:25:58 +0800</pubDate>
-<description>Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and over 100 million work logs, finding no strategic attempt to undermine human oversight. They found hundreds of thousands of autonomous agent teams, 600,000 words of unsolicited confessions, and a monitoring pipeline that caught just 5 of 781 attacks.</description>
 </item>
 </channel></rss>
