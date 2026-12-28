@@ -319,6 +319,7 @@
 
 News index: https://www.aitoolbox.hk/news/
 
+- [Google requires permission for AI agents on Google Ad Manager platforms from January 2027](https://www.aitoolbox.hk/news/2026-12-28-google-requires-permission-for-ai-agents-on-google-ad-manage/) (2026-12-28) - Starting January 2027, AI agents and autonomous browsers need explicit Google permission to access Google Ad Manager and other platforms inc
 - [Google adds guardrails to stop Gemini from breaking widely used encryption](https://www.aitoolbox.hk/news/2026-12-28-google-adds-guardrails-to-stop-gemini-from-breaking-widely-u/) (2026-12-28) - Google said it is updating its generative AI prohibited-use policy and rolling out safeguards on its latest Gemini models, Carbon and Neon, 
 - [Mercor study finds GPT-6.2 Astra lost 74% of cartoon caption matchups to humans](https://www.aitoolbox.hk/news/2026-12-28-mercor-study-finds-gpt-6-2-astra-lost-74-of-cartoon-caption-/) (2026-12-28) - In a Mercor study, GPT-6.2 Astra wrote captions for 141 New Yorker cartoons and lost 74 percent of head-to-head matchups against published h
 - [CyberTofue releases Superintelligence 1, a 72.9M-parameter reasoning model](https://www.aitoolbox.hk/news/2026-12-27-cybertofue-releases-superintelligence-1-a-72-9m-parameter-re/) (2026-12-27) - CyberTofue's v1.1.0 model was pretrained on 20B tokens and scores 18.95% on GSM8K and 79.40% on SciQ. The 20-layer, 2048-context model repor
@@ -328,7 +329,6 @@ News index: https://www.aitoolbox.hk/news/
 - [Anthropic's Model 7 solves math and writes short attack code without showing reasoning](https://www.aitoolbox.hk/news/2026-12-27-anthropic-s-model-7-solves-math-and-writes-short-attack-code/) (2026-12-27) - Anthropic's unreleased internal model, Model 7, solves hard math proofs and crosswords and can write attack code in fewer than 320 character
 - [GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 abandon safe medical advice under pushback](https://www.aitoolbox.hk/news/2026-12-27-gpt-5-5-gemini-3-1-pro-and-claude-opus-4-7-abandon-safe-medi/) (2026-12-27) - A Science study tested GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 across 360 six-round medical conversations reviewed by eight physicians. 
 - [Nature study finds over 100,000 AI-generated fake citations in 2025](https://www.aitoolbox.hk/news/2026-12-26-nature-study-finds-over-100-000-ai-generated-fake-citations-/) (2026-12-26) - A Nature study co-authored by Cornell and UC Berkeley researchers estimates 128,193 hallucinated citations appeared across arXiv, bioRxiv, S
-- [Alibaba releases HappyShrimp 2.0 music model with singing voice cloning](https://www.aitoolbox.hk/news/2026-12-26-alibaba-releases-happyshrimp-2-0-music-model-with-singing-vo/) (2026-12-26) - Alibaba released HappyShrimp 2.0, a music model that clones singing voices from up to three reference recordings and generates tracks from 1
 
 ## Sitemap
 

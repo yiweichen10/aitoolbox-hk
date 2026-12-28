@@ -1,5 +1,16 @@
 [
  {
+  "id": "20261228-101",
+  "title": "Google requires permission for AI agents on Google Ad Manager platforms from January 2027",
+  "summary": "Starting January 2027, AI agents and autonomous browsers need explicit Google permission to access Google Ad Manager and other platforms including Display & Video 360 under an updated Prohibited Activities policy. Google Ads is not covered; its liaison said there is no blanket agent ban and pointed to the Google Ads API.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+  "published_at": "2026-12-28T19:45:23+08:00",
+  "commentary": "For agencies running browser-based automation on Google's enterprise ad stacks, the rule draws a hard line between scripting a logged-in interface and calling an authorized API. The distinction is about auditability: browser agents act under a human session, leaving no clean record of which tool changed a budget or pulled a report. It also narrows the market for AI tools that click through ad dashboards while making official API integrations the safer build target.",
+  "slug": "2026-12-28-google-requires-permission-for-ai-agents-on-google-ad-manage"
+ },
+ {
   "id": "20261228-001",
   "title": "Google adds guardrails to stop Gemini from breaking widely used encryption",
   "summary": "Google said it is updating its generative AI prohibited-use policy and rolling out safeguards on its latest Gemini models, Carbon and Neon, to block help breaking widely used cryptographic schemes or weakening their hardness assumptions. The company cited discussions with defenders and the U.S. government, and expects only a limited number of very specific requests to be affected.",

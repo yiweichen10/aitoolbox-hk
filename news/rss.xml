@@ -3,7 +3,14 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Mon, 28 Dec 2026 03:12:23 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 12:04:56 GMT</lastBuildDate>
+<item>
+<title>Google requires permission for AI agents on Google Ad Manager platforms from January 2027</title>
+<link>https://www.aitoolbox.hk/news/2026-12-28-google-requires-permission-for-ai-agents-on-google-ad-manage/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-28-google-requires-permission-for-ai-agents-on-google-ad-manage/</guid>
+<pubDate>Mon, 28 Dec 2026 19:45:23 +0800</pubDate>
+<description>Starting January 2027, AI agents and autonomous browsers need explicit Google permission to access Google Ad Manager and other platforms including Display &amp; Video 360 under an updated Prohibited Activities policy. Google Ads is not covered; its liaison said there is no blanket agent ban and pointed to the Google Ads API.</description>
+</item>
 <item>
 <title>Google adds guardrails to stop Gemini from breaking widely used encryption</title>
 <link>https://www.aitoolbox.hk/news/2026-12-28-google-adds-guardrails-to-stop-gemini-from-breaking-widely-u/</link>
@@ -206,12 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-google-creative-lab-open-sources-gemjam-eight-music-skills-f/</guid>
 <pubDate>Wed, 23 Dec 2026 23:45:06 +0800</pubDate>
 <description>Google Creative Lab released GemJam on GitHub under Apache 2.0, a package of eight composable skills that teach AI agents music theory, notation, Web Audio, harmony analysis, and MIDI control. The repo includes five Next.js sample apps, such as a 3D conductor, a synthesizer playground, and an interactive jazz trio. Gemini API calls require a key, and Google says GemJam is not an official product.</description>
-</item>
-<item>
-<title>OpenAI shows GPT-Ada building editable animated worlds for Voyager partners</title>
-<link>https://www.aitoolbox.hk/news/2026-12-24-openai-shows-gpt-ada-building-editable-animated-worlds-for-v/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-openai-shows-gpt-ada-building-editable-animated-worlds-for-v/</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0800</pubDate>
-<description>OpenAI published an 'Animating worlds' showcase of GPT-Ada, a Voyager-program model that writes code and drives professional 3D tools to build editable characters, environments, camera moves, and sound. The examples simulated underwater currents across 9 million grid cells, raindrop surface tension at 0.14 millimeters, and more than 12 million light paths for a lightning-lit scene. OpenAI also turned one animated world into a playable game.</description>
 </item>
 </channel></rss>
