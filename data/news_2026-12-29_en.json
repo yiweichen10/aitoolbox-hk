@@ -1,0 +1,32 @@
+[
+ {
+  "id": "20261229-001",
+  "title": "Senior SWE-bench scores coding agents on terse developer requirements",
+  "summary": "Senior SWE-bench tested 46 configurations of 18 models on 95 terse developer tasks, with median descriptions 26 percent as long as SWE-Bench Pro's. Claude Fable 5 led overall at 34.6 percent when correctness and code quality counted, while Claude Opus 5 topped functional correctness at 60.7 percent. Adding hints lifted correctness 24.6 percentage points, quality 2.3.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+  "published_at": "2026-12-29T02:41:12+08:00",
+  "commentary": "Most coding benchmarks hand agents file names and bug hints, so leaderboard gains overstate what happens when a developer writes a two-line ticket. The 24.6-point correctness jump from added hints shows prompt detail is doing much of the work, yet the 2.3-point quality gain suggests better specs cannot fix maintainability. Judge-heavy scoring and Fable 5's $3.80 per-task token cost make the ranking a starting point, not a buying guide."
+ },
+ {
+  "id": "20261229-002",
+  "title": "Anthropic shuts down hidden Claude Desktop device verification test",
+  "summary": "Anthropic disabled a Claude Desktop device verification test after a user found a module named Umber Finch that ran 153 system queries and counted keyboard and mouse activity. Addy Osmani said the test targeted account farms and resellers without reading chats. An offline teardown reported 136 possible fields, while one captured live session requested 26 checks.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+  "published_at": "2026-12-28T23:38:17+08:00",
+  "commentary": "Blocking resold accounts is routine fraud prevention; shipping an encrypted, server-activated module with no user switch is what broke trust. Even if chats stayed unread, hardware identifiers, security settings and input counts sit well outside what a privacy policy describing device type and IP leads users to expect. The fast rollback limits exposure but leaves desktop AI apps facing a sharper consent question than browser tools."
+ },
+ {
+  "id": "20261229-003",
+  "title": "Trump lets AI chip export control bill become law without his signature",
+  "summary": "President Donald Trump said he will not sign the Export Controls Modernization Act of 2026 but will let it become law without his signature after unanimous congressional passage. The bill bars sales of Nvidia's most advanced Blackwell chips to China and requires location verification before export. Trump called the measure misguided, reversing a pledge last week to sign it.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+  "published_at": "2026-12-28T23:13:10+08:00",
+  "commentary": "Declining to sign while allowing a bill to take effect after the ten-day window avoids owning a law that still binds exporters. For chipmakers and cloud providers, the compliance mechanics matter more than the rhetoric: statutory location checks turn voluntary tracking into an audit requirement, and higher penalties raise the cost of diversion. The restrictions on advanced chip exports are now codified regardless of the White House stance."
+ }
+]

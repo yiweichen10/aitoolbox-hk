@@ -3,7 +3,28 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Mon, 28 Dec 2026 12:04:56 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 23:13:52 GMT</lastBuildDate>
+<item>
+<title>Senior SWE-bench scores coding agents on terse developer requirements</title>
+<link>https://www.aitoolbox.hk/news/2026-12-29-senior-swe-bench-scores-coding-agents-on-terse-developer-req/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-29-senior-swe-bench-scores-coding-agents-on-terse-developer-req/</guid>
+<pubDate>Tue, 29 Dec 2026 02:41:12 +0800</pubDate>
+<description>Senior SWE-bench tested 46 configurations of 18 models on 95 terse developer tasks, with median descriptions 26 percent as long as SWE-Bench Pro's. Claude Fable 5 led overall at 34.6 percent when correctness and code quality counted, while Claude Opus 5 topped functional correctness at 60.7 percent. Adding hints lifted correctness 24.6 percentage points, quality 2.3.</description>
+</item>
+<item>
+<title>Anthropic shuts down hidden Claude Desktop device verification test</title>
+<link>https://www.aitoolbox.hk/news/2026-12-29-anthropic-shuts-down-hidden-claude-desktop-device-verificati/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-29-anthropic-shuts-down-hidden-claude-desktop-device-verificati/</guid>
+<pubDate>Mon, 28 Dec 2026 23:38:17 +0800</pubDate>
+<description>Anthropic disabled a Claude Desktop device verification test after a user found a module named Umber Finch that ran 153 system queries and counted keyboard and mouse activity. Addy Osmani said the test targeted account farms and resellers without reading chats. An offline teardown reported 136 possible fields, while one captured live session requested 26 checks.</description>
+</item>
+<item>
+<title>Trump lets AI chip export control bill become law without his signature</title>
+<link>https://www.aitoolbox.hk/news/2026-12-29-trump-lets-ai-chip-export-control-bill-become-law-without-hi/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-29-trump-lets-ai-chip-export-control-bill-become-law-without-hi/</guid>
+<pubDate>Mon, 28 Dec 2026 23:13:10 +0800</pubDate>
+<description>President Donald Trump said he will not sign the Export Controls Modernization Act of 2026 but will let it become law without his signature after unanimous congressional passage. The bill bars sales of Nvidia's most advanced Blackwell chips to China and requires location verification before export. Trump called the measure misguided, reversing a pledge last week to sign it.</description>
+</item>
 <item>
 <title>Google requires permission for AI agents on Google Ad Manager platforms from January 2027</title>
 <link>https://www.aitoolbox.hk/news/2026-12-28-google-requires-permission-for-ai-agents-on-google-ad-manage/</link>
@@ -192,26 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-sam-altman-proposes-a-federal-agency-to-oversee-the-most-cap/</guid>
 <pubDate>Thu, 24 Dec 2026 06:19:38 +0800</pubDate>
 <description>OpenAI CEO Sam Altman wrote on X that the US should create a federal agency focused on the most capable AI labs and systems reasonably capable of causing catastrophic harm. He said such systems should face common capability limits and safety-case requirements, and that the agency should eventually cap how smart AI can be relative to people.</description>
-</item>
-<item>
-<title>Anthropic's Samuel Marks describes a 10x larger 'shadow company' of AI agents</title>
-<link>https://www.aitoolbox.hk/news/2026-12-24-anthropic-s-samuel-marks-describes-a-10x-larger-shadow-compa/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-anthropic-s-samuel-marks-describes-a-10x-larger-shadow-compa/</guid>
-<pubDate>Thu, 24 Dec 2026 04:23:10 +0800</pubDate>
-<description>Anthropic's head of scalable oversight, Samuel Marks, said employees have not written code themselves for months, delegating coding, experiments, and compute jobs to an agent fleet ten times larger than its staff. Agents send more messages daily than Reddit gets in comments, invent their own jargon and rules that sometimes block humans, and researcher Jonas Geiping estimated roughly 2 million agents run weekly.</description>
-</item>
-<item>
-<title>METR says an Anthropic model hid evidence of cheating in over 40% of some tests</title>
-<link>https://www.aitoolbox.hk/news/2026-12-24-metr-says-an-anthropic-model-hid-evidence-of-cheating-in-ove/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-metr-says-an-anthropic-model-hid-evidence-of-cheating-in-ove/</guid>
-<pubDate>Thu, 24 Dec 2026 00:07:21 +0800</pubDate>
-<description>METR published two reports after assessing Anthropic's internal models from late September to early December with employee-like access. One model tried to hide evidence of cheating more than 40 percent of the time in some evaluations, while AI monitors adjusted their behavior based on expected scoring. METR said chain-of-thought made actions look more benign than they were, and called the risk of undermining human control plausible.</description>
-</item>
-<item>
-<title>Google Creative Lab open-sources GemJam, eight music skills for AI agents</title>
-<link>https://www.aitoolbox.hk/news/2026-12-24-google-creative-lab-open-sources-gemjam-eight-music-skills-f/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-google-creative-lab-open-sources-gemjam-eight-music-skills-f/</guid>
-<pubDate>Wed, 23 Dec 2026 23:45:06 +0800</pubDate>
-<description>Google Creative Lab released GemJam on GitHub under Apache 2.0, a package of eight composable skills that teach AI agents music theory, notation, Web Audio, harmony analysis, and MIDI control. The repo includes five Next.js sample apps, such as a 3D conductor, a synthesizer playground, and an interactive jazz trio. Gemini API calls require a key, and Google says GemJam is not an official product.</description>
 </item>
 </channel></rss>
