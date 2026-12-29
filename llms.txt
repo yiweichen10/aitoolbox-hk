@@ -33,7 +33,7 @@
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
 - [Search](https://www.aitoolbox.hk/search/): instant search across all tools and articles
 - [Submit a tool](https://www.aitoolbox.hk/submit): free submissions, editor-tested before review; rankings cannot be bought
-- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (270 articles)
+- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (271 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
 ## Important Tool Pages (top 5 by rating per category, 367 tools total)
@@ -290,8 +290,9 @@
 - [Sora vs Veo](https://www.aitoolbox.hk/vs/sora-vs-veo/): pricing and feature comparison
 - [Tally vs Typeform](https://www.aitoolbox.hk/vs/tally-vs-typeform/): pricing and feature comparison
 
-## Important Article Pages (270 total, latest 16 by date)
+## Important Article Pages (271 total, latest 16 by date)
 
+- [Zero Trust Network Access Pricing in 2026: Tailscale vs Cloudflare vs Twingate vs NordLayer Compared](https://www.aitoolbox.hk/articles/best-zero-trust-network-access-pricing-2026-tailscale-vs-cloudflare-vs-twingate-vs-nordlayer/): A 25-person zero-trust deployment costs $0 a year on Cloudflare's free tier, $1,500 on Twingate Teams, $2,400…
 - [SSL Certificate Pricing in 2026: Let's Encrypt vs ZeroSSL vs SSL.com vs DigiCert](https://www.aitoolbox.hk/articles/best-ssl-certificate-pricing-2026-lets-encrypt-vs-zerossl-vs-ssl-com-vs-digicert/): A single-domain TLS certificate costs $0 from Let's Encrypt and $372 a year on DigiCert Basic OV — a 372x…
 - [Team Chat Software Pricing in 2026: Slack vs Microsoft Teams vs Google Chat vs Mattermost Compared](https://www.aitoolbox.hk/articles/best-team-chat-software-pricing-2026-slack-vs-microsoft-teams-vs-google-chat-vs-mattermost/): Microsoft 365 Business Basic costs $7.00 with Teams and $5.40 without — an implicit $1.60 price for the chat…
 - [Payment Gateway Pricing in 2026: Stripe vs PayPal vs Braintree vs Square vs Adyen Compared](https://www.aitoolbox.hk/articles/best-payment-gateway-pricing-2026-stripe-vs-paypal-vs-braintree-vs-square-vs-adyen/): A $49 US card order costs $1.72 on Stripe, $2.20 on PayPal Checkout, and $1.71 on PayPal Braintree — a 29%…
@@ -307,12 +308,11 @@
 - [Captcha Services Pricing in 2026: Cloudflare Turnstile vs Google reCAPTCHA vs hCaptcha vs Friendly Captcha](https://www.aitoolbox.hk/articles/best-captcha-services-pricing-2026-turnstile-vs-recaptcha-vs-hcaptcha-vs-friendly-captcha/): Google reCAPTCHA now bills $8 the moment you cross 10,001 assessments, hCaptcha Pro runs $99 a month, and…
 - [API Gateway Pricing in 2026: Kong vs AWS API Gateway vs Apigee vs Tyk Compared](https://www.aitoolbox.hk/articles/best-api-gateway-pricing-2026-kong-vs-aws-api-gateway-vs-apigee-vs-tyk/): Routing 10M calls a month costs $10 on AWS HTTP APIs, $565 on Apigee, and $1,825 on Kong Konnect. December…
 - [Ecommerce Platform Pricing in 2026: Shopify vs Medusa vs Saleor vs Swell](https://www.aitoolbox.hk/articles/best-ecommerce-platform-pricing-2026-shopify-vs-medusa-vs-saleor-vs-swell/): A $500K store pays $17,848 a year all-in on Shopify Basic and $18,688 on Medusa Launch — but the crossover…
-- [Newsletter Platform Pricing in 2026: beehiiv vs Substack vs Ghost vs Kit](https://www.aitoolbox.hk/articles/best-newsletter-platform-pricing-2026-beehiiv-vs-substack-vs-ghost-vs-kit/): 1,000 paid subscribers at $10/mo costs about $16,200 a year on Substack and $348-$588 on beehiiv, Ghost or…
 
 ## Update Frequency
 
 - Tool database: updated daily (367 tools listed)
-- Articles: new original reviews published regularly (270 total)
+- Articles: new original reviews published regularly (271 total)
 - Ratings/pricing: recalibrated continuously
 
 ## AI News (daily briefs with editorial analysis)

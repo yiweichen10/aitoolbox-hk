@@ -1,0 +1,111 @@
+"""Validate article #271 against SEO/GEO constraints."""
+import json
+import os
+import re
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+md_path = os.path.join(BASE, "scripts", "_tmp_article_271.md")
+
+lines = open(md_path, encoding="utf-8").read().split("\n")
+title = lines[0].strip()
+body = "\n".join(lines[1:]).strip()
+
+errors = []
+
+words = re.findall(r"\S+", body)
+n = len(words)
+print(f"word count (body incl tables): {n}")
+if not (2200 <= n <= 2800):
+    errors.append(f"word count {n} outside 2200-2800")
+
+pk = "zero trust network access pricing"
+cs = body.count(pk)
+ci = len(re.findall(re.escape(pk), body, re.IGNORECASE))
+print(f"primary keyword '{pk}': case-sensitive={cs}, case-insensitive={ci}")
+if cs != 4 or ci != 4:
+    errors.append(f"PK count cs={cs} ci={ci}, expected 4/4")
+for i, line in enumerate(body.split("\n")):
+    if pk.lower() in line.lower():
+        print(f"  PK occurrence line: {line[:110]}")
+
+long_tails = [
+    "Tailscale pricing 2026", "Tailscale vs Cloudflare Zero Trust", "Twingate pricing",
+    "Cloudflare Zero Trust pricing", "Zscaler alternatives", "cheapest business VPN",
+    "free VPN for small business", "NordLayer pricing", "Tailscale vs Twingate",
+    "best VPN alternative for teams", "ZTNA pricing per user",
+]
+missing = [k for k in long_tails if k.lower() not in body.lower()]
+print("long-tails missing:", missing or "none — all present")
+if missing:
+    errors.append(f"missing long-tails: {missing}")
+
+banned = ["leverage", "utilize", "seamless", "game-changing", "empower",
+          "streamline", "delve into", "transformative", "comprehensive",
+          "revolutionize", "cutting-edge", "as an AI", "in conclusion"]
+hits = []
+low = body.lower()
+for b in banned:
+    if b in low:
+        hits.append(b)
+print("banned words found:", hits or "none")
+if hits:
+    errors.append(f"banned words: {hits}")
+
+h2s = [l for l in body.split("\n") if l.startswith("## ")]
+h3s = [l for l in body.split("\n") if l.startswith("### ")]
+print(f"H2 count: {len(h2s)}, H3 count: {len(h3s)}")
+if not any("Frequently Asked Questions" in h for h in h2s):
+    errors.append("missing FAQ H2")
+if len(h3s) < 3:
+    errors.append("fewer than 3 FAQ H3s")
+
+tables = []
+cur = []
+for l in body.split("\n"):
+    if l.strip().startswith("|"):
+        cur.append(l.strip())
+    else:
+        if len(cur) >= 2:
+            tables.append(cur)
+        cur = []
+if len(cur) >= 2:
+    tables.append(cur)
+for i, t in enumerate(tables):
+    cols = t[0].count("|") - 1
+    data_rows = len(t) - 1
+    print(f"table {i+1}: {data_rows} data rows x {cols} cols")
+    if i == 0 and not (data_rows >= 4 and cols >= 4):
+        errors.append("comparison table < 4 rows or < 4 cols")
+
+links = re.findall(r"\]\((/articles/[^)]+)\)", body)
+print(f"internal links: {len(links)}")
+for lk in links:
+    print("  ", lk)
+    if not lk.endswith("/"):
+        errors.append(f"link missing trailing slash: {lk}")
+if len(links) < 2:
+    errors.append("fewer than 2 internal links")
+
+arts = json.load(open(os.path.join(BASE, "data", "articles_en.json"), encoding="utf-8"))
+slugs = {a["slug"] for a in arts}
+for lk in links:
+    slug = lk[len("/articles/"):-1]
+    if slug not in slugs:
+        errors.append(f"internal link target not found: {slug}")
+
+collision_pats = re.compile(r"\b(vpn|tailscale|twingate|nordlayer|ztna|zero trust|zscaler)\b", re.I)
+for a in arts:
+    s = (a.get("slug", "") + " " + a.get("title", ""))
+    if collision_pats.search(s):
+        print(f"COLLISION CHECK: {a.get('slug')}")
+
+first_para = body.split("\n\n")[0]
+print("opening snippet:", first_para[:200])
+
+print()
+if errors:
+    print("FAILURES:")
+    for e in errors:
+        print(" -", e)
+else:
+    print("ALL CHECKS PASSED")
