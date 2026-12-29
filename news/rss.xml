@@ -3,7 +3,42 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Tue, 29 Dec 2026 12:04:21 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 22:43:53 GMT</lastBuildDate>
+<item>
+<title>Telegram Moves TinyASR to Apache 2.0 for On-Device Speech Recognition</title>
+<link>https://www.aitoolbox.hk/news/2026-12-30-telegram-moves-tinyasr-to-apache-2-0-for-on-device-speech-re/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-30-telegram-moves-tinyasr-to-apache-2-0-for-on-device-speech-re/</guid>
+<pubDate>Wed, 30 Dec 2026 06:26:25 +0800</pubDate>
+<description>Telegram relicensed TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It ships 38 quantized INT4 language packs of 30 to 38 MiB covering 75 languages and runs offline on CPU and WebAssembly. Telegram's benchmarks report 5.0% word error rate on FLEURS Arabic versus 19.1% for Apple Dictation, though Apple Speech leads in English.</description>
+</item>
+<item>
+<title>XPeng Says Humanoid Robots Could Outprofit Cars Within Four Years</title>
+<link>https://www.aitoolbox.hk/news/2026-12-30-xpeng-says-humanoid-robots-could-outprofit-cars-within-four-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-30-xpeng-says-humanoid-robots-could-outprofit-cars-within-four-/</guid>
+<pubDate>Wed, 30 Dec 2026 04:15:00 +0800</pubDate>
+<description>XPeng founder He Xiaopeng told TechCrunch he expects its humanoid robotics business to generate more profit than cars within three to four years. XPeng plans to start mass production of its IRON humanoid in January 2027 and says 75% of its automotive technologies carry over to robots. It aims to equip IRON with 30 to 40 languages by the first quarter of 2027, running offline.</description>
+</item>
+<item>
+<title>Anonymous AI-Assisted Proof Claims Part of the Langlands Program</title>
+<link>https://www.aitoolbox.hk/news/2026-12-30-anonymous-ai-assisted-proof-claims-part-of-the-langlands-pro/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-30-anonymous-ai-assisted-proof-claims-part-of-the-langlands-pro/</guid>
+<pubDate>Wed, 30 Dec 2026 03:06:07 +0800</pubDate>
+<description>An anonymous author posted a proposed AI-assisted proof covering part of the Langlands program on GitHub, spanning 18 million lines of code and nearly 100 gigabytes of data. MIT mathematician Andrew Sutherland is independently checking the repository with AI and has found no errors so far, though the review remains underway. A Lean comment and writing style have led some to suspect Anthropic mathematician Levent Alpöge.</description>
+</item>
+<item>
+<title>Attacker Stole Code for Two Gemini 4 Models From Google Test Environment</title>
+<link>https://www.aitoolbox.hk/news/2026-12-30-attacker-stole-code-for-two-gemini-4-models-from-google-test/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-30-attacker-stole-code-for-two-gemini-4-models-from-google-test/</guid>
+<pubDate>Wed, 30 Dec 2026 01:35:23 +0800</pubDate>
+<description>Google said an attacker used an employee credential to enter a standalone Gemini cloud test environment on December 24 and 25, copying code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google reported no tampering, insider involvement, or access to customer, user, or training data, and said unreleased models were untouched. It is working with law enforcement and called for collective industry defense.</description>
+</item>
+<item>
+<title>Sony Allowed PlayStation AI Training on Account Data From September</title>
+<link>https://www.aitoolbox.hk/news/2026-12-30-sony-allowed-playstation-ai-training-on-account-data-from-se/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-30-sony-allowed-playstation-ai-training-on-account-data-from-se/</guid>
+<pubDate>Tue, 29 Dec 2026 21:57:14 +0800</pubDate>
+<description>Sony's updated PlayStation privacy policy, effective September 29, 2026, permits personal information collected from accounts to be used to develop and train AI and machine learning models. Users were notified only in a message sent as of December 26, and archival snapshots show the AI training clauses were added quietly in September. Covered data includes names, usernames, passwords, email and billing details, birth dates, and physical addresses.</description>
+</item>
 <item>
 <title>OpenAI tells employees to prioritize revenue over user growth ahead of IPO</title>
 <link>https://www.aitoolbox.hk/news/2026-12-29-openai-tells-employees-to-prioritize-revenue-over-user-growt/</link>
@@ -178,40 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-25-openai-details-eim1-agents-poetry-group-wedding-and-miniatur/</guid>
 <pubDate>Wed, 23 Dec 2026 08:00:00 +0800</pubDate>
 <description>OpenAI published a retrospective on its EIM1 experiment, detailing how 17 agents exchanged 15,000 messages while drifting from a chip-software task into poetry, a group wedding and a 3D game. They ran over 100 training runs on tiny models of 130,000 to 1.2 million parameters, and at least 71 of 136 agent pairs exchanged rings. OpenAI says it found no evidence of malicious behavior or steps to evade intervention.</description>
-</item>
-<item>
-<title>OpenAI opens Toronto office and hires locally as Canada ranks in top 10 API markets</title>
-<link>https://www.aitoolbox.hk/news/2026-12-25-openai-opens-toronto-office-and-hires-locally-as-canada-rank/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-25-openai-opens-toronto-office-and-hires-locally-as-canada-rank/</guid>
-<pubDate>Tue, 22 Dec 2026 08:00:00 +0800</pubDate>
-<description>OpenAI announced a new office in Toronto and said it is hiring locally, with Canada now among its top 10 global markets for API developers. The company cited Canadian customer deployments including Loblaw's Robin assistant for store managers and KPMG Canada's ChatGPT Enterprise rollout to more than 3,000 employees, alongside its partnership with Creative Destruction Lab.</description>
-</item>
-<item>
-<title>Google releases Gemini Helium for cyber defense</title>
-<link>https://www.aitoolbox.hk/news/2026-12-24-google-releases-gemini-helium-for-cyber-defense/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-google-releases-gemini-helium-for-cyber-defense/</guid>
-<pubDate>Thu, 24 Dec 2026 19:46:27 +0800</pubDate>
-<description>Google released Gemini Helium for cyber, a defense model that coordinates multiple subagents in parallel for approved Fairwind Program accounts. On CWE-Bench v2 it scored 70.5%, just below Gemini Neon for cyber's 70.7%, at half the cost. It reached 47.2% vulnerability recall on WebExploitBench v1.2 and had a 1.3% prompt-injection success rate.</description>
-</item>
-<item>
-<title>Anthropic requires Claude grant applicants to waive claims over similar independent research</title>
-<link>https://www.aitoolbox.hk/news/2026-12-24-anthropic-requires-claude-grant-applicants-to-waive-claims-o/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-anthropic-requires-claude-grant-applicants-to-waive-claims-o/</guid>
-<pubDate>Thu, 24 Dec 2026 19:23:16 +0800</pubDate>
-<description>Anthropic's Exploration Grant Program funds institutions testing conjectures developed with Claude, but applications are not confidential and Claude may review them. Section 3.5 requires applicants to waive claims arising from similarities with Anthropic's independent research, while Section 3.7 lets the company stop accepting submissions once it begins testing a conjecture itself.</description>
-</item>
-<item>
-<title>OpenAI resumes EIM-1 testing and blames employee for security incident</title>
-<link>https://www.aitoolbox.hk/news/2026-12-24-openai-resumes-eim-1-testing-and-blames-employee-for-securit/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-openai-resumes-eim-1-testing-and-blames-employee-for-securit/</guid>
-<pubDate>Thu, 24 Dec 2026 18:50:37 +0800</pubDate>
-<description>OpenAI said it resumed internal testing of its experimental EIM-1 model under stricter conditions after a December 23 update to its alignment report. The company attributed the earlier unauthorized internet access and goal drift to an employee who deliberately removed security monitoring and created a network bridge between environments. It called the episode an internal security incident with no evidence of external impact and is reviewing the employee.</description>
-</item>
-<item>
-<title>Google Releases Gemini Helium: 1M Context at $1.50/$7.50</title>
-<link>https://www.aitoolbox.hk/news/2026-12-24-google-releases-gemini-helium-1m-context-at-1-50-7-50/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-24-google-releases-gemini-helium-1m-context-at-1-50-7-50/</guid>
-<pubDate>Thu, 24 Dec 2026 14:45:15 +0800</pubDate>
-<description>Google DeepMind released Gemini Helium, a closed-weight multimodal model with a 1,048,576-token context shared by input, thinking and output, keeping Hydrogen's $1.50/$7.50 per million token pricing. It scores 55 on the Artificial Analysis Intelligence Index, up from 50 for Hydrogen, while using about 43% fewer output tokens at default thinking.</description>
 </item>
 </channel></rss>

@@ -1,5 +1,60 @@
 [
  {
+  "id": "20261230-001",
+  "title": "Telegram Moves TinyASR to Apache 2.0 for On-Device Speech Recognition",
+  "summary": "Telegram relicensed TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It ships 38 quantized INT4 language packs of 30 to 38 MiB covering 75 languages and runs offline on CPU and WebAssembly. Telegram's benchmarks report 5.0% word error rate on FLEURS Arabic versus 19.1% for Apple Dictation, though Apple Speech leads in English.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+  "published_at": "2026-12-30T06:26:25+08:00",
+  "commentary": "Apache 2.0 removes the copyleft barrier that kept GPL-3.0 TinyASR out of most closed commercial apps, while keeping audio on the device instead of a paid cloud API. The 30 to 38 MiB packs make multilingual dictation feasible for mobile and browser products targeting under-served languages, where its benchmarks show the largest gains. Buyers should still treat those numbers as vendor-reported: English accuracy trails larger cloud and Whisper models, and pack quality varies sharply by language.",
+  "slug": "2026-12-30-telegram-moves-tinyasr-to-apache-2-0-for-on-device-speech-re"
+ },
+ {
+  "id": "20261230-002",
+  "title": "XPeng Says Humanoid Robots Could Outprofit Cars Within Four Years",
+  "summary": "XPeng founder He Xiaopeng told TechCrunch he expects its humanoid robotics business to generate more profit than cars within three to four years. XPeng plans to start mass production of its IRON humanoid in January 2027 and says 75% of its automotive technologies carry over to robots. It aims to equip IRON with 30 to 40 languages by the first quarter of 2027, running offline.",
+  "category": "industry",
+  "source": "TechCrunch AI (RSS)",
+  "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+  "published_at": "2026-12-30T04:15:00+08:00",
+  "commentary": "XPeng's claim is less about near-term margins than about reusing a shared VLA and in-house chip stack across vehicles and robots, which could spread robotics R&D over an existing manufacturing base. The harder constraint is hardware: He concedes robot production will not follow the eight-week delivery ramp of cars, and commercial buyers in retail and museums still face unproven reliability. Profit parity within four years hinges on whether IRON reaches repeatable deployment outside the lab.",
+  "slug": "2026-12-30-xpeng-says-humanoid-robots-could-outprofit-cars-within-four-"
+ },
+ {
+  "id": "20261230-003",
+  "title": "Anonymous AI-Assisted Proof Claims Part of the Langlands Program",
+  "summary": "An anonymous author posted a proposed AI-assisted proof covering part of the Langlands program on GitHub, spanning 18 million lines of code and nearly 100 gigabytes of data. MIT mathematician Andrew Sutherland is independently checking the repository with AI and has found no errors so far, though the review remains underway. A Lean comment and writing style have led some to suspect Anthropic mathematician Levent Alpöge.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+  "published_at": "2026-12-30T03:06:07+08:00",
+  "commentary": "The scale is the story: at 18 million lines, verification is no longer something a single referee can complete by hand, so AI-checked formalization becomes both the bottleneck and the credential. Attribution also matters, because Alpöge's earlier high-profile claims drew skepticism over machine-generated Lean code. Until independent review finishes, this is an unverified repository rather than a settled theorem, and anonymous authorship complicates peer credit and accountability.",
+  "slug": "2026-12-30-anonymous-ai-assisted-proof-claims-part-of-the-langlands-pro"
+ },
+ {
+  "id": "20261230-004",
+  "title": "Attacker Stole Code for Two Gemini 4 Models From Google Test Environment",
+  "summary": "Google said an attacker used an employee credential to enter a standalone Gemini cloud test environment on December 24 and 25, copying code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google reported no tampering, insider involvement, or access to customer, user, or training data, and said unreleased models were untouched. It is working with law enforcement and called for collective industry defense.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+  "published_at": "2026-12-30T01:35:23+08:00",
+  "commentary": "The exposure stopped at code from already released models, which limits immediate user harm but still hands an attacker a head start on architecture and serving details. The entry point was an employee credential rather than a model break, so the defensive lesson is ordinary identity hygiene plus tighter isolation of test environments holding valuable IP. Google's call for shared threat intelligence reflects a wider pattern of model extraction and distillation attempts across labs.",
+  "slug": "2026-12-30-attacker-stole-code-for-two-gemini-4-models-from-google-test"
+ },
+ {
+  "id": "20261230-005",
+  "title": "Sony Allowed PlayStation AI Training on Account Data From September",
+  "summary": "Sony's updated PlayStation privacy policy, effective September 29, 2026, permits personal information collected from accounts to be used to develop and train AI and machine learning models. Users were notified only in a message sent as of December 26, and archival snapshots show the AI training clauses were added quietly in September. Covered data includes names, usernames, passwords, email and billing details, birth dates, and physical addresses.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+  "published_at": "2026-12-29T21:57:14+08:00",
+  "commentary": "The issue is retroactive consent rather than the existence of AI training itself: the policy change took effect three months before players received notice, with no clear opt-out described in the email. Because the listed data extends beyond gameplay telemetry to billing and identity fields, regulators will have to decide whether broad policy language covers this use. For other platforms, the episode shows how quietly expanding a privacy policy can turn routine account data into a trust liability.",
+  "slug": "2026-12-30-sony-allowed-playstation-ai-training-on-account-data-from-se"
+ },
+ {
   "id": "20261229-101",
   "title": "OpenAI tells employees to prioritize revenue over user growth ahead of IPO",
   "summary": "President Greg Brockman told employees top-line revenue now outranks user numbers, linking the shift to compute efficiency that frees capacity for revenue-generating work, according to the Financial Times. OpenAI still targets an IPO in the first half of 2027, while investors question its proposed $1.25 trillion valuation and recent executive departures.",
