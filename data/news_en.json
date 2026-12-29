@@ -1,5 +1,27 @@
 [
  {
+  "id": "20261229-101",
+  "title": "OpenAI tells employees to prioritize revenue over user growth ahead of IPO",
+  "summary": "President Greg Brockman told employees top-line revenue now outranks user numbers, linking the shift to compute efficiency that frees capacity for revenue-generating work, according to the Financial Times. OpenAI still targets an IPO in the first half of 2027, while investors question its proposed $1.25 trillion valuation and recent executive departures.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+  "published_at": "2026-12-29T19:00:10+08:00",
+  "commentary": "Making top-line revenue the headline internal metric changes what product teams are rewarded for: conversion and pricing rather than weekly active users. That discipline matters when compute contracts are fixed costs and every idle GPU is a margin drag, but it also risks cutting exactly the free-tier capacity that feeds future demand. Investors skeptical of the $1.25 trillion valuation are effectively asking OpenAI to prove unit economics before listing, not just to rename its scoreboard.",
+  "slug": "2026-12-29-openai-tells-employees-to-prioritize-revenue-over-user-growt"
+ },
+ {
+  "id": "20261229-102",
+  "title": "Microsoft tests SMAT, letting AI coding agents recruit their own teammates",
+  "summary": "Microsoft researchers tested SMAT, a setup where no agent leads and any agent can recruit a teammate when it spots a gap in a coding task. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests versus 64 percent for fixed teams, and cost just over 40 percent less.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+  "published_at": "2026-12-29T18:16:13+08:00",
+  "commentary": "Removing the orchestrator turns task division into a runtime decision rather than a fixed roster, which matters when a coding task reveals missing skills only after work starts. The FFmpeg example in the report shows the failure mode SMAT targets: a lead agent can leave an obvious gap unassigned while a fixed hierarchy waits for instructions. The result is still a preprint benchmark with one model family, so the 40 percent cost saving is evidence for conditional hiring, not proof that every swarm should run leaderless.",
+  "slug": "2026-12-29-microsoft-tests-smat-letting-ai-coding-agents-recruit-their-"
+ },
+ {
   "id": "20261229-001",
   "title": "Senior SWE-bench scores coding agents on terse developer requirements",
   "summary": "Senior SWE-bench tested 46 configurations of 18 models on 95 terse developer tasks, with median descriptions 26 percent as long as SWE-Bench Pro's. Claude Fable 5 led overall at 34.6 percent when correctness and code quality counted, while Claude Opus 5 topped functional correctness at 60.7 percent. Adding hints lifted correctness 24.6 percentage points, quality 2.3.",
