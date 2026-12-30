@@ -1,0 +1,102 @@
+[news_daily_pipeline_en] 计划执行：fetch → gate  (date=2026-12-31)
+
+=== [fetch] $ python scripts/fetch_intl_news_en.py --date 2026-12-31 --slot am
+[news-en] OpenAI Blog (RSS): 抓到 1492 条
+[news-en][RETRY] Google DeepMind Blog (RSS) XML 解析失败（第 1 次）：not well-formed (invalid token): line 1, column 0
+[news-en][RETRY] Google DeepMind Blog (RSS) XML 解析失败（第 2 次）：not well-formed (invalid token): line 1, column 0
+[news-en] Google DeepMind Blog (RSS): 抓到 100 条
+[news-en][SOURCE-FAIL] Hugging Face Blog (RSS): URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>
+[news-en] MarkTechPost (RSS): 抓到 10 条
+[news-en] The Decoder (RSS): 抓到 10 条
+[news-en] TechCrunch AI (RSS): 抓到 20 条
+[news-en] The Verge AI (RSS): 抓到 10 条
+[news-en] Ars Technica AI (RSS): 抓到 20 条
+[news-en] MIT Tech Review AI (RSS): 抓到 10 条
+
+[news-en] 上游合计 38 条合格 / 1634 条被字段契约拒收
+[news-en] 拒收原因归类：published_at 超窗×1634 | summary 为空×151
+  ⛔ [OpenAI Blog (RSS)] 'Animating worlds': published_at 超窗（7 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'A Sonnet for Another Machine': published_at 超窗（7 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'The new ChatGPT for Financial Services gets smarte': published_at 超窗（8 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'An update on OpenAI’s approach to safety cases': published_at 超窗（8 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Opening an OpenAI Office in Canada': published_at 超窗（8 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Introducing OpenAI Voyager': published_at 超窗（9 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'GPT-Ada helps physicists make progress on decades-': published_at 超窗（9 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'The next generation of game development': published_at 超窗（9 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Hebbia gets the right answer in 40% fewer steps wi': published_at 超窗（9 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Introducing GPT‑6.2 Cyber and cyber-critical model': published_at 超窗（9 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Staying in the loop: Measuring human oversight of ': published_at 超窗（12 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'How we built Intelligent UI in ChatGPT': published_at 超窗（12 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Introducing GPT-Live-1.2 with full-duplex video': published_at 超窗（12 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Qodo reviews code 1.5x as fast with 50% fewer toke': published_at 超窗（12 天前 > 3 天）
+  ⛔ [OpenAI Blog (RSS)] 'Market beyond your means': published_at 超窗（12 天前 > 3 天）
+  ... 另有 1619 条同类拒收未逐条列出（完整清单可用 --audit-fields 配合重定向查看）
+[news-en] 去重剔除 9 条（与历史库重复或批内重复）
+
+[news-en] 候选 8 条 → news_2026-12-31_en.json
+[news-en] NEXT: Agent 逐条英文提炼（title/summary/commentary），再跑流水线门禁与合并
+  - 20261231-001 [products] Medical journal NEJM AI makes AI checks a standard part of peer review
+  - 20261231-002 [research] Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents
+  - 20261231-003 [products] Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers
+  - 20261231-004 [industry] How to get the AI pop-ups in your Google Docs to go away
+  - 20261231-005 [products] Google’s Gemini AI code breach is being investigated by the FBI
+  - 20261231-006 [research] What Is an Agent Harness? How It Works, What It Costs and Where It Fai
+  - 20261231-007 [industry] Meta has been selling a sunny story about AI, but in private, its chie
+  - 20261231-008 [research] 2026 was the year that AI changed security forever
+  → 本期 8 条（am 档）：news_2026-12-31_en.json
+
+=== [gate] $ python scripts/check_news_quality_en.py --today --date 2026-12-31 --slot am --fail
+[gate-en] 检查 news_2026-12-31_en.json (today)：8 条
+  [FAIL] 20261231-001 Medical journal NEJM AI makes AI checks a standard part of p
+      ✗ 摘要词数 85 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261231-002 Google Cloud Open-Sources SpannerCG, a Code Graph for Coding
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261231-003 Elon Musk's SpaceXSI reportedly trained Grok on Claude's ans
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261231-004 How to get the AI pop-ups in your Google Docs to go away
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261231-005 Google’s Gemini AI code breach is being investigated by the 
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261231-006 What Is an Agent Harness? How It Works, What It Costs and Wh
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261231-007 Meta has been selling a sunny story about AI, but in private
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261231-008 2026 was the year that AI changed security forever
+      ✗ 缺 commentary(评注，当期必填)
+[gate-en] 汇总：8 条 | 硬伤 9 | 提示 0
+[gate-en] FAIL — 硬伤未清，禁止进入构建/部署。先分析根因，不要兜底或硬跑。
+
+❌ 英文站快讯日更链路中止于 [gate]：步骤 [gate] 失败 rc=1
+--- 输出尾部 ---
+[gate-en] 检查 news_2026-12-31_en.json (today)：8 条
+  [FAIL] 20261231-001 Medical journal NEJM AI makes AI checks a standard part of p
+      ✗ 摘要词数 85 > 70（门禁硬线，需浓缩）
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261231-002 Google Cloud Open-Sources SpannerCG, a Code Graph for Coding
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261231-003 Elon Musk's SpaceXSI reportedly trained Grok on Claude's ans
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261231-004 How to get the AI pop-ups in your Google Docs to go away
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261231-005 Google’s Gemini AI code breach is being investigated by the 
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261231-006 What Is an Agent Harness? How It Works, What It Costs and Wh
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261231-007 Meta has been selling a sunny story about AI, but in private
+      ✗ 缺 commentary(评注，当期必填)
+  [FAIL] 20261231-008 2026 was the year that AI changed security forever
+      ✗ 缺 commentary(评注，当期必填)
+[gate-en] 汇总：8 条 | 硬伤 9 | 提示 0
+[gate-en] FAIL — 硬伤未清，禁止进入构建/部署。先分析根因，不要兜底或硬跑。
+
+
+── 先分析，别硬跑（沿用中文站 2026-09-14 用户拍板）────────────────────
+  1) 取证：读完原始输出，用 repr() 区分 None / '' / 键不存在，别用真值判断猜
+  2) 分侧定位：谁写坏的（生产侧）+ 谁放行的（门禁侧），两侧都查
+  3) 判断根因类型：上游数据？采集策略？契约没覆盖？边界没写？
+  4) 只修根因；存量坏数据由人读过正文后判定写回（逐文件 .bak + 写后读回校验）
+  5) 复现验证后再用 --from <step> 重跑对应段，不要从头盲跑、不要加兜底
+
+  体检命令：C:\Users\27040\.workbuddy\binaries\python\envs\default\Scripts\python.exe scripts/fetch_intl_news_en.py --audit-fields
+           C:\Users\27040\.workbuddy\binaries\python\envs\default\Scripts\python.exe scripts/check_news_quality_en.py --today

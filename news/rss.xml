@@ -3,7 +3,28 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Wed, 30 Dec 2026 12:08:10 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 22:47:04 GMT</lastBuildDate>
+<item>
+<title>NEJM AI makes AI-assisted checks standard in peer review from 2027</title>
+<link>https://www.aitoolbox.hk/news/2026-12-31-nejm-ai-makes-ai-assisted-checks-standard-in-peer-review-fro/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-31-nejm-ai-makes-ai-assisted-checks-standard-in-peer-review-fro/</guid>
+<pubDate>Thu, 31 Dec 2026 02:17:47 +0800</pubDate>
+<description>Starting in 2027, NEJM AI will cut its minimum outside reviews from two to one and routinely use AI to check manuscripts for statistical errors and confounding factors, citing a surge in submissions. Editors must use licensed enterprise tools barred from storing unpublished work, consult more than one AI system, and bar AI from making recommendations. Human editors keep all decisions.</description>
+</item>
+<item>
+<title>Google Cloud open-sources SpannerCG code graph for coding agents</title>
+<link>https://www.aitoolbox.hk/news/2026-12-31-google-cloud-open-sources-spannercg-code-graph-for-coding-ag/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-31-google-cloud-open-sources-spannercg-code-graph-for-coding-ag/</guid>
+<pubDate>Thu, 31 Dec 2026 02:15:29 +0800</pubDate>
+<description>Google Cloud open-sourced SpannerCG, an MIT-licensed code-graph MCP tool letting coding agents query symbols, calls and references across shared repositories. Google reports up to 50% fewer tokens and 65% fewer tool calls in internal tests, saying agents spend 40% to 60% of turns finding code. In an outside test of 72 Claude Code sessions, tokens fell on only one of six tasks and rose 79% on a Django query.</description>
+</item>
+<item>
+<title>New York Times reports SpaceXSI trained Grok on Claude answers</title>
+<link>https://www.aitoolbox.hk/news/2026-12-31-new-york-times-reports-spacexsi-trained-grok-on-claude-answe/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-31-new-york-times-reports-spacexsi-trained-grok-on-claude-answe/</guid>
+<pubDate>Thu, 31 Dec 2026 01:35:15 +0800</pubDate>
+<description>The New York Times reports SpaceX teams spent over a year comparing Grok with Anthropic models and at times used Claude responses as training data, which Anthropic's terms prohibit. After executives complained, SpaceX shut down projects involving hundreds of people, permanently cut off the Grok team and accepted Anthropic audit rights. Anthropic pays SpaceX $3 billion a month for compute.</description>
+</item>
 <item>
 <title>Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6</title>
 <link>https://www.aitoolbox.hk/news/2026-12-30-anthropic-limits-zero-data-retention-for-businesses-using-cl/</link>
@@ -192,26 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-26-nvidia-open-sources-nano-code2video-for-editable-blender-3d-/</guid>
 <pubDate>Sat, 26 Dec 2026 02:45:28 +0800</pubDate>
 <description>Nvidia's Nanolize team released nano-code2video, an open-source agent harness that writes code to build editable 3D scenes in Blender, paired with the publicly available GPT-6.3 Astra model. A rally demo required 515 agents running 33 hours, consuming 6.28 billion tokens and costing $4,518.60. An always-on nano-skill that keeps generated code lean from the start cuts token costs by 69 percent and spending by 53 percent.</description>
-</item>
-<item>
-<title>Unredacted filing quotes Meta employees on publisher traffic risk</title>
-<link>https://www.aitoolbox.hk/news/2026-12-26-unredacted-filing-quotes-meta-employees-on-publisher-traffic/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-26-unredacted-filing-quotes-meta-employees-on-publisher-traffic/</guid>
-<pubDate>Thu, 24 Dec 2026 21:08:03 +0800</pubDate>
-<description>An unredacted filing in Entrepreneur's copyright suit against Meta quotes staff saying AI answers 'drive traffic away from publishers' links' and that Meta benefits from content without sharing revenue. The suit alleges Meta trained Llama 4 on 715,000 of its pages, cites a test where only 0.24 percent of Meta AI responses had a citation, and reports a 60 percent sales drop for books matching Llama 3 answers.</description>
-</item>
-<item>
-<title>Alibaba researchers build Omni-CoWork benchmark for meeting-to-file editing agents</title>
-<link>https://www.aitoolbox.hk/news/2026-12-25-alibaba-researchers-build-omni-cowork-benchmark-for-meeting-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-25-alibaba-researchers-build-omni-cowork-benchmark-for-meeting-/</guid>
-<pubDate>Fri, 25 Dec 2026 18:15:53 +0800</pubDate>
-<description>Researchers at Alibaba and several universities built Omni-CoWork, a benchmark that asks AI agents to watch a meeting video and carry out the participants' decisions directly as edits to files such as presentations, without written instructions. Even the best models rarely completed all the changes correctly, while humans finished most tasks.</description>
-</item>
-<item>
-<title>Slashy Labs and EcoGPT release models to rewrite AI text and evade detectors</title>
-<link>https://www.aitoolbox.hk/news/2026-12-25-slashy-labs-and-ecogpt-release-models-to-rewrite-ai-text-and/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-25-slashy-labs-and-ecogpt-release-models-to-rewrite-ai-text-and/</guid>
-<pubDate>Fri, 25 Dec 2026 17:20:41 +0800</pubDate>
-<description>Slashy Labs launched Prose at $1 per million input and $2.50 per million output tokens, while EcoGPT released rewriter EcoHuman-1 and detector EcoSlop-9B on Hugging Face. In company tests, Prose passed Pangram on 27 of 30 drafts and GPTZero on 28 of 30, while EcoSlop-9B caught 61.4% of rewritten text; no independent testing confirms the claims.</description>
 </item>
 </channel></rss>

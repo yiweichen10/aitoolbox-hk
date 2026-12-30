@@ -1,0 +1,32 @@
+[
+ {
+  "id": "20261231-001",
+  "title": "NEJM AI makes AI-assisted checks standard in peer review from 2027",
+  "summary": "Starting in 2027, NEJM AI will cut its minimum outside reviews from two to one and routinely use AI to check manuscripts for statistical errors and confounding factors, citing a surge in submissions. Editors must use licensed enterprise tools barred from storing unpublished work, consult more than one AI system, and bar AI from making recommendations. Human editors keep all decisions.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+  "published_at": "2026-12-31T02:17:47+08:00",
+  "commentary": "The policy turns reviewer scarcity into an explicit design constraint rather than a temporary shortage. Cutting one external review raises the weight of internal editorial judgment, so the safeguards matter as much as the automation: multiple AI systems, enterprise confidentiality terms and a ban on recommendations are meant to keep diagnostic checks from becoming de facto acceptance advice. For clinical AI authors, review may get faster and more statistically consistent while resting on fewer independent outside perspectives."
+ },
+ {
+  "id": "20261231-002",
+  "title": "Google Cloud open-sources SpannerCG code graph for coding agents",
+  "summary": "Google Cloud open-sourced SpannerCG, an MIT-licensed code-graph MCP tool letting coding agents query symbols, calls and references across shared repositories. Google reports up to 50% fewer tokens and 65% fewer tool calls in internal tests, saying agents spend 40% to 60% of turns finding code. In an outside test of 72 Claude Code sessions, tokens fell on only one of six tasks and rose 79% on a Django query.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+  "published_at": "2026-12-31T02:15:29+08:00",
+  "commentary": "The useful signal is the gap between fewer tool calls and lower token spend. A graph query can shorten exploration while returning bulky source context, which explains the mixed independent results; Google's own figures also come from internal tests without named repositories or models. For engineering teams, the more durable value may be a shared, current map of cross-repository dependencies, with Spanner Enterprise compute and SCIP indexing as the practical cost of admission."
+ },
+ {
+  "id": "20261231-003",
+  "title": "New York Times reports SpaceXSI trained Grok on Claude answers",
+  "summary": "The New York Times reports SpaceX teams spent over a year comparing Grok with Anthropic models and at times used Claude responses as training data, which Anthropic's terms prohibit. After executives complained, SpaceX shut down projects involving hundreds of people, permanently cut off the Grok team and accepted Anthropic audit rights. Anthropic pays SpaceX $3 billion a month for compute.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+  "published_at": "2026-12-31T01:35:15+08:00",
+  "commentary": "The dispute shows how commercial leverage and model-access rules collide when a major compute buyer is also a rival. Anthropic's $3 billion monthly compute payments to SpaceX made a public blowup costly, so the resolution took the form of shutdowns and audit rights rather than litigation. For labs selling frontier models, distillation defense now rests as much on account controls and contractual monitoring as on classifiers, particularly when the customer owns the infrastructure those models run on."
+ }
+]
