@@ -1,6 +1,6 @@
 # AI Tool Box (aitoolbox.hk)
 
-> A curated AI tool directory & review platform for Hong Kong and global English-speaking users. Currently lists 367 AI tools across 22 categories (AI Income, AI Video, AI Development, AI Marketing, AI Image, AI Writing, AI Productivity, AI Audio, AI Design, AI Coding, AI Chat, AI Automation, AI E-commerce, AI Agents, AI SEO, Market Research, AI Office, AI API, AI Website Builder, AI Search, AI Translation, AI Research), with editor-tested reviews covering features, pricing, pros/cons and use cases. The site is updated daily.
+> A curated AI tool directory & review platform for Hong Kong and global English-speaking users. Currently lists 368 AI tools across 22 categories (AI Income, AI Video, AI Development, AI Marketing, AI Image, AI Writing, AI Productivity, AI Audio, AI Design, AI Coding, AI Chat, AI Automation, AI E-commerce, AI Agents, AI SEO, Market Research, AI Office, AI API, AI Website Builder, AI Search, AI Translation, AI Research), with editor-tested reviews covering features, pricing, pros/cons and use cases. The site is updated daily.
 
 <!-- llms.txt — machine-readable site description for AI models -->
 <!-- Spec: https://llmstxt.org -->
@@ -27,7 +27,7 @@
 ## Core Pages (priority crawl)
 
 - [Home](https://www.aitoolbox.hk/): featured, latest and hot AI tools
-- [All Tools](https://www.aitoolbox.hk/tools/): flat catalog of all 367 tools with search and price filters
+- [All Tools](https://www.aitoolbox.hk/tools/): flat catalog of all 368 tools with search and price filters
 - [Category Overview](https://www.aitoolbox.hk/category/): all 22 category pages with a quick-reference table
 - [Top Rated](https://www.aitoolbox.hk/best/): top tools ranked by the public scoring rubric
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
@@ -36,7 +36,7 @@
 - [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (271 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
-## Important Tool Pages (top 5 by rating per category, 367 tools total)
+## Important Tool Pages (top 5 by rating per category, 368 tools total)
 
 ### AI Income (62)
 - [Substack](https://www.aitoolbox.hk/tools/substack/): Substack is a newsletter platform with billing built in - you write posts, they go out by email and live on…
@@ -157,7 +157,7 @@
 - [Gamma](https://www.aitoolbox.hk/tools/gamma/): Gamma is an AI-powered presentation tool that creates professional slides automatically. Perfect for quick…
 - [Zendesk](https://www.aitoolbox.hk/tools/zendesk/): Zendesk is the support desk more than 170,000 companies already run. The money is in the setup, the…
 
-### AI API (8)
+### AI API (9)
 - [OpenRouter](https://www.aitoolbox.hk/tools/open-router/): Unified API gateway that gives you access to 200+ AI models through a single endpoint. Monetization angle…
 - [fal](https://www.aitoolbox.hk/tools/fal-ai/): Pay-per-use API for 1,000+ generative media models - one key, one bill, and no monthly minimum, so the gap…
 - [Together AI](https://www.aitoolbox.hk/tools/together-ai/): One OpenAI-compatible API serving 200+ open models - GLM, DeepSeek, Kimi, Qwen, gpt-oss - billed per token…
@@ -218,7 +218,7 @@
 - [Anyword vs Gorgias](https://www.aitoolbox.hk/vs/anyword-vs-gorgias/): pricing and feature comparison
 - [Anyword vs Semrush AI](https://www.aitoolbox.hk/vs/anyword-vs-semrush-ai/): pricing and feature comparison
 - [Anyword vs Writesonic](https://www.aitoolbox.hk/vs/anyword-vs-writesonic/): pricing and feature comparison
-- [AssemblyAI vs OpenRouter](https://www.aitoolbox.hk/vs/assemblyai-vs-open-router/): pricing and feature comparison
+- [AssemblyAI vs LiteLLM](https://www.aitoolbox.hk/vs/assemblyai-vs-litellm/): pricing and feature comparison
 - [AssemblyAI vs Serper](https://www.aitoolbox.hk/vs/assemblyai-vs-serper/): pricing and feature comparison
 - [Bolt.new vs Lovable](https://www.aitoolbox.hk/vs/bolt.new-vs-lovable/): pricing and feature comparison
 - [Brand24 vs Microsoft Clarity](https://www.aitoolbox.hk/vs/brand24-vs-clarity/): pricing and feature comparison
@@ -270,6 +270,7 @@
 - [Klaviyo vs Shopify](https://www.aitoolbox.hk/vs/klaviyo-vs-shopify/): pricing and feature comparison
 - [Krea 2 vs Topaz Photo AI](https://www.aitoolbox.hk/vs/krea-2-vs-topaz-photo-ai/): pricing and feature comparison
 - [Leonardo AI vs Midjourney](https://www.aitoolbox.hk/vs/leonardo-ai-vs-midjourney/): pricing and feature comparison
+- [LiteLLM vs Serper](https://www.aitoolbox.hk/vs/litellm-vs-serper/): pricing and feature comparison
 - [LM Studio vs Statsig](https://www.aitoolbox.hk/vs/lm-studio-vs-statsig/): pricing and feature comparison
 - [Lokalise vs Phrase](https://www.aitoolbox.hk/vs/lokalise-vs-phrase/): pricing and feature comparison
 - [Make vs Zapier AI](https://www.aitoolbox.hk/vs/make-vs-zapier-ai/): pricing and feature comparison
@@ -279,7 +280,6 @@
 - [Memberful vs Thinkific](https://www.aitoolbox.hk/vs/memberful-vs-thinkific/): pricing and feature comparison
 - [MetaGPT vs Voiceflow](https://www.aitoolbox.hk/vs/metagpt-vs-voiceflow/): pricing and feature comparison
 - [Miro AI vs monday.com](https://www.aitoolbox.hk/vs/miro-ai-vs-monday/): pricing and feature comparison
-- [OpenRouter vs Serper](https://www.aitoolbox.hk/vs/open-router-vs-serper/): pricing and feature comparison
 - [Otterly.AI vs Screaming Frog SEO Spider](https://www.aitoolbox.hk/vs/otterly-ai-vs-screaming-frog/): pricing and feature comparison
 - [Otterly.AI vs Semrush](https://www.aitoolbox.hk/vs/otterly-ai-vs-semrush/): pricing and feature comparison
 - [Patreon vs Thinkific](https://www.aitoolbox.hk/vs/patreon-vs-thinkific/): pricing and feature comparison
@@ -311,7 +311,7 @@
 
 ## Update Frequency
 
-- Tool database: updated daily (367 tools listed)
+- Tool database: updated daily (368 tools listed)
 - Articles: new original reviews published regularly (271 total)
 - Ratings/pricing: recalibrated continuously
 
