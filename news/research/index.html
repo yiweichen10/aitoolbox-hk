@@ -63,7 +63,7 @@
     <main class="news-page news-category-page">
         <div class="news-header">
             <div class="news-header-top">
-                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">75 briefs &middot; Papers, benchmarks and safety findings.</p></div>
+                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">76 briefs &middot; Papers, benchmarks and safety findings.</p></div>
             <div class="news-share">
                 <span>Share</span>
                 <button class="news-share-btn" onclick="copyNewsLink()">Copy link</button>
@@ -74,6 +74,13 @@
             <div class="news-catnav"><a href="/news/models/" class="news-catnav-link">Models</a> <a href="/news/products/" class="news-catnav-link">Products</a> <a href="/news/industry/" class="news-catnav-link">Industry</a> <a href="/news/research/" class="news-catnav-link active">Research</a> </div>
         </div>
         <div class="news-cards">            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-30T18:43:15+08:00">2026-12-30 18:43</time></div>
+                <h2 class="news-item-title"><a href="/news/2026-12-30-alibaba-qwen-releases-qwen-image-3-5-for-100-round-image-edi/">Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing</a></h2>
+                <p class="news-item-summary">Alibaba's Qwen team released Qwen-Image-3.5, a hosted-only image generation and editing model available through QwenCloud and Model Studio with no public weights. It accepts up to 10 reference images, claims 100-plus consistent editing rounds via a consistent_edit flag, and scores 1,481 on Arena's single-image edit board. List pricing is $0.008 per input image plus $0.012 per 1K output.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>Closing the weights while selling cheap, stateful-feeling edits is a deliberate commercial shift from Qwen-Image-2.1's open research release. The practical constraint is in the API design: consistent_edit is off by default, cannot be combined with force_rgba, and keeps no edit history, so developers must pass each output back as the next reference and store results before the 24-hour URL expiry. That makes the advertised 100-round chain an integration workload, not just a model call, even at roughly one-fifth of rival median edit costs.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
                 <i class="news-item-dot" style="background:#0f766e"></i>
                 <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-30T06:26:25+08:00">2026-12-30 06:26</time></div>
                 <h2 class="news-item-title"><a href="/news/2026-12-30-telegram-moves-tinyasr-to-apache-2-0-for-on-device-speech-re/">Telegram Moves TinyASR to Apache 2.0 for On-Device Speech Recognition</a></h2>

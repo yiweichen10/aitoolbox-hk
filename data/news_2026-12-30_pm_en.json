@@ -1,0 +1,42 @@
+[
+ {
+  "id": "20261230-101",
+  "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+  "summary": "Anthropic now retains Claude Opus 5.6 prompts and outputs for at least 30 days by default, even for companies with Zero Data Retention agreements across the API, Claude Code, Bedrock, Google Cloud and Microsoft Foundry. Previously limited to Fable and Mythos, the policy supports cross-request detection of best-of-N jailbreaks and state-sponsored espionage. Consumers and Opus 5.5 users are unaffected.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+  "published_at": "2026-12-30T19:21:33+08:00",
+  "commentary": "Treating retention as a safety instrument marks a concrete change in how frontier models are governed: single-request filtering cannot catch best-of-N probing, so safeguards now need a stored window of activity. The tradeoff lands hardest on regulated enterprises whose data-handling agreements promise no provider-side retention, which is why Anthropic offers Enterprise Frontier Safeguards with customer-held storage and keeps Legacy ZDR for approved internal use. Security review of prompts, not model training, is the stated boundary, but buyers must now verify contractual exceptions rather than assume ZDR follows the model."
+ },
+ {
+  "id": "20261230-102",
+  "title": "Google removes Pixel Camera Coach AI feature from Pixel 10 and Pixel 11",
+  "summary": "Google emailed Pixel 10 and Pixel 11 owners that Camera Coach will be automatically removed from the Pixel Camera app on January 31, 2027, leaving existing photos untouched. Launched with the Pixel 10 last year, the Gemini-powered feature offered on-screen shooting advice such as changing angles or removing distractions. Google cited 'limited use' to Android Authority; it is the second Pixel 10 launch AI feature retired after Daily Hub.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+  "published_at": "2026-12-30T19:00:48+08:00",
+  "commentary": "Camera Coach shows how thin the moat is for consumer AI add-ons sitting on top of a capable camera pipeline: novelty drives launch coverage, but if users rarely open the tool, it becomes maintenance overhead rather than a reason to buy hardware. Removing it automatically with a 30-day notice keeps the installed base from carrying dead code, yet it also underscores the risk of anchoring a phone's marketing to AI features whose retention is unproven. On-device photography processing remains the durable layer here."
+ },
+ {
+  "id": "20261230-103",
+  "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+  "summary": "Alibaba's Qwen team released Qwen-Image-3.5, a hosted-only image generation and editing model available through QwenCloud and Model Studio with no public weights. It accepts up to 10 reference images, claims 100-plus consistent editing rounds via a consistent_edit flag, and scores 1,481 on Arena's single-image edit board. List pricing is $0.008 per input image plus $0.012 per 1K output.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+  "published_at": "2026-12-30T18:43:15+08:00",
+  "commentary": "Closing the weights while selling cheap, stateful-feeling edits is a deliberate commercial shift from Qwen-Image-2.1's open research release. The practical constraint is in the API design: consistent_edit is off by default, cannot be combined with force_rgba, and keeps no edit history, so developers must pass each output back as the next reference and store results before the 24-hour URL expiry. That makes the advertised 100-round chain an integration workload, not just a model call, even at roughly one-fifth of rival median edit costs."
+ },
+ {
+  "id": "20261230-104",
+  "title": "Alphabet discloses Gemini code theft as material cyber incident in SEC filing",
+  "summary": "Alphabet filed a Form 8-K listing the December 24-25 theft of Gemini 4 Hydrogen and Carbon code under Item 1.05, material cybersecurity incidents. The Financial Times reported the FBI is investigating, and a person familiar with the matter said the stolen code alone would be difficult to use to recreate either model. Google has still not said whether model weights were taken.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+  "published_at": "2026-12-30T18:08:23+08:00",
+  "commentary": "An Item 1.05 filing turns an engineering disclosure into a regulated materiality judgment, which carries disclosure obligations beyond a blog post and gives investors a concrete benchmark for how seriously to treat AI intellectual-property theft. The unresolved question is what 'code' covers: serving and inference code leaks architecture details, while weights would let an attacker deploy the model without Google's safeguards. Until that boundary is clarified, the FBI's involvement and the difficulty of reconstructing either model from code alone are the only hard anchors for assessing actual exposure."
+ }
+]

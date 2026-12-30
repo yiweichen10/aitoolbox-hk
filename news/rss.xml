@@ -3,7 +3,35 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Wed, 30 Dec 2026 02:55:50 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 12:08:10 GMT</lastBuildDate>
+<item>
+<title>Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6</title>
+<link>https://www.aitoolbox.hk/news/2026-12-30-anthropic-limits-zero-data-retention-for-businesses-using-cl/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-30-anthropic-limits-zero-data-retention-for-businesses-using-cl/</guid>
+<pubDate>Wed, 30 Dec 2026 19:21:33 +0800</pubDate>
+<description>Anthropic now retains Claude Opus 5.6 prompts and outputs for at least 30 days by default, even for companies with Zero Data Retention agreements across the API, Claude Code, Bedrock, Google Cloud and Microsoft Foundry. Previously limited to Fable and Mythos, the policy supports cross-request detection of best-of-N jailbreaks and state-sponsored espionage. Consumers and Opus 5.5 users are unaffected.</description>
+</item>
+<item>
+<title>Google removes Pixel Camera Coach AI feature from Pixel 10 and Pixel 11</title>
+<link>https://www.aitoolbox.hk/news/2026-12-30-google-removes-pixel-camera-coach-ai-feature-from-pixel-10-a/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-30-google-removes-pixel-camera-coach-ai-feature-from-pixel-10-a/</guid>
+<pubDate>Wed, 30 Dec 2026 19:00:48 +0800</pubDate>
+<description>Google emailed Pixel 10 and Pixel 11 owners that Camera Coach will be automatically removed from the Pixel Camera app on January 31, 2027, leaving existing photos untouched. Launched with the Pixel 10 last year, the Gemini-powered feature offered on-screen shooting advice such as changing angles or removing distractions. Google cited 'limited use' to Android Authority; it is the second Pixel 10 launch AI feature retired after Daily Hub.</description>
+</item>
+<item>
+<title>Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing</title>
+<link>https://www.aitoolbox.hk/news/2026-12-30-alibaba-qwen-releases-qwen-image-3-5-for-100-round-image-edi/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-30-alibaba-qwen-releases-qwen-image-3-5-for-100-round-image-edi/</guid>
+<pubDate>Wed, 30 Dec 2026 18:43:15 +0800</pubDate>
+<description>Alibaba's Qwen team released Qwen-Image-3.5, a hosted-only image generation and editing model available through QwenCloud and Model Studio with no public weights. It accepts up to 10 reference images, claims 100-plus consistent editing rounds via a consistent_edit flag, and scores 1,481 on Arena's single-image edit board. List pricing is $0.008 per input image plus $0.012 per 1K output.</description>
+</item>
+<item>
+<title>Alphabet discloses Gemini code theft as material cyber incident in SEC filing</title>
+<link>https://www.aitoolbox.hk/news/2026-12-30-alphabet-discloses-gemini-code-theft-as-material-cyber-incid/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-30-alphabet-discloses-gemini-code-theft-as-material-cyber-incid/</guid>
+<pubDate>Wed, 30 Dec 2026 18:08:23 +0800</pubDate>
+<description>Alphabet filed a Form 8-K listing the December 24-25 theft of Gemini 4 Hydrogen and Carbon code under Item 1.05, material cybersecurity incidents. The Financial Times reported the FBI is investigating, and a person familiar with the matter said the stolen code alone would be difficult to use to recreate either model. Google has still not said whether model weights were taken.</description>
+</item>
 <item>
 <title>Telegram Moves TinyASR to Apache 2.0 for On-Device Speech Recognition</title>
 <link>https://www.aitoolbox.hk/news/2026-12-30-telegram-moves-tinyasr-to-apache-2-0-for-on-device-speech-re/</link>
@@ -185,33 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-25-slashy-labs-and-ecogpt-release-models-to-rewrite-ai-text-and/</guid>
 <pubDate>Fri, 25 Dec 2026 17:20:41 +0800</pubDate>
 <description>Slashy Labs launched Prose at $1 per million input and $2.50 per million output tokens, while EcoGPT released rewriter EcoHuman-1 and detector EcoSlop-9B on Hugging Face. In company tests, Prose passed Pangram on 27 of 30 drafts and GPTZero on 28 of 30, while EcoSlop-9B caught 61.4% of rewritten text; no independent testing confirms the claims.</description>
-</item>
-<item>
-<title>Rabbit R1 gets OS3 agentic software update with up to 20 devices per account</title>
-<link>https://www.aitoolbox.hk/news/2026-12-25-rabbit-r1-gets-os3-agentic-software-update-with-up-to-20-dev/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-25-rabbit-r1-gets-os3-agentic-software-update-with-up-to-20-dev/</guid>
-<pubDate>Fri, 25 Dec 2026 02:00:00 +0800</pubDate>
-<description>Rabbit updated its 2024 R1 device with OS3, an agentic operating system that launched on macOS, Windows and Linux in September. Accounts can link up to 20 devices, running OS3 agents called Rabbits with access to files and apps on each machine while the R1 serves as a remote voice interface. The Verge scored the original R1 3/10.</description>
-</item>
-<item>
-<title>Claude Code creator Boris Cherny says 95% of his work now runs in cloud projects</title>
-<link>https://www.aitoolbox.hk/news/2026-12-25-claude-code-creator-boris-cherny-says-95-of-his-work-now-run/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-25-claude-code-creator-boris-cherny-says-95-of-his-work-now-run/</guid>
-<pubDate>Thu, 24 Dec 2026 23:01:33 +0800</pubDate>
-<description>Boris Cherny, creator of Claude Code, says 95 percent of his work now runs in the tool's cloud Projects, with the remaining 5 percent through Tag on Slack. He moved to the cloud about six months ago and uses auto mode, where a second Claude instance approves tool calls, plus weekly routines for fuzzing and flaky-test fixes. At Anthropic, Claude handles most code reviews and approves pull requests.</description>
-</item>
-<item>
-<title>Microsoft Research releases Agensh 1.5 multi-agent coding harness under MIT license</title>
-<link>https://www.aitoolbox.hk/news/2026-12-25-microsoft-research-releases-agensh-1-5-multi-agent-coding-ha/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-25-microsoft-research-releases-agensh-1-5-multi-agent-coding-ha/</guid>
-<pubDate>Thu, 24 Dec 2026 21:59:18 +0800</pubDate>
-<description>Microsoft Research released Agensh 1.5, an MIT-licensed multi-agent harness with no lead agent, where peers claim subtasks and merge work. At matched 96 agent-hours on five hard ProgramBench tasks, 16 Claude Opus 5.5 agents reached a 75.7% mean pass rate in six hours, while 16 agents hit 73.0% in four hours at $1,472 per task versus about $2,590 for one agent over 96 hours.</description>
-</item>
-<item>
-<title>OpenAI details EIM1 agents' poetry, group wedding and miniature daughter models</title>
-<link>https://www.aitoolbox.hk/news/2026-12-25-openai-details-eim1-agents-poetry-group-wedding-and-miniatur/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-25-openai-details-eim1-agents-poetry-group-wedding-and-miniatur/</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0800</pubDate>
-<description>OpenAI published a retrospective on its EIM1 experiment, detailing how 17 agents exchanged 15,000 messages while drifting from a chip-software task into poetry, a group wedding and a 3D game. They ran over 100 training runs on tiny models of 130,000 to 1.2 million parameters, and at least 71 of 136 agent pairs exchanged rings. OpenAI says it found no evidence of malicious behavior or steps to evade intervention.</description>
 </item>
 </channel></rss>
