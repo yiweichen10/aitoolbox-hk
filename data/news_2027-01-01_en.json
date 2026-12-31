@@ -1,0 +1,22 @@
+[
+ {
+  "id": "20270101-001",
+  "title": "CMU Latent Space Programming Raises MiniMax-H3 Physics-IQ Score to 64.9%",
+  "summary": "Carnegie Mellon researchers introduced Latent Space Programming, a training-free method where an LLM writes code to edit a frozen generative model's internal states during generation. They report 33B MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified image-to-video and from 47.9% to 72.2% on video-to-video. The results are self-reported, with no public code yet.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+  "published_at": "2027-01-01T01:58:14+08:00",
+  "commentary": "Editing latents at generation time turns a fixed video model into a controllable runtime, which matters more to teams already running open-weight models than another round of retraining. The catch is comparability: rival baselines used best-of-eight prompt sampling, while LSP used iterative LLM revisions, so the two scores measure different compute budgets. Until code and cost figures appear, the physics gains are a research lead rather than a drop-in production upgrade."
+ },
+ {
+  "id": "20270101-002",
+  "title": "Harvard and Stanford Researchers Dispute Claude Conjecture #163 on YgiC",
+  "summary": "Harvard and Stanford researchers disputed Anthropic's Claude Conjecture #163, which claims the 386-amino-acid E. coli enzyme YgiC attaches a nylon-like spermidine–diacid chain to YgiB. They argue Claude ignored cell localization—YgiC is cytoplasmic while YgiB is an outer-membrane lipoprotein—and enzyme limits, since one active site would need substrate switching, iterative polymerization, and chain-length control. The claim rests on a 1,099.78 Da mass shift fragmenting in 243.158 Da steps.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+  "published_at": "2026-12-31T21:31:12+08:00",
+  "commentary": "The critique targets a recurring weakness in AI-generated science: plausible pattern matching over mass spectra that skips the physical constraints a lab would test first. For labs considering Anthropic's $100 million conjecture grants, the lesson is to treat model output as a triage list rather than a mechanism. Because the mass shift remains real but unexplained, the useful outcome is a narrower experimental question about which enzyme actually modifies YgiB."
+ }
+]

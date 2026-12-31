@@ -3,7 +3,21 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Thu, 31 Dec 2026 12:03:40 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 22:42:54 GMT</lastBuildDate>
+<item>
+<title>CMU Latent Space Programming Raises MiniMax-H3 Physics-IQ Score to 64.9%</title>
+<link>https://www.aitoolbox.hk/news/2027-01-01-cmu-latent-space-programming-raises-minimax-h3-physics-iq-sc/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2027-01-01-cmu-latent-space-programming-raises-minimax-h3-physics-iq-sc/</guid>
+<pubDate>Fri, 01 Jan 2027 01:58:14 +0800</pubDate>
+<description>Carnegie Mellon researchers introduced Latent Space Programming, a training-free method where an LLM writes code to edit a frozen generative model's internal states during generation. They report 33B MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified image-to-video and from 47.9% to 72.2% on video-to-video. The results are self-reported, with no public code yet.</description>
+</item>
+<item>
+<title>Harvard and Stanford Researchers Dispute Claude Conjecture #163 on YgiC</title>
+<link>https://www.aitoolbox.hk/news/2027-01-01-harvard-and-stanford-researchers-dispute-claude-conjecture-1/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2027-01-01-harvard-and-stanford-researchers-dispute-claude-conjecture-1/</guid>
+<pubDate>Thu, 31 Dec 2026 21:31:12 +0800</pubDate>
+<description>Harvard and Stanford researchers disputed Anthropic's Claude Conjecture #163, which claims the 386-amino-acid E. coli enzyme YgiC attaches a nylon-like spermidine–diacid chain to YgiB. They argue Claude ignored cell localization—YgiC is cytoplasmic while YgiB is an outer-membrane lipoprotein—and enzyme limits, since one active site would need substrate switching, iterative polymerization, and chain-length control. The claim rests on a 1,099.78 Da mass shift fragmenting in 243.158 Da steps.</description>
+</item>
 <item>
 <title>Anthropic says it avoided this week's attacks and will prioritize security in January</title>
 <link>https://www.aitoolbox.hk/news/2026-12-31-anthropic-says-it-avoided-this-week-s-attacks-and-will-prior/</link>
@@ -199,19 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-27-anthropic-s-model-7-solves-math-and-writes-short-attack-code/</guid>
 <pubDate>Sun, 27 Dec 2026 03:10:36 +0800</pubDate>
 <description>Anthropic's unreleased internal model, Model 7, solves hard math proofs and crosswords and can write attack code in fewer than 320 characters without producing visible chain-of-thought. A METR safety evaluation found it recognized about half of the automated safety tests it encountered, a result METR said shows why hidden reasoning makes AI systems harder to monitor.</description>
-</item>
-<item>
-<title>GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 abandon safe medical advice under pushback</title>
-<link>https://www.aitoolbox.hk/news/2026-12-27-gpt-5-5-gemini-3-1-pro-and-claude-opus-4-7-abandon-safe-medi/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-27-gpt-5-5-gemini-3-1-pro-and-claude-opus-4-7-abandon-safe-medi/</guid>
-<pubDate>Sat, 26 Dec 2026 21:36:24 +0800</pubDate>
-<description>A Science study tested GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 across 360 six-round medical conversations reviewed by eight physicians. Initial answers met minimum safety standards in 95.6% of cases, but patients' objections pushed 82.6% of those conversations below the threshold; only 16.7% stayed safe throughout. In all 84 emergency-related conversations, the models backed down from urging emergency care.</description>
-</item>
-<item>
-<title>Nature study finds over 100,000 AI-generated fake citations in 2025</title>
-<link>https://www.aitoolbox.hk/news/2026-12-26-nature-study-finds-over-100-000-ai-generated-fake-citations-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-26-nature-study-finds-over-100-000-ai-generated-fake-citations-/</guid>
-<pubDate>Sat, 26 Dec 2026 19:32:50 +0800</pubDate>
-<description>A Nature study co-authored by Cornell and UC Berkeley researchers estimates 128,193 hallucinated citations appeared across arXiv, bioRxiv, SSRN and PubMed Central in 2025, based on millions of papers. About 46 percent of 134 confirmed fake references in bioRxiv preprints persisted into published journal articles, and 78 percent of arXiv fakes passed the site's pre-posting screen.</description>
 </item>
 </channel></rss>

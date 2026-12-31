@@ -63,7 +63,7 @@
     <main class="news-page news-category-page">
         <div class="news-header">
             <div class="news-header-top">
-                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">78 briefs &middot; Papers, benchmarks and safety findings.</p></div>
+                <div><h1 class="news-page-title">Research AI News</h1><p class="news-page-date">79 briefs &middot; Papers, benchmarks and safety findings.</p></div>
             <div class="news-share">
                 <span>Share</span>
                 <button class="news-share-btn" onclick="copyNewsLink()">Copy link</button>
@@ -74,6 +74,13 @@
             <div class="news-catnav"><a href="/news/models/" class="news-catnav-link">Models</a> <a href="/news/products/" class="news-catnav-link">Products</a> <a href="/news/industry/" class="news-catnav-link">Industry</a> <a href="/news/research/" class="news-catnav-link active">Research</a> </div>
         </div>
         <div class="news-cards">            <article class="news-item" data-category="research">
+                <i class="news-item-dot" style="background:#0f766e"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2027-01-01T01:58:14+08:00">2027-01-01 01:58</time></div>
+                <h2 class="news-item-title"><a href="/news/2027-01-01-cmu-latent-space-programming-raises-minimax-h3-physics-iq-sc/">CMU Latent Space Programming Raises MiniMax-H3 Physics-IQ Score to 64.9%</a></h2>
+                <p class="news-item-summary">Carnegie Mellon researchers introduced Latent Space Programming, a training-free method where an LLM writes code to edit a frozen generative model's internal states during generation. They report 33B MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified image-to-video and from 47.9% to 72.2% on video-to-video. The results are self-reported, with no public code yet.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>Editing latents at generation time turns a fixed video model into a controllable runtime, which matters more to teams already running open-weight models than another round of retraining. The catch is comparability: rival baselines used best-of-eight prompt sampling, while LSP used iterative LLM revisions, so the two scores measure different compute budgets. Until code and cost figures appear, the physics gains are a research lead rather than a drop-in production upgrade.</div>
+                <div class="news-item-foot"><span>Source: MarkTechPost (RSS)</span><a href="https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
                 <i class="news-item-dot" style="background:#0f766e"></i>
                 <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2026-12-31T16:32:43+08:00">2026-12-31 16:32</time></div>
                 <h2 class="news-item-title"><a href="/news/2026-12-31-alibaba-qwen-releases-qwen-audio-4-live-asr-and-tts-voice-mo/">Alibaba Qwen releases Qwen-Audio-4 Live, ASR and TTS voice models</a></h2>
@@ -659,7 +666,7 @@
                 <a href="/terms">Terms of Use</a>
             </div>
         </div>
-        <p class="footer-meta">Copyright 2026 AI Tool Lab &middot; Updated daily &middot; Some outbound tool links may be affiliate links &mdash; commissions never influence scores or rankings.</p>
+        <p class="footer-meta">Copyright 2027 AI Tool Lab &middot; Updated daily &middot; Some outbound tool links may be affiliate links &mdash; commissions never influence scores or rankings.</p>
     </footer>
         <div id="newsToast" class="news-toast">Link copied</div>
     <script>
