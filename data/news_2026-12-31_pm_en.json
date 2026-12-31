@@ -1,0 +1,32 @@
+[
+ {
+  "id": "20261231-101",
+  "title": "Anthropic says it avoided this week's attacks and will prioritize security in January",
+  "summary": "CEO Dario Amodei confirmed attackers failed to compromise Anthropic this week, unlike Google, but said luck plays a role and its defenses need to get much stronger. Anthropic has moved some of its best developers into security roles over recent months and will intensify that shift in January. Amodei said a lead for democracies is pointless if models and IP can simply be stolen.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+  "published_at": "2026-12-31T19:07:55+08:00",
+  "commentary": "The useful signal is not that Anthropic survived while Google did not, but that Amodei frames model-weight protection as a precondition for any capability lead. Pulling capabilities researchers onto defense treats security as an engineering problem requiring people who know the training stack, not a perimeter tooling purchase. For enterprise buyers, the admission that luck played a role warns against reading a clean incident report as proof of mature controls. The unresolved code-versus-weights question in Google's breach remains the real measure of exposure, and tying compute access to security standards would make that floor regulatory rather than voluntary."
+ },
+ {
+  "id": "20261231-102",
+  "title": "Five US agencies name encryption algorithms companies should replace first",
+  "summary": "In a December 30 follow-up to their December 2 statement, ODNI, ONCD, NSA, CISA and NIST named four algorithm groups for accelerated post-quantum migration: DSA, deprecated Diffie-Hellman groups such as IKE 22-24, pairing-based elliptic curves, and prime-field curves other than P-384 and P-521, including P-256 and Ed25519. The first three are rated most vulnerable and need immediate mitigation or compensating controls.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+  "published_at": "2026-12-31T17:55:57+08:00",
+  "commentary": "The shift from a broad warning to a named migration list changes what compliance means: teams can audit TLS, VPN and signing configurations against a concrete inventory instead of guessing scope. The P-384 and P-521 exception offers an interim configuration target, but since P-256 and Ed25519 secure most internet connections, the practical timetable rests with browser, operating-system and VPN vendors rather than individual sites. Withholding the underlying mathematical findings limits exploitation risk, yet it also forces organizations to accept the agencies' severity ranking on trust, with no public technical basis for ordering their patch queues."
+ },
+ {
+  "id": "20261231-103",
+  "title": "Alibaba Qwen releases Qwen-Audio-4 Live, ASR and TTS voice models",
+  "summary": "Alibaba's Qwen team released three hosted speech models: Qwen-Audio-4-Live for full-duplex conversation at $0.039 per active minute, Qwen-Audio-4-ASR covering 153 languages, and Qwen-Audio-4-TTS covering 138 languages with separate voice and style control. Live accepts 64K input and is API-only with no downloadable weights. Artificial Analysis ranks TTS first on Provider Voice at 1,370 Elo.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+  "published_at": "2026-12-31T16:32:43+08:00",
+  "commentary": "Packaging full-duplex conversation, transcription and synthesis in one API gives Qwen a broader surface than rivals selling live voice alone, and delegation modes let developers choose whether background reasoning runs on Alibaba's models or their own stack. The catch is commercial: all three are hosted-only, unlike Qwen's open-weight text releases, and background models are billed separately, so real session costs can exceed the headline $0.039 per active minute. Independent evidence is strongest for TTS, where 1,370 Elo nearly ties its predecessor's 1,366; Live's 5-of-6 full-duplex claim is self-reported."
+ }
+]

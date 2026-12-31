@@ -3,7 +3,28 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Thu, 31 Dec 2026 03:06:38 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 12:03:40 GMT</lastBuildDate>
+<item>
+<title>Anthropic says it avoided this week's attacks and will prioritize security in January</title>
+<link>https://www.aitoolbox.hk/news/2026-12-31-anthropic-says-it-avoided-this-week-s-attacks-and-will-prior/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-31-anthropic-says-it-avoided-this-week-s-attacks-and-will-prior/</guid>
+<pubDate>Thu, 31 Dec 2026 19:07:55 +0800</pubDate>
+<description>CEO Dario Amodei confirmed attackers failed to compromise Anthropic this week, unlike Google, but said luck plays a role and its defenses need to get much stronger. Anthropic has moved some of its best developers into security roles over recent months and will intensify that shift in January. Amodei said a lead for democracies is pointless if models and IP can simply be stolen.</description>
+</item>
+<item>
+<title>Five US agencies name encryption algorithms companies should replace first</title>
+<link>https://www.aitoolbox.hk/news/2026-12-31-five-us-agencies-name-encryption-algorithms-companies-should/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-31-five-us-agencies-name-encryption-algorithms-companies-should/</guid>
+<pubDate>Thu, 31 Dec 2026 17:55:57 +0800</pubDate>
+<description>In a December 30 follow-up to their December 2 statement, ODNI, ONCD, NSA, CISA and NIST named four algorithm groups for accelerated post-quantum migration: DSA, deprecated Diffie-Hellman groups such as IKE 22-24, pairing-based elliptic curves, and prime-field curves other than P-384 and P-521, including P-256 and Ed25519. The first three are rated most vulnerable and need immediate mitigation or compensating controls.</description>
+</item>
+<item>
+<title>Alibaba Qwen releases Qwen-Audio-4 Live, ASR and TTS voice models</title>
+<link>https://www.aitoolbox.hk/news/2026-12-31-alibaba-qwen-releases-qwen-audio-4-live-asr-and-tts-voice-mo/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-31-alibaba-qwen-releases-qwen-audio-4-live-asr-and-tts-voice-mo/</guid>
+<pubDate>Thu, 31 Dec 2026 16:32:43 +0800</pubDate>
+<description>Alibaba's Qwen team released three hosted speech models: Qwen-Audio-4-Live for full-duplex conversation at $0.039 per active minute, Qwen-Audio-4-ASR covering 153 languages, and Qwen-Audio-4-TTS covering 138 languages with separate voice and style control. Live accepts 64K input and is API-only with no downloadable weights. Artificial Analysis ranks TTS first on Provider Voice at 1,370 Elo.</description>
+</item>
 <item>
 <title>NEJM AI makes AI-assisted checks standard in peer review from 2027</title>
 <link>https://www.aitoolbox.hk/news/2026-12-31-nejm-ai-makes-ai-assisted-checks-standard-in-peer-review-fro/</link>
@@ -192,26 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-26-nature-study-finds-over-100-000-ai-generated-fake-citations-/</guid>
 <pubDate>Sat, 26 Dec 2026 19:32:50 +0800</pubDate>
 <description>A Nature study co-authored by Cornell and UC Berkeley researchers estimates 128,193 hallucinated citations appeared across arXiv, bioRxiv, SSRN and PubMed Central in 2025, based on millions of papers. About 46 percent of 134 confirmed fake references in bioRxiv preprints persisted into published journal articles, and 78 percent of arXiv fakes passed the site's pre-posting screen.</description>
-</item>
-<item>
-<title>Alibaba releases HappyShrimp 2.0 music model with singing voice cloning</title>
-<link>https://www.aitoolbox.hk/news/2026-12-26-alibaba-releases-happyshrimp-2-0-music-model-with-singing-vo/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-26-alibaba-releases-happyshrimp-2-0-music-model-with-singing-vo/</guid>
-<pubDate>Sat, 26 Dec 2026 18:19:36 +0800</pubDate>
-<description>Alibaba released HappyShrimp 2.0, a music model that clones singing voices from up to three reference recordings and generates tracks from 10 seconds to 10 minutes at 44.1 kHz. It supports text-to-music, editing and lyrics in Chinese, English and Korean. Alibaba Cloud charges 0.2 yuan per track without reference audio and 0.4 yuan with it, and requires permission before using others' voices.</description>
-</item>
-<item>
-<title>Carnegie Mellon open-sources FlashCUA for real-time computer use</title>
-<link>https://www.aitoolbox.hk/news/2026-12-26-carnegie-mellon-open-sources-flashcua-for-real-time-computer/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-26-carnegie-mellon-open-sources-flashcua-for-real-time-computer/</guid>
-<pubDate>Sat, 26 Dec 2026 03:35:47 +0800</pubDate>
-<description>Carnegie Mellon researchers released FlashCUA, an Apache 2.0 toolkit that lets off-the-shelf vision-language models control computers without specialized training. Running Qwen4-35B-A3B on one Nvidia B300 GPU, it responds in about 100 milliseconds per step, roughly twice as fast as OpenAI's Skydive, and completes 75.8 percent of OSWorld-50 tasks versus Skydive's 87.6 percent.</description>
-</item>
-<item>
-<title>Nvidia open-sources nano-code2video for editable Blender 3D scenes</title>
-<link>https://www.aitoolbox.hk/news/2026-12-26-nvidia-open-sources-nano-code2video-for-editable-blender-3d-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-26-nvidia-open-sources-nano-code2video-for-editable-blender-3d-/</guid>
-<pubDate>Sat, 26 Dec 2026 02:45:28 +0800</pubDate>
-<description>Nvidia's Nanolize team released nano-code2video, an open-source agent harness that writes code to build editable 3D scenes in Blender, paired with the publicly available GPT-6.3 Astra model. A rally demo required 515 agents running 33 hours, consuming 6.28 billion tokens and costing $4,518.60. An always-on nano-skill that keeps generated code lean from the start cuts token costs by 69 percent and spending by 53 percent.</description>
 </item>
 </channel></rss>
