@@ -1,0 +1,42 @@
+[
+ {
+  "id": "20270102-001",
+  "title": "Plaud discloses breach exposing customer recordings and AI summaries",
+  "summary": "Plaud detected unauthorized access to its AWS cloud storage on December 15, exposing recordings, transcriptions, and AI summaries for a subset of customers. The company says it has blocked the access and notified law enforcement. Plaud reports over 3 million users worldwide but will not say how many customers were affected, offering 90 days of free service instead.",
+  "category": "products",
+  "source": "The Verge AI (RSS)",
+  "source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "published_at": "2027-01-02T05:08:31+08:00",
+  "commentary": "For users of AI notetakers, the exposure is not only account data but conversations recorded with other people who never agreed to be captured. Plaud's refusal to state how many customers were affected leaves both buyers and third parties unable to judge their own risk, and a free-service credit does little for people whose private discussions were copied. The incident points to a gap between device-level privacy controls and cloud-side security in always-recording hardware."
+ },
+ {
+  "id": "20270102-002",
+  "title": "Microsoft found one attacker used AI agents for days at about $30 in costs",
+  "summary": "Dozens of cyberattacks hit businesses and government agencies over Christmas and New Year's, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft research found one attacker coordinating 14 AI agents in a 33-minute session with only one human message, at costs as low as $30 for days of work, often exploiting known flaws.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+  "published_at": "2027-01-02T01:12:50+08:00",
+  "commentary": "Known unpatched vulnerabilities remain the entry point in most of these incidents, so cheaper agent orchestration mainly scales what attackers already know how to do rather than unlocking new exploits. The $30 figure changes the economics of sustained probing: defenders can no longer assume that long, multi-step reconnaissance is too expensive for a lone actor. That puts patch latency and rate-limited API access under sharper scrutiny than raw model capability."
+ },
+ {
+  "id": "20270102-003",
+  "title": "SpaceXSI launches Grok 5 beta with 60 Intelligence Index score",
+  "summary": "SpaceXSI opened beta access to Grok 5, a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens. Artificial Analysis rates it 60 on its Intelligence Index, up 25 points from Grok 4.7 and behind Claude Opus 5.6 at 65 and GPT-6.3 Astra at 61. Coding accuracy on Terminal-Bench 4.1 jumped from 25% to 68%; API pricing is $2 per million input and $6 per million output tokens.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+  "published_at": "2027-01-02T00:01:51+08:00",
+  "commentary": "Grok 5's profile is uneven in a way that matters to buyers: it leads on autonomous knowledge work and coding efficiency while trailing rivals on advanced academic reasoning, so a single index score hides where it actually fits. Half-price beta access and a 500,000-token context window make cost per task a concrete lever for high-volume coding agents. SpaceXSI has not yet published how monitorable Grok 5's chain of thought is, leaving a gap for enterprise safety review."
+ },
+ {
+  "id": "20270102-004",
+  "title": "Sabi details Nimbus-1 EEG chip with 0.5 pF input capacitance",
+  "summary": "Sabi published specifications for Nimbus-1, a non-contact EEG ASIC that reads signals through hair without gel or scalp contact. Its 0.5 pF input capacitance is 40 times lower than Texas Instruments' ADS1299, and Sabi's model retains 71 to 93% of scalp signal at 1 to 5 mm using a 3 cm plate. The company measured about 750 nVrms of chip noise with no gap but has not published human recordings.",
+  "category": "research",
+  "source": "MarkTechPost (RSS)",
+  "source_url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+  "published_at": "2027-01-01T21:30:39+08:00",
+  "commentary": "Cutting input capacitance addresses the capacitive divider that limits non-contact electrodes, but the 71 to 93% retention figure assumes 3 cm plates; Sabi's own formula predicts much lower retention for the 1 to 5 mm sensors described in its funding release. Independent modeling cited in the same report shows even 100,000 electrodes barely separate neighboring fingers. Without human recordings through real hair, Nimbus-1 is a component advance rather than proof of a wearable brain-computer interface."
+ }
+]

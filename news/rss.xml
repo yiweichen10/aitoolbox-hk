@@ -3,7 +3,35 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Fri, 01 Jan 2027 12:02:36 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 23:07:04 GMT</lastBuildDate>
+<item>
+<title>Plaud discloses breach exposing customer recordings and AI summaries</title>
+<link>https://www.aitoolbox.hk/news/2027-01-02-plaud-discloses-breach-exposing-customer-recordings-and-ai-s/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2027-01-02-plaud-discloses-breach-exposing-customer-recordings-and-ai-s/</guid>
+<pubDate>Sat, 02 Jan 2027 05:08:31 +0800</pubDate>
+<description>Plaud detected unauthorized access to its AWS cloud storage on December 15, exposing recordings, transcriptions, and AI summaries for a subset of customers. The company says it has blocked the access and notified law enforcement. Plaud reports over 3 million users worldwide but will not say how many customers were affected, offering 90 days of free service instead.</description>
+</item>
+<item>
+<title>Microsoft found one attacker used AI agents for days at about $30 in costs</title>
+<link>https://www.aitoolbox.hk/news/2027-01-02-microsoft-found-one-attacker-used-ai-agents-for-days-at-abou/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2027-01-02-microsoft-found-one-attacker-used-ai-agents-for-days-at-abou/</guid>
+<pubDate>Sat, 02 Jan 2027 01:12:50 +0800</pubDate>
+<description>Dozens of cyberattacks hit businesses and government agencies over Christmas and New Year's, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft research found one attacker coordinating 14 AI agents in a 33-minute session with only one human message, at costs as low as $30 for days of work, often exploiting known flaws.</description>
+</item>
+<item>
+<title>SpaceXSI launches Grok 5 beta with 60 Intelligence Index score</title>
+<link>https://www.aitoolbox.hk/news/2027-01-02-spacexsi-launches-grok-5-beta-with-60-intelligence-index-sco/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2027-01-02-spacexsi-launches-grok-5-beta-with-60-intelligence-index-sco/</guid>
+<pubDate>Sat, 02 Jan 2027 00:01:51 +0800</pubDate>
+<description>SpaceXSI opened beta access to Grok 5, a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens. Artificial Analysis rates it 60 on its Intelligence Index, up 25 points from Grok 4.7 and behind Claude Opus 5.6 at 65 and GPT-6.3 Astra at 61. Coding accuracy on Terminal-Bench 4.1 jumped from 25% to 68%; API pricing is $2 per million input and $6 per million output tokens.</description>
+</item>
+<item>
+<title>Sabi details Nimbus-1 EEG chip with 0.5 pF input capacitance</title>
+<link>https://www.aitoolbox.hk/news/2027-01-02-sabi-details-nimbus-1-eeg-chip-with-0-5-pf-input-capacitance/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2027-01-02-sabi-details-nimbus-1-eeg-chip-with-0-5-pf-input-capacitance/</guid>
+<pubDate>Fri, 01 Jan 2027 21:30:39 +0800</pubDate>
+<description>Sabi published specifications for Nimbus-1, a non-contact EEG ASIC that reads signals through hair without gel or scalp contact. Its 0.5 pF input capacitance is 40 times lower than Texas Instruments' ADS1299, and Sabi's model retains 71 to 93% of scalp signal at 1 to 5 mm using a 3 cm plate. The company measured about 750 nVrms of chip noise with no gap but has not published human recordings.</description>
+</item>
 <item>
 <title>OpenAI's ChatGPT and Codex desktop app sent local Git diffs despite privacy opt-outs</title>
 <link>https://www.aitoolbox.hk/news/2027-01-01-openai-s-chatgpt-and-codex-desktop-app-sent-local-git-diffs-/</link>
@@ -185,33 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-28-google-adds-guardrails-to-stop-gemini-from-breaking-widely-u/</guid>
 <pubDate>Mon, 28 Dec 2026 03:32:22 +0800</pubDate>
 <description>Google said it is updating its generative AI prohibited-use policy and rolling out safeguards on its latest Gemini models, Carbon and Neon, to block help breaking widely used cryptographic schemes or weakening their hardness assumptions. The company cited discussions with defenders and the U.S. government, and expects only a limited number of very specific requests to be affected.</description>
-</item>
-<item>
-<title>Mercor study finds GPT-6.2 Astra lost 74% of cartoon caption matchups to humans</title>
-<link>https://www.aitoolbox.hk/news/2026-12-28-mercor-study-finds-gpt-6-2-astra-lost-74-of-cartoon-caption-/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-28-mercor-study-finds-gpt-6-2-astra-lost-74-of-cartoon-caption-/</guid>
-<pubDate>Sun, 27 Dec 2026 23:09:44 +0800</pubDate>
-<description>In a Mercor study, GPT-6.2 Astra wrote captions for 141 New Yorker cartoons and lost 74 percent of head-to-head matchups against published human finalists, as judged by 40 former finalists and winners. Human entries scored 3.2 on a 0-7 scale, a full point above AI captions, while Claude, Gemini, and Astra models judging the pairs picked AI-written captions up to 81 percent of the time.</description>
-</item>
-<item>
-<title>CyberTofue releases Superintelligence 1, a 72.9M-parameter reasoning model</title>
-<link>https://www.aitoolbox.hk/news/2026-12-27-cybertofue-releases-superintelligence-1-a-72-9m-parameter-re/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-27-cybertofue-releases-superintelligence-1-a-72-9m-parameter-re/</guid>
-<pubDate>Sun, 27 Dec 2026 18:47:20 +0800</pubDate>
-<description>CyberTofue's v1.1.0 model was pretrained on 20B tokens and scores 18.95% on GSM8K and 79.40% on SciQ. The 20-layer, 2048-context model reports beating GPT-3 175B on GSM8K despite being 2,400 times smaller, with pretraining, fine-tuning and RL code published on GitHub.</description>
-</item>
-<item>
-<title>OpenAI says its AI proved the stronger form of the Birch and Swinnerton-Dyer conjecture</title>
-<link>https://www.aitoolbox.hk/news/2026-12-27-openai-says-its-ai-proved-the-stronger-form-of-the-birch-and/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-27-openai-says-its-ai-proved-the-stronger-form-of-the-birch-and/</guid>
-<pubDate>Sun, 27 Dec 2026 18:45:24 +0800</pubDate>
-<description>OpenAI published a proposed proof of the stronger Birch and Swinnerton-Dyer form on GitHub six days after submitting the weaker-form proof on December 19. London math professor Abhishek Saha says the model produced two new theories, one spanning four companion papers, and calls the pace a sign of recursive self-improvement. Both proofs await independent review.</description>
-</item>
-<item>
-<title>Tencent releases Hy World 3 to generate editable 3D worlds</title>
-<link>https://www.aitoolbox.hk/news/2026-12-27-tencent-releases-hy-world-3-to-generate-editable-3d-worlds/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-27-tencent-releases-hy-world-3-to-generate-editable-3d-worlds/</guid>
-<pubDate>Sun, 27 Dec 2026 17:54:10 +0800</pubDate>
-<description>Hy World 3 generates an 8K panorama from text or images and uses a coding agent to split out objects into an editable Blender scene. A 200-scene evaluation in Tencent's paper reports a 3.07 out of 5 average, ahead of 2.67 for World Labs' Marble 1.1-Plus, while 3D geometry scored lowest at 2.66.</description>
 </item>
 </channel></rss>
