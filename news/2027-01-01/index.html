@@ -5,18 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>2027-01-01 AI News | AI Tool Lab</title>
-    <meta name="description" content="Carnegie Mellon researchers introduced Latent Space Programming, a training-free method where an LLM writes code to edit a frozen generative model's">
+    <meta name="description" content="OpenAI's ChatGPT and Codex desktop app sent plaintext local Git diffs to an analytics endpoint even with training and local analytics disabled, according">
     <link rel="canonical" href="https://www.aitoolbox.hk/news/2027-01-01/">
     <link rel="alternate" hreflang="zh-CN" href="https://www.aitoollab.cn/news/2027-01-01/">
     <link rel="alternate" hreflang="en"    href="https://www.aitoolbox.hk/news/2027-01-01/">
     <link rel="alternate" hreflang="x-default" href="https://www.aitoolbox.hk/news/2027-01-01/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="2027-01-01 AI News | AI Tool Lab">
-    <meta property="og:description" content="Carnegie Mellon researchers introduced Latent Space Programming, a training-free method where an LLM writes code to edit a frozen generative model's">
+    <meta property="og:description" content="OpenAI's ChatGPT and Codex desktop app sent plaintext local Git diffs to an analytics endpoint even with training and local analytics disabled, according">
     <meta property="og:image" content="https://www.aitoolbox.hk/images/og/news-en-og.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="2027-01-01 AI News | AI Tool Lab">
-    <meta name="twitter:description" content="Carnegie Mellon researchers introduced Latent Space Programming, a training-free method where an LLM writes code to edit a frozen generative model's">
+    <meta name="twitter:description" content="OpenAI's ChatGPT and Codex desktop app sent plaintext local Git diffs to an analytics endpoint even with training and local analytics disabled, according">
     <meta name="twitter:image" content="https://www.aitoolbox.hk/images/og/news-en-og.png">
     <link rel="stylesheet" href="/css/style.css?v=4b0ba46467">
     <meta name="yandex-verification" content="5ae78527ec9bcb4b" />
@@ -66,7 +66,7 @@
     <main class="news-page news-day-page">
         <div class="news-header">
             <div class="news-header-top">
-                <div><h1 class="news-page-title">Jan 01, 2027 AI News</h1><p class="news-page-date">2 briefs &middot; Friday</p></div>
+                <div><h1 class="news-page-title">Jan 01, 2027 AI News</h1><p class="news-page-date">4 briefs &middot; Friday</p></div>
             <div class="news-share">
                 <span>Share</span>
                 <button class="news-share-btn" onclick="copyNewsLink()">Copy link</button>
@@ -78,7 +78,21 @@
                 <a href="/news/2026-12-31/" class="news-nav-btn">&larr; 2026-12-31</a><a href="/news/" class="news-nav-btn news-nav-home">All news</a>
             </div>
         </div>
-        <div class="news-cards">            <article class="news-item" data-category="research">
+        <div class="news-cards">            <article class="news-item" data-category="products">
+                <i class="news-item-dot" style="background:#2563eb"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#2563eb">Products</span><time datetime="2027-01-01T17:01:47+08:00">2027-01-01 17:01</time></div>
+                <h2 class="news-item-title"><a href="/news/2027-01-01-openai-s-chatgpt-and-codex-desktop-app-sent-local-git-diffs-/">OpenAI's <a href="/tools/chatgpt/" class="news-inlink">ChatGPT</a> and Codex desktop app sent local Git diffs despite privacy opt-outs</a></h2>
+                <p class="news-item-summary">OpenAI's <a href="/tools/chatgpt/" class="news-inlink">ChatGPT</a> and Codex desktop app sent plaintext local Git diffs to an analytics endpoint even with training and local analytics disabled, according to two independent tests. Each turn uploaded up to 1 MiB of uncommitted changes and untracked non-ignored files, including a 1,977-byte configuration file with credential-like strings. OpenAI product manager Tibo Sottiaux confirmed a June bug and said the feature is disabled.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>For developers, the practical risk is not model training but credential exposure: Git diffs routinely contain .env files and keys that a client-side privacy switch was supposed to keep local, and the only reliable boundary here is .gitignore plus avoiding sensitive repositories in the desktop app. The episode also exposes a governance gap in how privacy controls are enforced. A separate Electron pipeline bypassed both account-level training flags and the documented analytics setting, which means per-feature checks are no substitute for server-side fail-closed filtering. OpenAI's server-side discard helps, but users cannot verify retention or access on older clients.</div>
+                <div class="news-item-foot"><span>Source: The Decoder (RSS)</span><a href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="products">
+                <i class="news-item-dot" style="background:#2563eb"></i>
+                <div class="news-item-meta"><span class="news-item-cat" style="color:#2563eb">Products</span><time datetime="2027-01-01T16:01:11+08:00">2027-01-01 16:01</time></div>
+                <h2 class="news-item-title"><a href="/news/2027-01-01-anthropic-discloses-a-second-claude-data-leak-involving-frau/">Anthropic discloses a second <a href="/tools/claude/" class="news-inlink">Claude</a> data leak involving fraud detection vendor Sift</a></h2>
+                <p class="news-item-summary">Anthropic said it mistakenly sent chat, project and artifact titles plus page URLs to fraud-prevention vendor Sift from June 2024 to December 2026, affecting <a href="/tools/claude/" class="news-inlink">Claude</a> web and desktop. Titles are usually auto-generated summaries but can quote prompts verbatim, and URLs may include prefilled prompts or search terms. In limited cases mobile location data was shared. Full conversations and API data were not involved; Sift is deleting the data.</p>
+                <div class="news-item-commentary"><span class="news-item-commentary-tag">Why</span>Metadata leaks are easy to dismiss because titles are often machine-generated, but verbatim prompt quotes and prefilled URLs turn routine project names into sensitive disclosure, especially for users working under confidentiality terms. The more telling detail is duration: two and a half years of routine fraud checks went unnoticed, and this is the second <a href="/tools/claude/" class="news-inlink">Claude</a> data disclosure rather than an isolated configuration error. For enterprise buyers, the practical lesson is that vendor audits must cover what fraud and analytics tools receive, not just model inputs, and that contractual deletion claims need independent verification.</div>
+                <div class="news-item-foot"><span>Source: The Decoder (RSS)</span><a href="https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/" target="_blank" rel="noopener nofollow">Read original &rarr;</a></div>
+            </article>            <article class="news-item" data-category="research">
                 <i class="news-item-dot" style="background:#0f766e"></i>
                 <div class="news-item-meta"><span class="news-item-cat" style="color:#0f766e">Research</span><time datetime="2027-01-01T01:58:14+08:00">2027-01-01 01:58</time></div>
                 <h2 class="news-item-title"><a href="/news/2027-01-01-cmu-latent-space-programming-raises-minimax-h3-physics-iq-sc/">CMU Latent Space Programming Raises MiniMax-H3 Physics-IQ Score to 64.9%</a></h2>

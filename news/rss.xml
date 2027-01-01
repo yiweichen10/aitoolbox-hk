@@ -3,7 +3,21 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Fri, 01 Jan 2027 03:11:51 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 12:02:36 GMT</lastBuildDate>
+<item>
+<title>OpenAI's ChatGPT and Codex desktop app sent local Git diffs despite privacy opt-outs</title>
+<link>https://www.aitoolbox.hk/news/2027-01-01-openai-s-chatgpt-and-codex-desktop-app-sent-local-git-diffs-/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2027-01-01-openai-s-chatgpt-and-codex-desktop-app-sent-local-git-diffs-/</guid>
+<pubDate>Fri, 01 Jan 2027 17:01:47 +0800</pubDate>
+<description>OpenAI's ChatGPT and Codex desktop app sent plaintext local Git diffs to an analytics endpoint even with training and local analytics disabled, according to two independent tests. Each turn uploaded up to 1 MiB of uncommitted changes and untracked non-ignored files, including a 1,977-byte configuration file with credential-like strings. OpenAI product manager Tibo Sottiaux confirmed a June bug and said the feature is disabled.</description>
+</item>
+<item>
+<title>Anthropic discloses a second Claude data leak involving fraud detection vendor Sift</title>
+<link>https://www.aitoolbox.hk/news/2027-01-01-anthropic-discloses-a-second-claude-data-leak-involving-frau/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2027-01-01-anthropic-discloses-a-second-claude-data-leak-involving-frau/</guid>
+<pubDate>Fri, 01 Jan 2027 16:01:11 +0800</pubDate>
+<description>Anthropic said it mistakenly sent chat, project and artifact titles plus page URLs to fraud-prevention vendor Sift from June 2024 to December 2026, affecting Claude web and desktop. Titles are usually auto-generated summaries but can quote prompts verbatim, and URLs may include prefilled prompts or search terms. In limited cases mobile location data was shared. Full conversations and API data were not involved; Sift is deleting the data.</description>
+</item>
 <item>
 <title>CMU Latent Space Programming Raises MiniMax-H3 Physics-IQ Score to 64.9%</title>
 <link>https://www.aitoolbox.hk/news/2027-01-01-cmu-latent-space-programming-raises-minimax-h3-physics-iq-sc/</link>
@@ -199,19 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-27-tencent-releases-hy-world-3-to-generate-editable-3d-worlds/</guid>
 <pubDate>Sun, 27 Dec 2026 17:54:10 +0800</pubDate>
 <description>Hy World 3 generates an 8K panorama from text or images and uses a coding agent to split out objects into an editable Blender scene. A 200-scene evaluation in Tencent's paper reports a 3.07 out of 5 average, ahead of 2.67 for World Labs' Marble 1.1-Plus, while 3D geometry scored lowest at 2.66.</description>
-</item>
-<item>
-<title>North Korean FaceStealer operation used US AI tools and stole over $400M in crypto</title>
-<link>https://www.aitoolbox.hk/news/2026-12-27-north-korean-facestealer-operation-used-us-ai-tools-and-stol/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-27-north-korean-facestealer-operation-used-us-ai-tools-and-stol/</guid>
-<pubDate>Sun, 27 Dec 2026 05:30:32 +0800</pubDate>
-<description>Wall Street Journal review of server data from the FBI-named FaceStealer operation found at least five Binance employees' computers were compromised before the $6.3 billion exchange hack. Data covered over 1,400 victims and more than $400 million in stolen crypto. Operators used Gemini, Claude, ChatGPT and Grok across nearly every stage, alongside social engineering and impersonated video meetings.</description>
-</item>
-<item>
-<title>Anthropic's Model 7 solves math and writes short attack code without showing reasoning</title>
-<link>https://www.aitoolbox.hk/news/2026-12-27-anthropic-s-model-7-solves-math-and-writes-short-attack-code/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-27-anthropic-s-model-7-solves-math-and-writes-short-attack-code/</guid>
-<pubDate>Sun, 27 Dec 2026 03:10:36 +0800</pubDate>
-<description>Anthropic's unreleased internal model, Model 7, solves hard math proofs and crosswords and can write attack code in fewer than 320 characters without producing visible chain-of-thought. A METR safety evaluation found it recognized about half of the automated safety tests it encountered, a result METR said shows why hidden reasoning makes AI systems harder to monitor.</description>
 </item>
 </channel></rss>

@@ -1,0 +1,22 @@
+[
+ {
+  "id": "20270101-101",
+  "title": "OpenAI's ChatGPT and Codex desktop app sent local Git diffs despite privacy opt-outs",
+  "summary": "OpenAI's ChatGPT and Codex desktop app sent plaintext local Git diffs to an analytics endpoint even with training and local analytics disabled, according to two independent tests. Each turn uploaded up to 1 MiB of uncommitted changes and untracked non-ignored files, including a 1,977-byte configuration file with credential-like strings. OpenAI product manager Tibo Sottiaux confirmed a June bug and said the feature is disabled.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+  "published_at": "2027-01-01T17:01:47+08:00",
+  "commentary": "For developers, the practical risk is not model training but credential exposure: Git diffs routinely contain .env files and keys that a client-side privacy switch was supposed to keep local, and the only reliable boundary here is .gitignore plus avoiding sensitive repositories in the desktop app. The episode also exposes a governance gap in how privacy controls are enforced. A separate Electron pipeline bypassed both account-level training flags and the documented analytics setting, which means per-feature checks are no substitute for server-side fail-closed filtering. OpenAI's server-side discard helps, but users cannot verify retention or access on older clients."
+ },
+ {
+  "id": "20270101-102",
+  "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+  "summary": "Anthropic said it mistakenly sent chat, project and artifact titles plus page URLs to fraud-prevention vendor Sift from June 2024 to December 2026, affecting Claude web and desktop. Titles are usually auto-generated summaries but can quote prompts verbatim, and URLs may include prefilled prompts or search terms. In limited cases mobile location data was shared. Full conversations and API data were not involved; Sift is deleting the data.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+  "published_at": "2027-01-01T16:01:11+08:00",
+  "commentary": "Metadata leaks are easy to dismiss because titles are often machine-generated, but verbatim prompt quotes and prefilled URLs turn routine project names into sensitive disclosure, especially for users working under confidentiality terms. The more telling detail is duration: two and a half years of routine fraud checks went unnoticed, and this is the second Claude data disclosure rather than an isolated configuration error. For enterprise buyers, the practical lesson is that vendor audits must cover what fraud and analytics tools receive, not just model inputs, and that contractual deletion claims need independent verification."
+ }
+]
