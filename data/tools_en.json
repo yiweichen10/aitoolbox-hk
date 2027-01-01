@@ -27362,5 +27362,86 @@
     "datePublished": "2026-12-31",
     "dateModified": "2026-12-31",
     "published": true
+  },
+  {
+    "name": "LangSmith",
+    "slug": "langsmith",
+    "url": "https://www.langchain.com/langsmith",
+    "category": "AI Development",
+    "description": "Tracing, datasets and evals for agents built on LangChain, LangGraph or OpenTelemetry. Consultants sell observability setup for $2,000-8,000 plus $500-2,000/mo eval retainers while clients pay their own metered LangSmith bill.",
+    "price": "Free 5k traces · Plus $39/seat/mo",
+    "pricing_details": "Verified January 1, 2027 from langchain.com/pricing and docs.langchain.com/langsmith/usage-and-billing (US dollars). All usage now settles in one LangChain Standard Unit (LSU) at $1.00; the separate $1.50 LangChain Compute Unit (LCU) was retired in October 2026 and older reviews quoting LCU or $2.50/1K base traces are stale. Developer: $0/seat, 1 seat, 5,000 base traces/month, then pay-as-you-go, community support. Plus: $39/seat/month, unlimited seats, 10,000 shared base traces/month, 1 free Serverless (Small) Agent Server deployment, email support, Engine and Insights access. Enterprise: custom annual contract, self-hosted/hybrid/BYOC deployment, custom SSO/ABAC/RBAC, SLA, deployed engineers, committed LangChain credits. Trace overage: 0.005 LSU per extra base trace ($5.00 per 1,000 traces, 14-day retention) plus 0.0025 LSU per extended-retention upgrade ($2.50 per 1,000, 180-day cloud retention; $7.50 per 1,000 all-in). Cloud base retention 14 days, extended default 180 days (traces ingested before September 14, 2026 keep prior retention); BYOC and self-hosted default to 14 days base and 400 days extended. Retention extension is enabled by default for new online evaluators and automation rules, and for experiment runs; API/SDK feedback with extend_trace_retention=true also upgrades, while UI feedback, notes and manual annotation-queue adds do not. Other meters: Agent Server runtime compute 0.0675 LSU/vCPU-hour and runtime memory 0.0090 LSU/GiB-hour; database compute 0.177 LSU/vCPU-hour and memory 0.025 LSU/GiB-hour; Sandboxes 8 LSU/month included then compute 0.0576 LSU/vCPU-hour, memory 0.01845 LSU/GiB-hour, storage 0.000123 LSU/GiB-hour; Fleet 7 LSU/month on Developer and 37 LSU/month on Plus; Engine metered in LSUs (~7-45 LSU per run) with a default org-wide cap; Tuned Evaluators (Perceived Error) 0.015 LSU per successful run plus 0.0025 LSU trace upgrade; LLM Gateway prepaid Gateway Credits at token face value plus a 3.5% processing fee on purchase. Ingestion limits: Developer without payment method 50,000 trace events/hour and 500MB/hour, with payment 250,000 events/hour and 2.5GB/hour; Plus 500,000 events/hour and 5GB/hour; max 25,000 runs per trace. Usage limits cap trace counts, not spend. VC-backed startups can apply for up to $10,000 in credits. No public affiliate or reseller commission; no self-serve self-hosting.",
+    "features": [
+      "Full-tree tracing for LangChain and LangGraph agents with prompts, tool calls, retrievals, tokens, latency and cost per run",
+      "Datasets, annotation queues, offline and online evaluators, and LLM-as-a-judge scoring wired into CI",
+      "Prompt Hub with versioning and environment tags, plus a playground for comparing prompt variants",
+      "Monitoring dashboards and alerts for cost, latency, errors and quality drift, backed by SmithDB trace queries",
+      "OpenTelemetry ingestion via langsmith[otel] for Python, TypeScript, Go and Java stacks",
+      "Agent Server, Sandboxes, Fleet, Engine and LLM Gateway bundled into the same LSU billing system"
+    ],
+    "pros": [
+      "Zero-config tracing for LangGraph and LangChain captures every node, edge and state change without hand-written spans",
+      "The trace-to-dataset-to-eval loop is tight: a real failure becomes a regression test in minutes instead of a separate pipeline",
+      "One normalized currency (1 LSU = $1) replaced the old LCU/LSU split, so every add-on can be estimated on the same scale",
+      "Hourly ingestion caps, workspace trace limits and per-evaluator retention switches give admins real guardrails against runaway bills",
+      "Free Developer tier is enough to debug a solo prototype before committing to seat fees",
+      "Startup credits of up to $10,000 make it affordable to evaluate seriously during early product development"
+    ],
+    "cons": [
+      "The $39 seat price is misleading: at 100,000 traces/month a 5-seat Plus team lands near $645, and trace overages dominate past that",
+      "Retention auto-upgrades are on by default for new online evaluators, automation rules and experiments, raising the per-1,000 trace rate from $5 to $7.50 without a billing prompt",
+      "Per-seat billing punishes adding engineers to a low-traffic project compared with usage-only competitors",
+      "Closed source, with self-hosting, hybrid/BYOC, SSO, RBAC/ABAC and SLA locked behind quote-only Enterprise",
+      "Outside the LangChain ecosystem you rely on OpenTelemetry integration and lose much of the automatic structure",
+      "Usage limits cap trace counts rather than spend, and the expanding product surface (Engine, Fleet, Agent Server, Gateway) makes budgets drift",
+      "No public affiliate program, so monetization has to come from services rather than referrals"
+    ],
+    "faq": [
+      {
+        "question": "Is LangSmith free, and what happens after 5,000 traces?",
+        "answer": "Developer is free forever with 1 seat and 5,000 base traces per month at 14-day retention, plus community support. Beyond that, extra base traces bill at 0.005 LSU each ($5.00 per 1,000 traces) once a payment method is on file; without one, Developer stops at 5,000 traces per month and a hard 50,000 trace events/hour cap. Plus at $39/seat/month includes 10,000 shared base traces and unlimited seats, and still bills overage."
+      },
+      {
+        "question": "Why do LangSmith bills jump when I turn on evaluations?",
+        "answer": "LangSmith charges 0.0025 LSU ($2.50 per 1,000 traces) to upgrade a base trace to 180-day extended retention, and new online evaluators, automation rules and experiment runs enable that upgrade by default. Combined with the 0.005 LSU base trace cost, an evaluated trace runs about $7.50 per 1,000 instead of $5.00. You can opt out when configuring each evaluator or rule, or disable extended trace retention for a workspace or organization."
+      },
+      {
+        "question": "Do I need to use LangChain or LangGraph to use LangSmith?",
+        "answer": "No, but that is where it shines. LangGraph and LangChain get automatic zero-config tracing of nodes, edges and state. Other stacks can send OpenTelemetry data through the langsmith[otel] package with Python, TypeScript, Go and Java SDKs, though you will write more instrumentation yourself and may prefer a neutral observability competitor."
+      },
+      {
+        "question": "Can I self-host LangSmith or keep trace data in my own cloud?",
+        "answer": "Only on Enterprise, which is quote-only. Enterprise offers self-hosted, BYOC (bring your own cloud on AWS, Azure or GCP) and hybrid deployment, plus custom SSO, ABAC/RBAC and a support SLA. Self-hosted and BYOC data planes default to 14-day base and 400-day extended retention. There is no self-serve self-hosted tier and no open-source LangSmith server."
+      }
+    ],
+    "rating": "4.4",
+    "color": "#4F46E5",
+    "badge": {
+      "type": "pick",
+      "text": "Editor's Pick"
+    },
+    "tags": [
+      "LLM observability",
+      "agent tracing",
+      "evaluations",
+      "datasets",
+      "LangChain",
+      "LangGraph",
+      "OpenTelemetry",
+      "prompt hub",
+      "AI consulting"
+    ],
+    "platform": "Cloud SaaS (US/EU); Python, TypeScript, Go and Java SDKs; OpenTelemetry ingestion; BYOC and self-hosted via Enterprise",
+    "related": [
+      "langchain",
+      "langgraph",
+      "litellm",
+      "datadog",
+      "sentry"
+    ],
+    "content": "## What LangSmith does when an agent goes sideways\n\nAnyone who has shipped a [LangGraph](/tools/langgraph/) or [LangChain](/tools/langchain/) agent into production knows the moment: a customer reports a wrong answer, the HTTP logs show 200 OK, and you have no idea which retrieval call returned the wrong chunk or which tool argument got mangled three steps earlier. LangSmith is the tracing and evaluation layer built by the same team as those frameworks. It records the full run tree — inputs, every model call with its exact prompt and temperature, retrievals, tool calls, outputs, tokens, latency and cost — then lets you replay a single trace, turn failures into a dataset, and score fixes before you ship.\n\nThat sounds like standard APM until you remember how agents behave. One user question can produce a dozen nested spans and several model calls. [Datadog](/tools/datadog/) and [Sentry](/tools/sentry/) tell you a request failed; LangSmith tells you *why the reasoning went off the rails*, and shows whether last week's prompt edit fixed it on a hundred real examples. It also ships datasets, annotation queues, a Prompt Hub, online and offline evaluators, plus newer pieces such as Agent Server, Sandboxes, Fleet and Engine. Over the past year LangChain has turned LangSmith from an observability tool into a broad agent engineering platform, which is good for teams that want one vendor and annoying if you only wanted cheap tracing.\n\n## LangSmith pricing in January 2027: the seat is not the bill\n\nNumbers below are from langchain.com/pricing and docs.langchain.com/langsmith/usage-and-billing, checked on January 1, 2027. The headline seat price is the smallest part of a production invoice; every metered service now settles in one currency, the LangChain Standard Unit (LSU), at **$1.00 per LSU**. LangChain retired its separate $1.50 compute unit in October 2026 and restated all rates in LSUs, so older reviews quoting \"LCU\" or \"$2.50 per 1,000 traces\" are out of date.\n\n| Item | Developer | Plus | Enterprise |\n|---|---|---|---|\n| Seat price | $0, 1 seat | $39/seat/mo, unlimited seats | Custom, annual contract |\n| Included base traces | 5,000/mo | 10,000/mo shared org-wide | Custom |\n| Extra base trace (14-day) | 0.005 LSU ($5/1,000) | 0.005 LSU ($5/1,000) | Custom volume rates |\n| Extended retention upgrade | 0.0025 LSU ($2.50/1,000) | 0.0025 LSU ($2.50/1,000) | Custom |\n| Cloud retention | 14 days base, 180 days extended | 14 days base, 180 days extended | 180 days max on SaaS; 400 days BYOC/self-hosted |\n| Support | Community | Email support, 1 free Serverless (Small) Agent Server | SLA, Slack, deployed engineers |\n| Hosting | LangSmith Cloud | LangSmith Cloud | Cloud, hybrid, BYOC or self-hosted |\n\nDo the arithmetic before you promise a client a fixed monthly fee. A 5-seat team on Plus running 100,000 traces a month pays $195 in seats plus $450 in base trace overage — roughly $645 before any evaluator or deployment usage. At 1,000,000 traces the trace line alone approaches $5,000. Turn on an online evaluator with retention extension enabled and every scored trace jumps from $5 to $7.50 per 1,000, because LangSmith bills the 0.0025 LSU upgrade separately. [Online evaluators, automation rules and experiment runs extend retention by default](/articles/best-ai-llm-observability-tools-2026-langsmith-vs-langfuse-vs-arize-vs-braintrust/); UI feedback and manual annotation queue adds do not. Admins can switch retention extension off per evaluator or workspace-wide, and you should do that deliberately rather than discovering it on the invoice.\n\nBeyond traces, the add-ons stack: Agent Server runtime runs 0.0675 LSU per vCPU-hour and database compute 0.177 LSU per vCPU-hour; Sandboxes include 8 LSU/month then bill per second; Fleet includes 7 LSU on Developer and 37 LSU on Plus; Engine runs are metered in LSUs with a default org-wide cap; Tuned Evaluators cost 0.015 LSU per successful run; and the LLM Gateway charges a 3.5% processing fee when you buy prepaid Gateway Credits. VC-backed startups can apply for up to $10,000 in credits. There is no self-serve self-hosting — that requires Enterprise.\n\n## How to make money with LangSmith without reselling it\n\nThere is no public affiliate program and no reseller margin worth building a business on, and the metered pricing makes fixed-price \"we include LangSmith\" bundles a trap. The honest money is in services around the tool, with the client owning and paying for their own account:\n\n- **Observability setup and instrumentation ($2,000-8,000 per project):** wire OpenTelemetry or the Python/TypeScript SDKs into a production agent, tag environments properly, set up cost/latency dashboards, and disable the retention traps above before the first bill arrives.\n- **Eval suite and regression build ($1,500-6,000):** convert real failure traces into datasets, add LLM-as-a-judge and deterministic checks, and hook them into CI so a pull request fails when answer quality drops. This is the piece clients skip and later pay for twice.\n- **Monthly quality and cost retainers ($500-2,000/mo):** review flagged traces, tune prompts and retrieval, keep eval scores from decaying, and watch the LSU meter so a chatty agent does not quietly triple the client's bill.\n- **Rescue and migration work ($1,500-5,000):** audit an agent that is burning tokens or LSUs with no visibility, or move a team from scattered print statements to structured tracing.\n\nBecause the client pays LangSmith directly, your margin stays on labour rather than on a pass-through subscription. On a $2,000/month retainer where the tool bill sits at $100-300 on the client's card, that is a much healthier business than reselling a $39 seat.\n\n## Is LangSmith worth $39 a seat when Langfuse is cheaper?\n\nIt depends on what you build. If your stack is LangGraph or LangChain, zero-config tracing captures nodes, edges and state transitions without you writing span decorators, and the trace-to-dataset-to-eval loop is genuinely tighter than bolting those pieces together yourself. SmithDB queries large trace trees quickly, and SDKs exist for Python, TypeScript, Go and Java. For teams shipping agents with long, messy call trees, that saves real engineering hours.\n\nIf you are not on LangChain, the picture is muddier. `langsmith[otel]` accepts OpenTelemetry traces from OpenAI, Anthropic or Vercel AI SDK stacks, but you lose much of the automatic structure and end up doing integration work you would not do with a neutral competitor. Langfuse offers a self-hosted MIT-licensed option with no feature gates, and its unit meter is easier to predict if your agent is chatty but your team is small. LangSmith's per-seat fee also punishes adding engineers to a low-traffic project — the opposite of Langfuse's paid Cloud tiers, which do not charge per seat from Core upward.\n\n## Does LangSmith replace Datadog or an LLM gateway?\n\nNo. LangSmith traces agent reasoning; it is not a full infrastructure observability suite. For host metrics, logs, APM and error tracking across your whole stack, keep [Datadog](/tools/datadog/) or [Sentry](/tools/sentry/), and expect to run both or bridge them with OpenTelemetry. On the spend-control side, LangChain now sells an LLM Gateway inside LangSmith, but if you want provider-agnostic routing, fallbacks and virtual keys across several teams, a dedicated gateway such as [LiteLLM](/tools/litellm/) is still the more flexible choice; the [LLM gateways comparison](/articles/best-llm-gateways-2026-portkey-vs-litellm-vs-cloudflare-vs-helicone/) lays out the trade-offs. And if you are choosing an agent framework in the first place, read the [agent frameworks roundup](/articles/ai-agent-frameworks-2026-langgraph-vs-crewai-vs-microsoft-vs-openai/) before you commit to a tracing vendor tied to one ecosystem.\n\n## Who should stay away from LangSmith\n\nSolo builders running a few thousand traces a month get a decent free tier, but Developer is capped at one seat and 50,000 trace events per hour with no card on file (250,000 with a card, and 500MB per hour of trace data, rising to 2.5GB). Beyond that, three complaints come up repeatedly in practice. First, billing is genuinely hard to forecast: retention auto-upgrades, Engine runs and Agent Server compute all land on the same LSU bill, and usage limits cap ingested trace *counts*, not spend. Second, the product is closed source and moving fast, so dashboards and docs change more often than a stable infrastructure tool should. Third, Enterprise is the only route to self-hosting, hybrid deployment, custom RBAC/ABAC or an SLA, which puts it out of reach for small teams with strict data-residency rules. If you want predictable flat pricing or full control over where prompts and outputs live, start with a self-hosted alternative instead.",
+    "datePublished": "2027-01-01",
+    "dateModified": "2027-01-01",
+    "published": true
   }
 ]
