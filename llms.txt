@@ -33,7 +33,7 @@
 - [Recently Reviewed](https://www.aitoolbox.hk/new/): newly listed and re-checked tool reviews, newest first
 - [Search](https://www.aitoolbox.hk/search/): instant search across all tools and articles
 - [Submit a tool](https://www.aitoolbox.hk/submit): free submissions, editor-tested before review; rankings cannot be bought
-- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (273 articles)
+- [Articles](https://www.aitoolbox.hk/articles/): original hands-on reviews, comparisons and guides (274 articles)
 - [Full content for AI models](https://www.aitoolbox.hk/llms-full.txt): llms-full.txt — every tool and article in one plain-text file
 
 ## Important Tool Pages (top 5 by rating per category, 370 tools total)
@@ -290,8 +290,9 @@
 - [Sora vs Veo](https://www.aitoolbox.hk/vs/sora-vs-veo/): pricing and feature comparison
 - [Tally vs Typeform](https://www.aitoolbox.hk/vs/tally-vs-typeform/): pricing and feature comparison
 
-## Important Article Pages (273 total, latest 16 by date)
+## Important Article Pages (274 total, latest 16 by date)
 
+- [WebRTC API Pricing in 2027: LiveKit vs Daily vs Agora vs Cloudflare RealtimeKit vs Vonage Compared](https://www.aitoolbox.hk/articles/best-webrtc-api-pricing-2027-livekit-vs-daily-vs-agora-vs-realtimekit-vs-vonage/): Five official rate cards checked on January 2, 2027 show an eight-fold spread at 1 million HD…
 - [WAF Pricing in 2027: Cloudflare vs AWS WAF vs Sucuri vs Google Cloud Armor](https://www.aitoolbox.hk/articles/best-web-application-firewall-pricing-2027-cloudflare-vs-aws-waf-vs-sucuri-vs-cloud-armor/): AWS WAF changes its billing model on February 1, 2027: $0.01 per protected resource-hour plus $0.60 per…
 - [AI Tool Pricing Index 2026: What 370 Tools Actually Cost](https://www.aitoolbox.hk/articles/ai-tool-pricing-index-2026/): We analyzed the published price of 370 AI tools. 287 offer a free tier; the median paid plan is $20/mo…
 - [AI Tool Free Tier Report 2026: What Free Actually Gets You](https://www.aitoolbox.hk/articles/ai-tool-free-tier-report-2026/): 321 of 370 AI tools advertise free access — but 'free' means five different things. Freemium (120), credits…
@@ -307,12 +308,11 @@
 - [Form Builder Pricing 2026: Tally vs Typeform vs Jotform vs Google Forms](https://www.aitoolbox.hk/articles/best-form-builder-pricing-2026-tally-vs-typeform-vs-jotform-vs-google-forms/): The same 1,000 form responses per month cost $0 on Tally, $0 on Google Forms, $34 on Jotform Bronze, and $39…
 - [Time Series Database Pricing in 2026: InfluxDB vs Timescale vs VictoriaMetrics vs TDengine Compared](https://www.aitoolbox.hk/articles/best-time-series-database-pricing-2026-influxdb-vs-timescale-vs-victoriametrics-vs-tdengine/): An eight-panel Grafana dashboard refreshing every 30 seconds costs $82.94/month in InfluxDB Cloud Serverless…
 - [Issue Tracking Tools Pricing in 2026: Linear vs Jira vs GitHub Projects vs Shortcut Compared](https://www.aitoolbox.hk/articles/best-issue-tracking-tools-pricing-2026-linear-vs-jira-vs-github-projects-vs-shortcut/): A 10-developer team pays $480 a year on GitHub Team, $1,017.60 on Jira Standard, $1,020 on Shortcut, and…
-- [Message Queue Pricing in 2026: AWS SQS vs Google Pub/Sub vs Azure Service Bus vs Cloudflare Queues](https://www.aitoolbox.hk/articles/best-message-queue-pricing-2026-aws-sqs-vs-google-pubsub-vs-azure-service-bus-vs-cloudflare-queues/): The same 100M-message workload costs $7.06 on Google Pub/Sub and $124.60 on Cloudflare Queues. December 2026…
 
 ## Update Frequency
 
 - Tool database: updated daily (370 tools listed)
-- Articles: new original reviews published regularly (273 total)
+- Articles: new original reviews published regularly (274 total)
 - Ratings/pricing: recalibrated continuously
 
 ## AI News (daily briefs with editorial analysis)
