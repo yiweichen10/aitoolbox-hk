@@ -1,0 +1,12 @@
+[
+ {
+  "id": "20270102-101",
+  "title": "China's draft AI law would exempt open-source developers from liability",
+  "summary": "China's legislature published an 81-article draft AI law on December 31 for public comment through January 29, 2027. Article 74 would shield developers who freely license open-source models and disclose their functions and safety risks from liability for others' misuse, excluding intent or gross negligence. Article 75 sets fines up to 10 million yuan for especially serious violations, and the draft leaves AI-training copyright exceptions unresolved.",
+  "category": "products",
+  "source": "The Decoder (RSS)",
+  "source_url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+  "published_at": "2027-01-02T19:21:22+08:00",
+  "commentary": "For Chinese open-weight model makers, the liability carve-out targets a concrete adoption barrier: teams could publish weights without automatically inheriting damages from downstream misuse, as long as they document capabilities and risks up front. That turns safety disclosure into the price of the shield, shifting weight from lawsuits after harm to documentation before release. The draft's silence on training-data copyright means those disputes continue under existing law instead of being settled here."
+ }
+]

@@ -3,7 +3,14 @@
 <title>AI Tool Lab - AI News</title>
 <link>https://www.aitoolbox.hk/news/</link>
 <description>Daily AI news briefs with editorial analysis.</description>
-<lastBuildDate>Sat, 02 Jan 2027 03:05:42 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 12:03:53 GMT</lastBuildDate>
+<item>
+<title>China's draft AI law would exempt open-source developers from liability</title>
+<link>https://www.aitoolbox.hk/news/2027-01-02-china-s-draft-ai-law-would-exempt-open-source-developers-fro/</link>
+<guid isPermaLink="true">https://www.aitoolbox.hk/news/2027-01-02-china-s-draft-ai-law-would-exempt-open-source-developers-fro/</guid>
+<pubDate>Sat, 02 Jan 2027 19:21:22 +0800</pubDate>
+<description>China's legislature published an 81-article draft AI law on December 31 for public comment through January 29, 2027. Article 74 would shield developers who freely license open-source models and disclose their functions and safety risks from liability for others' misuse, excluding intent or gross negligence. Article 75 sets fines up to 10 million yuan for especially serious violations, and the draft leaves AI-training copyright exceptions unresolved.</description>
+</item>
 <item>
 <title>Plaud discloses breach exposing customer recordings and AI summaries</title>
 <link>https://www.aitoolbox.hk/news/2027-01-02-plaud-discloses-breach-exposing-customer-recordings-and-ai-s/</link>
@@ -206,12 +213,5 @@
 <guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-28-google-requires-permission-for-ai-agents-on-google-ad-manage/</guid>
 <pubDate>Mon, 28 Dec 2026 19:45:23 +0800</pubDate>
 <description>Starting January 2027, AI agents and autonomous browsers need explicit Google permission to access Google Ad Manager and other platforms including Display &amp; Video 360 under an updated Prohibited Activities policy. Google Ads is not covered; its liaison said there is no blanket agent ban and pointed to the Google Ads API.</description>
-</item>
-<item>
-<title>Google adds guardrails to stop Gemini from breaking widely used encryption</title>
-<link>https://www.aitoolbox.hk/news/2026-12-28-google-adds-guardrails-to-stop-gemini-from-breaking-widely-u/</link>
-<guid isPermaLink="true">https://www.aitoolbox.hk/news/2026-12-28-google-adds-guardrails-to-stop-gemini-from-breaking-widely-u/</guid>
-<pubDate>Mon, 28 Dec 2026 03:32:22 +0800</pubDate>
-<description>Google said it is updating its generative AI prohibited-use policy and rolling out safeguards on its latest Gemini models, Carbon and Neon, to block help breaking widely used cryptographic schemes or weakening their hardness assumptions. The company cited discussions with defenders and the U.S. government, and expects only a limited number of very specific requests to be affected.</description>
 </item>
 </channel></rss>

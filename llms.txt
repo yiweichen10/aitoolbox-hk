@@ -319,6 +319,7 @@
 
 News index: https://www.aitoolbox.hk/news/
 
+- [China's draft AI law would exempt open-source developers from liability](https://www.aitoolbox.hk/news/2027-01-02-china-s-draft-ai-law-would-exempt-open-source-developers-fro/) (2027-01-02) - China's legislature published an 81-article draft AI law on December 31 for public comment through January 29, 2027. Article 74 would shield
 - [Plaud discloses breach exposing customer recordings and AI summaries](https://www.aitoolbox.hk/news/2027-01-02-plaud-discloses-breach-exposing-customer-recordings-and-ai-s/) (2027-01-02) - Plaud detected unauthorized access to its AWS cloud storage on December 15, exposing recordings, transcriptions, and AI summaries for a subs
 - [Microsoft found one attacker used AI agents for days at about $30 in costs](https://www.aitoolbox.hk/news/2027-01-02-microsoft-found-one-attacker-used-ai-agents-for-days-at-abou/) (2027-01-02) - Dozens of cyberattacks hit businesses and government agencies over Christmas and New Year's, forcing French authorities to shut down public 
 - [SpaceXSI launches Grok 5 beta with 60 Intelligence Index score](https://www.aitoolbox.hk/news/2027-01-02-spacexsi-launches-grok-5-beta-with-60-intelligence-index-sco/) (2027-01-02) - SpaceXSI opened beta access to Grok 5, a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens. Artificial Analysis rates
@@ -328,7 +329,6 @@ News index: https://www.aitoolbox.hk/news/
 - [CMU Latent Space Programming Raises MiniMax-H3 Physics-IQ Score to 64.9%](https://www.aitoolbox.hk/news/2027-01-01-cmu-latent-space-programming-raises-minimax-h3-physics-iq-sc/) (2027-01-01) - Carnegie Mellon researchers introduced Latent Space Programming, a training-free method where an LLM writes code to edit a frozen generative
 - [Harvard and Stanford Researchers Dispute Claude Conjecture #163 on YgiC](https://www.aitoolbox.hk/news/2027-01-01-harvard-and-stanford-researchers-dispute-claude-conjecture-1/) (2027-01-01) - Harvard and Stanford researchers disputed Anthropic's Claude Conjecture #163, which claims the 386-amino-acid E. coli enzyme YgiC attaches a
 - [Anthropic says it avoided this week's attacks and will prioritize security in January](https://www.aitoolbox.hk/news/2026-12-31-anthropic-says-it-avoided-this-week-s-attacks-and-will-prior/) (2026-12-31) - CEO Dario Amodei confirmed attackers failed to compromise Anthropic this week, unlike Google, but said luck plays a role and its defenses ne
-- [Five US agencies name encryption algorithms companies should replace first](https://www.aitoolbox.hk/news/2026-12-31-five-us-agencies-name-encryption-algorithms-companies-should/) (2026-12-31) - In a December 30 follow-up to their December 2 statement, ODNI, ONCD, NSA, CISA and NIST named four algorithm groups for accelerated post-qu
 
 ## Sitemap
 
